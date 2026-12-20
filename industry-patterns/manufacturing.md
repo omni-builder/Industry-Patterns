@@ -534,64 +534,64 @@ Logical names remain authoritative. Stack, production mode, plant, regulation, a
 
 This pattern selects and connects concepts in the [coherent model](../model/README.md). The sections below are views of those definitions. Follow the canonical business definitions for relationships, roles, lifecycles, events, and rules; use the variant guidance here to select the relevant detail.
 
-| Source term | Canonical concept | ABE |
+| Source term | Canonical concept | Subject |
 |---|---|---|
-| Product | [Product](../model/subjects/product/product/product.md) | [Product](../model/subjects/product/product/README.md) |
-| Product Version | [Product Version](../model/subjects/product/product/product-version.md) | [Product](../model/subjects/product/product/README.md) |
-| Part | [Part](../model/subjects/production/bill-of-material/part.md) | [Bill of Material](../model/subjects/production/bill-of-material/README.md) |
-| Part Revision | [Part Revision](../model/subjects/product/product/product-version.md) | [Product](../model/subjects/product/product/README.md) |
-| Product Specification | [Product Specification](../model/subjects/production/bill-of-material/product-specification.md) | [Bill of Material](../model/subjects/production/bill-of-material/README.md) |
-| Bill of Material | [Bill of Material](../model/subjects/production/bill-of-material/bill-of-material.md) | [Bill of Material](../model/subjects/production/bill-of-material/README.md) |
-| BOM Component | [BOM Component](../model/subjects/product/product/product-component.md) | [Product](../model/subjects/product/product/README.md) |
-| Engineering Change | [Engineering Change](../model/subjects/production/bill-of-material/engineering-change.md) | [Bill of Material](../model/subjects/production/bill-of-material/README.md) |
-| Engineering Change Order | [Engineering Change Order](../model/subjects/production/bill-of-material/engineering-change-order.md) | [Bill of Material](../model/subjects/production/bill-of-material/README.md) |
-| Routing | [Routing](../model/subjects/production/routing/routing.md) | [Routing](../model/subjects/production/routing/README.md) |
-| Operation Definition | [Operation Definition](../model/subjects/production/routing/operation-definition.md) | [Routing](../model/subjects/production/routing/README.md) |
-| Resource Requirement | [Resource Requirement](../model/subjects/scheduling/demand/requirement.md) | [Demand](../model/subjects/scheduling/demand/README.md) |
-| Work Instruction | [Work Instruction](../model/subjects/work/work-effort/work-instruction.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Recipe or Process Parameter | [Recipe or Process Parameter](../model/subjects/production/routing/recipe-or-process-parameter.md) | [Routing](../model/subjects/production/routing/README.md) |
-| Manufacturing Facility | [Manufacturing Facility](../model/subjects/location/facility/facility.md) | [Facility](../model/subjects/location/facility/README.md) |
-| Work Center | [Work Center](../model/subjects/production/work-center/work-center.md) | [Work Center](../model/subjects/production/work-center/README.md) |
-| Machine Asset | [Machine Asset](../model/subjects/resource/equipment-model/equipment.md) | [Equipment Model](../model/subjects/resource/equipment-model/README.md) |
-| Tool | [Tool](../model/subjects/resource/equipment-model/equipment.md) | [Equipment Model](../model/subjects/resource/equipment-model/README.md) |
-| Capacity Plan | [Capacity Plan](../model/subjects/production/work-center/capacity-plan.md) | [Work Center](../model/subjects/production/work-center/README.md) |
-| Manufacturing Requirement | [Manufacturing Requirement](../model/subjects/scheduling/demand/demand.md) | [Demand](../model/subjects/scheduling/demand/README.md) |
-| Master Production Schedule | [Master Production Schedule](../model/subjects/production/planned-order/master-production-schedule.md) | [Planned Order](../model/subjects/production/planned-order/README.md) |
-| Planning Parameters | [Planning Parameters](../model/subjects/production/planned-order/planning-parameters.md) | [Planned Order](../model/subjects/production/planned-order/README.md) |
-| Planned Order | [Planned Order](../model/subjects/production/planned-order/planned-order.md) | [Planned Order](../model/subjects/production/planned-order/README.md) |
-| Supply Pegging | [Supply Pegging](../model/subjects/production/planned-order/supply-pegging.md) | [Planned Order](../model/subjects/production/planned-order/README.md) |
-| Production Schedule | [Production Schedule](../model/subjects/scheduling/appointment/schedule.md) | [Appointment](../model/subjects/scheduling/appointment/README.md) |
-| Manufacturing Order | [Manufacturing Order](../model/subjects/production/manufacturing-order/manufacturing-order.md) | [Manufacturing Order](../model/subjects/production/manufacturing-order/README.md) |
-| Work Order Operation | [Work Order Operation](../model/subjects/production/manufacturing-order/work-order-operation.md) | [Manufacturing Order](../model/subjects/production/manufacturing-order/README.md) |
-| Material Requirement | [Material Requirement](../model/subjects/production/manufacturing-order/material-requirement.md) | [Manufacturing Order](../model/subjects/production/manufacturing-order/README.md) |
-| Inventory Item | [Inventory Item](../model/subjects/resource/inventory-item/inventory-item.md) | [Inventory Item](../model/subjects/resource/inventory-item/README.md) |
-| Material Lot | [Material Lot](../model/subjects/resource/inventory-item/material-lot.md) | [Inventory Item](../model/subjects/resource/inventory-item/README.md) |
-| Serialized Unit | [Serialized Unit](../model/subjects/resource/inventory-item/serialized-unit.md) | [Inventory Item](../model/subjects/resource/inventory-item/README.md) |
-| Inventory Transaction | [Inventory Transaction](../model/subjects/resource/inventory-item/inventory-transaction.md) | [Inventory Item](../model/subjects/resource/inventory-item/README.md) |
-| Material Reservation | [Material Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Reservation](../model/subjects/scheduling/reservation/README.md) |
-| Material Issue | [Material Issue](../model/subjects/resource/inventory-item/inventory-transaction.md) | [Inventory Item](../model/subjects/resource/inventory-item/README.md) |
-| Production Run | [Production Run](../model/subjects/production/production-run/production-run.md) | [Production Run](../model/subjects/production/production-run/README.md) |
-| Operation Execution | [Operation Execution](../model/subjects/production/production-run/operation-execution.md) | [Production Run](../model/subjects/production/production-run/README.md) |
-| Labor Entry | [Labor Entry](../model/subjects/workforce/time-entry/time-entry.md) | [Time Entry](../model/subjects/workforce/time-entry/README.md) |
-| Machine Entry | [Machine Entry](../model/subjects/measurement/usage-record/usage-record.md) | [Usage Record](../model/subjects/measurement/usage-record/README.md) |
-| Process Measurement | [Process Measurement](../model/subjects/measurement/measure/measurement.md) | [Measure](../model/subjects/measurement/measure/README.md) |
-| Production Output | [Production Output](../model/subjects/production/production-run/production-output.md) | [Production Run](../model/subjects/production/production-run/README.md) |
-| Scrap and Rework | [Scrap and Rework](../model/subjects/production/production-run/scrap-and-rework.md) | [Production Run](../model/subjects/production/production-run/README.md) |
-| Quality Plan | [Quality Plan](../model/subjects/quality/quality-plan/quality-plan.md) | [Quality Plan](../model/subjects/quality/quality-plan/README.md) |
-| Inspection Characteristic | [Inspection Characteristic](../model/subjects/quality/quality-plan/inspection-characteristic.md) | [Quality Plan](../model/subjects/quality/quality-plan/README.md) |
-| Inspection | [Inspection](../model/subjects/quality/quality-plan/inspection.md) | [Quality Plan](../model/subjects/quality/quality-plan/README.md) |
-| Inspection Result | [Inspection Result](../model/subjects/quality/quality-plan/inspection-result.md) | [Quality Plan](../model/subjects/quality/quality-plan/README.md) |
-| Nonconformance | [Nonconformance](../model/subjects/quality/quality-plan/nonconformance.md) | [Quality Plan](../model/subjects/quality/quality-plan/README.md) |
-| Corrective Action | [Corrective Action](../model/subjects/quality/quality-plan/corrective-action.md) | [Quality Plan](../model/subjects/quality/quality-plan/README.md) |
-| Product Genealogy | [Product Genealogy](../model/subjects/production/production-run/product-genealogy.md) | [Production Run](../model/subjects/production/production-run/README.md) |
-| Maintenance Work Order | [Maintenance Work Order](../model/subjects/work/work-effort/work-order.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Maintenance Requirement | [Maintenance Requirement](../model/subjects/resource/equipment-model/maintenance-requirement.md) | [Equipment Model](../model/subjects/resource/equipment-model/README.md) |
+| Product | [Product](../model/subjects/product/product/product.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Product Version | [Product Version](../model/subjects/product/product/product-version.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Part | [Part](../model/subjects/production/bill-of-material/part.md) | [Production](../model/subjects/production/README.md) |
+| Part Revision | [Part Revision](../model/subjects/product/product/product-version.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Product Specification | [Product Specification](../model/subjects/production/bill-of-material/product-specification.md) | [Production](../model/subjects/production/README.md) |
+| Bill of Material | [Bill of Material](../model/subjects/production/bill-of-material/bill-of-material.md) | [Production](../model/subjects/production/README.md) |
+| BOM Component | [BOM Component](../model/subjects/product/product/product-component.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Engineering Change | [Engineering Change](../model/subjects/production/bill-of-material/engineering-change.md) | [Production](../model/subjects/production/README.md) |
+| Engineering Change Order | [Engineering Change Order](../model/subjects/production/bill-of-material/engineering-change-order.md) | [Production](../model/subjects/production/README.md) |
+| Routing | [Routing](../model/subjects/production/routing/routing.md) | [Production](../model/subjects/production/README.md) |
+| Operation Definition | [Operation Definition](../model/subjects/production/routing/operation-definition.md) | [Production](../model/subjects/production/README.md) |
+| Resource Requirement | [Resource Requirement](../model/subjects/scheduling/demand/requirement.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Work Instruction | [Work Instruction](../model/subjects/work/work-effort/work-instruction.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Recipe or Process Parameter | [Recipe or Process Parameter](../model/subjects/production/routing/recipe-or-process-parameter.md) | [Production](../model/subjects/production/README.md) |
+| Manufacturing Facility | [Manufacturing Facility](../model/subjects/location/facility/facility.md) | [Locations and Sites](../model/subjects/location/README.md) |
+| Work Center | [Work Center](../model/subjects/production/work-center/work-center.md) | [Production](../model/subjects/production/README.md) |
+| Machine Asset | [Machine Asset](../model/subjects/resource/equipment-model/equipment.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Tool | [Tool](../model/subjects/resource/equipment-model/equipment.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Capacity Plan | [Capacity Plan](../model/subjects/production/work-center/capacity-plan.md) | [Production](../model/subjects/production/README.md) |
+| Manufacturing Requirement | [Manufacturing Requirement](../model/subjects/scheduling/demand/demand.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Master Production Schedule | [Master Production Schedule](../model/subjects/production/planned-order/master-production-schedule.md) | [Production](../model/subjects/production/README.md) |
+| Planning Parameters | [Planning Parameters](../model/subjects/production/planned-order/planning-parameters.md) | [Production](../model/subjects/production/README.md) |
+| Planned Order | [Planned Order](../model/subjects/production/planned-order/planned-order.md) | [Production](../model/subjects/production/README.md) |
+| Supply Pegging | [Supply Pegging](../model/subjects/production/planned-order/supply-pegging.md) | [Production](../model/subjects/production/README.md) |
+| Production Schedule | [Production Schedule](../model/subjects/scheduling/appointment/schedule.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Manufacturing Order | [Manufacturing Order](../model/subjects/production/manufacturing-order/manufacturing-order.md) | [Production](../model/subjects/production/README.md) |
+| Work Order Operation | [Work Order Operation](../model/subjects/production/manufacturing-order/work-order-operation.md) | [Production](../model/subjects/production/README.md) |
+| Material Requirement | [Material Requirement](../model/subjects/production/manufacturing-order/material-requirement.md) | [Production](../model/subjects/production/README.md) |
+| Inventory Item | [Inventory Item](../model/subjects/resource/inventory-item/inventory-item.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Material Lot | [Material Lot](../model/subjects/resource/inventory-item/material-lot.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Serialized Unit | [Serialized Unit](../model/subjects/resource/inventory-item/serialized-unit.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Inventory Transaction | [Inventory Transaction](../model/subjects/resource/inventory-item/inventory-transaction.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Material Reservation | [Material Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Material Issue | [Material Issue](../model/subjects/resource/inventory-item/inventory-transaction.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Production Run | [Production Run](../model/subjects/production/production-run/production-run.md) | [Production](../model/subjects/production/README.md) |
+| Operation Execution | [Operation Execution](../model/subjects/production/production-run/operation-execution.md) | [Production](../model/subjects/production/README.md) |
+| Labor Entry | [Labor Entry](../model/subjects/workforce/time-entry/time-entry.md) | [Workforce](../model/subjects/workforce/README.md) |
+| Machine Entry | [Machine Entry](../model/subjects/measurement/usage-record/usage-record.md) | [Measurement and Usage](../model/subjects/measurement/README.md) |
+| Process Measurement | [Process Measurement](../model/subjects/measurement/measure/measurement.md) | [Measurement and Usage](../model/subjects/measurement/README.md) |
+| Production Output | [Production Output](../model/subjects/production/production-run/production-output.md) | [Production](../model/subjects/production/README.md) |
+| Scrap and Rework | [Scrap and Rework](../model/subjects/production/production-run/scrap-and-rework.md) | [Production](../model/subjects/production/README.md) |
+| Quality Plan | [Quality Plan](../model/subjects/quality/quality-plan/quality-plan.md) | [Quality and Inspection](../model/subjects/quality/README.md) |
+| Inspection Characteristic | [Inspection Characteristic](../model/subjects/quality/quality-plan/inspection-characteristic.md) | [Quality and Inspection](../model/subjects/quality/README.md) |
+| Inspection | [Inspection](../model/subjects/quality/quality-plan/inspection.md) | [Quality and Inspection](../model/subjects/quality/README.md) |
+| Inspection Result | [Inspection Result](../model/subjects/quality/quality-plan/inspection-result.md) | [Quality and Inspection](../model/subjects/quality/README.md) |
+| Nonconformance | [Nonconformance](../model/subjects/quality/quality-plan/nonconformance.md) | [Quality and Inspection](../model/subjects/quality/README.md) |
+| Corrective Action | [Corrective Action](../model/subjects/quality/quality-plan/corrective-action.md) | [Quality and Inspection](../model/subjects/quality/README.md) |
+| Product Genealogy | [Product Genealogy](../model/subjects/production/production-run/product-genealogy.md) | [Production](../model/subjects/production/README.md) |
+| Maintenance Work Order | [Maintenance Work Order](../model/subjects/work/work-effort/work-order.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Maintenance Requirement | [Maintenance Requirement](../model/subjects/resource/equipment-model/maintenance-requirement.md) | [Resources and Assets](../model/subjects/resource/README.md) |
 | Product Deployment | [Product Deployment](#concepts-applications-typically-add) | Application |
-| Product Usage | [Product Usage](../model/subjects/measurement/usage-record/usage-record.md) | [Usage Record](../model/subjects/measurement/usage-record/README.md) |
-| Warranty | [Warranty](../model/subjects/agreement/agreement/warranty-or-service-entitlement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Warranty or Field Issue | [Warranty or Field Issue](../model/subjects/case/case/case.md) | [Case](../model/subjects/case/case/README.md) |
-| Standard Cost | [Standard Cost](../model/subjects/production/standard-cost/standard-cost.md) | [Standard Cost](../model/subjects/production/standard-cost/README.md) |
-| Production Variance | [Production Variance](../model/subjects/production/standard-cost/production-variance.md) | [Standard Cost](../model/subjects/production/standard-cost/README.md) |
+| Product Usage | [Product Usage](../model/subjects/measurement/usage-record/usage-record.md) | [Measurement and Usage](../model/subjects/measurement/README.md) |
+| Warranty | [Warranty](../model/subjects/agreement/agreement/warranty-or-service-entitlement.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Warranty or Field Issue | [Warranty or Field Issue](../model/subjects/case/case/case.md) | [Cases and Decisions](../model/subjects/case/README.md) |
+| Standard Cost | [Standard Cost](../model/subjects/production/standard-cost/standard-cost.md) | [Production](../model/subjects/production/README.md) |
+| Production Variance | [Production Variance](../model/subjects/production/standard-cost/production-variance.md) | [Production](../model/subjects/production/README.md) |
 
 ## Concepts applications typically add
 

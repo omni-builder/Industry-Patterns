@@ -5,7 +5,7 @@ title: "Service"
 
 # Service
 
-Subject: [Products, Offerings, and Prices](../README.md). ABE: [Product](README.md).
+Subject: [Products, Offerings, and Prices](../README.md).
 
 Also known as: Service Type (Equipment Service), Travel Service (Travel).
 

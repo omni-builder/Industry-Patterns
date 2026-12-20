@@ -5,7 +5,7 @@ title: "Party Contact"
 
 # Party Contact
 
-Subject: [Parties and Roles](../README.md). ABE: [Contact Mechanism](README.md).
+Subject: [Parties and Roles](../README.md).
 
 Also known as: Contact (Equipment Service), Patient Contact (Health Care).
 

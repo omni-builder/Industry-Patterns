@@ -5,7 +5,7 @@ title: "Commission"
 
 # Commission
 
-Subject: [Billing and Payments](../README.md). ABE: [Invoice](README.md).
+Subject: [Billing and Payments](../README.md).
 
 Also known as: Commission (Insurance), Commission or Markup (Travel), Commission (E-Commerce).
 

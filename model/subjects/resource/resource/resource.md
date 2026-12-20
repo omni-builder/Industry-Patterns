@@ -5,7 +5,7 @@ title: "Resource"
 
 # Resource
 
-Subject: [Resources and Assets](../README.md). ABE: [Resource](README.md).
+Subject: [Resources and Assets](../README.md).
 
 Also known as: Therapy Resource (Physical Therapy).
 

@@ -5,7 +5,7 @@ title: "Inspection"
 
 # Inspection
 
-Subject: [Quality and Inspection](../README.md). ABE: [Quality Plan](README.md).
+Subject: [Quality and Inspection](../README.md).
 
 Also known as: Inspection (Crane Rental).
 

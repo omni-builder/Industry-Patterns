@@ -5,7 +5,7 @@ title: "Contract Balance"
 
 # Contract Balance
 
-Subject: [Accounting](../README.md). ABE: [Performance Obligation](README.md).
+Subject: [Accounting](../README.md).
 
 ## Definition and detail
 

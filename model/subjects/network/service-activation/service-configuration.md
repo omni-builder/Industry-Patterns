@@ -5,7 +5,7 @@ title: "Service Configuration"
 
 # Service Configuration
 
-Subject: [Service Provisioning and Networks](../README.md). ABE: [Service Activation](README.md).
+Subject: [Service Provisioning and Networks](../README.md).
 
 ## Definition and detail
 

@@ -5,7 +5,7 @@ title: "Policy"
 
 # Policy
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Policy](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 Specializes: [Agreement](../../agreement/agreement/agreement.md). Inherit its meaning; apply the refinements below in this context.
 

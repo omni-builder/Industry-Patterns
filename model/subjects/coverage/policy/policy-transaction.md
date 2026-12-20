@@ -5,7 +5,7 @@ title: "Policy Transaction"
 
 # Policy Transaction
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Policy](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 ## Definition and detail
 

@@ -5,7 +5,7 @@ title: "Inventory Item"
 
 # Inventory Item
 
-Subject: [Resources and Assets](../README.md). ABE: [Inventory Item](README.md).
+Subject: [Resources and Assets](../README.md).
 
 Also known as: Inventory Item (E-Commerce), Van Stock (Equipment Service), Inventory Item (Manufacturing).
 

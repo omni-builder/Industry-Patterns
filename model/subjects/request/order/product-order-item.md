@@ -5,7 +5,7 @@ title: "Product Order Item"
 
 # Product Order Item
 
-Subject: [Requests, Quotes, and Orders](../README.md). ABE: [Order](README.md).
+Subject: [Requests, Quotes, and Orders](../README.md).
 
 Specializes: [Order Line](order-line.md). Inherit its meaning; apply the refinements below in this context.
 

@@ -5,7 +5,7 @@ title: "Site Assessment"
 
 # Site Assessment
 
-Subject: [Locations and Sites](../README.md). ABE: [Site](README.md).
+Subject: [Locations and Sites](../README.md).
 
 Also known as: Site Survey (Crane Rental).
 

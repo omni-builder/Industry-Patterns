@@ -17,7 +17,7 @@ function structure(source: string, choices: string[], kind: 'domain' | 'abe' | '
     const exact = choices.filter(c => normalize(c) === normalize(source));
     const near = choices.filter(c => similarity(c, source) >= 0.55);
     const candidates = [...new Set(exact.length ? exact : near)].sort();
-    return { source, domain, provenance, candidates, classification: exact.length === 1 ? 'match' : exact.length > 1 ? 'conflict' : near.length ? 'extension' : kind === 'abe' ? 'candidate-abe' : 'candidate-entity', rationale: exact.length === 1 ? 'Name-aligned structure; business equivalence requires review.' : exact.length > 1 ? 'Several contexts have the same name; review the intended scope.' : near.length ? 'Related terminology; inspect scope before reuse.' : `No existing ${kind} name alignment. Review the source grouping and business meaning.`, action: 'review' };
+    return { source, domain, provenance, candidates, classification: exact.length === 1 ? 'match' : exact.length > 1 ? 'conflict' : near.length ? 'extension' : kind === 'abe' ? 'candidate-main-entity' : 'candidate-entity', rationale: exact.length === 1 ? 'Name-aligned structure; business equivalence requires review.' : exact.length > 1 ? 'Several contexts have the same name; review the intended scope.' : near.length ? 'Related terminology; inspect scope before reuse.' : `No existing ${kind} name alignment. Review the source grouping and business meaning.`, action: 'review' };
 }
 function legacyCatalog(concepts: MdeConcept[]): MdeCatalog { return { concepts, domains: [...new Set(concepts.map(c => c.domain))], abes: [...new Map(concepts.map(c => [`${c.domain}\0${c.abe}`, { name: c.abe, domain: c.domain }])).values()], capabilities: [], interfaces: [], warnings: [] }; }
 export function analyze(input: ReferenceModel, model: MdeCatalog | MdeConcept[]): AnalysisReport {
@@ -134,7 +134,7 @@ export function analyze(input: ReferenceModel, model: MdeCatalog | MdeConcept[])
     const abeMatches = reference.domains.flatMap(d => d.abes.map(a => structure(a.name, catalog.abes.filter(x => normalize(x.domain) === normalize(d.name)).map(x => x.name), 'abe', d.name, a.provenance)));
     const capabilityMatches = (reference.capabilities ?? []).map(c => structure(c.name, catalog.capabilities.map(x => x.name), 'capability', undefined, c.provenance));
     const interfaceMatches = (reference.interfaces ?? []).map(c => structure(c.name, catalog.interfaces.map(x => x.name), 'interface', undefined, c.provenance));
-    const categories: MatchClassification[] = ['match', 'specialization', 'extension', 'candidate-abe', 'candidate-entity', 'source-specific', 'conflict'];
+    const categories: MatchClassification[] = ['match', 'specialization', 'extension', 'candidate-main-entity', 'candidate-entity', 'source-specific', 'conflict'];
     const all = [...matches, ...domainMatches, ...abeMatches, ...capabilityMatches, ...interfaceMatches];
     const summary = Object.fromEntries(categories.map(category => [category, all.filter(m => m.classification === category).length])) as Record<MatchClassification, number>;
     return { source: reference.source, matches, domainMatches, abeMatches, capabilityMatches, interfaceMatches, summary, unmapped: reference.unmapped ?? [], warnings, adoption: 'manual-review-only' };

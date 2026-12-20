@@ -5,7 +5,7 @@ title: "Measure"
 
 # Measure
 
-Subject: [Measurement and Usage](../README.md). ABE: [Measure](README.md).
+Subject: [Measurement and Usage](../README.md).
 
 Also known as: Outcome Measure Definition (Physical Therapy).
 

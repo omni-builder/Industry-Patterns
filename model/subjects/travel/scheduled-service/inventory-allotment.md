@@ -5,7 +5,7 @@ title: "Inventory Allotment"
 
 # Inventory Allotment
 
-Subject: [Travel](../README.md). ABE: [Scheduled Service](README.md).
+Subject: [Travel](../README.md).
 
 Specializes: [Reservation](../../scheduling/reservation/reservation.md). Inherit its meaning; apply the refinements below in this context.
 

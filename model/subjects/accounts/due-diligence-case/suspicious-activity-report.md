@@ -5,7 +5,7 @@ title: "Suspicious Activity Report"
 
 # Suspicious Activity Report
 
-Subject: [Financial Accounts](../README.md). ABE: [Due Diligence Case](README.md).
+Subject: [Financial Accounts](../README.md).
 
 ## Definition and detail
 

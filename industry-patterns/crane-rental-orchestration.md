@@ -605,74 +605,74 @@ Incomplete load information; unverified load weight; unverified ground condition
 
 This pattern selects and connects concepts in the [coherent model](../model/README.md). The sections below are views of those definitions. Follow the canonical business definitions for relationships, roles, lifecycles, events, and rules; use the variant guidance here to select the relevant detail.
 
-| Source term | Canonical concept | ABE |
+| Source term | Canonical concept | Subject |
 |---|---|---|
-| Customer | [Customer](../model/subjects/party/party/customer.md) | [Party](../model/subjects/party/party/README.md) |
-| Customer Account | [Customer Account](../model/subjects/party/customer-account/customer-account.md) | [Customer Account](../model/subjects/party/customer-account/README.md) |
-| Project | [Project](../model/subjects/work/project/project.md) | [Project](../model/subjects/work/project/README.md) |
-| Job Site | [Job Site](../model/subjects/location/site/site.md) | [Site](../model/subjects/location/site/README.md) |
+| Customer | [Customer](../model/subjects/party/party/customer.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Customer Account | [Customer Account](../model/subjects/party/customer-account/customer-account.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Project | [Project](../model/subjects/work/project/project.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Job Site | [Job Site](../model/subjects/location/site/site.md) | [Locations and Sites](../model/subjects/location/README.md) |
 | Site Access Constraint | [Site Access Constraint](#concepts-applications-typically-add) | Application |
 | Ground Condition | [Ground Condition](#concepts-applications-typically-add) | Application |
-| Lift Request | [Lift Request](../model/subjects/request/request/service-request.md) | [Request](../model/subjects/request/request/README.md) |
+| Lift Request | [Lift Request](../model/subjects/request/request/service-request.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
 | Load Requirement | [Load Requirement](#concepts-applications-typically-add) | Application |
 | Lift Condition | [Lift Condition](#concepts-applications-typically-add) | Application |
-| Site Survey | [Site Survey](../model/subjects/location/site/site-assessment.md) | [Site](../model/subjects/location/site/README.md) |
-| Lift Classification | [Lift Classification](../model/subjects/classification/classification/classification.md) | [Classification](../model/subjects/classification/classification/README.md) |
-| Equipment Model | [Equipment Model](../model/subjects/resource/equipment-model/equipment-model.md) | [Equipment Model](../model/subjects/resource/equipment-model/README.md) |
-| Crane Asset | [Crane Asset](../model/subjects/resource/equipment-model/equipment.md) | [Equipment Model](../model/subjects/resource/equipment-model/README.md) |
-| Equipment Component | [Equipment Component](../model/subjects/resource/equipment-model/equipment-component.md) | [Equipment Model](../model/subjects/resource/equipment-model/README.md) |
-| Crane Configuration | [Crane Configuration](../model/subjects/resource/equipment-model/equipment-configuration.md) | [Equipment Model](../model/subjects/resource/equipment-model/README.md) |
+| Site Survey | [Site Survey](../model/subjects/location/site/site-assessment.md) | [Locations and Sites](../model/subjects/location/README.md) |
+| Lift Classification | [Lift Classification](../model/subjects/classification/classification/classification.md) | [Classification](../model/subjects/classification/README.md) |
+| Equipment Model | [Equipment Model](../model/subjects/resource/equipment-model/equipment-model.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Crane Asset | [Crane Asset](../model/subjects/resource/equipment-model/equipment.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Equipment Component | [Equipment Component](../model/subjects/resource/equipment-model/equipment-component.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Crane Configuration | [Crane Configuration](../model/subjects/resource/equipment-model/equipment-configuration.md) | [Resources and Assets](../model/subjects/resource/README.md) |
 | Capacity Evidence | [Capacity Evidence](#concepts-applications-typically-add) | Application |
-| Equipment Compatibility | [Equipment Compatibility](../model/subjects/resource/equipment-model/equipment-compatibility.md) | [Equipment Model](../model/subjects/resource/equipment-model/README.md) |
-| Rental Offering | [Rental Offering](../model/subjects/product/offering/offering.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Rate Card | [Rate Card](../model/subjects/product/offering/price-list.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Quote | [Quote](../model/subjects/request/quote/quote.md) | [Quote](../model/subjects/request/quote/README.md) |
-| Quote Line | [Quote Line](../model/subjects/request/quote/quote-line.md) | [Quote](../model/subjects/request/quote/README.md) |
-| Rental Agreement | [Rental Agreement](../model/subjects/agreement/agreement/rental-agreement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Rental Line | [Rental Line](../model/subjects/agreement/agreement/rental-agreement-line.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Rental Rate | [Rental Rate](../model/subjects/agreement/agreement/rental-rate.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Certificate of Insurance | [Certificate of Insurance](../model/subjects/document/evidence/evidence.md) | [Evidence](../model/subjects/document/evidence/README.md) |
-| Master Service Agreement | [Master Service Agreement](../model/subjects/agreement/agreement/agreement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Job Order | [Job Order](../model/subjects/work/work-effort/work-order.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Change Order | [Change Order](../model/subjects/request/order/change-request.md) | [Order](../model/subjects/request/order/README.md) |
-| Lift Plan | [Lift Plan](../model/subjects/document/controlled-document/lift-plan.md) | [Controlled Document](../model/subjects/document/controlled-document/README.md) |
+| Equipment Compatibility | [Equipment Compatibility](../model/subjects/resource/equipment-model/equipment-compatibility.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Rental Offering | [Rental Offering](../model/subjects/product/offering/offering.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Rate Card | [Rate Card](../model/subjects/product/offering/price-list.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Quote | [Quote](../model/subjects/request/quote/quote.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Quote Line | [Quote Line](../model/subjects/request/quote/quote-line.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Rental Agreement | [Rental Agreement](../model/subjects/agreement/agreement/rental-agreement.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Rental Line | [Rental Line](../model/subjects/agreement/agreement/rental-agreement-line.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Rental Rate | [Rental Rate](../model/subjects/agreement/agreement/rental-rate.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Certificate of Insurance | [Certificate of Insurance](../model/subjects/document/evidence/evidence.md) | [Documents and Evidence](../model/subjects/document/README.md) |
+| Master Service Agreement | [Master Service Agreement](../model/subjects/agreement/agreement/agreement.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Job Order | [Job Order](../model/subjects/work/work-effort/work-order.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Change Order | [Change Order](../model/subjects/request/order/change-request.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Lift Plan | [Lift Plan](../model/subjects/document/controlled-document/lift-plan.md) | [Documents and Evidence](../model/subjects/document/README.md) |
 | Lift Plan Item | [Lift Plan Item](#concepts-applications-typically-add) | Application |
 | Rigging Plan | [Rigging Plan](#concepts-applications-typically-add) | Application |
-| Permit | [Permit](../model/subjects/case/decision/permit.md) | [Decision](../model/subjects/case/decision/README.md) |
-| Qualification | [Qualification](../model/subjects/workforce/worker/qualification.md) | [Worker](../model/subjects/workforce/worker/README.md) |
+| Permit | [Permit](../model/subjects/case/decision/permit.md) | [Cases and Decisions](../model/subjects/case/README.md) |
+| Qualification | [Qualification](../model/subjects/workforce/worker/qualification.md) | [Workforce](../model/subjects/workforce/README.md) |
 | Planning Requirement | [Planning Requirement](#concepts-applications-typically-add) | Application |
-| Readiness Review | [Readiness Review](../model/subjects/case/decision/decision.md) | [Decision](../model/subjects/case/decision/README.md) |
-| Resource Requirement | [Resource Requirement](../model/subjects/scheduling/demand/requirement.md) | [Demand](../model/subjects/scheduling/demand/README.md) |
-| Reservation | [Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Reservation](../model/subjects/scheduling/reservation/README.md) |
-| Crew Assignment | [Crew Assignment](../model/subjects/work/work-effort/assignment.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
+| Readiness Review | [Readiness Review](../model/subjects/case/decision/decision.md) | [Cases and Decisions](../model/subjects/case/README.md) |
+| Resource Requirement | [Resource Requirement](../model/subjects/scheduling/demand/requirement.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Reservation | [Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Crew Assignment | [Crew Assignment](../model/subjects/work/work-effort/assignment.md) | [Work and Projects](../model/subjects/work/README.md) |
 | Dispatch Plan | [Dispatch Plan](#concepts-applications-typically-add) | Application |
-| Transport Movement | [Transport Movement](../model/subjects/fulfillment/fulfillment/shipment.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
+| Transport Movement | [Transport Movement](../model/subjects/fulfillment/fulfillment/shipment.md) | [Fulfillment and Logistics](../model/subjects/fulfillment/README.md) |
 | Fleet Transfer | [Fleet Transfer](#concepts-applications-typically-add) | Application |
-| Delivery | [Delivery](../model/subjects/fulfillment/fulfillment/delivery.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
-| Setup Activity | [Setup Activity](../model/subjects/work/work-effort/work-effort.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Inspection | [Inspection](../model/subjects/quality/quality-plan/inspection.md) | [Quality Plan](../model/subjects/quality/quality-plan/README.md) |
-| Inspection Finding | [Inspection Finding](../model/subjects/quality/quality-plan/inspection-finding.md) | [Quality Plan](../model/subjects/quality/quality-plan/README.md) |
-| Release for Service | [Release for Service](../model/subjects/case/decision/release-for-service.md) | [Decision](../model/subjects/case/decision/README.md) |
+| Delivery | [Delivery](../model/subjects/fulfillment/fulfillment/delivery.md) | [Fulfillment and Logistics](../model/subjects/fulfillment/README.md) |
+| Setup Activity | [Setup Activity](../model/subjects/work/work-effort/work-effort.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Inspection | [Inspection](../model/subjects/quality/quality-plan/inspection.md) | [Quality and Inspection](../model/subjects/quality/README.md) |
+| Inspection Finding | [Inspection Finding](../model/subjects/quality/quality-plan/inspection-finding.md) | [Quality and Inspection](../model/subjects/quality/README.md) |
+| Release for Service | [Release for Service](../model/subjects/case/decision/release-for-service.md) | [Cases and Decisions](../model/subjects/case/README.md) |
 | Pre-Lift Meeting | [Pre-Lift Meeting](#concepts-applications-typically-add) | Application |
-| Lift Activity | [Lift Activity](../model/subjects/work/work-effort/work-effort.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
+| Lift Activity | [Lift Activity](../model/subjects/work/work-effort/work-effort.md) | [Work and Projects](../model/subjects/work/README.md) |
 | Operational Observation | [Operational Observation](#concepts-applications-typically-add) | Application |
 | Operational Delay | [Operational Delay](#concepts-applications-typically-add) | Application |
 | Standby Period | [Standby Period](#concepts-applications-typically-add) | Application |
 | Stop-Work Event | [Stop-Work Event](#concepts-applications-typically-add) | Application |
-| Incident | [Incident](../model/subjects/case/case/incident.md) | [Case](../model/subjects/case/case/README.md) |
-| Equipment Usage Record | [Equipment Usage Record](../model/subjects/measurement/usage-record/usage-record.md) | [Usage Record](../model/subjects/measurement/usage-record/README.md) |
+| Incident | [Incident](../model/subjects/case/case/incident.md) | [Cases and Decisions](../model/subjects/case/README.md) |
+| Equipment Usage Record | [Equipment Usage Record](../model/subjects/measurement/usage-record/usage-record.md) | [Measurement and Usage](../model/subjects/measurement/README.md) |
 | Fuel or Consumable Record | [Fuel or Consumable Record](#concepts-applications-typically-add) | Application |
-| Teardown Activity | [Teardown Activity](../model/subjects/work/work-effort/work-effort.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Return | [Return](../model/subjects/fulfillment/return/return.md) | [Return](../model/subjects/fulfillment/return/README.md) |
-| Damage Report | [Damage Report](../model/subjects/case/case/incident.md) | [Case](../model/subjects/case/case/README.md) |
-| Maintenance Work Order | [Maintenance Work Order](../model/subjects/work/work-effort/work-order.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Asset Availability | [Asset Availability](../model/subjects/resource/resource/availability.md) | [Resource](../model/subjects/resource/resource/README.md) |
-| Charge Event | [Charge Event](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Timesheet | [Timesheet](../model/subjects/workforce/time-entry/timesheet.md) | [Time Entry](../model/subjects/workforce/time-entry/README.md) |
-| Invoice | [Invoice](../model/subjects/finance/invoice/invoice.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Invoice Line | [Invoice Line](../model/subjects/finance/invoice/invoice-line.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Commercial Dispute | [Commercial Dispute](../model/subjects/case/case/dispute.md) | [Case](../model/subjects/case/case/README.md) |
+| Teardown Activity | [Teardown Activity](../model/subjects/work/work-effort/work-effort.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Return | [Return](../model/subjects/fulfillment/return/return.md) | [Fulfillment and Logistics](../model/subjects/fulfillment/README.md) |
+| Damage Report | [Damage Report](../model/subjects/case/case/incident.md) | [Cases and Decisions](../model/subjects/case/README.md) |
+| Maintenance Work Order | [Maintenance Work Order](../model/subjects/work/work-effort/work-order.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Asset Availability | [Asset Availability](../model/subjects/resource/resource/availability.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Charge Event | [Charge Event](../model/subjects/finance/invoice/charge.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Timesheet | [Timesheet](../model/subjects/workforce/time-entry/timesheet.md) | [Workforce](../model/subjects/workforce/README.md) |
+| Invoice | [Invoice](../model/subjects/finance/invoice/invoice.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Invoice Line | [Invoice Line](../model/subjects/finance/invoice/invoice-line.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Commercial Dispute | [Commercial Dispute](../model/subjects/case/case/dispute.md) | [Cases and Decisions](../model/subjects/case/README.md) |
 
 ## Concepts applications typically add
 

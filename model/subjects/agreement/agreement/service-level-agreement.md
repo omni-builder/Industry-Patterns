@@ -5,7 +5,7 @@ title: "Service Level Agreement"
 
 # Service Level Agreement
 
-Subject: [Agreements and Entitlements](../README.md). ABE: [Agreement](README.md).
+Subject: [Agreements and Entitlements](../README.md).
 
 ## Definition and detail
 

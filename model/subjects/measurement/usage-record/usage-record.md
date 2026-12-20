@@ -5,7 +5,7 @@ title: "Usage Record"
 
 # Usage Record
 
-Subject: [Measurement and Usage](../README.md). ABE: [Usage Record](README.md).
+Subject: [Measurement and Usage](../README.md).
 
 Also known as: Equipment Usage Record (Crane Rental), Meter Reading (Equipment Service), Machine Entry (Manufacturing), Product Usage (Manufacturing), Usage Event (Telecommunications), Mediation Record (Telecommunications).
 

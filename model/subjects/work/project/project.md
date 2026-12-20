@@ -5,7 +5,7 @@ title: "Project"
 
 # Project
 
-Subject: [Work and Projects](../README.md). ABE: [Project](README.md).
+Subject: [Work and Projects](../README.md).
 
 Also known as: Project (Crane Rental); Project (Professional Services); Matter (Legal / Professional Services).
 

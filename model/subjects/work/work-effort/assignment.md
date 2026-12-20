@@ -5,7 +5,7 @@ title: "Assignment"
 
 # Assignment
 
-Subject: [Work and Projects](../README.md). ABE: [Work Effort](README.md).
+Subject: [Work and Projects](../README.md).
 
 Also known as: Assignment (Scheduling), Crew Assignment (Crane Rental), Service Request Assignment (Equipment Service), Claim Assignment (Insurance), Provider Assignment (Physical Therapy), Project Assignment (Professional Services).
 

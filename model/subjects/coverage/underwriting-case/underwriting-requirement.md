@@ -5,7 +5,7 @@ title: "Underwriting Requirement"
 
 # Underwriting Requirement
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Underwriting Case](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 ## Definition and detail
 

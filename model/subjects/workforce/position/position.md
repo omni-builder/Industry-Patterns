@@ -5,7 +5,7 @@ title: "Position"
 
 # Position
 
-Subject: [Workforce](../README.md). ABE: [Position](README.md).
+Subject: [Workforce](../README.md).
 
 ## Definition and detail
 

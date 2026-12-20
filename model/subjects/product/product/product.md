@@ -5,7 +5,7 @@ title: "Product"
 
 # Product
 
-Subject: [Products, Offerings, and Prices](../README.md). ABE: [Product](README.md).
+Subject: [Products, Offerings, and Prices](../README.md).
 
 Also known as: Product (E-Commerce), Product (Manufacturing), Telecommunications Product (Telecommunications), Travel Product (Travel).
 

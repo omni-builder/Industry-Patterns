@@ -5,7 +5,7 @@ title: "Procedure"
 
 # Procedure
 
-Subject: [Health Care](../README.md). ABE: [Observation](README.md).
+Subject: [Health Care](../README.md).
 
 Also known as: Intervention Delivery (Physical Therapy).
 

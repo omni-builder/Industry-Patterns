@@ -5,7 +5,7 @@ title: "Insurance Claim"
 
 # Insurance Claim
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Coverage](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 Specializes: [Claim](claim.md). Inherit its meaning; apply the refinements below in this context.
 

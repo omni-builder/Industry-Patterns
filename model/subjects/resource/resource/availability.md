@@ -5,7 +5,7 @@ title: "Availability"
 
 # Availability
 
-Subject: [Resources and Assets](../README.md). ABE: [Resource](README.md).
+Subject: [Resources and Assets](../README.md).
 
 Also known as: Asset Availability (Crane Rental), Technician Availability (Equipment Service), Availability (Travel).
 

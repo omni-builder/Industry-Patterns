@@ -5,7 +5,7 @@ title: "Equipment"
 
 # Equipment
 
-Subject: [Resources and Assets](../README.md). ABE: [Equipment Model](README.md).
+Subject: [Resources and Assets](../README.md).
 
 Also known as: Crane Asset (Crane Rental), Equipment (Equipment Service), Test Equipment (Equipment Service), Machine Asset (Manufacturing), Tool (Manufacturing).
 

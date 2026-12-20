@@ -5,7 +5,7 @@ title: "Supplier Account"
 
 # Supplier Account
 
-Subject: [Parties and Roles](../README.md). ABE: [Customer Account](README.md).
+Subject: [Parties and Roles](../README.md).
 
 ## Definition and detail
 

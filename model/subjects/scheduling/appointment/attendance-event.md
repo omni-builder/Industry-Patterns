@@ -5,7 +5,7 @@ title: "Attendance Event"
 
 # Attendance Event
 
-Subject: [Scheduling and Reservations](../README.md). ABE: [Appointment](README.md).
+Subject: [Scheduling and Reservations](../README.md).
 
 ## Definition and detail
 

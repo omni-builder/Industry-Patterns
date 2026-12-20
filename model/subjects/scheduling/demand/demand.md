@@ -5,7 +5,7 @@ title: "Demand"
 
 # Demand
 
-Subject: [Scheduling and Reservations](../README.md). ABE: [Demand](README.md).
+Subject: [Scheduling and Reservations](../README.md).
 
 Also known as: Manufacturing Requirement (Manufacturing).
 

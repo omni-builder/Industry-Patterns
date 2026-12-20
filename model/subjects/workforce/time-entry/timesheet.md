@@ -5,7 +5,7 @@ title: "Timesheet"
 
 # Timesheet
 
-Subject: [Workforce](../README.md). ABE: [Time Entry](README.md).
+Subject: [Workforce](../README.md).
 
 ## Definition and detail
 

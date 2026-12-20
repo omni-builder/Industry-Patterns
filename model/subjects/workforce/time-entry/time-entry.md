@@ -5,7 +5,7 @@ title: "Time Entry"
 
 # Time Entry
 
-Subject: [Workforce](../README.md). ABE: [Time Entry](README.md).
+Subject: [Workforce](../README.md).
 
 Also known as: Time Entry (Equipment Service), Labor Entry (Manufacturing), Time Entry (Professional Services).
 

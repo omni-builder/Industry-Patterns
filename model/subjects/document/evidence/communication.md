@@ -5,7 +5,7 @@ title: "Communication"
 
 # Communication
 
-Subject: [Documents and Evidence](../README.md). ABE: [Evidence](README.md).
+Subject: [Documents and Evidence](../README.md).
 
 Also known as: Clinical Communication (Physical Therapy).
 

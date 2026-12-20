@@ -5,7 +5,7 @@ title: "Production Variance"
 
 # Production Variance
 
-Subject: [Production](../README.md). ABE: [Standard Cost](README.md).
+Subject: [Production](../README.md).
 
 ## Definition and detail
 

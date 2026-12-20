@@ -5,7 +5,7 @@ title: "Health Coverage"
 
 # Health Coverage
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Coverage](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 Specializes: [Coverage](coverage.md). Inherit its meaning; apply the refinements below in this context.
 

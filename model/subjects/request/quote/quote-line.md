@@ -5,7 +5,7 @@ title: "Quote Line"
 
 # Quote Line
 
-Subject: [Requests, Quotes, and Orders](../README.md). ABE: [Quote](README.md).
+Subject: [Requests, Quotes, and Orders](../README.md).
 
 Also known as: Estimate Line (Service Management), Quote Line (Crane Rental).
 

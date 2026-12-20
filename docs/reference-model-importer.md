@@ -13,7 +13,7 @@ The objective is not to target telecom or banking. The objective is to extract r
 1. External models are **reference sources**, not application models.
 2. Source artifacts remain source-specific and retain their licensing constraints.
 3. The importer normalizes structure for analysis; it does not republish source material.
-4. MDE owns its own Domain, ABE, Entity, Capability, Module, and Interface definitions.
+4. MDE owns its own Subject, Entity, Capability, Module, and Interface definitions.
 5. Imported concepts are never adopted automatically.
 6. AI or a modeler reviews proposed mappings before they become MDE concepts.
 7. The analyzer should preserve source provenance for every recommendation.
@@ -29,7 +29,7 @@ Normalized Reference Model
     ↓
 Analyzer
     ├── Domain comparison
-    ├── ABE candidate discovery
+    ├── Main-entity candidate discovery
     ├── Entity mapping
     ├── Relationship comparison
     ├── Capability mapping
@@ -49,7 +49,7 @@ ReferenceModel
   source
   version
   domains[]
-    abes[]
+    abes[]            the source's own grouping of entities
       entities[]
         attributes[]
         relationships[]
@@ -57,7 +57,7 @@ ReferenceModel
   interfaces[]
 ```
 
-The normalized model is an analysis structure only. It is not the MDE canonical model.
+The normalized model is an analysis structure only. It is not the MDE canonical model. Its `abes` keep the source's own grouping of entities, named after TM Forum SID's Aggregate Business Entity; on the MDE side such a grouping maps to a subject, or to a main entity with the entities filed with it, never to an MDE concept of its own.
 
 ## Source adapters
 
@@ -93,17 +93,17 @@ Questions:
 - Is the external domain industry-specific or cross-industry?
 - Does it reveal a missing reusable area?
 
-### ABE analysis
+### Main-entity analysis
 
-ABE is a primary concept in Industry Patterns.
+Industry Patterns starts from main entities: the things the business is about, each with the entities that serve it filed in a folder named after it. The folder is a container only.
 
-The analyzer should detect cohesive clusters of concepts that may correspond to:
+The analyzer should detect cohesive clusters of concepts in the source (a SID Aggregate Business Entity, for instance) that may correspond to:
 
-- an existing MDE ABE;
-- a richer level of detail within an existing ABE;
-- a candidate new ABE.
+- an existing MDE main entity with the entities filed with it;
+- additional detail within an existing main entity;
+- a candidate main entity.
 
-The analyzer should not create a new ABE merely because a source model groups objects differently.
+The analyzer should not propose a new main entity merely because a source model groups objects differently.
 
 ### Entity analysis
 
@@ -111,7 +111,7 @@ For each external business concept, classify it as:
 
 - equivalent to an existing MDE entity;
 - a specialization of an existing entity;
-- additional detail within an existing ABE;
+- additional detail within an existing main entity;
 - industry-specific and not useful cross-industry;
 - a candidate new reusable concept.
 
@@ -133,8 +133,8 @@ Where the source provides capabilities or service domains, compare them with MDE
 
 Capability mapping should help answer:
 
-- Which ABEs are needed by a capability?
-- How much detail from each ABE is required?
+- Which main entities are needed by a capability?
+- How much detail around each main entity is required?
 - Is the capability likely to be internal or provided through integration?
 - Which interfaces are implied?
 
@@ -155,8 +155,8 @@ A mapping result should be explicit and reviewable:
     "concept": "CustomerAccount"
   },
   "candidate": {
-    "domain": "Customer Relationship",
-    "abe": "Customer",
+    "subject": "Customer Relationship",
+    "mainEntity": "Customer",
     "entity": "Customer Account"
   },
   "classification": "specialization",
@@ -172,22 +172,22 @@ The analyzer should use a small set of gap types:
 
 - **match** — existing MDE concept already covers the semantics;
 - **specialization** — source concept is a domain-specific subtype;
-- **extension** — useful additional detail within an existing ABE;
-- **candidate-abe** — source reveals a reusable semantic cluster not currently modeled;
+- **extension** — useful additional detail within an existing main entity;
+- **candidate-main-entity** — source reveals a reusable main entity, with the entities that serve it, not currently modeled;
 - **candidate-entity** — source reveals a reusable cross-industry concept;
 - **source-specific** — useful only inside the source industry;
 - **conflict** — source semantics disagree with an existing MDE concept.
 
-## ABE detail discovery
+## Detail discovery
 
-External models can help identify additional levels of detail inside an existing ABE.
+External models can help identify additional levels of detail within an existing main entity.
 
 For example:
 
 ```text
-ABE: Inventory
+Main entity: Inventory Item
 
-Core
+Simple
   Item
   Location
   Quantity
@@ -201,7 +201,7 @@ Additional detail discovered from reference models
   Work Order Consumption
 ```
 
-This does not require a new Profile concept. The ABE remains the primary reusable unit; the application selects the level of detail it needs.
+This does not require a new Profile concept. The levels belong to the main entity (its page; in an MDE application, its spec's `## Levels`) and to the pattern's Simple / Standard / Enterprise variants; the application selects the level of detail it needs.
 
 ## Intellectual-property boundary
 
@@ -226,7 +226,7 @@ Supported export contracts are normalized JSON, generic record JSON/CSV, SID-sty
 
 The analyzer loads the coherent model manifest and Markdown concept pages. Source-aware type alignment uses the small alias table. Original names, types, IDs, payloads, and unsupported constructs remain reviewable.
 
-Equal-name candidates are compared with Domain/ABE context. Unresolved ties become conflicts. Explicit source generalizations support specialization findings. Attributes and relationships are compared where both sides provide evidence. Domain, ABE, capability, and interface comparisons are included. Every mapping requires review; no concept is automatically adopted.
+Equal-name candidates are compared with their subject context and the source's grouping. Unresolved ties become conflicts. Explicit source generalizations support specialization findings. Attributes and relationships are compared where both sides provide evidence. Domain, source-grouping, capability, and interface comparisons are included. Every mapping requires review; no concept is automatically adopted.
 
 The requirements registry provides a partial capability inventory for Health Care. Other industry capabilities and interfaces still need inventories; imported structures without targets remain review candidates. Adapter dialect limitations are reported. FHIR, ACORD, GS1, and additional vendor-specific adapters remain future work.
 
@@ -243,7 +243,7 @@ Compare
         ↓
 Extract reusable semantics
         ↓
-Strengthen ABEs
+Strengthen main entities
         ↓
 Apply to new industries
 ```
@@ -266,6 +266,9 @@ Example:
 ```text
 SID: Business Entity
   → MDE: Entity
+
+SID: Aggregate Business Entity
+  → MDE: a subject, or a main entity with the entities filed with it
 
 BIAN: Service Domain
   → MDE: Module

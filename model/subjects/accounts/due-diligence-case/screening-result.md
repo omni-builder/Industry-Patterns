@@ -5,7 +5,7 @@ title: "Screening Result"
 
 # Screening Result
 
-Subject: [Financial Accounts](../README.md). ABE: [Due Diligence Case](README.md).
+Subject: [Financial Accounts](../README.md).
 
 ## Definition and detail
 

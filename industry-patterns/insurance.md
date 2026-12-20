@@ -538,59 +538,59 @@ Further candidates, not yet written: Configure Product Version, Generate Quote, 
 
 This pattern selects and connects concepts in the [coherent model](../model/README.md). The sections below are views of those definitions. Follow the canonical business definitions for relationships, roles, lifecycles, events, and rules; use the variant guidance here to select the relevant detail.
 
-| Source term | Canonical concept | ABE |
+| Source term | Canonical concept | Subject |
 |---|---|---|
-| Customer | [Customer](../model/subjects/party/party/customer.md) | [Party](../model/subjects/party/party/README.md) |
-| Insurer | [Insurer](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
-| Producer | [Producer](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
-| Applicant | [Applicant](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
-| Insurance Product | [Insurance Product](../model/subjects/coverage/insurance-product/insurance-product.md) | [Insurance Product](../model/subjects/coverage/insurance-product/README.md) |
-| Product Version | [Product Version](../model/subjects/product/product/product-version.md) | [Product](../model/subjects/product/product/README.md) |
-| Insurance Offering | [Insurance Offering](../model/subjects/product/offering/offering.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Coverage Definition | [Coverage Definition](../model/subjects/coverage/insurance-product/coverage-definition.md) | [Insurance Product](../model/subjects/coverage/insurance-product/README.md) |
-| Policy Form | [Policy Form](../model/subjects/coverage/insurance-product/policy-form.md) | [Insurance Product](../model/subjects/coverage/insurance-product/README.md) |
-| Rating Plan | [Rating Plan](../model/subjects/coverage/insurance-product/rating-plan.md) | [Insurance Product](../model/subjects/coverage/insurance-product/README.md) |
-| Rating Factor | [Rating Factor](../model/subjects/coverage/insurance-product/rating-factor.md) | [Insurance Product](../model/subjects/coverage/insurance-product/README.md) |
-| Quote | [Quote](../model/subjects/request/quote/quote.md) | [Quote](../model/subjects/request/quote/README.md) |
-| Quote Option | [Quote Option](../model/subjects/coverage/underwriting-case/quote-option.md) | [Underwriting Case](../model/subjects/coverage/underwriting-case/README.md) |
-| Insurance Application | [Insurance Application](../model/subjects/request/request/application.md) | [Request](../model/subjects/request/request/README.md) |
-| Application Answer | [Application Answer](../model/subjects/request/request/application-answer.md) | [Request](../model/subjects/request/request/README.md) |
-| Risk Item | [Risk Item](../model/subjects/coverage/underwriting-case/risk-item.md) | [Underwriting Case](../model/subjects/coverage/underwriting-case/README.md) |
-| Underwriting Case | [Underwriting Case](../model/subjects/coverage/underwriting-case/underwriting-case.md) | [Underwriting Case](../model/subjects/coverage/underwriting-case/README.md) |
-| Underwriting Requirement | [Underwriting Requirement](../model/subjects/coverage/underwriting-case/underwriting-requirement.md) | [Underwriting Case](../model/subjects/coverage/underwriting-case/README.md) |
-| Underwriting Decision | [Underwriting Decision](../model/subjects/case/decision/decision.md) | [Decision](../model/subjects/case/decision/README.md) |
-| Policy | [Policy](../model/subjects/coverage/policy/policy.md) | [Policy](../model/subjects/coverage/policy/README.md) |
-| Policy Period | [Policy Period](../model/subjects/coverage/policy/policy-period.md) | [Policy](../model/subjects/coverage/policy/README.md) |
-| Policy Party | [Policy Party](../model/subjects/agreement/agreement/agreement-role.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Coverage | [Coverage](../model/subjects/coverage/coverage/coverage.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
-| Coverage Term | [Coverage Term](../model/subjects/coverage/policy/coverage-term.md) | [Policy](../model/subjects/coverage/policy/README.md) |
-| Exclusion | [Exclusion](../model/subjects/coverage/policy/exclusion.md) | [Policy](../model/subjects/coverage/policy/README.md) |
-| Insured Object | [Insured Object](../model/subjects/coverage/policy/insured-object.md) | [Policy](../model/subjects/coverage/policy/README.md) |
-| Policy Transaction | [Policy Transaction](../model/subjects/coverage/policy/policy-transaction.md) | [Policy](../model/subjects/coverage/policy/README.md) |
-| Endorsement | [Endorsement](../model/subjects/coverage/policy/endorsement.md) | [Policy](../model/subjects/coverage/policy/README.md) |
-| Premium | [Premium](../model/subjects/coverage/premium/premium.md) | [Premium](../model/subjects/coverage/premium/README.md) |
-| Premium Transaction | [Premium Transaction](../model/subjects/coverage/premium/premium-transaction.md) | [Premium](../model/subjects/coverage/premium/README.md) |
-| Billing Account | [Billing Account](../model/subjects/finance/invoice/billing-account.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Invoice | [Invoice](../model/subjects/finance/invoice/invoice.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Commission | [Commission](../model/subjects/finance/invoice/commission.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Loss Event | [Loss Event](../model/subjects/coverage/loss-event/loss-event.md) | [Loss Event](../model/subjects/coverage/loss-event/README.md) |
-| Claim | [Claim](../model/subjects/coverage/coverage/insurance-claim.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
-| Claim Party | [Claim Party](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
-| Claim Exposure | [Claim Exposure](../model/subjects/coverage/loss-event/claim-exposure.md) | [Loss Event](../model/subjects/coverage/loss-event/README.md) |
-| Claim Assignment | [Claim Assignment](../model/subjects/work/work-effort/assignment.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Claim Assessment | [Claim Assessment](../model/subjects/coverage/coverage/claim-assessment.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
-| Evidence Item | [Evidence Item](../model/subjects/document/evidence/evidence.md) | [Evidence](../model/subjects/document/evidence/README.md) |
-| Claim Note | [Claim Note](../model/subjects/document/evidence/note.md) | [Evidence](../model/subjects/document/evidence/README.md) |
-| Reserve | [Reserve](../model/subjects/coverage/loss-event/reserve.md) | [Loss Event](../model/subjects/coverage/loss-event/README.md) |
-| Reserve Transaction | [Reserve Transaction](../model/subjects/coverage/loss-event/reserve-transaction.md) | [Loss Event](../model/subjects/coverage/loss-event/README.md) |
-| Authority Limit | [Authority Limit](../model/subjects/coverage/loss-event/authority-limit.md) | [Loss Event](../model/subjects/coverage/loss-event/README.md) |
-| Settlement | [Settlement](../model/subjects/coverage/loss-event/claim-settlement.md) | [Loss Event](../model/subjects/coverage/loss-event/README.md) |
-| Claim Payment | [Claim Payment](../model/subjects/finance/payment/disbursement.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Recovery | [Recovery](../model/subjects/coverage/loss-event/recovery.md) | [Loss Event](../model/subjects/coverage/loss-event/README.md) |
-| Salvage | [Salvage](../model/subjects/coverage/loss-event/salvage.md) | [Loss Event](../model/subjects/coverage/loss-event/README.md) |
-| Subrogation | [Subrogation](../model/subjects/coverage/loss-event/subrogation.md) | [Loss Event](../model/subjects/coverage/loss-event/README.md) |
-| Reinsurance Contract | [Reinsurance Contract](../model/subjects/coverage/reinsurance-contract/reinsurance-contract.md) | [Reinsurance Contract](../model/subjects/coverage/reinsurance-contract/README.md) |
-| Reinsurance Coverage | [Reinsurance Coverage](../model/subjects/coverage/reinsurance-contract/reinsurance-coverage.md) | [Reinsurance Contract](../model/subjects/coverage/reinsurance-contract/README.md) |
-| Cession | [Cession](../model/subjects/coverage/reinsurance-contract/cession.md) | [Reinsurance Contract](../model/subjects/coverage/reinsurance-contract/README.md) |
-| Reinsurance Claim | [Reinsurance Claim](../model/subjects/coverage/reinsurance-contract/reinsurance-claim.md) | [Reinsurance Contract](../model/subjects/coverage/reinsurance-contract/README.md) |
+| Customer | [Customer](../model/subjects/party/party/customer.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Insurer | [Insurer](../model/subjects/party/party/party-role.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Producer | [Producer](../model/subjects/party/party/party-role.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Applicant | [Applicant](../model/subjects/party/party/party-role.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Insurance Product | [Insurance Product](../model/subjects/coverage/insurance-product/insurance-product.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Product Version | [Product Version](../model/subjects/product/product/product-version.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Insurance Offering | [Insurance Offering](../model/subjects/product/offering/offering.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Coverage Definition | [Coverage Definition](../model/subjects/coverage/insurance-product/coverage-definition.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Policy Form | [Policy Form](../model/subjects/coverage/insurance-product/policy-form.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Rating Plan | [Rating Plan](../model/subjects/coverage/insurance-product/rating-plan.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Rating Factor | [Rating Factor](../model/subjects/coverage/insurance-product/rating-factor.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Quote | [Quote](../model/subjects/request/quote/quote.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Quote Option | [Quote Option](../model/subjects/coverage/underwriting-case/quote-option.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Insurance Application | [Insurance Application](../model/subjects/request/request/application.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Application Answer | [Application Answer](../model/subjects/request/request/application-answer.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Risk Item | [Risk Item](../model/subjects/coverage/underwriting-case/risk-item.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Underwriting Case | [Underwriting Case](../model/subjects/coverage/underwriting-case/underwriting-case.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Underwriting Requirement | [Underwriting Requirement](../model/subjects/coverage/underwriting-case/underwriting-requirement.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Underwriting Decision | [Underwriting Decision](../model/subjects/case/decision/decision.md) | [Cases and Decisions](../model/subjects/case/README.md) |
+| Policy | [Policy](../model/subjects/coverage/policy/policy.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Policy Period | [Policy Period](../model/subjects/coverage/policy/policy-period.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Policy Party | [Policy Party](../model/subjects/agreement/agreement/agreement-role.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Coverage | [Coverage](../model/subjects/coverage/coverage/coverage.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Coverage Term | [Coverage Term](../model/subjects/coverage/policy/coverage-term.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Exclusion | [Exclusion](../model/subjects/coverage/policy/exclusion.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Insured Object | [Insured Object](../model/subjects/coverage/policy/insured-object.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Policy Transaction | [Policy Transaction](../model/subjects/coverage/policy/policy-transaction.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Endorsement | [Endorsement](../model/subjects/coverage/policy/endorsement.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Premium | [Premium](../model/subjects/coverage/premium/premium.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Premium Transaction | [Premium Transaction](../model/subjects/coverage/premium/premium-transaction.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Billing Account | [Billing Account](../model/subjects/finance/invoice/billing-account.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Invoice | [Invoice](../model/subjects/finance/invoice/invoice.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Commission | [Commission](../model/subjects/finance/invoice/commission.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Loss Event | [Loss Event](../model/subjects/coverage/loss-event/loss-event.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Claim | [Claim](../model/subjects/coverage/coverage/insurance-claim.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Claim Party | [Claim Party](../model/subjects/party/party/party-role.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Claim Exposure | [Claim Exposure](../model/subjects/coverage/loss-event/claim-exposure.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Claim Assignment | [Claim Assignment](../model/subjects/work/work-effort/assignment.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Claim Assessment | [Claim Assessment](../model/subjects/coverage/coverage/claim-assessment.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Evidence Item | [Evidence Item](../model/subjects/document/evidence/evidence.md) | [Documents and Evidence](../model/subjects/document/README.md) |
+| Claim Note | [Claim Note](../model/subjects/document/evidence/note.md) | [Documents and Evidence](../model/subjects/document/README.md) |
+| Reserve | [Reserve](../model/subjects/coverage/loss-event/reserve.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Reserve Transaction | [Reserve Transaction](../model/subjects/coverage/loss-event/reserve-transaction.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Authority Limit | [Authority Limit](../model/subjects/coverage/loss-event/authority-limit.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Settlement | [Settlement](../model/subjects/coverage/loss-event/claim-settlement.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Claim Payment | [Claim Payment](../model/subjects/finance/payment/disbursement.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Recovery | [Recovery](../model/subjects/coverage/loss-event/recovery.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Salvage | [Salvage](../model/subjects/coverage/loss-event/salvage.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Subrogation | [Subrogation](../model/subjects/coverage/loss-event/subrogation.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Reinsurance Contract | [Reinsurance Contract](../model/subjects/coverage/reinsurance-contract/reinsurance-contract.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Reinsurance Coverage | [Reinsurance Coverage](../model/subjects/coverage/reinsurance-contract/reinsurance-coverage.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Cession | [Cession](../model/subjects/coverage/reinsurance-contract/cession.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Reinsurance Claim | [Reinsurance Claim](../model/subjects/coverage/reinsurance-contract/reinsurance-claim.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |

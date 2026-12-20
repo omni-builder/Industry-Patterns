@@ -5,7 +5,7 @@ title: "Health Care Service Request"
 
 # Health Care Service Request
 
-Subject: [Requests, Quotes, and Orders](../README.md). ABE: [Request](README.md).
+Subject: [Requests, Quotes, and Orders](../README.md).
 
 Specializes: [Service Request](service-request.md). Inherit its meaning; apply the refinements below in this context.
 

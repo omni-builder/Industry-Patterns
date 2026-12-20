@@ -5,7 +5,7 @@ title: "Planning Parameters"
 
 # Planning Parameters
 
-Subject: [Production](../README.md). ABE: [Planned Order](README.md).
+Subject: [Production](../README.md).
 
 ## Definition and detail
 

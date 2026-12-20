@@ -5,7 +5,7 @@ title: "External Identifier"
 
 # External Identifier
 
-Subject: [Information Governance](../README.md). ABE: [External Identifier](README.md).
+Subject: [Information Governance](../README.md).
 
 Also known as: Patient Identifier (Health Care).
 

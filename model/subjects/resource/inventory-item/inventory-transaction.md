@@ -5,7 +5,7 @@ title: "Inventory Transaction"
 
 # Inventory Transaction
 
-Subject: [Resources and Assets](../README.md). ABE: [Inventory Item](README.md).
+Subject: [Resources and Assets](../README.md).
 
 Also known as: Parts Used (Equipment Service), Material Issue (Manufacturing).
 

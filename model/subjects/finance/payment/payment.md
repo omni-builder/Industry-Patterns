@@ -5,7 +5,7 @@ title: "Payment"
 
 # Payment
 
-Subject: [Billing and Payments](../README.md). ABE: [Payment](README.md).
+Subject: [Billing and Payments](../README.md).
 
 ## Definition and detail
 

@@ -5,7 +5,7 @@ title: "Business Day Calendar"
 
 # Business Day Calendar
 
-Subject: [Financial Accounts](../README.md). ABE: [Financial Institution](README.md).
+Subject: [Financial Accounts](../README.md).
 
 Specializes: [Schedule](../../scheduling/appointment/schedule.md). Inherit its meaning; apply the refinements below in this context.
 

@@ -5,7 +5,7 @@ title: "Schedule"
 
 # Schedule
 
-Subject: [Scheduling and Reservations](../README.md). ABE: [Appointment](README.md).
+Subject: [Scheduling and Reservations](../README.md).
 
 Also known as: Schedule (Health Care), Production Schedule (Manufacturing), Schedule (Travel), Provider Schedule (Physical Therapy).
 

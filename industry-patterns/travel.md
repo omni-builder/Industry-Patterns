@@ -498,63 +498,63 @@ Candidate further use cases: Check In Traveler, Record No-Show, Release Inventor
 
 This pattern selects and connects concepts in the [coherent model](../model/README.md). The sections below are views of those definitions. Follow the canonical business definitions for relationships, roles, lifecycles, events, and rules; use the variant guidance here to select the relevant detail.
 
-| Source term | Canonical concept | ABE |
+| Source term | Canonical concept | Subject |
 |---|---|---|
-| Customer | [Customer](../model/subjects/party/party/customer.md) | [Party](../model/subjects/party/party/README.md) |
-| Travel Arranger | [Travel Arranger](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
-| Supplier | [Supplier](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
-| Agency | [Agency](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
-| Corporate Account | [Corporate Account](../model/subjects/party/customer-account/customer-account.md) | [Customer Account](../model/subjects/party/customer-account/README.md) |
-| Travel Product | [Travel Product](../model/subjects/product/product/product.md) | [Product](../model/subjects/product/product/README.md) |
-| Travel Service | [Travel Service](../model/subjects/product/product/service.md) | [Product](../model/subjects/product/product/README.md) |
-| Service Instance | [Service Instance](../model/subjects/travel/scheduled-service/scheduled-service.md) | [Scheduled Service](../model/subjects/travel/scheduled-service/README.md) |
-| Schedule | [Schedule](../model/subjects/scheduling/appointment/schedule.md) | [Appointment](../model/subjects/scheduling/appointment/README.md) |
-| Location | [Location](../model/subjects/location/geographic-location/geographic-location.md) | [Geographic Location](../model/subjects/location/geographic-location/README.md) |
-| Availability | [Availability](../model/subjects/resource/resource/availability.md) | [Resource](../model/subjects/resource/resource/README.md) |
-| Inventory Allotment | [Inventory Allotment](../model/subjects/travel/scheduled-service/inventory-allotment.md) | [Scheduled Service](../model/subjects/travel/scheduled-service/README.md) |
-| Travel Offer | [Travel Offer](../model/subjects/request/quote/quote.md) | [Quote](../model/subjects/request/quote/README.md) |
-| Offer Item | [Offer Item](../model/subjects/travel/booking/offer-item.md) | [Booking](../model/subjects/travel/booking/README.md) |
-| Distribution Channel | [Distribution Channel](../model/subjects/product/offering/channel.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Fare or Rate | [Fare or Rate](../model/subjects/product/offering/price.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Fare Component | [Fare Component](../model/subjects/travel/booking/fare-component.md) | [Booking](../model/subjects/travel/booking/README.md) |
-| Rate Plan | [Rate Plan](../model/subjects/product/offering/price-list.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Price Component | [Price Component](../model/subjects/product/offering/price-component.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Fare Rule or Rate Rule | [Fare Rule or Rate Rule](../model/subjects/product/offering/offering-condition.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Ancillary Service | [Ancillary Service](../model/subjects/travel/scheduled-service/ancillary-service.md) | [Scheduled Service](../model/subjects/travel/scheduled-service/README.md) |
-| Traveler | [Traveler](../model/subjects/travel/traveler/traveler.md) | [Traveler](../model/subjects/travel/traveler/README.md) |
-| Traveler Document | [Traveler Document](../model/subjects/travel/traveler/traveler-document.md) | [Traveler](../model/subjects/travel/traveler/README.md) |
-| Itinerary | [Itinerary](../model/subjects/travel/traveler/itinerary.md) | [Traveler](../model/subjects/travel/traveler/README.md) |
-| Segment | [Segment](../model/subjects/travel/traveler/segment.md) | [Traveler](../model/subjects/travel/traveler/README.md) |
-| Connection | [Connection](../model/subjects/travel/traveler/connection.md) | [Traveler](../model/subjects/travel/traveler/README.md) |
-| Reservation | [Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Reservation](../model/subjects/scheduling/reservation/README.md) |
+| Customer | [Customer](../model/subjects/party/party/customer.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Travel Arranger | [Travel Arranger](../model/subjects/party/party/party-role.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Supplier | [Supplier](../model/subjects/party/party/party-role.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Agency | [Agency](../model/subjects/party/party/party-role.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Corporate Account | [Corporate Account](../model/subjects/party/customer-account/customer-account.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Travel Product | [Travel Product](../model/subjects/product/product/product.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Travel Service | [Travel Service](../model/subjects/product/product/service.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Service Instance | [Service Instance](../model/subjects/travel/scheduled-service/scheduled-service.md) | [Travel](../model/subjects/travel/README.md) |
+| Schedule | [Schedule](../model/subjects/scheduling/appointment/schedule.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Location | [Location](../model/subjects/location/geographic-location/geographic-location.md) | [Locations and Sites](../model/subjects/location/README.md) |
+| Availability | [Availability](../model/subjects/resource/resource/availability.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Inventory Allotment | [Inventory Allotment](../model/subjects/travel/scheduled-service/inventory-allotment.md) | [Travel](../model/subjects/travel/README.md) |
+| Travel Offer | [Travel Offer](../model/subjects/request/quote/quote.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Offer Item | [Offer Item](../model/subjects/travel/booking/offer-item.md) | [Travel](../model/subjects/travel/README.md) |
+| Distribution Channel | [Distribution Channel](../model/subjects/product/offering/channel.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Fare or Rate | [Fare or Rate](../model/subjects/product/offering/price.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Fare Component | [Fare Component](../model/subjects/travel/booking/fare-component.md) | [Travel](../model/subjects/travel/README.md) |
+| Rate Plan | [Rate Plan](../model/subjects/product/offering/price-list.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Price Component | [Price Component](../model/subjects/product/offering/price-component.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Fare Rule or Rate Rule | [Fare Rule or Rate Rule](../model/subjects/product/offering/offering-condition.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Ancillary Service | [Ancillary Service](../model/subjects/travel/scheduled-service/ancillary-service.md) | [Travel](../model/subjects/travel/README.md) |
+| Traveler | [Traveler](../model/subjects/travel/traveler/traveler.md) | [Travel](../model/subjects/travel/README.md) |
+| Traveler Document | [Traveler Document](../model/subjects/travel/traveler/traveler-document.md) | [Travel](../model/subjects/travel/README.md) |
+| Itinerary | [Itinerary](../model/subjects/travel/traveler/itinerary.md) | [Travel](../model/subjects/travel/README.md) |
+| Segment | [Segment](../model/subjects/travel/traveler/segment.md) | [Travel](../model/subjects/travel/README.md) |
+| Connection | [Connection](../model/subjects/travel/traveler/connection.md) | [Travel](../model/subjects/travel/README.md) |
+| Reservation | [Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
 | Reservation Item | [Reservation Item](#concepts-applications-typically-add) | Application |
-| Booking | [Booking](../model/subjects/travel/booking/booking.md) | [Booking](../model/subjects/travel/booking/README.md) |
-| Booking Item | [Booking Item](../model/subjects/travel/booking/booking-item.md) | [Booking](../model/subjects/travel/booking/README.md) |
-| Booking Party | [Booking Party](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
-| Traveler Assignment | [Traveler Assignment](../model/subjects/travel/booking/traveler-assignment.md) | [Booking](../model/subjects/travel/booking/README.md) |
+| Booking | [Booking](../model/subjects/travel/booking/booking.md) | [Travel](../model/subjects/travel/README.md) |
+| Booking Item | [Booking Item](../model/subjects/travel/booking/booking-item.md) | [Travel](../model/subjects/travel/README.md) |
+| Booking Party | [Booking Party](../model/subjects/party/party/party-role.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Traveler Assignment | [Traveler Assignment](../model/subjects/travel/booking/traveler-assignment.md) | [Travel](../model/subjects/travel/README.md) |
 | Supplier Confirmation | [Supplier Confirmation](#concepts-applications-typically-add) | Application |
-| Payment Authorization | [Payment Authorization](../model/subjects/finance/payment/payment-authorization.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Payment Allocation | [Payment Allocation](../model/subjects/finance/payment/payment-allocation.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Commission or Markup | [Commission or Markup](../model/subjects/finance/invoice/commission.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Supplier Settlement | [Supplier Settlement](../model/subjects/finance/payment/settlement.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Travel Document | [Travel Document](../model/subjects/travel/travel-document/travel-document.md) | [Travel Document](../model/subjects/travel/travel-document/README.md) |
-| Ticket | [Ticket](../model/subjects/travel/travel-document/ticket.md) | [Travel Document](../model/subjects/travel/travel-document/README.md) |
-| Ticket Coupon | [Ticket Coupon](../model/subjects/travel/travel-document/ticket-coupon.md) | [Travel Document](../model/subjects/travel/travel-document/README.md) |
-| Electronic Miscellaneous Document | [Electronic Miscellaneous Document](../model/subjects/travel/travel-document/electronic-miscellaneous-document.md) | [Travel Document](../model/subjects/travel/travel-document/README.md) |
-| Voucher | [Voucher](../model/subjects/travel/travel-document/voucher.md) | [Travel Document](../model/subjects/travel/travel-document/README.md) |
-| Fulfillment | [Fulfillment](../model/subjects/fulfillment/fulfillment/fulfillment.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
-| Change Request | [Change Request](../model/subjects/request/order/change-request.md) | [Order](../model/subjects/request/order/README.md) |
-| Booking Change | [Booking Change](../model/subjects/travel/booking/booking-change.md) | [Booking](../model/subjects/travel/booking/README.md) |
-| Cancellation | [Cancellation](../model/subjects/request/order/cancellation.md) | [Order](../model/subjects/request/order/README.md) |
-| Refund | [Refund](../model/subjects/finance/payment/refund.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Disruption | [Disruption](../model/subjects/travel/disruption/disruption.md) | [Disruption](../model/subjects/travel/disruption/README.md) |
-| Reaccommodation | [Reaccommodation](../model/subjects/travel/disruption/reaccommodation.md) | [Disruption](../model/subjects/travel/disruption/README.md) |
-| Traveler Compensation | [Traveler Compensation](../model/subjects/travel/disruption/traveler-compensation.md) | [Disruption](../model/subjects/travel/disruption/README.md) |
-| Duty of Care Case | [Duty of Care Case](../model/subjects/travel/disruption/duty-of-care-case.md) | [Disruption](../model/subjects/travel/disruption/README.md) |
-| Supplier Agreement | [Supplier Agreement](../model/subjects/agreement/agreement/agreement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Distribution Agreement | [Distribution Agreement](../model/subjects/agreement/agreement/agreement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Approval | [Approval](../model/subjects/case/decision/approval.md) | [Decision](../model/subjects/case/decision/README.md) |
+| Payment Authorization | [Payment Authorization](../model/subjects/finance/payment/payment-authorization.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Payment Allocation | [Payment Allocation](../model/subjects/finance/payment/payment-allocation.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Commission or Markup | [Commission or Markup](../model/subjects/finance/invoice/commission.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Supplier Settlement | [Supplier Settlement](../model/subjects/finance/payment/settlement.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Travel Document | [Travel Document](../model/subjects/travel/travel-document/travel-document.md) | [Travel](../model/subjects/travel/README.md) |
+| Ticket | [Ticket](../model/subjects/travel/travel-document/ticket.md) | [Travel](../model/subjects/travel/README.md) |
+| Ticket Coupon | [Ticket Coupon](../model/subjects/travel/travel-document/ticket-coupon.md) | [Travel](../model/subjects/travel/README.md) |
+| Electronic Miscellaneous Document | [Electronic Miscellaneous Document](../model/subjects/travel/travel-document/electronic-miscellaneous-document.md) | [Travel](../model/subjects/travel/README.md) |
+| Voucher | [Voucher](../model/subjects/travel/travel-document/voucher.md) | [Travel](../model/subjects/travel/README.md) |
+| Fulfillment | [Fulfillment](../model/subjects/fulfillment/fulfillment/fulfillment.md) | [Fulfillment and Logistics](../model/subjects/fulfillment/README.md) |
+| Change Request | [Change Request](../model/subjects/request/order/change-request.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Booking Change | [Booking Change](../model/subjects/travel/booking/booking-change.md) | [Travel](../model/subjects/travel/README.md) |
+| Cancellation | [Cancellation](../model/subjects/request/order/cancellation.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Refund | [Refund](../model/subjects/finance/payment/refund.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Disruption | [Disruption](../model/subjects/travel/disruption/disruption.md) | [Travel](../model/subjects/travel/README.md) |
+| Reaccommodation | [Reaccommodation](../model/subjects/travel/disruption/reaccommodation.md) | [Travel](../model/subjects/travel/README.md) |
+| Traveler Compensation | [Traveler Compensation](../model/subjects/travel/disruption/traveler-compensation.md) | [Travel](../model/subjects/travel/README.md) |
+| Duty of Care Case | [Duty of Care Case](../model/subjects/travel/disruption/duty-of-care-case.md) | [Travel](../model/subjects/travel/README.md) |
+| Supplier Agreement | [Supplier Agreement](../model/subjects/agreement/agreement/agreement.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Distribution Agreement | [Distribution Agreement](../model/subjects/agreement/agreement/agreement.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Approval | [Approval](../model/subjects/case/decision/approval.md) | [Cases and Decisions](../model/subjects/case/README.md) |
 
 ## Concepts applications typically add
 

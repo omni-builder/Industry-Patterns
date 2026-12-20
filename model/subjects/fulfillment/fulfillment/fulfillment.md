@@ -5,7 +5,7 @@ title: "Fulfillment"
 
 # Fulfillment
 
-Subject: [Fulfillment and Logistics](../README.md). ABE: [Fulfillment](README.md).
+Subject: [Fulfillment and Logistics](../README.md).
 
 Also known as: Service Delivery (Health Care), Fulfillment (Travel).
 

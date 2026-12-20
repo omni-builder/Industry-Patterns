@@ -5,7 +5,7 @@ title: "Claim Adjustment"
 
 # Claim Adjustment
 
-Subject: [Health Care](../README.md). ABE: [Claim Adjudication](README.md).
+Subject: [Health Care](../README.md).
 
 ## Definition and detail
 

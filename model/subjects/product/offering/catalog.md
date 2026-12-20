@@ -5,7 +5,7 @@ title: "Catalog"
 
 # Catalog
 
-Subject: [Products, Offerings, and Prices](../README.md). ABE: [Offering](README.md).
+Subject: [Products, Offerings, and Prices](../README.md).
 
 ## Definition and detail
 

@@ -5,7 +5,7 @@ title: "Order Payment"
 
 # Order Payment
 
-Subject: [Requests, Quotes, and Orders](../README.md). ABE: [Order](README.md).
+Subject: [Requests, Quotes, and Orders](../README.md).
 
 ## Definition and detail
 

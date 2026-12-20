@@ -5,7 +5,7 @@ title: "Traveler Compensation"
 
 # Traveler Compensation
 
-Subject: [Travel](../README.md). ABE: [Disruption](README.md).
+Subject: [Travel](../README.md).
 
 Also known as: Denied Boarding Compensation; Delay Compensation.
 

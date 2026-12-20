@@ -5,7 +5,7 @@ title: "Traveler"
 
 # Traveler
 
-Subject: [Travel](../README.md). ABE: [Traveler](README.md).
+Subject: [Travel](../README.md).
 
 Specializes: [Party Role](../../party/party/party-role.md). Inherit its meaning; apply the refinements below in this context.
 

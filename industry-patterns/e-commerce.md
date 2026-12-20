@@ -465,57 +465,57 @@ The cart-to-refund slice is written (see [Candidate capabilities and use cases](
 
 This pattern selects and connects concepts in the [coherent model](../model/README.md). The sections below are views of those definitions. Follow the canonical business definitions for relationships, roles, lifecycles, events, and rules; use the variant guidance here to select the relevant detail.
 
-| Source term | Canonical concept | ABE |
+| Source term | Canonical concept | Subject |
 |---|---|---|
-| Merchant | [Merchant](../model/subjects/party/party/organization.md) | [Party](../model/subjects/party/party/README.md) |
-| Channel | [Channel](../model/subjects/product/offering/channel.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Catalog | [Catalog](../model/subjects/product/offering/catalog.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Category | [Category](../model/subjects/classification/classification/classification.md) | [Classification](../model/subjects/classification/classification/README.md) |
-| Product | [Product](../model/subjects/product/product/product.md) | [Product](../model/subjects/product/product/README.md) |
-| Product Variant | [Product Variant](../model/subjects/product/product/product-variant.md) | [Product](../model/subjects/product/product/README.md) |
-| Offering | [Offering](../model/subjects/product/offering/offering.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Price | [Price](../model/subjects/product/offering/price.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Price List | [Price List](../model/subjects/product/offering/price-list.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Promotion | [Promotion](../model/subjects/product/offering/promotion.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Customer | [Customer](../model/subjects/party/party/customer.md) | [Party](../model/subjects/party/party/README.md) |
+| Merchant | [Merchant](../model/subjects/party/party/organization.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Channel | [Channel](../model/subjects/product/offering/channel.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Catalog | [Catalog](../model/subjects/product/offering/catalog.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Category | [Category](../model/subjects/classification/classification/classification.md) | [Classification](../model/subjects/classification/README.md) |
+| Product | [Product](../model/subjects/product/product/product.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Product Variant | [Product Variant](../model/subjects/product/product/product-variant.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Offering | [Offering](../model/subjects/product/offering/offering.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Price | [Price](../model/subjects/product/offering/price.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Price List | [Price List](../model/subjects/product/offering/price-list.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Promotion | [Promotion](../model/subjects/product/offering/promotion.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Customer | [Customer](../model/subjects/party/party/customer.md) | [Parties and Roles](../model/subjects/party/README.md) |
 | Shopping Session | [Shopping Session](#concepts-applications-typically-add) | Application |
-| Cart | [Cart](../model/subjects/request/order/cart.md) | [Order](../model/subjects/request/order/README.md) |
-| Cart Line | [Cart Line](../model/subjects/request/order/cart-line.md) | [Order](../model/subjects/request/order/README.md) |
+| Cart | [Cart](../model/subjects/request/order/cart.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Cart Line | [Cart Line](../model/subjects/request/order/cart-line.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
 | Saved List | [Saved List](#concepts-applications-typically-add) | Application |
-| Order | [Order](../model/subjects/request/order/order.md) | [Order](../model/subjects/request/order/README.md) |
-| Order Line | [Order Line](../model/subjects/request/order/order-line.md) | [Order](../model/subjects/request/order/README.md) |
-| Order Adjustment | [Order Adjustment](../model/subjects/finance/invoice/adjustment.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Tax | [Tax](../model/subjects/product/offering/price-component.md) | [Offering](../model/subjects/product/offering/README.md) |
+| Order | [Order](../model/subjects/request/order/order.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Order Line | [Order Line](../model/subjects/request/order/order-line.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Order Adjustment | [Order Adjustment](../model/subjects/finance/invoice/adjustment.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Tax | [Tax](../model/subjects/product/offering/price-component.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
 | Order Address | [Order Address](#concepts-applications-typically-add) | Application |
-| Fraud Review | [Fraud Review](../model/subjects/case/decision/decision.md) | [Decision](../model/subjects/case/decision/README.md) |
-| Inventory Item | [Inventory Item](../model/subjects/resource/inventory-item/inventory-item.md) | [Inventory Item](../model/subjects/resource/inventory-item/README.md) |
-| Inventory Reservation | [Inventory Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Reservation](../model/subjects/scheduling/reservation/README.md) |
-| Fulfillment Location | [Fulfillment Location](../model/subjects/location/facility/facility.md) | [Facility](../model/subjects/location/facility/README.md) |
+| Fraud Review | [Fraud Review](../model/subjects/case/decision/decision.md) | [Cases and Decisions](../model/subjects/case/README.md) |
+| Inventory Item | [Inventory Item](../model/subjects/resource/inventory-item/inventory-item.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Inventory Reservation | [Inventory Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Fulfillment Location | [Fulfillment Location](../model/subjects/location/facility/facility.md) | [Locations and Sites](../model/subjects/location/README.md) |
 | Availability Promise | [Availability Promise](#concepts-applications-typically-add) | Application |
-| Payment Method | [Payment Method](../model/subjects/finance/payment/payment-method.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Gift Card or Store Credit | [Gift Card or Store Credit](../model/subjects/finance/payment/payment-method.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Order Payment | [Order Payment](../model/subjects/request/order/order-payment.md) | [Order](../model/subjects/request/order/README.md) |
-| Payment Authorization | [Payment Authorization](../model/subjects/finance/payment/payment-authorization.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Payment Allocation | [Payment Allocation](../model/subjects/finance/payment/payment-allocation.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Refund | [Refund](../model/subjects/finance/payment/refund.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Chargeback | [Chargeback](../model/subjects/case/case/dispute.md) | [Case](../model/subjects/case/case/README.md) |
-| Settlement | [Settlement](../model/subjects/finance/payment/settlement.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Commission | [Commission](../model/subjects/finance/invoice/commission.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Payout | [Payout](../model/subjects/finance/payment/disbursement.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Fulfillment Order | [Fulfillment Order](../model/subjects/fulfillment/fulfillment/fulfillment-order.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
-| Fulfillment Line | [Fulfillment Line](../model/subjects/fulfillment/fulfillment/fulfillment-line.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
-| Shipment | [Shipment](../model/subjects/fulfillment/fulfillment/shipment.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
-| Shipment Item | [Shipment Item](../model/subjects/fulfillment/fulfillment/shipment-item.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
-| Package | [Package](../model/subjects/fulfillment/fulfillment/package.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
-| Delivery | [Delivery](../model/subjects/fulfillment/fulfillment/delivery.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
-| Digital Entitlement | [Digital Entitlement](../model/subjects/agreement/agreement/digital-entitlement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Subscription | [Subscription](../model/subjects/agreement/agreement/subscription.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Cancellation | [Cancellation](../model/subjects/request/order/cancellation.md) | [Order](../model/subjects/request/order/README.md) |
-| Return | [Return](../model/subjects/fulfillment/return/sales-return.md) | [Return](../model/subjects/fulfillment/return/README.md) |
-| Return Line | [Return Line](../model/subjects/fulfillment/return/return-line.md) | [Return](../model/subjects/fulfillment/return/README.md) |
+| Payment Method | [Payment Method](../model/subjects/finance/payment/payment-method.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Gift Card or Store Credit | [Gift Card or Store Credit](../model/subjects/finance/payment/payment-method.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Order Payment | [Order Payment](../model/subjects/request/order/order-payment.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Payment Authorization | [Payment Authorization](../model/subjects/finance/payment/payment-authorization.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Payment Allocation | [Payment Allocation](../model/subjects/finance/payment/payment-allocation.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Refund | [Refund](../model/subjects/finance/payment/refund.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Chargeback | [Chargeback](../model/subjects/case/case/dispute.md) | [Cases and Decisions](../model/subjects/case/README.md) |
+| Settlement | [Settlement](../model/subjects/finance/payment/settlement.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Commission | [Commission](../model/subjects/finance/invoice/commission.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Payout | [Payout](../model/subjects/finance/payment/disbursement.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Fulfillment Order | [Fulfillment Order](../model/subjects/fulfillment/fulfillment/fulfillment-order.md) | [Fulfillment and Logistics](../model/subjects/fulfillment/README.md) |
+| Fulfillment Line | [Fulfillment Line](../model/subjects/fulfillment/fulfillment/fulfillment-line.md) | [Fulfillment and Logistics](../model/subjects/fulfillment/README.md) |
+| Shipment | [Shipment](../model/subjects/fulfillment/fulfillment/shipment.md) | [Fulfillment and Logistics](../model/subjects/fulfillment/README.md) |
+| Shipment Item | [Shipment Item](../model/subjects/fulfillment/fulfillment/shipment-item.md) | [Fulfillment and Logistics](../model/subjects/fulfillment/README.md) |
+| Package | [Package](../model/subjects/fulfillment/fulfillment/package.md) | [Fulfillment and Logistics](../model/subjects/fulfillment/README.md) |
+| Delivery | [Delivery](../model/subjects/fulfillment/fulfillment/delivery.md) | [Fulfillment and Logistics](../model/subjects/fulfillment/README.md) |
+| Digital Entitlement | [Digital Entitlement](../model/subjects/agreement/agreement/digital-entitlement.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Subscription | [Subscription](../model/subjects/agreement/agreement/subscription.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Cancellation | [Cancellation](../model/subjects/request/order/cancellation.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Return | [Return](../model/subjects/fulfillment/return/sales-return.md) | [Fulfillment and Logistics](../model/subjects/fulfillment/README.md) |
+| Return Line | [Return Line](../model/subjects/fulfillment/return/return-line.md) | [Fulfillment and Logistics](../model/subjects/fulfillment/README.md) |
 | Disposition | [Disposition](#concepts-applications-typically-add) | Application |
-| Customer Case | [Customer Case](../model/subjects/case/case/case.md) | [Case](../model/subjects/case/case/README.md) |
+| Customer Case | [Customer Case](../model/subjects/case/case/case.md) | [Cases and Decisions](../model/subjects/case/README.md) |
 
 ## Concepts applications typically add
 

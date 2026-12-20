@@ -5,7 +5,7 @@ title: "Outage"
 
 # Outage
 
-Subject: [Service Provisioning and Networks](../README.md). ABE: [Outage](README.md).
+Subject: [Service Provisioning and Networks](../README.md).
 
 Specializes: [Incident](../../case/case/incident.md). Inherit its meaning; apply the refinements below in this context.
 

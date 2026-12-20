@@ -4,7 +4,17 @@ Managed matters and their resolution: cases, disputes, incidents, exceptions, ap
 
 Index: [all subjects](../index.md).
 
-## ABEs
+## Entities
 
-- [Case](case/README.md): 4 concepts
-- [Decision](decision/README.md): 6 concepts
+Each entry is the main entity of a folder; indented beneath it, the entities filed with it.
+
+- [Case](case/case.md)
+  - [Dispute](case/dispute.md)
+  - [Exception](case/exception.md)
+  - [Incident](case/incident.md)
+- [Decision](decision/decision.md)
+  - [Approval](decision/approval.md)
+  - [Authorization](decision/authorization.md)
+  - [Permit](decision/permit.md)
+  - [Prior Authorization](decision/prior-authorization.md)
+  - [Release for Service](decision/release-for-service.md)

@@ -5,7 +5,7 @@ title: "Service Order Item"
 
 # Service Order Item
 
-Subject: [Service Provisioning and Networks](../README.md). ABE: [Service Order](README.md).
+Subject: [Service Provisioning and Networks](../README.md).
 
 Specializes: [Order Line](../../request/order/order-line.md). Inherit its meaning; apply the refinements below in this context.
 

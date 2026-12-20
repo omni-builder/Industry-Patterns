@@ -5,7 +5,7 @@ title: "Service Package"
 
 # Service Package
 
-Subject: [Products, Offerings, and Prices](../README.md). ABE: [Offering](README.md).
+Subject: [Products, Offerings, and Prices](../README.md).
 
 Specializes: [Offering](offering.md). Inherit its meaning; apply the refinements below in this context.
 

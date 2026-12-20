@@ -5,7 +5,7 @@ title: "Organization Unit"
 
 # Organization Unit
 
-Subject: [Parties and Roles](../README.md). ABE: [Party](README.md).
+Subject: [Parties and Roles](../README.md).
 
 Also known as: Institution Unit (Financial Services).
 

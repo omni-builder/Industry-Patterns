@@ -5,7 +5,7 @@ title: "Duty of Care Case"
 
 # Duty of Care Case
 
-Subject: [Travel](../README.md). ABE: [Disruption](README.md).
+Subject: [Travel](../README.md).
 
 Specializes: [Case](../../case/case/case.md). Inherit its meaning; apply the refinements below in this context.
 

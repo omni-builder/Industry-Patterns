@@ -5,7 +5,7 @@ title: "Reserve"
 
 # Reserve
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Loss Event](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 ## Definition and detail
 

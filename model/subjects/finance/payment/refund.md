@@ -5,7 +5,7 @@ title: "Refund"
 
 # Refund
 
-Subject: [Billing and Payments](../README.md). ABE: [Payment](README.md).
+Subject: [Billing and Payments](../README.md).
 
 Specializes: [Disbursement](disbursement.md). Inherit its meaning; apply the refinements below in this context.
 

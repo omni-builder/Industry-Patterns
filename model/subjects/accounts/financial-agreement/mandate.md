@@ -5,7 +5,7 @@ title: "Mandate"
 
 # Mandate
 
-Subject: [Financial Accounts](../README.md). ABE: [Financial Agreement](README.md).
+Subject: [Financial Accounts](../README.md).
 
 Specializes: [Authorization](../../case/decision/authorization.md). Inherit its meaning; apply the refinements below in this context.
 

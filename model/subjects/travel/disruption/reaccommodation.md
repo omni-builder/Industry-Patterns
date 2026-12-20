@@ -5,7 +5,7 @@ title: "Reaccommodation"
 
 # Reaccommodation
 
-Subject: [Travel](../README.md). ABE: [Disruption](README.md).
+Subject: [Travel](../README.md).
 
 ## Definition and detail
 

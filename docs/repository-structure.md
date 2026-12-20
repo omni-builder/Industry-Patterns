@@ -10,7 +10,7 @@
 | [Industry guides](../catalog.md) | Explain industry context, variants, selection, questions, and pitfalls. |
 | Actual application | Record selected and specialized requirements and define architecture, UI, integration, deployment, and tests. |
 
-Industry guides live in `industry-patterns/`. A concept keeps its existing Domain → ABE → Entity identity. Domain-level capabilities, roles, rules, use cases, and workflows reference those canonical entities. A workflow spanning several domains has one owner and explicit cross-domain references.
+Industry guides live in `industry-patterns/`. A concept keeps its existing Subject → Entity identity. Domain-level capabilities, roles, rules, use cases, and workflows reference those canonical entities. A workflow spanning several domains has one owner and explicit cross-domain references.
 
 ## Health Care consolidation
 

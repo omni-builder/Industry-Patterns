@@ -5,7 +5,7 @@ title: "Product Variant"
 
 # Product Variant
 
-Subject: [Products, Offerings, and Prices](../README.md). ABE: [Product](README.md).
+Subject: [Products, Offerings, and Prices](../README.md).
 
 ## Definition and detail
 

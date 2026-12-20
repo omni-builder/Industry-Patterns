@@ -26,7 +26,7 @@ You are maintaining the model or a pattern in this repository.
 - **Common models only.** The model carries what recurs across businesses. A concept only one kind of business needs belongs to the application, not here: name it in its industry pattern's *Concepts applications typically add* instead.
 - **Find the common shape before specializing.** Before adding a concept, search the subjects for the same thing under another name (a claim, a case, a ticket; a quote, an estimate). If it exists, the new name is an alias and the industry's refinement goes in *In industries* on that page.
 - **Organize by subject, never by industry.** A subject is an area of business knowledge with one responsibility. Industries are patterns, in `industry-patterns/`; there is no industry folder in `model/`. A subject one industry owns (Health Care, Insurance Coverage and Claims, Financial Accounts, Service Provisioning and Networks, Production, Travel) is still defined by its responsibility.
-- **One home per concept.** Every concept has exactly one page, in one ABE, in one subject.
+- **One home per concept.** Every concept has exactly one page, in one subject, filed in the folder of the main entity it belongs with. The folder is a container, not a concept: it has no page and no definition. What is part of what is said by composition (a Relationships row of Kind `composition`), never by where a file sits.
 - **Business meaning only.** No architecture, implementation, UI, or technology in the model. Lifecycles are business guidance, not state machines.
 
 ### Deciding where a concept goes
@@ -35,7 +35,7 @@ You are maintaining the model or a pattern in this repository.
 |---|---|
 | The same as an existing concept, under another name | Not a new page: add the name to that page's *Also known as*, its definition and attributes under *In industries*, and an alias in [terminology-aliases.json](model/terminology-aliases.json) with its pattern binding. |
 | A variation many applications of an industry need, adding reusable knowledge (a rule, a lifecycle, a required relationship) | A new page, specializing the common concept (`Specializes:` line, `specializes` in the manifest), in the same subject. |
-| Common, and in no subject yet | A new page in the subject whose responsibility it is; in the ABE of the concept it most belongs with, or a new ABE named after it. |
+| Common, and in no subject yet | A new page in the subject whose responsibility it is; filed in the folder of the main entity it most belongs with, or, if it is a main entity itself, in a new folder named after it. |
 | Needed by one kind of business only, or nothing an application could not define | Not in the model: a line in its pattern's *Concepts applications typically add*. |
 | About a migration or conversion project rather than the business | The [Data Migration](modeling-patterns/data-migration.md) modeling pattern. |
 
@@ -43,15 +43,15 @@ When the right subject is unclear, or a merge would change a definition other in
 
 ### The shape of the files
 
-- `model/subjects/<subject>/README.md`: the subject, its responsibility, its ABEs.
-- `model/subjects/<subject>/<abe>/README.md`: `type: abe`; the ABE, named after its primary entity, and its entities.
-- `model/subjects/<subject>/<abe>/<entity>.md`: `type: entity`, `title`; then `Subject: … ABE: …`, optional `Specializes:` and `Also known as:` lines, and the sections *Definition and detail* (with `Logical attributes: …; …` and *In industries*), *Source terminology*, *Relationships*, and, where they apply, *Integrity rules*, *Operations*, *Lifecycle*.
-- Subject-owned requirements (capabilities, roles, rules, use cases, workflows) sit beside the ABE folders, registered in [requirements.json](model/requirements.json).
+- `model/subjects/<subject>/README.md`: the subject, its responsibility, its entities (each folder's main entity, the entities filed with it beneath).
+- `model/subjects/<subject>/<main-entity>/`: a folder named after its main entity, holding that entity's page and the pages of the entities filed with it. It has no page of its own.
+- `model/subjects/<subject>/<main-entity>/<entity>.md`: `type: entity`, `title`; then `Subject: …`, optional `Specializes:` and `Also known as:` lines, and the sections *Definition and detail* (with `Logical attributes: …; …` and *In industries*), *Source terminology*, *Relationships*, and, where they apply, *Integrity rules*, *Operations*, *Lifecycle*.
+- Subject-owned requirements (capabilities, roles, rules, use cases, workflows) sit beside the entity folders, registered in [requirements.json](model/requirements.json).
 - An industry's roles, lifecycles, events, and rules overview: `industry-patterns/behavior/<industry>.md`.
 
 ### Keeping it valid
 
-- [model.json](model/model.json) is the manifest, maintained with the files: every subject, ABE, concept (path, name, subject, ABE, `specializes`), pattern binding, and relationship is listed there. Change both together.
+- [model.json](model/model.json) is the manifest, maintained with the files: every subject, concept (path, name, subject, `specializes`), pattern (with the subjects it selects from), binding, and relationship is listed there. Change both together.
 - Links are relative Markdown links. When you move or rename a page, redirect every link to it.
 - Before you finish, run, from the repository root:
 

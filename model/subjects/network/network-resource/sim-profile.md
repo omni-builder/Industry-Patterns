@@ -5,7 +5,7 @@ title: "SIM Profile"
 
 # SIM Profile
 
-Subject: [Service Provisioning and Networks](../README.md). ABE: [Network Resource](README.md).
+Subject: [Service Provisioning and Networks](../README.md).
 
 Specializes: [Network Resource](network-resource.md). Inherit its meaning; apply the refinements below in this context.
 

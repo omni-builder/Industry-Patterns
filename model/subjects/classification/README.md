@@ -4,6 +4,10 @@ Governed vocabularies and categories, and their assignment to anything.
 
 Index: [all subjects](../index.md).
 
-## ABEs
+## Entities
 
-- [Classification](classification/README.md): 3 concepts
+Each entry is the main entity of a folder; indented beneath it, the entities filed with it.
+
+- [Classification](classification/classification.md)
+  - [Classification Assignment](classification/classification-assignment.md)
+  - [Classification Scheme](classification/classification-scheme.md)

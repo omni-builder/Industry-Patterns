@@ -5,7 +5,7 @@ title: "Posting Batch"
 
 # Posting Batch
 
-Subject: [Accounting](../README.md). ABE: [Journal Entry](README.md).
+Subject: [Accounting](../README.md).
 
 ## Definition and detail
 

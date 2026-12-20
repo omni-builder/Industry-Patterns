@@ -5,7 +5,7 @@ title: "Practitioner Role"
 
 # Practitioner Role
 
-Subject: [Health Care](../README.md). ABE: [Health Care Organization](README.md).
+Subject: [Health Care](../README.md).
 
 Specializes: [Party Role](../../party/party/party-role.md). Inherit its meaning; apply the refinements below in this context.
 

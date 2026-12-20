@@ -5,7 +5,7 @@ title: "Product Specification"
 
 # Product Specification
 
-Subject: [Production](../README.md). ABE: [Bill of Material](README.md).
+Subject: [Production](../README.md).
 
 ## Definition and detail
 

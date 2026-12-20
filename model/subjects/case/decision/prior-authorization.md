@@ -5,7 +5,7 @@ title: "Prior Authorization"
 
 # Prior Authorization
 
-Subject: [Cases and Decisions](../README.md). ABE: [Decision](README.md).
+Subject: [Cases and Decisions](../README.md).
 
 Specializes: [Authorization](authorization.md). Inherit its meaning; apply the refinements below in this context.
 

@@ -5,7 +5,7 @@ title: "Trade"
 
 # Trade
 
-Subject: [Financial Accounts](../README.md). ABE: [Financial Instrument](README.md).
+Subject: [Financial Accounts](../README.md).
 
 ## Definition and detail
 

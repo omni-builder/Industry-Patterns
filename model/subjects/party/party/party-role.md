@@ -5,7 +5,7 @@ title: "Party Role"
 
 # Party Role
 
-Subject: [Parties and Roles](../README.md). ABE: [Party](README.md).
+Subject: [Parties and Roles](../README.md).
 
 Also known as: Account Party (Financial Services), Payment Party (Financial Services), Appointment Participant (Health Care), Care Team Member (Health Care), Claim Party (Insurance), Insurer (Insurance), Producer (Insurance), Applicant (Insurance), Client Contact (Professional Services), Booking Party (Travel), Travel Arranger (Travel), Supplier (Travel), Agency (Travel).
 

@@ -5,7 +5,7 @@ title: "Claim Adjudication"
 
 # Claim Adjudication
 
-Subject: [Health Care](../README.md). ABE: [Claim Adjudication](README.md).
+Subject: [Health Care](../README.md).
 
 Specializes: [Claim Assessment](../../coverage/coverage/claim-assessment.md). Inherit its meaning; apply the refinements below in this context.
 

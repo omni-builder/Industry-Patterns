@@ -5,7 +5,7 @@ title: "Delivery"
 
 # Delivery
 
-Subject: [Fulfillment and Logistics](../README.md). ABE: [Fulfillment](README.md).
+Subject: [Fulfillment and Logistics](../README.md).
 
 Also known as: Delivery (Crane Rental), Delivery (E-Commerce).
 

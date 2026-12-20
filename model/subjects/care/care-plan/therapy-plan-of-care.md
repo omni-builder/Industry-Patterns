@@ -5,7 +5,7 @@ title: "Therapy Plan of Care"
 
 # Therapy Plan of Care
 
-Subject: [Health Care](../README.md). ABE: [Care Plan](README.md).
+Subject: [Health Care](../README.md).
 
 Specializes: [Care Plan](care-plan.md). Inherit its meaning; apply the refinements below in this context.
 

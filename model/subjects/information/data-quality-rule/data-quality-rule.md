@@ -5,7 +5,7 @@ title: "Data Quality Rule"
 
 # Data Quality Rule
 
-Subject: [Information Governance](../README.md). ABE: [Data Quality Rule](README.md).
+Subject: [Information Governance](../README.md).
 
 ## Definition and detail
 

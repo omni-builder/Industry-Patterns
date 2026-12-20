@@ -5,7 +5,7 @@ title: "Material Requirement"
 
 # Material Requirement
 
-Subject: [Production](../README.md). ABE: [Manufacturing Order](README.md).
+Subject: [Production](../README.md).
 
 Also known as: Parts Requirement (Equipment Service).
 

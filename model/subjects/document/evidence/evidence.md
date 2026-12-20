@@ -5,7 +5,7 @@ title: "Evidence"
 
 # Evidence
 
-Subject: [Documents and Evidence](../README.md). ABE: [Evidence](README.md).
+Subject: [Documents and Evidence](../README.md).
 
 Also known as: Certificate of Insurance (Crane Rental), Identity Evidence (Financial Services), Evidence Item (Insurance), Service Evidence (Equipment Service), Supporting Document (Health Care).
 

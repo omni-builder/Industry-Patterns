@@ -5,7 +5,7 @@ title: "Credit Facility"
 
 # Credit Facility
 
-Subject: [Financial Accounts](../README.md). ABE: [Credit Facility](README.md).
+Subject: [Financial Accounts](../README.md).
 
 Specializes: [Agreement](../../agreement/agreement/agreement.md). Inherit its meaning; apply the refinements below in this context.
 

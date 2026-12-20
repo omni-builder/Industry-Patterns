@@ -5,7 +5,7 @@ title: "Consent"
 
 # Consent
 
-Subject: [Information Governance](../README.md). ABE: [Consent](README.md).
+Subject: [Information Governance](../README.md).
 
 Also known as: Advance Beneficiary Notice (Physical Therapy).
 

@@ -5,7 +5,7 @@ title: "Network Component"
 
 # Network Component
 
-Subject: [Service Provisioning and Networks](../README.md). ABE: [Network Resource](README.md).
+Subject: [Service Provisioning and Networks](../README.md).
 
 ## Definition and detail
 

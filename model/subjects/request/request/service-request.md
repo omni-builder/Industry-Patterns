@@ -5,7 +5,7 @@ title: "Service Request"
 
 # Service Request
 
-Subject: [Requests, Quotes, and Orders](../README.md). ABE: [Request](README.md).
+Subject: [Requests, Quotes, and Orders](../README.md).
 
 Specializes: [Request](request.md). Inherit its meaning; apply the refinements below in this context.
 

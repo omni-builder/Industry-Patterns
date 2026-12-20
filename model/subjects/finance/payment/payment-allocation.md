@@ -5,7 +5,7 @@ title: "Payment Allocation"
 
 # Payment Allocation
 
-Subject: [Billing and Payments](../README.md). ABE: [Payment](README.md).
+Subject: [Billing and Payments](../README.md).
 
 Also known as: Loan Payment Application (Financial Services).
 

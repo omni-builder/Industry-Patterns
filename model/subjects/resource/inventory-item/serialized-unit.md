@@ -5,7 +5,7 @@ title: "Serialized Unit"
 
 # Serialized Unit
 
-Subject: [Resources and Assets](../README.md). ABE: [Inventory Item](README.md).
+Subject: [Resources and Assets](../README.md).
 
 ## Definition and detail
 

@@ -4,15 +4,49 @@ Protection against loss and its claims: insurance products and policies, coverag
 
 Index: [all subjects](../index.md).
 
-## ABEs
+## Entities
 
-- [Coverage](coverage/README.md): 8 concepts
-- [Insurance Product](insurance-product/README.md): 5 concepts
-- [Loss Event](loss-event/README.md): 9 concepts
-- [Policy](policy/README.md): 7 concepts
-- [Premium](premium/README.md): 2 concepts
-- [Reinsurance Contract](reinsurance-contract/README.md): 4 concepts
-- [Underwriting Case](underwriting-case/README.md): 4 concepts
+Each entry is the main entity of a folder; indented beneath it, the entities filed with it.
+
+- [Coverage](coverage/coverage.md)
+  - [Claim](coverage/claim.md)
+  - [Claim Assessment](coverage/claim-assessment.md)
+  - [Claim Line](coverage/claim-line.md)
+  - [Eligibility Verification](coverage/eligibility-verification.md)
+  - [Health Care Claim](coverage/health-care-claim.md)
+  - [Health Coverage](coverage/health-coverage.md)
+  - [Insurance Claim](coverage/insurance-claim.md)
+- [Insurance Product](insurance-product/insurance-product.md)
+  - [Coverage Definition](insurance-product/coverage-definition.md)
+  - [Policy Form](insurance-product/policy-form.md)
+  - [Rating Factor](insurance-product/rating-factor.md)
+  - [Rating Plan](insurance-product/rating-plan.md)
+- [Loss Event](loss-event/loss-event.md)
+  - [Authority Limit](loss-event/authority-limit.md)
+  - [Claim Exposure](loss-event/claim-exposure.md)
+  - [Claim Settlement](loss-event/claim-settlement.md)
+  - [Recovery](loss-event/recovery.md)
+  - [Reserve](loss-event/reserve.md)
+  - [Reserve Transaction](loss-event/reserve-transaction.md)
+  - [Salvage](loss-event/salvage.md)
+  - [Subrogation](loss-event/subrogation.md)
+- [Policy](policy/policy.md)
+  - [Coverage Term](policy/coverage-term.md)
+  - [Endorsement](policy/endorsement.md)
+  - [Exclusion](policy/exclusion.md)
+  - [Insured Object](policy/insured-object.md)
+  - [Policy Period](policy/policy-period.md)
+  - [Policy Transaction](policy/policy-transaction.md)
+- [Premium](premium/premium.md)
+  - [Premium Transaction](premium/premium-transaction.md)
+- [Reinsurance Contract](reinsurance-contract/reinsurance-contract.md)
+  - [Cession](reinsurance-contract/cession.md)
+  - [Reinsurance Claim](reinsurance-contract/reinsurance-claim.md)
+  - [Reinsurance Coverage](reinsurance-contract/reinsurance-coverage.md)
+- [Underwriting Case](underwriting-case/underwriting-case.md)
+  - [Quote Option](underwriting-case/quote-option.md)
+  - [Risk Item](underwriting-case/risk-item.md)
+  - [Underwriting Requirement](underwriting-case/underwriting-requirement.md)
 
 ## Requirements
 

@@ -5,7 +5,7 @@ title: "Claim Settlement"
 
 # Claim Settlement
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Loss Event](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 Also known as: Settlement (Insurance).
 

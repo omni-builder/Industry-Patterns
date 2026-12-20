@@ -5,7 +5,7 @@ title: "Quote"
 
 # Quote
 
-Subject: [Requests, Quotes, and Orders](../README.md). ABE: [Quote](README.md).
+Subject: [Requests, Quotes, and Orders](../README.md).
 
 Also known as: Service Estimate (Service Management), Quote (Crane Rental), Quote (Insurance), Telecommunications Quote (Telecommunications), Travel Offer (Travel), Service Quote (Equipment Service), Patient Responsibility Estimate (Health Care).
 

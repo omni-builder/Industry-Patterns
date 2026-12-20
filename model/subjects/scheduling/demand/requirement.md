@@ -5,7 +5,7 @@ title: "Requirement"
 
 # Requirement
 
-Subject: [Scheduling and Reservations](../README.md). ABE: [Demand](README.md).
+Subject: [Scheduling and Reservations](../README.md).
 
 Also known as: Resource Requirement (Crane Rental), Skill Requirement (Equipment Service), Resource Requirement (Manufacturing).
 

@@ -5,7 +5,7 @@ title: "Analytic Fact"
 
 # Analytic Fact
 
-Subject: [Measurement and Usage](../README.md). ABE: [Measure](README.md).
+Subject: [Measurement and Usage](../README.md).
 
 ## Definition and detail
 

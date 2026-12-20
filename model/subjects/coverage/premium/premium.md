@@ -5,7 +5,7 @@ title: "Premium"
 
 # Premium
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Premium](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 Specializes: [Charge](../../finance/invoice/charge.md). Inherit its meaning; apply the refinements below in this context.
 

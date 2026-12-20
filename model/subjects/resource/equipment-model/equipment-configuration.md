@@ -5,7 +5,7 @@ title: "Equipment Configuration"
 
 # Equipment Configuration
 
-Subject: [Resources and Assets](../README.md). ABE: [Equipment Model](README.md).
+Subject: [Resources and Assets](../README.md).
 
 Also known as: Crane Configuration (Crane Rental).
 

@@ -5,7 +5,7 @@ title: "Ticket Coupon"
 
 # Ticket Coupon
 
-Subject: [Travel](../README.md). ABE: [Travel Document](README.md).
+Subject: [Travel](../README.md).
 
 ## Definition and detail
 

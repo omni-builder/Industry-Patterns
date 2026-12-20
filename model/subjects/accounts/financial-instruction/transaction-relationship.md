@@ -5,7 +5,7 @@ title: "Transaction Relationship"
 
 # Transaction Relationship
 
-Subject: [Financial Accounts](../README.md). ABE: [Financial Instruction](README.md).
+Subject: [Financial Accounts](../README.md).
 
 ## Definition and detail
 

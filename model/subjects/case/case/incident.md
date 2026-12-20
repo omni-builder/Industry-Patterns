@@ -5,7 +5,7 @@ title: "Incident"
 
 # Incident
 
-Subject: [Cases and Decisions](../README.md). ABE: [Case](README.md).
+Subject: [Cases and Decisions](../README.md).
 
 Also known as: Incident (Crane Rental), Damage Report (Crane Rental), Adverse Event (Physical Therapy).
 

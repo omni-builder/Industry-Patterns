@@ -5,7 +5,7 @@ title: "Resource-Facing Service"
 
 # Resource-Facing Service
 
-Subject: [Service Provisioning and Networks](../README.md). ABE: [Service Instance](README.md).
+Subject: [Service Provisioning and Networks](../README.md).
 
 Specializes: [Service Instance](service-instance.md). Inherit its meaning; apply the refinements below in this context.
 

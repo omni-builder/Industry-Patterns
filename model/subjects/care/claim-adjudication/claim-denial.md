@@ -5,7 +5,7 @@ title: "Claim Denial"
 
 # Claim Denial
 
-Subject: [Health Care](../README.md). ABE: [Claim Adjudication](README.md).
+Subject: [Health Care](../README.md).
 
 Specializes: [Case](../../case/case/case.md). Inherit its meaning; apply the refinements below in this context.
 

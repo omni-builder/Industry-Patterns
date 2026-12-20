@@ -5,7 +5,7 @@ title: "Billing Account"
 
 # Billing Account
 
-Subject: [Billing and Payments](../README.md). ABE: [Invoice](README.md).
+Subject: [Billing and Payments](../README.md).
 
 Also known as: Billing Account (Insurance), Billing Account (Telecommunications), Patient Account (Health Care).
 

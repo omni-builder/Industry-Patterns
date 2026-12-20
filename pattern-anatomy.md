@@ -6,7 +6,7 @@ An industry pattern is a selection guide for the [canonical business model](mode
 
 1. Business context, scope, motivation, and value.
 2. Simple, Standard, and Enterprise selection guidance where applicable.
-3. Links to canonical domains, ABEs, entities, and business behavior.
+3. Links to canonical subjects, entities, and business behavior.
 4. Explanation of how selected concepts work together in the industry.
 5. Modeling questions, suggested choices, and unresolved business decisions.
 6. Pitfalls and semantic distinctions to preserve.
@@ -14,7 +14,7 @@ An industry pattern is a selection guide for the [canonical business model](mode
 
 ## Canonical model responsibilities
 
-Definitions of entities, relationships, operations, states, events, roles, rules, capabilities, use cases, and workflows belong in `model/`. Structural concepts follow Domain → ABE → Entity. Reusable requirements sit beside ABEs in the owning domain, referencing the same canonical entities.
+Definitions of entities, relationships, operations, states, events, roles, rules, capabilities, use cases, and workflows belong in `model/`. Structural concepts follow Subject → Entity. Reusable requirements sit beside the entity folders in the owning subject, referencing the same canonical entities.
 
 Use cases follow the behavioral contract:
 

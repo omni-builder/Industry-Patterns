@@ -5,7 +5,7 @@ title: "Electronic Miscellaneous Document"
 
 # Electronic Miscellaneous Document
 
-Subject: [Travel](../README.md). ABE: [Travel Document](README.md).
+Subject: [Travel](../README.md).
 
 Specializes: [Travel Document](travel-document.md). Inherit its meaning; apply the refinements below in this context.
 

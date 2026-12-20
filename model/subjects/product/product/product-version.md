@@ -5,7 +5,7 @@ title: "Product Version"
 
 # Product Version
 
-Subject: [Products, Offerings, and Prices](../README.md). ABE: [Product](README.md).
+Subject: [Products, Offerings, and Prices](../README.md).
 
 Also known as: Product Version (Financial Services), Product Version (Insurance), Product Version (Manufacturing), Part Revision (Manufacturing), Product Version (Telecommunications).
 

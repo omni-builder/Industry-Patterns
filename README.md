@@ -8,7 +8,7 @@ The industry patterns adapt recurring business concepts inspired by *The Data Mo
 
 ## Coherent model
 
-The [canonical model](model/README.md) owns reusable business definitions and behavior. It carries **common models only**, organized as **Subject → ABE → Entity**: a subject is an area of reusable business knowledge with one responsibility (Parties and Roles, Agreements, Billing and Payments, Workforce, …). Industries are patterns: they select and explain subjects and name what an application typically adds; the application adds its own concepts. Start with the [Subject index](model/subjects/index.md), or see how the model was [reclassified by subject](docs/subject-reclassification.md).
+The [canonical model](model/README.md) owns reusable business definitions and behavior. It carries **common models only**, organized as **Subject → Entity**: a subject is an area of reusable business knowledge with one responsibility (Parties and Roles, Agreements, Billing and Payments, Workforce, …). Industries are patterns: they select and explain subjects and name what an application typically adds; the application adds its own concepts. Start with the [Subject index](model/subjects/index.md), or see how the model was [reclassified by subject](docs/subject-reclassification.md).
 
 ## Repository areas
 

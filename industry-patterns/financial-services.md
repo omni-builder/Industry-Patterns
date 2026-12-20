@@ -543,65 +543,65 @@ Further candidates, for Product Management, Account Administration, Payments, St
 
 This pattern selects and connects concepts in the [coherent model](../model/README.md). The sections below are views of those definitions. Follow the canonical business definitions for relationships, roles, lifecycles, events, and rules; use the variant guidance here to select the relevant detail.
 
-| Source term | Canonical concept | ABE |
+| Source term | Canonical concept | Subject |
 |---|---|---|
-| Financial Institution | [Financial Institution](../model/subjects/accounts/financial-institution/financial-institution.md) | [Financial Institution](../model/subjects/accounts/financial-institution/README.md) |
-| Institution Unit | [Institution Unit](../model/subjects/party/party/organization-unit.md) | [Party](../model/subjects/party/party/README.md) |
-| Business Day Calendar | [Business Day Calendar](../model/subjects/accounts/financial-institution/business-day-calendar.md) | [Financial Institution](../model/subjects/accounts/financial-institution/README.md) |
-| Financial Product | [Financial Product](../model/subjects/product/product/financial-product.md) | [Product](../model/subjects/product/product/README.md) |
-| Product Version | [Product Version](../model/subjects/product/product/product-version.md) | [Product](../model/subjects/product/product/README.md) |
-| Financial Offering | [Financial Offering](../model/subjects/product/offering/offering.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Pricing Plan | [Pricing Plan](../model/subjects/product/offering/price-list.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Customer Profile | [Customer Profile](../model/subjects/party/customer-account/customer-account.md) | [Customer Account](../model/subjects/party/customer-account/README.md) |
-| Product Application | [Product Application](../model/subjects/request/request/application.md) | [Request](../model/subjects/request/request/README.md) |
-| Identity Evidence | [Identity Evidence](../model/subjects/document/evidence/evidence.md) | [Evidence](../model/subjects/document/evidence/README.md) |
-| Due Diligence Case | [Due Diligence Case](../model/subjects/accounts/due-diligence-case/due-diligence-case.md) | [Due Diligence Case](../model/subjects/accounts/due-diligence-case/README.md) |
-| Beneficial Ownership | [Beneficial Ownership](../model/subjects/accounts/due-diligence-case/beneficial-ownership.md) | [Due Diligence Case](../model/subjects/accounts/due-diligence-case/README.md) |
-| Screening Result | [Screening Result](../model/subjects/accounts/due-diligence-case/screening-result.md) | [Due Diligence Case](../model/subjects/accounts/due-diligence-case/README.md) |
-| Monitoring Alert | [Monitoring Alert](../model/subjects/accounts/due-diligence-case/monitoring-alert.md) | [Due Diligence Case](../model/subjects/accounts/due-diligence-case/README.md) |
-| Financial Crime Case | [Financial Crime Case](../model/subjects/accounts/due-diligence-case/financial-crime-case.md) | [Due Diligence Case](../model/subjects/accounts/due-diligence-case/README.md) |
-| Suspicious Activity Report | [Suspicious Activity Report](../model/subjects/accounts/due-diligence-case/suspicious-activity-report.md) | [Due Diligence Case](../model/subjects/accounts/due-diligence-case/README.md) |
-| Financial Agreement | [Financial Agreement](../model/subjects/accounts/financial-agreement/financial-agreement.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
-| Account | [Account](../model/subjects/accounts/financial-agreement/account.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
-| Account Party | [Account Party](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
-| Account Relationship | [Account Relationship](../model/subjects/accounts/financial-agreement/account-relationship.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
-| Mandate | [Mandate](../model/subjects/accounts/financial-agreement/mandate.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
-| Limit | [Limit](../model/subjects/accounts/financial-agreement/limit.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
-| Hold | [Hold](../model/subjects/accounts/financial-agreement/hold.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
-| Balance | [Balance](../model/subjects/accounts/financial-agreement/balance.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
-| Financial Instruction | [Financial Instruction](../model/subjects/accounts/financial-instruction/financial-instruction.md) | [Financial Instruction](../model/subjects/accounts/financial-instruction/README.md) |
-| Authorization | [Authorization](../model/subjects/finance/payment/transaction-authorization.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Financial Transaction | [Financial Transaction](../model/subjects/accounts/financial-instruction/financial-transaction.md) | [Financial Instruction](../model/subjects/accounts/financial-instruction/README.md) |
-| Transaction Relationship | [Transaction Relationship](../model/subjects/accounts/financial-instruction/transaction-relationship.md) | [Financial Instruction](../model/subjects/accounts/financial-instruction/README.md) |
-| Journal Entry | [Journal Entry](../model/subjects/accounting/journal-entry/journal-entry.md) | [Journal Entry](../model/subjects/accounting/journal-entry/README.md) |
-| Ledger Entry | [Ledger Entry](../model/subjects/accounting/journal-entry/journal-entry-line.md) | [Journal Entry](../model/subjects/accounting/journal-entry/README.md) |
-| Ledger Account | [Ledger Account](../model/subjects/accounting/ledger-account/ledger-account.md) | [Ledger Account](../model/subjects/accounting/ledger-account/README.md) |
-| Accounting Period | [Accounting Period](../model/subjects/accounting/journal-entry/accounting-period.md) | [Journal Entry](../model/subjects/accounting/journal-entry/README.md) |
-| Posting Batch | [Posting Batch](../model/subjects/accounting/journal-entry/posting-batch.md) | [Journal Entry](../model/subjects/accounting/journal-entry/README.md) |
-| Fee | [Fee](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Interest Accrual | [Interest Accrual](../model/subjects/accounts/financial-instruction/interest-accrual.md) | [Financial Instruction](../model/subjects/accounts/financial-instruction/README.md) |
-| Payment Order | [Payment Order](../model/subjects/accounts/payment-order/payment-order.md) | [Payment Order](../model/subjects/accounts/payment-order/README.md) |
-| Payment Party | [Payment Party](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
-| Clearing Item | [Clearing Item](../model/subjects/accounts/payment-order/clearing-item.md) | [Payment Order](../model/subjects/accounts/payment-order/README.md) |
-| Settlement | [Settlement](../model/subjects/finance/payment/settlement.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Reconciliation | [Reconciliation](../model/subjects/finance/payment/reconciliation.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Reconciliation Exception | [Reconciliation Exception](../model/subjects/case/case/exception.md) | [Case](../model/subjects/case/case/README.md) |
-| Credit Facility | [Credit Facility](../model/subjects/accounts/credit-facility/credit-facility.md) | [Credit Facility](../model/subjects/accounts/credit-facility/README.md) |
-| Loan | [Loan](../model/subjects/accounts/credit-facility/loan.md) | [Credit Facility](../model/subjects/accounts/credit-facility/README.md) |
-| Repayment Schedule | [Repayment Schedule](../model/subjects/accounts/credit-facility/repayment-schedule.md) | [Credit Facility](../model/subjects/accounts/credit-facility/README.md) |
-| Scheduled Payment | [Scheduled Payment](../model/subjects/accounts/credit-facility/scheduled-payment.md) | [Credit Facility](../model/subjects/accounts/credit-facility/README.md) |
-| Loan Payment Application | [Loan Payment Application](../model/subjects/finance/payment/payment-allocation.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Payoff Quote | [Payoff Quote](../model/subjects/accounts/credit-facility/payoff-quote.md) | [Credit Facility](../model/subjects/accounts/credit-facility/README.md) |
-| Collateral | [Collateral](../model/subjects/accounts/credit-facility/collateral.md) | [Credit Facility](../model/subjects/accounts/credit-facility/README.md) |
-| Financial Instrument | [Financial Instrument](../model/subjects/accounts/financial-instrument/financial-instrument.md) | [Financial Instrument](../model/subjects/accounts/financial-instrument/README.md) |
-| Order | [Order](../model/subjects/accounts/financial-instrument/trade-order.md) | [Financial Instrument](../model/subjects/accounts/financial-instrument/README.md) |
-| Trade | [Trade](../model/subjects/accounts/financial-instrument/trade.md) | [Financial Instrument](../model/subjects/accounts/financial-instrument/README.md) |
-| Position | [Position](../model/subjects/accounts/financial-instrument/investment-position.md) | [Financial Instrument](../model/subjects/accounts/financial-instrument/README.md) |
-| Statement | [Statement](../model/subjects/accounts/financial-agreement/statement.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
-| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Request](../model/subjects/request/request/README.md) |
-| Dispute | [Dispute](../model/subjects/case/case/dispute.md) | [Case](../model/subjects/case/case/README.md) |
-| Transaction Dispute | [Transaction Dispute](../model/subjects/accounts/financial-instruction/transaction-dispute.md) | [Financial Instruction](../model/subjects/accounts/financial-instruction/README.md) |
-| Adjustment | [Adjustment](../model/subjects/finance/invoice/adjustment.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
+| Financial Institution | [Financial Institution](../model/subjects/accounts/financial-institution/financial-institution.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Institution Unit | [Institution Unit](../model/subjects/party/party/organization-unit.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Business Day Calendar | [Business Day Calendar](../model/subjects/accounts/financial-institution/business-day-calendar.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Financial Product | [Financial Product](../model/subjects/product/product/financial-product.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Product Version | [Product Version](../model/subjects/product/product/product-version.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Financial Offering | [Financial Offering](../model/subjects/product/offering/offering.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Pricing Plan | [Pricing Plan](../model/subjects/product/offering/price-list.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Customer Profile | [Customer Profile](../model/subjects/party/customer-account/customer-account.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Product Application | [Product Application](../model/subjects/request/request/application.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Identity Evidence | [Identity Evidence](../model/subjects/document/evidence/evidence.md) | [Documents and Evidence](../model/subjects/document/README.md) |
+| Due Diligence Case | [Due Diligence Case](../model/subjects/accounts/due-diligence-case/due-diligence-case.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Beneficial Ownership | [Beneficial Ownership](../model/subjects/accounts/due-diligence-case/beneficial-ownership.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Screening Result | [Screening Result](../model/subjects/accounts/due-diligence-case/screening-result.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Monitoring Alert | [Monitoring Alert](../model/subjects/accounts/due-diligence-case/monitoring-alert.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Financial Crime Case | [Financial Crime Case](../model/subjects/accounts/due-diligence-case/financial-crime-case.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Suspicious Activity Report | [Suspicious Activity Report](../model/subjects/accounts/due-diligence-case/suspicious-activity-report.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Financial Agreement | [Financial Agreement](../model/subjects/accounts/financial-agreement/financial-agreement.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Account | [Account](../model/subjects/accounts/financial-agreement/account.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Account Party | [Account Party](../model/subjects/party/party/party-role.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Account Relationship | [Account Relationship](../model/subjects/accounts/financial-agreement/account-relationship.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Mandate | [Mandate](../model/subjects/accounts/financial-agreement/mandate.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Limit | [Limit](../model/subjects/accounts/financial-agreement/limit.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Hold | [Hold](../model/subjects/accounts/financial-agreement/hold.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Balance | [Balance](../model/subjects/accounts/financial-agreement/balance.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Financial Instruction | [Financial Instruction](../model/subjects/accounts/financial-instruction/financial-instruction.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Authorization | [Authorization](../model/subjects/finance/payment/transaction-authorization.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Financial Transaction | [Financial Transaction](../model/subjects/accounts/financial-instruction/financial-transaction.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Transaction Relationship | [Transaction Relationship](../model/subjects/accounts/financial-instruction/transaction-relationship.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Journal Entry | [Journal Entry](../model/subjects/accounting/journal-entry/journal-entry.md) | [Accounting](../model/subjects/accounting/README.md) |
+| Ledger Entry | [Ledger Entry](../model/subjects/accounting/journal-entry/journal-entry-line.md) | [Accounting](../model/subjects/accounting/README.md) |
+| Ledger Account | [Ledger Account](../model/subjects/accounting/ledger-account/ledger-account.md) | [Accounting](../model/subjects/accounting/README.md) |
+| Accounting Period | [Accounting Period](../model/subjects/accounting/journal-entry/accounting-period.md) | [Accounting](../model/subjects/accounting/README.md) |
+| Posting Batch | [Posting Batch](../model/subjects/accounting/journal-entry/posting-batch.md) | [Accounting](../model/subjects/accounting/README.md) |
+| Fee | [Fee](../model/subjects/finance/invoice/charge.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Interest Accrual | [Interest Accrual](../model/subjects/accounts/financial-instruction/interest-accrual.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Payment Order | [Payment Order](../model/subjects/accounts/payment-order/payment-order.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Payment Party | [Payment Party](../model/subjects/party/party/party-role.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Clearing Item | [Clearing Item](../model/subjects/accounts/payment-order/clearing-item.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Settlement | [Settlement](../model/subjects/finance/payment/settlement.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Reconciliation | [Reconciliation](../model/subjects/finance/payment/reconciliation.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Reconciliation Exception | [Reconciliation Exception](../model/subjects/case/case/exception.md) | [Cases and Decisions](../model/subjects/case/README.md) |
+| Credit Facility | [Credit Facility](../model/subjects/accounts/credit-facility/credit-facility.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Loan | [Loan](../model/subjects/accounts/credit-facility/loan.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Repayment Schedule | [Repayment Schedule](../model/subjects/accounts/credit-facility/repayment-schedule.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Scheduled Payment | [Scheduled Payment](../model/subjects/accounts/credit-facility/scheduled-payment.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Loan Payment Application | [Loan Payment Application](../model/subjects/finance/payment/payment-allocation.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Payoff Quote | [Payoff Quote](../model/subjects/accounts/credit-facility/payoff-quote.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Collateral | [Collateral](../model/subjects/accounts/credit-facility/collateral.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Financial Instrument | [Financial Instrument](../model/subjects/accounts/financial-instrument/financial-instrument.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Order | [Order](../model/subjects/accounts/financial-instrument/trade-order.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Trade | [Trade](../model/subjects/accounts/financial-instrument/trade.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Position | [Position](../model/subjects/accounts/financial-instrument/investment-position.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Statement | [Statement](../model/subjects/accounts/financial-agreement/statement.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Dispute | [Dispute](../model/subjects/case/case/dispute.md) | [Cases and Decisions](../model/subjects/case/README.md) |
+| Transaction Dispute | [Transaction Dispute](../model/subjects/accounts/financial-instruction/transaction-dispute.md) | [Financial Accounts](../model/subjects/accounts/README.md) |
+| Adjustment | [Adjustment](../model/subjects/finance/invoice/adjustment.md) | [Billing and Payments](../model/subjects/finance/README.md) |
 
 ## Concepts applications typically add
 

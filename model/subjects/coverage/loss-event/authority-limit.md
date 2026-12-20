@@ -5,7 +5,7 @@ title: "Authority Limit"
 
 # Authority Limit
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Loss Event](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 Specializes: [Authorization](../../case/decision/authorization.md). Inherit its meaning; apply the refinements below in this context.
 

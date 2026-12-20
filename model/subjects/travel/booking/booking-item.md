@@ -5,7 +5,7 @@ title: "Booking Item"
 
 # Booking Item
 
-Subject: [Travel](../README.md). ABE: [Booking](README.md).
+Subject: [Travel](../README.md).
 
 Specializes: [Order Line](../../request/order/order-line.md). Inherit its meaning; apply the refinements below in this context.
 

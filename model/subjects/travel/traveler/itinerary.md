@@ -5,7 +5,7 @@ title: "Itinerary"
 
 # Itinerary
 
-Subject: [Travel](../README.md). ABE: [Traveler](README.md).
+Subject: [Travel](../README.md).
 
 ## Definition and detail
 

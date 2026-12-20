@@ -5,7 +5,7 @@ title: "Service Route"
 
 # Service Route
 
-Subject: [Fulfillment and Logistics](../README.md). ABE: [Service Route](README.md).
+Subject: [Fulfillment and Logistics](../README.md).
 
 ## Definition and detail
 

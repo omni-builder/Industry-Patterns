@@ -5,7 +5,7 @@ title: "Product Instance"
 
 # Product Instance
 
-Subject: [Products, Offerings, and Prices](../README.md). ABE: [Product Instance](README.md).
+Subject: [Products, Offerings, and Prices](../README.md).
 
 ## Definition and detail
 

@@ -5,7 +5,7 @@ title: "Payment Arrangement"
 
 # Payment Arrangement
 
-Subject: [Billing and Payments](../README.md). ABE: [Collection Case](README.md).
+Subject: [Billing and Payments](../README.md).
 
 ## Definition and detail
 

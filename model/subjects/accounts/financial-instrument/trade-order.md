@@ -5,7 +5,7 @@ title: "Trade Order"
 
 # Trade Order
 
-Subject: [Financial Accounts](../README.md). ABE: [Financial Instrument](README.md).
+Subject: [Financial Accounts](../README.md).
 
 Specializes: [Order](../../request/order/order.md). Inherit its meaning; apply the refinements below in this context.
 

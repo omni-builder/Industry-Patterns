@@ -5,7 +5,7 @@ title: "Outcome"
 
 # Outcome
 
-Subject: [Work and Projects](../README.md). ABE: [Work Effort](README.md).
+Subject: [Work and Projects](../README.md).
 
 Also known as: Service Outcome and Finding (Equipment Service).
 

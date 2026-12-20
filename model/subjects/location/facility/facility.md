@@ -5,7 +5,7 @@ title: "Facility"
 
 # Facility
 
-Subject: [Locations and Sites](../README.md). ABE: [Facility](README.md).
+Subject: [Locations and Sites](../README.md).
 
 Also known as: Facility (Health Care), Manufacturing Facility (Manufacturing), Fulfillment Location (E-Commerce), Clinic Location (Physical Therapy).
 

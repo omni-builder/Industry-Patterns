@@ -11,8 +11,19 @@ export async function loadCatalog(file: string): Promise<MdeCatalog> {
     }
     const manifest = object(data, 'canonical manifest');
     const root = path.resolve(path.dirname(file), '..');
-    const abes = new Map(list(manifest.abes, 'manifest.abes').map(a => [a.path, a]));
     const paths = new Set(list(manifest.concepts, 'manifest.concepts').map(c => c.path));
+    // An entity's folder is a container named after its main entity (`<subject>/<main-entity>/<main-entity>.md`).
+    // It is the analyzer's comparison context; the catalog has no concept for it.
+    const byPath = new Map<string, any>(manifest.concepts.map((c: any) => [c.path, c]));
+    const folders = new Map<string, { name: string; domain: string; path: string }>();
+    for (const c of manifest.concepts) {
+        const folder = path.posix.dirname(c.path);
+        const main = byPath.get(`${folder}/${path.posix.basename(folder)}.md`);
+        if (!main)
+            throw new Error(`Folder lacks its main entity: ${folder}`);
+        if (!folders.has(folder))
+            folders.set(folder, { name: main.name, domain: main.subject ?? main.domain, path: main.path });
+    }
     let aliases: Array<{
         term: string;
         source: string;
@@ -36,9 +47,7 @@ export async function loadCatalog(file: string): Promise<MdeCatalog> {
     for (const raw of manifest.concepts) {
         const c = object(raw, 'manifest concept');
         name(c.name, 'concept.name');
-        const a = abes.get(c.abe);
-        if (!a)
-            throw new Error(`Unknown ABE for ${c.path}`);
+        const a = folders.get(path.posix.dirname(c.path))!;
         if (c.specializes && !paths.has(c.specializes))
             throw new Error(`Unknown specialization ancestor: ${c.specializes}`);
         const text = await readFile(local(c.path), 'utf8');
@@ -58,5 +67,5 @@ export async function loadCatalog(file: string): Promise<MdeCatalog> {
                 throw new Error('Canonical relationship has unknown endpoint');
             c.relationships!.push({ name: r.role, target: r.targetConcept, cardinality: r.cardinality });
         }
-    return { concepts, domains: list(manifest.subjects ?? manifest.domains, 'manifest.subjects').map(d => d.name), abes: [...abes.values()].map(a => ({ name: a.name, domain: a.subject ?? a.domain, path: a.path })), capabilities, interfaces: manifest.interfaces ?? [], warnings: [...(capabilities.length ? ['The capability inventory covers only registered requirements; other industry capabilities may remain unmodeled.'] : ['The canonical manifest has no capability inventory; supplied capabilities remain review candidates.']), ...(manifest.interfaces?.length ? [] : ['The canonical manifest has no interface inventory; supplied interfaces remain review candidates.'])] };
+    return { concepts, domains: list(manifest.subjects ?? manifest.domains, 'manifest.subjects').map(d => d.name), abes: [...folders.values()], capabilities, interfaces: manifest.interfaces ?? [], warnings: [...(capabilities.length ? ['The capability inventory covers only registered requirements; other industry capabilities may remain unmodeled.'] : ['The canonical manifest has no capability inventory; supplied capabilities remain review candidates.']), ...(manifest.interfaces?.length ? [] : ['The canonical manifest has no interface inventory; supplied interfaces remain review candidates.'])] };
 }

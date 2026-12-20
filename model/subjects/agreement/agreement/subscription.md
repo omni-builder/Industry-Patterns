@@ -5,7 +5,7 @@ title: "Subscription"
 
 # Subscription
 
-Subject: [Agreements and Entitlements](../README.md). ABE: [Agreement](README.md).
+Subject: [Agreements and Entitlements](../README.md).
 
 Also known as: Subscription (Telecommunications), Subscription (E-Commerce).
 

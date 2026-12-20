@@ -5,7 +5,7 @@ title: "Worker Skill"
 
 # Worker Skill
 
-Subject: [Workforce](../README.md). ABE: [Worker](README.md).
+Subject: [Workforce](../README.md).
 
 Also known as: Technician Skill (Equipment Service).
 

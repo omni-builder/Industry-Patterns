@@ -5,7 +5,7 @@ title: "Health Care Organization"
 
 # Health Care Organization
 
-Subject: [Health Care](../README.md). ABE: [Health Care Organization](README.md).
+Subject: [Health Care](../README.md).
 
 Specializes: [Organization](../../party/party/organization.md). Inherit its meaning; apply the refinements below in this context.
 

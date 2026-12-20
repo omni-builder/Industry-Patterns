@@ -6,11 +6,11 @@
       "name": "Access And Scheduling",
       "subject": "Health Care",
       "path": "model/subjects/care/capabilities/access-and-scheduling.md",
-      "relatedAbes": [
-        "model/subjects/care/patient/README.md",
-        "model/subjects/care/health-care-organization/README.md",
-        "model/subjects/scheduling/appointment/README.md",
-        "model/subjects/request/request/README.md"
+      "relatedEntities": [
+        "model/subjects/care/patient/patient.md",
+        "model/subjects/care/health-care-organization/health-care-organization.md",
+        "model/subjects/scheduling/appointment/appointment.md",
+        "model/subjects/request/request/request.md"
       ]
     },
     {
@@ -18,10 +18,10 @@
       "name": "Care Coordination",
       "subject": "Health Care",
       "path": "model/subjects/care/capabilities/care-coordination.md",
-      "relatedAbes": [
-        "model/subjects/care/encounter/README.md",
-        "model/subjects/request/request/README.md",
-        "model/subjects/care/health-care-service/README.md"
+      "relatedEntities": [
+        "model/subjects/care/encounter/encounter.md",
+        "model/subjects/request/request/request.md",
+        "model/subjects/care/health-care-service/health-care-service.md"
       ]
     },
     {
@@ -29,11 +29,11 @@
       "name": "Care Delivery",
       "subject": "Health Care",
       "path": "model/subjects/care/capabilities/care-delivery.md",
-      "relatedAbes": [
-        "model/subjects/care/encounter/README.md",
-        "model/subjects/document/evidence/README.md",
-        "model/subjects/request/request/README.md",
-        "model/subjects/care/health-care-service/README.md"
+      "relatedEntities": [
+        "model/subjects/care/encounter/encounter.md",
+        "model/subjects/document/evidence/evidence.md",
+        "model/subjects/request/request/request.md",
+        "model/subjects/care/health-care-service/health-care-service.md"
       ]
     },
     {
@@ -41,10 +41,10 @@
       "name": "Patient Administration",
       "subject": "Health Care",
       "path": "model/subjects/care/capabilities/patient-administration.md",
-      "relatedAbes": [
-        "model/subjects/care/patient/README.md",
-        "model/subjects/information/consent/README.md",
-        "model/subjects/coverage/coverage/README.md"
+      "relatedEntities": [
+        "model/subjects/care/patient/patient.md",
+        "model/subjects/information/consent/consent.md",
+        "model/subjects/coverage/coverage/coverage.md"
       ]
     },
     {
@@ -52,9 +52,9 @@
       "name": "Privacy Consent And Audit",
       "subject": "Health Care",
       "path": "model/subjects/care/capabilities/privacy-consent-and-audit.md",
-      "relatedAbes": [
-        "model/subjects/care/patient/README.md",
-        "model/subjects/information/consent/README.md"
+      "relatedEntities": [
+        "model/subjects/care/patient/patient.md",
+        "model/subjects/information/consent/consent.md"
       ]
     },
     {
@@ -62,11 +62,11 @@
       "name": "Revenue Cycle",
       "subject": "Health Care",
       "path": "model/subjects/care/capabilities/revenue-cycle.md",
-      "relatedAbes": [
-        "model/subjects/care/health-care-service/README.md",
-        "model/subjects/coverage/coverage/README.md",
-        "model/subjects/care/claim-adjudication/README.md",
-        "model/subjects/case/decision/README.md"
+      "relatedEntities": [
+        "model/subjects/care/health-care-service/health-care-service.md",
+        "model/subjects/coverage/coverage/coverage.md",
+        "model/subjects/care/claim-adjudication/claim-adjudication.md",
+        "model/subjects/case/decision/decision.md"
       ]
     },
     {
@@ -464,10 +464,10 @@
       "name": "Submit Lift Request",
       "subject": "Scheduling and Reservations",
       "path": "model/subjects/scheduling/use-cases/submit-lift-request.md",
-      "relatedAbes": [
-        "model/subjects/scheduling/demand/README.md",
-        "model/subjects/request/request/README.md",
-        "model/subjects/location/site/README.md"
+      "relatedEntities": [
+        "model/subjects/scheduling/demand/demand.md",
+        "model/subjects/request/request/request.md",
+        "model/subjects/location/site/site.md"
       ]
     },
     {
@@ -475,10 +475,10 @@
       "name": "Reserve Crane and Crew",
       "subject": "Scheduling and Reservations",
       "path": "model/subjects/scheduling/use-cases/reserve-crane-and-crew.md",
-      "relatedAbes": [
-        "model/subjects/scheduling/reservation/README.md",
-        "model/subjects/agreement/agreement/README.md",
-        "model/subjects/work/work-effort/README.md"
+      "relatedEntities": [
+        "model/subjects/scheduling/reservation/reservation.md",
+        "model/subjects/agreement/agreement/agreement.md",
+        "model/subjects/work/work-effort/work-effort.md"
       ]
     },
     {
@@ -486,10 +486,10 @@
       "name": "Build and Accept Rental Quote",
       "subject": "Agreements and Entitlements",
       "path": "model/subjects/agreement/use-cases/build-and-accept-rental-quote.md",
-      "relatedAbes": [
-        "model/subjects/agreement/agreement/README.md",
-        "model/subjects/request/quote/README.md",
-        "model/subjects/product/offering/README.md"
+      "relatedEntities": [
+        "model/subjects/agreement/agreement/agreement.md",
+        "model/subjects/request/quote/quote.md",
+        "model/subjects/product/offering/offering.md"
       ]
     },
     {
@@ -497,10 +497,10 @@
       "name": "Approve Lift Plan",
       "subject": "Documents and Evidence",
       "path": "model/subjects/document/use-cases/approve-lift-plan.md",
-      "relatedAbes": [
-        "model/subjects/document/controlled-document/README.md",
-        "model/subjects/classification/classification/README.md",
-        "model/subjects/location/site/README.md"
+      "relatedEntities": [
+        "model/subjects/document/controlled-document/controlled-document.md",
+        "model/subjects/classification/classification/classification.md",
+        "model/subjects/location/site/site.md"
       ]
     },
     {
@@ -508,10 +508,10 @@
       "name": "Release Equipment for Service",
       "subject": "Cases and Decisions",
       "path": "model/subjects/case/use-cases/release-equipment-for-service.md",
-      "relatedAbes": [
-        "model/subjects/case/decision/README.md",
-        "model/subjects/quality/quality-plan/README.md",
-        "model/subjects/resource/equipment-model/README.md"
+      "relatedEntities": [
+        "model/subjects/case/decision/decision.md",
+        "model/subjects/quality/quality-plan/quality-plan.md",
+        "model/subjects/resource/equipment-model/equipment-model.md"
       ]
     },
     {
@@ -519,10 +519,10 @@
       "name": "Record On-Rent and Off-Rent",
       "subject": "Agreements and Entitlements",
       "path": "model/subjects/agreement/use-cases/record-on-rent-and-off-rent.md",
-      "relatedAbes": [
-        "model/subjects/agreement/agreement/README.md",
-        "model/subjects/measurement/usage-record/README.md",
-        "model/subjects/fulfillment/return/README.md"
+      "relatedEntities": [
+        "model/subjects/agreement/agreement/agreement.md",
+        "model/subjects/measurement/usage-record/usage-record.md",
+        "model/subjects/fulfillment/return/return.md"
       ]
     },
     {
@@ -530,10 +530,10 @@
       "name": "Invoice Rental Charges",
       "subject": "Agreements and Entitlements",
       "path": "model/subjects/agreement/use-cases/invoice-rental-charges.md",
-      "relatedAbes": [
-        "model/subjects/agreement/agreement/README.md",
-        "model/subjects/finance/invoice/README.md",
-        "model/subjects/case/case/README.md"
+      "relatedEntities": [
+        "model/subjects/agreement/agreement/agreement.md",
+        "model/subjects/finance/invoice/invoice.md",
+        "model/subjects/case/case/case.md"
       ]
     },
     {

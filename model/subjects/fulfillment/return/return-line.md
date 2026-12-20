@@ -5,7 +5,7 @@ title: "Return Line"
 
 # Return Line
 
-Subject: [Fulfillment and Logistics](../README.md). ABE: [Return](README.md).
+Subject: [Fulfillment and Logistics](../README.md).
 
 ## Definition and detail
 

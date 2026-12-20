@@ -5,7 +5,7 @@ title: "Application Answer"
 
 # Application Answer
 
-Subject: [Requests, Quotes, and Orders](../README.md). ABE: [Request](README.md).
+Subject: [Requests, Quotes, and Orders](../README.md).
 
 Also known as: Intake Response (Physical Therapy).
 

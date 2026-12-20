@@ -5,7 +5,7 @@ title: "Service Specification"
 
 # Service Specification
 
-Subject: [Service Provisioning and Networks](../README.md). ABE: [Service Specification](README.md).
+Subject: [Service Provisioning and Networks](../README.md).
 
 ## Definition and detail
 

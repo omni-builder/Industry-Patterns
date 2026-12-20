@@ -5,7 +5,7 @@ title: "Record Link"
 
 # Record Link
 
-Subject: [Information Governance](../README.md). ABE: [External Identifier](README.md).
+Subject: [Information Governance](../README.md).
 
 ## Definition and detail
 

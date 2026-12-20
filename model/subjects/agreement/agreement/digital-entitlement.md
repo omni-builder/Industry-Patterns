@@ -5,7 +5,7 @@ title: "Digital Entitlement"
 
 # Digital Entitlement
 
-Subject: [Agreements and Entitlements](../README.md). ABE: [Agreement](README.md).
+Subject: [Agreements and Entitlements](../README.md).
 
 Specializes: [Entitlement](entitlement.md). Inherit its meaning; apply the refinements below in this context.
 

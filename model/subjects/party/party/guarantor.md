@@ -5,7 +5,7 @@ title: "Guarantor"
 
 # Guarantor
 
-Subject: [Parties and Roles](../README.md). ABE: [Party](README.md).
+Subject: [Parties and Roles](../README.md).
 
 ## Definition and detail
 

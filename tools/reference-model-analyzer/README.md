@@ -88,7 +88,7 @@ See the [normalized JSON Schema](schema/reference-model.schema.json). Runtime ch
 
 ## Analysis and review
 
-The catalog loader reads canonical paths, ABE ownership, specialization references, source-aware business aliases, logical attribute names, and resolved relationship evidence. Legacy arrays of `{domain, abe, entity, aliases}` remain supported.
+The catalog loader reads canonical paths, each entity's folder (named after its main entity, used as comparison context; the catalog has no concept for it), specialization references, source-aware business aliases, logical attribute names, and resolved relationship evidence. Legacy arrays of `{domain, abe, entity, aliases}` remain supported.
 
 Matching uses camel-case-aware names, applicable source aliases, and Domain/ABE context. Ties become conflicts with alternatives. Scores measure terminology alignment, not semantic certainty. Even exact matches require review.
 

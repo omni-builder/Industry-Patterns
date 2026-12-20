@@ -6,63 +6,57 @@ This document records the MDE meta-model and modeling changes agreed during the 
 
 The intent is to keep the MDE model small and clear while adopting the strongest structural ideas from those reference models.
 
-## 1. Add ABE as a first-class concept
+Sections 1 to 4, 10 and 11 first proposed an Aggregate Business Entity (ABE) as a first-class concept. MDE adopted it and then retired it in Method 0.7.0: the capability groups the entities, and composition says which are parts of others. Those sections now record what replaced it. The Industry Patterns catalog followed: ABE is not a term or a concept there either, and an entity's folder survives only as a container.
 
-Add **Aggregate Business Entity (ABE)** to the MDE requirements meta-model.
+## 1. No grouping concept but the capability
 
-An ABE is a primary reusable semantic unit between Capability and Entity.
+ABE is retired (Method 0.7.0). MDE has no grouping concept between Capability and Entity ([Entity, Location](https://github.com/AI-MDE/mde/blob/main/method/metamodel/requirements/model/entity.md#location)).
 
 ```text
 Domain
   ↓
 Capability
   ↓
-ABE
-  ↓
 Entity
 ```
 
-An ABE groups a cohesive set of related entities around one primary business concept.
+The capability groups the entities whose home it is.
 
 ### Rules
 
-- An ABE is first-class in the modeling language.
-- An ABE belongs under a Capability in the requirements structure.
-- An ABE is its named folder plus its Primary Entity's spec. It has no file of its own, and no additional `abes/` folder is required.
-- An ABE has one Primary Entity, and is named after it.
-- The Primary Entity's spec also holds what belongs to the ABE as a whole: its purpose, the rules that span its entities, and its levels of detail (see section 11).
-- An ABE may contain multiple levels of detail.
-- The selected application model may use only the amount of detail required from the ABE.
+- An entity's spec is under its home capability (`capabilities/<capability>/<entity>.md`).
+- **Parts are compositions.** That an entity is part of another is its parent's Relationships row, Kind `composition`, with its Cascade (section 5), not where its file sits. A part has no page of its own: it is edited in its parent's profile page.
+- An entity with parts may have a folder of its own, named after it, holding its spec and its parts' (`<capability>/<entity>/`, at any depth for a part with parts). The folder only keeps the files together: it has no file, type or definition of its own.
+- Entity names stay unique across the application, and each entity has one home capability.
 - A separate Profile concept is not required.
 
-If ABEs later need much knowledge of their own, the folder may gain a small `README.md` declaring `type: abe`, with no other change to the structure.
+Why ABE was retired: it was a type with no file, defined by a folder convention, between the capability and the entity. The capability already groups entities, and composition, which the requirements state, says what is part of what. A third grouping concept was one too many.
 
-## 2. Primary Entity: the entity named after its ABE
+## 2. Main entities
 
-The **Primary Entity** anchors the ABE. It is an ordinary Entity: no new concept type and no new syntax.
+A **main entity** is one that no composition makes another's part: what the business is about and a user starts from. It is an ordinary Entity: no new concept type and no new syntax.
 
 ```text
-ABE: Resource
+Main entity: Resource
 
-Primary Entity:
-  Resource
-
-Supporting Entities:
+Its parts (composition rows of its Relationships):
   Availability
   Qualification
+
+Entities it refers to:
   Resource Type
   Resource Status
 ```
 
 ### Rules
 
-- Every ABE has exactly one Primary Entity.
-- The Primary Entity is the entity whose spec file is named after its ABE's folder (`resource/resource.md`). It is recognized by that rule alone.
+- A main entity is recognized by its compositions alone: no composition makes it another's part.
 - Its spec is `type: entity`, like every other entity, so everything that reads entities reads it unchanged.
-- The Primary Entity is the natural entry point for the ABE.
-- Supporting entities remain normal Entity concepts.
+- The main entity is the natural entry point: the conceptual data model shows each capability's main entities and how they relate, and the UI has a profile page per main entity.
+- Its parts remain normal Entity concepts.
+- The spec of an entity with parts also states the rules across its parts and its `## Levels` (section 11).
 
-Example of a Primary Entity's spec, carrying the ABE-level content:
+Example of a main entity's spec:
 
 ```markdown
 ---
@@ -76,6 +70,13 @@ title: Resource
 A person or piece of equipment that can be scheduled.
 
 ## Attributes …
+
+## Relationships
+| Related | Role | Cardinality | Kind | Cascade | Description |
+|---|---|---|---|---|---|
+| [Availability](availability.md) | has availability | 0..* | composition | delete: cascade | When the resource can be booked. |
+| [Qualification](qualification.md) | has qualification | 0..* | composition | delete: cascade | What the resource is qualified for. |
+
 ## Operations …
 
 ## Rules
@@ -112,27 +113,26 @@ Meaning:
 
 ```text
 Capability folder
-  contains ABE folders
+  holds the specs of the entities whose home it is
 
-ABE folder
-  is named for its Primary Entity
+Entity folder (optional)
+  named after an entity with parts; holds its spec
+  and its parts' specs; a container only
 
-Primary Entity
-  the spec named after the folder; also the ABE's spec
-
-Other files
-  are supporting Entities
+What is part of what
+  said by composition rows, not by the folders
 ```
 
 Do not add extra structural folders such as:
 
 ```text
-abes/
 profiles/
 overview/
 ```
 
 unless a future concrete requirement justifies them.
+
+The capability's own spec is its `overview.md`, beside `use-cases/`, `workflows/`, `business-rules/` and `events/` (MDE Capability, Location).
 
 The Workbench will make the semantic types visually clear through icons.
 
@@ -142,10 +142,10 @@ The Workbench tree should display a distinct icon for every semantic node type, 
 
 ```text
 Capability       a folder under capabilities/
-ABE              a folder under a capability
-Primary Entity   the entity spec named after its ABE's folder
-Entity           any other entity spec
+Entity           an entity spec
 ```
+
+An entity's folder is a container and has no semantic type of its own.
 
 The filesystem remains minimal while the Workbench exposes the semantic meaning of each node.
 
@@ -320,31 +320,33 @@ Integration
 
 This separates logical dependency from technical realization.
 
-## 10. Capability uses ABEs
+## 10. Capability groups entities
 
 Capability remains the expression of business ability.
 
-A Capability may use one or more ABEs.
+A Capability holds the entities whose home it is, and uses others from other capabilities.
 
 ```text
 Capability
-  uses ABE[]
+  Entities: its own first, then those it uses
 ```
+
+A capability's overview lists `## Entities`, its own first (an overview from before Method 0.7.0 has `## ABEs`, read the same way).
 
 The Capability does not own every concept it uses.
 
-ABEs should have one primary home, while other capabilities may reference or use them where necessary.
+Each entity has one home capability; other capabilities link to it where it is and never get a copy.
 
-## 11. Allow variable detail inside an ABE
+## 11. Allow variable detail around a main entity
 
-Do not introduce a separate Capability Profile or ABE Profile concept.
+Do not introduce a separate Capability Profile or Entity Profile concept.
 
-An ABE itself may contain increasing levels of semantic detail, recorded in its Primary Entity's `## Levels`. The levels use the Industry Patterns variants: **Simple**, **Standard**, and **Enterprise**.
+When an entity has more parts than every application needs, its spec lists in `## Levels` which parts belong to `Standard` and to `Enterprise`; the rest is `Simple`. The levels use the Industry Patterns variants: **Simple**, **Standard**, and **Enterprise**.
 
 Example:
 
 ```text
-ABE: Inventory
+Main entity: Inventory Item
 
 Simple
   Item
@@ -362,14 +364,14 @@ Standard / Enterprise
   Work Order Consumption
 ```
 
-Strategy selects the amount of ABE detail appropriate to the application.
+Strategy selects the amount of detail appropriate to the application.
 
 This keeps the model simple:
 
 ```text
 Capability
   ↓
-ABE
+Main Entity
   ↓
 Required Entity Detail
 ```
@@ -383,7 +385,7 @@ Do not add a new application-level `Pattern` concept type yet.
 Patterns may identify:
 
 - Capabilities;
-- ABEs;
+- main entities;
 - Entities;
 - Relationships;
 - Rules;
@@ -401,7 +403,7 @@ The purpose is to identify:
 
 - missing concepts;
 - richer relationship semantics;
-- reusable ABE structures;
+- reusable main entities and their parts;
 - interface patterns;
 - useful specialization structures.
 
@@ -414,8 +416,7 @@ External models should inform MDE but should not automatically modify it.
 ```text
 Domain
 Capability
-ABE              (folder + Primary Entity)
-Entity           (the Primary Entity is one)
+Entity           (main entities: those no composition makes another's part)
 Use Case
 Workflow
 Business Rule
@@ -442,22 +443,21 @@ Data Model
 
 ## Summary of planned changes
 
-1. Add ABE: a folder under its Capability, plus its Primary Entity's spec.
-2. Primary Entity: the entity spec named after its ABE's folder; an ordinary `type: entity`, no new type.
-3. Keep ABE represented by its named folder under Capability.
-4. Add distinct Workbench icons for Capability, ABE, and Primary Entity, derived from the structure.
+1. No grouping concept but the capability: ABE was adopted, then retired in Method 0.7.0.
+2. Main entities: those no composition makes another's part; an ordinary `type: entity`, no new type.
+3. Entity specs under their home capability; an entity with parts may have a folder named after it, a container only.
+4. Add distinct Workbench icons for Capability and Entity, derived from the structure.
 5. Strengthen relationship semantics: Role, Cardinality, Kind, Cascade, Description.
 6. Kind (association, composition, reference) also states the target's lifecycle; Cascade applies to update and delete.
 7. Strengthen Entity abstraction and specialization (`abstract`, `extends`).
 8. Module: not adopted for now.
 9. Logical Interface: open.
-10. Let Capability use ABEs.
-11. Let ABE carry variable levels of detail (Simple, Standard, Enterprise) without introducing Profile.
+10. Let Capability group its entities, listed in its overview's `## Entities`.
+11. Let an entity with parts carry variable levels of detail (`## Levels`: Simple, Standard, Enterprise) without introducing Profile.
 12. Keep Pattern outside the core application meta-model for now.
 13. Use SID and BIAN as reference sources through the importer/analyzer.
 
 ## Still to plan
 
-- **Migration.** Moving entities from `requirements/entities/` into capability and ABE folders changes where the runtime reads entities, every link to an entity, and existing applications, which `mde update-app` must move.
-- **Use cases and the capability's own spec** within the new tree: where `use-cases/` and the capability's overview file sit.
+- **Migration** is settled by Method 0.7.0: none is needed. An ABE folder is read as an entity's folder, an overview's `## ABEs` as `## Entities`, and `specs/requirements/entities/<entity>.md` is still read.
 - **Specialization in Design and diagrams:** how a specialization is persisted, and how the logical data model draws it.

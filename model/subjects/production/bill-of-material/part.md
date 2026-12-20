@@ -5,7 +5,7 @@ title: "Part"
 
 # Part
 
-Subject: [Production](../README.md). ABE: [Bill of Material](README.md).
+Subject: [Production](../README.md).
 
 Specializes: [Product](../../product/product/product.md). Inherit its meaning; apply the refinements below in this context.
 

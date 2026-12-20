@@ -5,7 +5,7 @@ title: "Collateral"
 
 # Collateral
 
-Subject: [Financial Accounts](../README.md). ABE: [Credit Facility](README.md).
+Subject: [Financial Accounts](../README.md).
 
 ## Definition and detail
 

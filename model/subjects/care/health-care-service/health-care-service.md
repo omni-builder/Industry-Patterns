@@ -5,7 +5,7 @@ title: "Health Care Service"
 
 # Health Care Service
 
-Subject: [Health Care](../README.md). ABE: [Health Care Service](README.md).
+Subject: [Health Care](../README.md).
 
 Specializes: [Service](../../product/product/service.md). Inherit its meaning; apply the refinements below in this context.
 

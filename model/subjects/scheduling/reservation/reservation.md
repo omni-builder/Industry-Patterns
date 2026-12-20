@@ -5,7 +5,7 @@ title: "Reservation"
 
 # Reservation
 
-Subject: [Scheduling and Reservations](../README.md). ABE: [Reservation](README.md).
+Subject: [Scheduling and Reservations](../README.md).
 
 Also known as: Reservation (Crane Rental), Inventory Reservation (E-Commerce), Material Reservation (Manufacturing), Resource Reservation (Telecommunications), Reservation (Travel).
 

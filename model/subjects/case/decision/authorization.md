@@ -5,7 +5,7 @@ title: "Authorization"
 
 # Authorization
 
-Subject: [Cases and Decisions](../README.md). ABE: [Decision](README.md).
+Subject: [Cases and Decisions](../README.md).
 
 ## Definition and detail
 

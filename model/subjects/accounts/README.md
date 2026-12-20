@@ -4,15 +4,43 @@ Financial positions and their movements, as a financial institution keeps them: 
 
 Index: [all subjects](../index.md).
 
-## ABEs
+## Entities
 
-- [Credit Facility](credit-facility/README.md): 6 concepts
-- [Due Diligence Case](due-diligence-case/README.md): 6 concepts
-- [Financial Agreement](financial-agreement/README.md): 8 concepts
-- [Financial Institution](financial-institution/README.md): 2 concepts
-- [Financial Instruction](financial-instruction/README.md): 5 concepts
-- [Financial Instrument](financial-instrument/README.md): 4 concepts
-- [Payment Order](payment-order/README.md): 2 concepts
+Each entry is the main entity of a folder; indented beneath it, the entities filed with it.
+
+- [Credit Facility](credit-facility/credit-facility.md)
+  - [Collateral](credit-facility/collateral.md)
+  - [Loan](credit-facility/loan.md)
+  - [Payoff Quote](credit-facility/payoff-quote.md)
+  - [Repayment Schedule](credit-facility/repayment-schedule.md)
+  - [Scheduled Payment](credit-facility/scheduled-payment.md)
+- [Due Diligence Case](due-diligence-case/due-diligence-case.md)
+  - [Beneficial Ownership](due-diligence-case/beneficial-ownership.md)
+  - [Financial Crime Case](due-diligence-case/financial-crime-case.md)
+  - [Monitoring Alert](due-diligence-case/monitoring-alert.md)
+  - [Screening Result](due-diligence-case/screening-result.md)
+  - [Suspicious Activity Report](due-diligence-case/suspicious-activity-report.md)
+- [Financial Agreement](financial-agreement/financial-agreement.md)
+  - [Account](financial-agreement/account.md)
+  - [Account Relationship](financial-agreement/account-relationship.md)
+  - [Balance](financial-agreement/balance.md)
+  - [Hold](financial-agreement/hold.md)
+  - [Limit](financial-agreement/limit.md)
+  - [Mandate](financial-agreement/mandate.md)
+  - [Statement](financial-agreement/statement.md)
+- [Financial Institution](financial-institution/financial-institution.md)
+  - [Business Day Calendar](financial-institution/business-day-calendar.md)
+- [Financial Instruction](financial-instruction/financial-instruction.md)
+  - [Financial Transaction](financial-instruction/financial-transaction.md)
+  - [Interest Accrual](financial-instruction/interest-accrual.md)
+  - [Transaction Dispute](financial-instruction/transaction-dispute.md)
+  - [Transaction Relationship](financial-instruction/transaction-relationship.md)
+- [Financial Instrument](financial-instrument/financial-instrument.md)
+  - [Investment Position](financial-instrument/investment-position.md)
+  - [Trade](financial-instrument/trade.md)
+  - [Trade Order](financial-instrument/trade-order.md)
+- [Payment Order](payment-order/payment-order.md)
+  - [Clearing Item](payment-order/clearing-item.md)
 
 ## Requirements
 

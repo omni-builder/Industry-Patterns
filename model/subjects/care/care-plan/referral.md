@@ -5,7 +5,7 @@ title: "Referral"
 
 # Referral
 
-Subject: [Health Care](../README.md). ABE: [Care Plan](README.md).
+Subject: [Health Care](../README.md).
 
 Specializes: [Request](../../request/request/request.md). Inherit its meaning; apply the refinements below in this context.
 

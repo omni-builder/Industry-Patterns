@@ -2,11 +2,11 @@
 
 ## Principle
 
-There is **one canonical semantic model**, organized Domain → ABE → Entity. Industries are selection and specialization views, **not parallel models**. Do not create a plumbing, salon, or landscaping copy of Customer, Invoice, Resource, Appointment, or Work Order.
+There is **one canonical semantic model**, organized Domain → Entity, with the entities understood together filed in a folder named after their main entity. Industries are selection and specialization views, **not parallel models**. Do not create a plumbing, salon, or landscaping copy of Customer, Invoice, Resource, Appointment, or Work Order.
 
 ## Baseline
 
-The coherent integration report recorded 23 domains, 104 ABEs, 543 concepts, and 380 table relationships (276 resolved and 104 needing review). This update introduces **five shared ABEs and ten concepts**, yielding 109 ABEs and 553 concept records in `model.json`. These are additions to the existing model, not full industry packages.
+The coherent integration report recorded 23 domains, 104 entity folders, 543 concepts, and 380 table relationships (276 resolved and 104 needing review). This update introduces **five shared main entities, each with one entity filed with it (ten concepts)**, yielding 109 entity folders and 553 concept records in `model.json`. These are additions to the existing model, not full industry packages.
 
 ## Coverage and remaining gaps
 
@@ -28,13 +28,13 @@ These are **candidate gaps** based on branch-level indexes and sample concept pa
 
 ## Canonical changes made in this pass
 
-1. **Service Offering** ABE in Product and Service: Service Offering and Service Package.
-2. **Service Estimate** ABE in Service Management: Service Estimate and Estimate Line.
-3. **Service Site** ABE in Service Management: Service Site and Site Assessment.
-4. **Service Appointment** ABE in Scheduling: Service Appointment and Appointment Policy.
-5. **Service Route** ABE in Scheduling: Service Route and Route Stop.
+1. **Service Offering** in Product and Service, with Service Package filed with it.
+2. **Service Estimate** in Service Management, with Estimate Line.
+3. **Service Site** in Service Management, with Site Assessment.
+4. **Service Appointment** in Scheduling, with Appointment Policy.
+5. **Service Route** in Scheduling, with Route Stop.
 
-These additions are deliberately reusable across many small service industries. Industry-specific details should be attached through specialization, attributes, rules, and relationships rather than duplicating the shared ABE.
+These additions are deliberately reusable across many small service industries. Industry-specific details should be attached through specialization, attributes, rules, and relationships rather than duplicating the shared entities.
 
 ## Follow-up semantic decisions
 
@@ -42,7 +42,7 @@ These additions are deliberately reusable across many small service industries. 
 - Bind Service Site to existing Geographic Location and Administration Facilities and document property-owner/occupant/customer roles.
 - Model package entitlement consumption separately from package definitions, agreements, and payment balances.
 - Separate scheduled assignments from actual service visits and invoice charge events.
-- Complete pending 104 unresolved relationships and formally review new ABE relationship cardinalities.
+- Complete pending 104 unresolved relationships and formally review the relationship cardinalities of the new entities.
 - Navigation repair is complete: the manifest, aliases, source bindings, and local links now use the actual canonical paths under `model/domains/`. Semantic review remains separate from navigation validation.
 
 ## Next candidate cross-industry extensions
@@ -51,12 +51,12 @@ Appointment Policy, Crew, Route and Stop, Service Entitlement, Change Order, Veh
 
 ## Selection
 
-For each industry request: recognize required capabilities → select existing ABEs and depth → add industry-specific specialization only where meaning genuinely differs → check business scenarios and evidence. **No new standalone industry model.**
+For each industry request: recognize required capabilities → select existing main entities and depth → add industry-specific specialization only where meaning genuinely differs → check business scenarios and evidence. **No new standalone industry model.**
 
 ## Conflict remediation — October 2026
 
-- The earlier manifest repair replaced 3,422 obsolete canonical-root references with `model/domains/`. The manifest now includes 23 domains, 109 ABEs, and 553 concepts.
-- Added general-purpose **Service Appointment** (and Appointment Policy) and **Service Route** (and Route Stop) ABEs under Scheduling, avoiding duplicates of healthcare-specific appointments and industry-specific crew assignments.
+- The earlier manifest repair replaced 3,422 obsolete canonical-root references with `model/domains/`. The manifest now includes 23 domains, 109 entity folders, and 553 concepts.
+- Added general-purpose **Service Appointment** (with Appointment Policy) and **Service Route** (with Route Stop) under Scheduling, avoiding duplicates of healthcare-specific appointments and industry-specific crew assignments.
 - Strengthened `tools/coherent-model/validate.mjs` to flag legacy canonical paths and improper "resolved" relationships.
 - **104 legacy relationship records remain in semantic review.** They cannot all be safely resolved by a string substitution: many endpoints are alternatives, conjunctions, state-qualified terms or role names (e.g., `Party → Person or Organization`, `Accepted Quote → Rental Agreement or Job Order`). Do not mark these resolved without splitting compound relationships, choosing semantic specialization and reviewing cardinalities.
 - Follow-up work: review each compound expression with its industry source, map all endpoints to existing concepts first, split only the actual independently meaningful relationships, and preserve the original expression as provenance. Do not invent additional generic entities to satisfy ambiguous labels.
@@ -64,4 +64,4 @@ For each industry request: recognize required capabilities → select existing A
 
 ## Domain index conflict fixes
 
-All 23 canonical Domain index paths now resolve locally. The earlier repairs created the missing Party, Classification, Agreement, Work Management, Measurement, and Scheduling indexes. The cleanup moved nine shared ABEs and their 31 concept pages out of the redundant `common/` layer to the paths already recorded in the manifest, removed duplicate domain indexes, and repaired legacy paths in patterns, aliases, documentation, and knowledge-base projections. Canonical definitions, identities, specialization, and relationship records were preserved.
+All 23 canonical Domain index paths now resolve locally. The earlier repairs created the missing Party, Classification, Agreement, Work Management, Measurement, and Scheduling indexes. The cleanup moved nine shared entity folders and their 31 concept pages out of the redundant `common/` layer to the paths already recorded in the manifest, removed duplicate domain indexes, and repaired legacy paths in patterns, aliases, documentation, and knowledge-base projections. Canonical definitions, identities, specialization, and relationship records were preserved.

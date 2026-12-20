@@ -5,7 +5,7 @@ title: "Encounter"
 
 # Encounter
 
-Subject: [Health Care](../README.md). ABE: [Encounter](README.md).
+Subject: [Health Care](../README.md).
 
 Specializes: [Service Event](../../work/service-event/service-event.md). Inherit its meaning; apply the refinements below in this context.
 

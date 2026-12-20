@@ -5,7 +5,7 @@ title: "Port Request"
 
 # Port Request
 
-Subject: [Service Provisioning and Networks](../README.md). ABE: [Service Order](README.md).
+Subject: [Service Provisioning and Networks](../README.md).
 
 Specializes: [Request](../../request/request/request.md). Inherit its meaning; apply the refinements below in this context.
 

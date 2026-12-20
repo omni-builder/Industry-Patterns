@@ -5,7 +5,7 @@ title: "Diagnosis"
 
 # Diagnosis
 
-Subject: [Health Care](../README.md). ABE: [Observation](README.md).
+Subject: [Health Care](../README.md).
 
 Also known as: Treatment Diagnosis (Physical Therapy).
 

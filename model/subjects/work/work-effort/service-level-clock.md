@@ -5,7 +5,7 @@ title: "Service Level Clock"
 
 # Service Level Clock
 
-Subject: [Work and Projects](../README.md). ABE: [Work Effort](README.md).
+Subject: [Work and Projects](../README.md).
 
 ## Definition and detail
 

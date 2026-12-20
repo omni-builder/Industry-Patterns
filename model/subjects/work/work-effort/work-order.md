@@ -5,7 +5,7 @@ title: "Work Order"
 
 # Work Order
 
-Subject: [Work and Projects](../README.md). ABE: [Work Effort](README.md).
+Subject: [Work and Projects](../README.md).
 
 Also known as: Job Order (Crane Rental), Maintenance Work Order (Crane Rental), Maintenance Work Order (Manufacturing), Field Work Order (Telecommunications).
 

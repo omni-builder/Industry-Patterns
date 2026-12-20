@@ -9,19 +9,19 @@ The objective is to avoid two bad extremes:
 - one universal application model containing every possible concept; and
 - many disconnected fragments that duplicate concepts and are difficult to compose.
 
-The preferred approach is a coherent canonical semantic model, organized into subjects and Aggregate Business Entities (ABEs), from which application-specific models are selected and composed according to required capabilities and the level of ABE detail needed by the application.
+The preferred approach is a coherent canonical semantic model, organized into subjects that hold entities, from which application-specific models are selected and composed according to the required capabilities, the main entities they need, and the level of detail the application needs.
 
 ## Canonical repository model
 
-The [coherent model](../model/README.md) implements the semantic organization described here. [Subjects](../model/subjects/index.md) contain named ABE folders; each ABE has one Primary Entity and supporting concept pages. A [manifest](../model/model.json) connects source bindings, specialization references, pattern selections, and relationship expressions. Industry patterns now link to those canonical definitions.
+The [coherent model](../model/README.md) implements the semantic organization described here. [Subjects](../model/subjects/index.md) hold entities; the entities understood and selected together are filed in a folder named after their main entity. The folder is a container only: it has no page, no definition, and no manifest entry. A [manifest](../model/model.json) connects source bindings, specialization references, pattern selections, and relationship expressions. Industry patterns now link to those canonical definitions.
 
-Capabilities select and use ABEs. The reusable catalog has one semantic home per concept; application projections may place selected ABEs under capabilities. Initial ABE groupings preserve the cohesive concept sections already present in the patterns and can be refined as additional business relationships are reviewed.
+Capabilities need main entities and, through them, the entities that serve them. The reusable catalog has one semantic home per concept, in one subject; an application places the entities it selects under its own capabilities. The folders preserve the cohesive concept sections already present in the patterns and can be refined as additional business relationships are reviewed.
 
 See the [integration review](../model/integration-review.md) for current coverage and unresolved expressions. This integration changes Industry-Patterns; the separately proposed MDE meta-model changes remain documented in [Changes to MDE](changes-to-mde.md).
 
 ## Business behavior ownership
 
-The canonical subject owns reusable roles, rules, capabilities, use cases, and workflows alongside its ABEs. Entity operations and states stay on the entity pages. Industry patterns guide selection and link to these definitions; no separate knowledge-base layer duplicates entities. The actual application owns architecture and implementation decisions. See the [requirements registry](../model/requirements.json).
+The canonical subject owns reusable roles, rules, capabilities, use cases, and workflows alongside its entities. Entity operations and states stay on the entity pages. Industry patterns guide selection and link to these definitions; no separate knowledge-base layer duplicates entities. The actual application owns architecture and implementation decisions. See the [requirements registry](../model/requirements.json).
 
 ## Core principle
 
@@ -34,10 +34,10 @@ Canonical Semantic Model
         ↓
       Subject
         ↓
-       ABE
-        ↓
    Entity / Concept
 ```
+
+Inside a subject, the entities filed with a main entity sit in its folder; the folder adds no level of meaning.
 
 Selection and realization occur through a separate chain:
 
@@ -46,9 +46,9 @@ Business Need
     ↓
 Capability
     ↓
-Relevant ABEs
+Main Entities
     ↓
-Required ABE Detail
+Required Detail
     ↓
 Architecture Decision
     ↓
@@ -61,8 +61,8 @@ Application Model
 
 These two views complement each other:
 
-- **Subject / ABE / Entity** structures business meaning.
-- **Capability / ABE / Module / Interface** structures selection and realization.
+- **Subject / Entity** structures business meaning.
+- **Capability / Main Entity / Module / Interface** structures selection and realization.
 
 ## 1. Canonical semantic model
 
@@ -111,87 +111,83 @@ A Subject is not necessarily an implementation boundary.
 
 Its primary purpose is organization and semantic coherence.
 
-## 3. Aggregate Business Entity (ABE)
+## 3. Main entity and its folder
 
-An **Aggregate Business Entity (ABE)** is a primary first-class modeling concept in the Industry Patterns model. It is the principal reusable semantic unit between a Subject and individual entities.
+A subject holds its entities. Some of them are **main entities**: the things the business is about and a user starts from (a Resource, an Inventory Item, a Service Request). Others exist to describe or serve one of them (a Resource's Availability and Resource Capability).
 
-An ABE groups business concepts that belong together semantically and are commonly understood, selected, specialized, and composed together. Industry models should be organized primarily around ABEs rather than around flat lists of entities.
+The entities that are understood and selected together are filed in a **folder named after their main entity**: `model/subjects/<subject>/<main-entity>/`. The folder is a container only. It has no page, no type, no definition, and no manifest entry; it keeps the files together. What is *part of* what is said by **composition**: a row of the parent entity's Relationships table with Kind `composition`, not where a file sits.
 
 Example:
 
 ```text
-Subject: Resource Management
+Subject: Resources and Assets
 
-ABE: Resource
-  Resource
-  Resource Type
-  Resource Status
-  Resource Location
-
-ABE: Capability
-  Capability
-  Qualification
-  Certification
-
-ABE: Availability
+Resource                  (folder resource/)
   Availability
-  Schedule
-  Shift
-  Absence
-  Capacity
+  Resource Capability
 
-ABE: Assignment
-  Assignment
-  Reservation
-  Allocation
+Equipment Model           (folder equipment-model/)
+  Equipment
+  Equipment Compatibility
+  Equipment Component
+  Equipment Configuration
+  Equipment Meter
+  Maintenance Requirement
+
+Inventory Item            (folder inventory-item/)
+  Inventory Transaction
+  Material Lot
+  Serialized Unit
 ```
 
-The ABE is useful because AI and human modelers should not have to reason at the level of hundreds of individual entities when selecting an application model.
+The [Resources and Assets](../model/subjects/resource/README.md) subject lists its entities this way.
 
-### ABE detail
+Main entities are useful because AI and human modelers should not have to reason at the level of hundreds of individual entities when selecting an application model. They start from the main entities and how they connect, before going inside one.
 
-An ABE may define multiple named levels of detail without introducing a separate Profile concept. These levels are part of the ABE itself and allow the same ABE to serve simple, standard, advanced, or specialized application needs.
+This follows the MDE meta-model, which retired the Aggregate Business Entity (ABE) in Method 0.7.0: the capability groups the entities, and composition says which are parts of others. The catalog's folders read the same way as an MDE entity's folder.
+
+### Levels of detail
+
+A main entity may need more detail in one application than in another. The levels of detail belong to the main entity, stated on its page (in an MDE application, its spec's `## Levels`), and to the pattern's Simple, Standard, and Enterprise variants. No separate Profile concept is introduced.
 
 For example:
 
 ```text
-ABE: Inventory
+Main entity: Inventory Item
 
-Level 1 — Core
+Simple
   Item
   Location
   Quantity
 
-Level 2 — Operational
+Standard
   + Inventory Unit
   + Movement
   + Reservation
   + Assignment
 
-Level 3 — Advanced
+Enterprise
   + Lot / Batch
   + Serial Tracking
   + Warehouse / Bin
   + Inspection
-
-Level 4 — Specialized
   + Traceability
   + Work Order Consumption
 ```
 
-A simple consulting application may use only the core portion. A manufacturing or regulated application may use much more of the same ABE.
+A simple consulting application may use only the Simple level. A manufacturing or regulated application may use much more of the detail around the same main entity.
 
-The selected ABE level of detail is an application-selection decision, not a separate first-class modeling concept. Levels may be cumulative or specialized branches when the business semantics require it.
+The selected level of detail is an application-selection decision, not a separate first-class modeling concept. Levels may be cumulative or specialized branches when the business semantics require it.
 
-### ABE principle
+### Main-entity principle
 
-> **ABE is the primary reusable semantic unit for organizing, selecting, composing, and navigating industry models, and it may expose multiple levels of semantic detail.**
+> **Reasoning, selection, and navigation start at the main entities and how they connect; each main entity carries the levels of detail around it.**
 
-An ABE is not automatically a capability and is not automatically an implementation module. It is first-class in the modeling language and Industry Patterns catalog, even though it does not need to become a runtime business entity.
+A main entity is not automatically a capability and is not automatically an implementation module. Its folder is not a modeling concept at all.
 
 ## 4. Entity / Concept
 
-An Entity or Concept is the detailed business concept inside an ABE.
+An Entity or Concept is the detailed business concept, held by one subject: a main entity or one of the entities that serve it.
 
 Examples:
 
@@ -235,28 +231,28 @@ A capability may be realized by:
 
 > **Capability expresses required business ability, not model structure or implementation ownership.**
 
-## 6. Capability and ABE selection
+## 6. Capability and main-entity selection
 
-A Capability describes what the business or application must be able to do. It may require one or several ABEs.
+A Capability describes what the business or application must be able to do. It needs one or several main entities and, through them, the entities that serve them.
 
-The capability does not introduce another modeling layer between itself and the ABEs.
+The capability does not introduce another modeling layer between itself and the entities: it is what groups them.
 
 ```text
 Capability
-    ↓ uses
-ABE[]
+    ↓ needs
+Main Entity[]
     ↓ selects required detail
 Entity[] + Rules + Relationships
 ```
 
-Different applications may use different amounts of detail from the same ABE.
+Different applications may use different amounts of detail around the same main entity.
 
 ### Inventory example
 
 ```text
 Capability: Manage Inventory
     ↓
-ABE: Inventory
+Main entity: Inventory Item
 ```
 
 A consulting company may select only:
@@ -269,7 +265,7 @@ Status
 Assignment
 ```
 
-An aircraft manufacturer may select additional detail from the same ABE:
+An aircraft manufacturer may select additional detail around the same main entity:
 
 ```text
 Part
@@ -293,7 +289,7 @@ Substitution
 ```text
 Capability: Manage Customer Relationships
     ↓
-ABE: Customer Relationship
+Main entities: Party, Interaction
 ```
 
 A simple service application may require:
@@ -318,19 +314,19 @@ Quote
 Forecast
 ```
 
-The ABE remains the stable reusable modeling unit; Strategy selects the amount of detail needed by the application.
+The main entities remain the stable reusable starting points; Strategy selects the amount of detail needed by the application.
 
 ### Selection principle
 
-> **Capability tells us which business area is needed. ABE tells us the reusable semantic unit. Strategy selects the required detail from the ABE.**
+> **Capability tells us which business ability is needed. Its main entities tell us where the reusable meaning is. Strategy selects the required detail around each main entity.**
 
 ## 7. Module
 
 A Module is an implementation and ownership boundary.
 
-It is not the same thing as a Capability or ABE.
+It is not the same thing as a Capability or a subject.
 
-A Module may own concepts from one or several ABEs and may realize one or several capabilities.
+A Module may own concepts from one or several subjects and may realize one or several capabilities.
 
 ```text
 Module
@@ -496,7 +492,7 @@ Strategy identifies:
 
 - the business goal;
 - required capabilities;
-- applicable ABEs and patterns;
+- the main entities and patterns that apply;
 - the required level of semantic and verification rigor.
 
 ```text
@@ -504,9 +500,9 @@ Business Goal
     ↓
 Required Capabilities
     ↓
-Relevant ABEs / Patterns
+Main Entities / Patterns
     ↓
-Required ABE Detail
+Required Detail
 ```
 
 Strategy should not select individual entities prematurely.
@@ -533,7 +529,7 @@ Interface Binding
 
 ### Separation principle
 
-> **Strategy decides what capabilities, ABEs, and ABE detail are needed. Architecture decides how those capabilities are realized and connected.**
+> **Strategy decides what capabilities, main entities, and detail are needed. Architecture decides how those capabilities are realized and connected.**
 
 ## 12. Composition model
 
@@ -558,11 +554,11 @@ Canonical Semantic Model
         ↓
 Subjects
         ↓
-ABEs
+Main Entities
         ↓
 Capability-Based Selection
         ↓
-Required ABE Detail
+Required Detail
         ↓
 Application Semantic Projection
         ↓
@@ -577,11 +573,11 @@ Interfaces
 
 > **Fragment the model for use, not for meaning.**
 
-There should be one canonical meaning for a concept, while different applications select different ABEs, different levels of ABE detail, and different implementations.
+There should be one canonical meaning for a concept, while different applications select different main entities, different levels of detail, and different implementations.
 
 ## 13. Pattern packages
 
-Reusable modeling patterns may package related ABEs and rules for recognition and composition.
+Reusable modeling patterns may package related main entities, their entities, and rules for recognition and composition.
 
 Examples:
 
@@ -611,7 +607,7 @@ Recognize business goals
         ↓
 Identify required capabilities
         ↓
-Select relevant subjects / ABEs / patterns
+Select relevant subjects / main entities / patterns
         ↓
 Bind to existing business concepts
         ↓
@@ -629,15 +625,15 @@ AI should avoid:
 - copying an entire canonical model into every application;
 - inventing duplicate concepts when an existing canonical concept already fits;
 - assuming every capability must be implemented internally;
-- selecting unnecessary ABE detail for simple businesses;
-- selecting insufficient ABE detail for regulated or complex businesses;
+- selecting unnecessary detail for simple businesses;
+- selecting insufficient detail for regulated or complex businesses;
 - coupling modules through each other's internal entities.
 
-## 15. Why ABE matters
+## 15. Why main entities matter
 
-ABE is the critical middle layer because it gives model composition a useful granularity.
+Main entities give model composition a useful granularity.
 
-Without ABE:
+Reasoning from:
 
 ```text
 Subject
@@ -647,24 +643,24 @@ hundreds of Entities
 
 is too coarse at the top and too detailed at the bottom.
 
-With ABE:
+Starting from the main entities:
 
 ```text
 Subject
   ↓
-ABE
+Main Entity (and how main entities connect)
   ↓
-Entity
+the entities that serve it
 ```
 
-AI can reason about cohesive semantic clusters before expanding them into detailed entities.
+AI can reason about what the business is about before expanding into detailed entities. This needs no grouping concept of its own: the main entity is an entity, its folder is a container, and composition says what is part of it.
 
-This allows Strategy to work at the ABE level before expanding into detailed entities:
+This allows Strategy to work at the level of main entities before expanding into detailed entities:
 
 ```text
 Capability
-      ↓ selects
-ABE[]
+      ↓ needs
+Main Entity[]
       ↓ chooses required detail
 Entity[] + Rules + Relationships
 ```
@@ -679,13 +675,10 @@ SUBJECT
 
     ↓
 
-ABE
-  cohesive semantic cluster
-
-    ↓
-
 ENTITY / CONCEPT
   detailed business meaning
+  (main entities first; the entities filed
+   with each sit in its folder, a container)
 
 
 CAPABILITY
@@ -693,8 +686,8 @@ CAPABILITY
 
     ↓ uses
 
-ABE
-  primary reusable semantic unit
+MAIN ENTITY[]
+  where reasoning starts,
   with application-selected detail
 
     ↓ realized through
@@ -711,15 +704,15 @@ INTERFACE
 The central rules are:
 
 1. Maintain one coherent canonical semantic model.
-2. Organize it into Subjects and ABEs.
-3. Treat ABE as the primary reusable modeling concept between Subject and Entity.
-4. Use capabilities to express what the application needs and which ABEs are relevant.
-5. Let Strategy select only the required detail from each ABE rather than introducing a separate Profile layer.
+2. Organize it into Subjects that hold Entities; file the entities understood together in a folder named after their main entity, a container only.
+3. Say what is part of what by composition, not by folder.
+4. Use capabilities to express what the application needs and which main entities it starts from.
+5. Let Strategy select only the required detail around each main entity, from its levels and the pattern's variants, rather than introducing a separate Profile layer.
 6. Treat modules as bounded implementation and ownership units.
 7. Allow capabilities to be realized internally or externally.
 8. Make dependencies explicit through provided and required interfaces.
 9. Give every implemented entity one primary owner.
-10. Let Strategy determine capabilities, ABEs, required ABE detail, and semantic rigor.
+10. Let Strategy determine capabilities, main entities, required detail, and semantic rigor.
 11. Let Architecture determine realization and interface bindings.
 12. Use AI to recognize, select, compose, specialize, and validate the application model.
 
@@ -733,9 +726,9 @@ MDE may learn from mature external reference models without adopting their indus
 The [Reference Model Importer and Analyzer](reference-model-importer.md) provides a source-neutral pipeline for:
 
 - importing authorized reference-model files through adapters;
-- normalizing Subjects, ABEs, Entities, Capabilities, and Interfaces;
+- normalizing Subjects, Entities, Capabilities, and Interfaces;
 - comparing them with existing MDE Industry Patterns;
-- identifying matches, specializations, extensions, candidate ABEs, and gaps;
+- identifying matches, specializations, extensions, candidate main entities, and gaps;
 - preserving source provenance for review.
 
 SID and BIAN are the initial reference targets. The same mechanism can later support FHIR, ACORD, GS1, and other models.

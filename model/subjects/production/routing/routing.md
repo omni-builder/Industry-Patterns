@@ -5,7 +5,7 @@ title: "Routing"
 
 # Routing
 
-Subject: [Production](../README.md). ABE: [Routing](README.md).
+Subject: [Production](../README.md).
 
 ## Definition and detail
 

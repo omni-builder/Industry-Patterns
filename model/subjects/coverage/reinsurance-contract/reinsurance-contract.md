@@ -5,7 +5,7 @@ title: "Reinsurance Contract"
 
 # Reinsurance Contract
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Reinsurance Contract](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 Specializes: [Agreement](../../agreement/agreement/agreement.md). Inherit its meaning; apply the refinements below in this context.
 

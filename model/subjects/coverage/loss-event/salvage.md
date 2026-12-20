@@ -5,7 +5,7 @@ title: "Salvage"
 
 # Salvage
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Loss Event](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 Specializes: [Recovery](recovery.md). Inherit its meaning; apply the refinements below in this context.
 

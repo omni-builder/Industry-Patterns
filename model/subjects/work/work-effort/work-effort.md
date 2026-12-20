@@ -5,7 +5,7 @@ title: "Work Effort"
 
 # Work Effort
 
-Subject: [Work and Projects](../README.md). ABE: [Work Effort](README.md).
+Subject: [Work and Projects](../README.md).
 
 Also known as: Setup Activity (Crane Rental), Lift Activity (Crane Rental), Teardown Activity (Crane Rental), Work Effort (Equipment Service), Task (Professional Services), Work Effort (Professional Services), Provisioning Task (Telecommunications).
 

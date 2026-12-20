@@ -4,8 +4,21 @@ What capacity is drawn from: resources and their capabilities and availability, 
 
 Index: [all subjects](../index.md).
 
-## ABEs
+## Entities
 
-- [Equipment Model](equipment-model/README.md): 7 concepts
-- [Inventory Item](inventory-item/README.md): 4 concepts
-- [Resource](resource/README.md): 3 concepts
+Each entry is the main entity of a folder; indented beneath it, the entities filed with it.
+
+- [Equipment Model](equipment-model/equipment-model.md)
+  - [Equipment](equipment-model/equipment.md)
+  - [Equipment Compatibility](equipment-model/equipment-compatibility.md)
+  - [Equipment Component](equipment-model/equipment-component.md)
+  - [Equipment Configuration](equipment-model/equipment-configuration.md)
+  - [Equipment Meter](equipment-model/equipment-meter.md)
+  - [Maintenance Requirement](equipment-model/maintenance-requirement.md)
+- [Inventory Item](inventory-item/inventory-item.md)
+  - [Inventory Transaction](inventory-item/inventory-transaction.md)
+  - [Material Lot](inventory-item/material-lot.md)
+  - [Serialized Unit](inventory-item/serialized-unit.md)
+- [Resource](resource/resource.md)
+  - [Availability](resource/availability.md)
+  - [Resource Capability](resource/resource-capability.md)

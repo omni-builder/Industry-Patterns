@@ -5,7 +5,7 @@ title: "Case"
 
 # Case
 
-Subject: [Cases and Decisions](../README.md). ABE: [Case](README.md).
+Subject: [Cases and Decisions](../README.md).
 
 Also known as: Customer Case (E-Commerce), Warranty or Field Issue (Manufacturing), Trouble Ticket (Telecommunications).
 

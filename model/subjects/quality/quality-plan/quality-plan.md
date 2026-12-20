@@ -5,7 +5,7 @@ title: "Quality Plan"
 
 # Quality Plan
 
-Subject: [Quality and Inspection](../README.md). ABE: [Quality Plan](README.md).
+Subject: [Quality and Inspection](../README.md).
 
 Also known as: Inspection Checklist (Equipment Service).
 

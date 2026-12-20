@@ -5,7 +5,7 @@ title: "Insurance Product"
 
 # Insurance Product
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Insurance Product](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 Specializes: [Product](../../product/product/product.md). Inherit its meaning; apply the refinements below in this context.
 

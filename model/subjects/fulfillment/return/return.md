@@ -5,7 +5,7 @@ title: "Return"
 
 # Return
 
-Subject: [Fulfillment and Logistics](../README.md). ABE: [Return](README.md).
+Subject: [Fulfillment and Logistics](../README.md).
 
 Also known as: Return (Crane Rental), Return Material Authorization (Equipment Service).
 

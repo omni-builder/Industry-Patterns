@@ -5,7 +5,7 @@ title: "Product Component"
 
 # Product Component
 
-Subject: [Products, Offerings, and Prices](../README.md). ABE: [Product](README.md).
+Subject: [Products, Offerings, and Prices](../README.md).
 
 Also known as: BOM Component (Manufacturing), Product Component (Telecommunications).
 

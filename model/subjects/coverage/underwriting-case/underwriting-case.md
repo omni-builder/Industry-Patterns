@@ -5,7 +5,7 @@ title: "Underwriting Case"
 
 # Underwriting Case
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Underwriting Case](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 Specializes: [Case](../../case/case/case.md). Inherit its meaning; apply the refinements below in this context.
 

@@ -539,62 +539,62 @@ Logical names remain authoritative. Stack, jurisdiction, payer, coding, and clin
 
 This pattern selects and connects concepts in the [coherent model](../model/README.md). The sections below are views of those definitions. Follow the canonical business definitions for relationships, roles, lifecycles, events, and rules; use the variant guidance here to select the relevant detail.
 
-| Source term | Canonical concept | ABE |
+| Source term | Canonical concept | Subject |
 |---|---|---|
-| Physical Therapy Clinic | [Physical Therapy Clinic](../model/subjects/care/health-care-organization/health-care-organization.md) | [Health Care Organization](../model/subjects/care/health-care-organization/README.md) |
-| Clinic Location | [Clinic Location](../model/subjects/location/facility/facility.md) | [Facility](../model/subjects/location/facility/README.md) |
-| Therapy Provider | [Therapy Provider](../model/subjects/care/health-care-organization/provider.md) | [Health Care Organization](../model/subjects/care/health-care-organization/README.md) |
-| Provider Assignment | [Provider Assignment](../model/subjects/work/work-effort/assignment.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Therapy Resource | [Therapy Resource](../model/subjects/resource/resource/resource.md) | [Resource](../model/subjects/resource/resource/README.md) |
-| Referral | [Referral](../model/subjects/care/care-plan/referral.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
-| Patient Intake | [Patient Intake](../model/subjects/request/request/application.md) | [Request](../model/subjects/request/request/README.md) |
-| Intake Response | [Intake Response](../model/subjects/request/request/application-answer.md) | [Request](../model/subjects/request/request/README.md) |
-| Eligibility Verification | [Eligibility Verification](../model/subjects/coverage/coverage/eligibility-verification.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
-| Therapy Authorization | [Therapy Authorization](../model/subjects/case/decision/prior-authorization.md) | [Decision](../model/subjects/case/decision/README.md) |
-| Advance Beneficiary Notice | [Advance Beneficiary Notice](../model/subjects/information/consent/consent.md) | [Consent](../model/subjects/information/consent/README.md) |
-| Attendance Event | [Attendance Event](../model/subjects/scheduling/appointment/attendance-event.md) | [Appointment](../model/subjects/scheduling/appointment/README.md) |
-| Therapy Episode | [Therapy Episode](../model/subjects/care/encounter/episode-of-care.md) | [Encounter](../model/subjects/care/encounter/README.md) |
-| Presenting Concern | [Presenting Concern](../model/subjects/care/observation/condition.md) | [Observation](../model/subjects/care/observation/README.md) |
+| Physical Therapy Clinic | [Physical Therapy Clinic](../model/subjects/care/health-care-organization/health-care-organization.md) | [Health Care](../model/subjects/care/README.md) |
+| Clinic Location | [Clinic Location](../model/subjects/location/facility/facility.md) | [Locations and Sites](../model/subjects/location/README.md) |
+| Therapy Provider | [Therapy Provider](../model/subjects/care/health-care-organization/provider.md) | [Health Care](../model/subjects/care/README.md) |
+| Provider Assignment | [Provider Assignment](../model/subjects/work/work-effort/assignment.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Therapy Resource | [Therapy Resource](../model/subjects/resource/resource/resource.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Referral | [Referral](../model/subjects/care/care-plan/referral.md) | [Health Care](../model/subjects/care/README.md) |
+| Patient Intake | [Patient Intake](../model/subjects/request/request/application.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Intake Response | [Intake Response](../model/subjects/request/request/application-answer.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Eligibility Verification | [Eligibility Verification](../model/subjects/coverage/coverage/eligibility-verification.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Therapy Authorization | [Therapy Authorization](../model/subjects/case/decision/prior-authorization.md) | [Cases and Decisions](../model/subjects/case/README.md) |
+| Advance Beneficiary Notice | [Advance Beneficiary Notice](../model/subjects/information/consent/consent.md) | [Information Governance](../model/subjects/information/README.md) |
+| Attendance Event | [Attendance Event](../model/subjects/scheduling/appointment/attendance-event.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Therapy Episode | [Therapy Episode](../model/subjects/care/encounter/episode-of-care.md) | [Health Care](../model/subjects/care/README.md) |
+| Presenting Concern | [Presenting Concern](../model/subjects/care/observation/condition.md) | [Health Care](../model/subjects/care/README.md) |
 | Precaution or Contraindication | [Precaution or Contraindication](#concepts-applications-typically-add) | Application |
-| Functional Limitation | [Functional Limitation](../model/subjects/care/observation/observation.md) | [Observation](../model/subjects/care/observation/README.md) |
-| Therapy Evaluation | [Therapy Evaluation](../model/subjects/care/encounter/therapy-visit.md) | [Encounter](../model/subjects/care/encounter/README.md) |
-| Subjective History | [Subjective History](../model/subjects/care/observation/observation.md) | [Observation](../model/subjects/care/observation/README.md) |
-| Clinical Finding | [Clinical Finding](../model/subjects/care/observation/observation.md) | [Observation](../model/subjects/care/observation/README.md) |
-| Treatment Diagnosis | [Treatment Diagnosis](../model/subjects/care/observation/diagnosis.md) | [Observation](../model/subjects/care/observation/README.md) |
-| Outcome Measure Definition | [Outcome Measure Definition](../model/subjects/measurement/measure/measure.md) | [Measure](../model/subjects/measurement/measure/README.md) |
-| Outcome Measure Result | [Outcome Measure Result](../model/subjects/care/observation/observation.md) | [Observation](../model/subjects/care/observation/README.md) |
-| Therapy Assessment | [Therapy Assessment](../model/subjects/document/evidence/note.md) | [Evidence](../model/subjects/document/evidence/README.md) |
-| Plan of Care | [Plan of Care](../model/subjects/care/care-plan/therapy-plan-of-care.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
-| Therapy Goal | [Therapy Goal](../model/subjects/care/care-plan/care-goal.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
-| Goal Progress | [Goal Progress](../model/subjects/care/observation/observation.md) | [Observation](../model/subjects/care/observation/README.md) |
-| Treatment Plan Item | [Treatment Plan Item](../model/subjects/care/care-plan/planned-activity.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
-| Plan Approval or Certification | [Plan Approval or Certification](../model/subjects/case/decision/approval.md) | [Decision](../model/subjects/case/decision/README.md) |
-| Provider Schedule | [Provider Schedule](../model/subjects/scheduling/appointment/schedule.md) | [Appointment](../model/subjects/scheduling/appointment/README.md) |
-| Therapy Appointment | [Therapy Appointment](../model/subjects/scheduling/appointment/appointment.md) | [Appointment](../model/subjects/scheduling/appointment/README.md) |
-| Therapy Visit | [Therapy Visit](../model/subjects/care/encounter/therapy-visit.md) | [Encounter](../model/subjects/care/encounter/README.md) |
-| Visit Note | [Visit Note](../model/subjects/document/evidence/note.md) | [Evidence](../model/subjects/document/evidence/README.md) |
+| Functional Limitation | [Functional Limitation](../model/subjects/care/observation/observation.md) | [Health Care](../model/subjects/care/README.md) |
+| Therapy Evaluation | [Therapy Evaluation](../model/subjects/care/encounter/therapy-visit.md) | [Health Care](../model/subjects/care/README.md) |
+| Subjective History | [Subjective History](../model/subjects/care/observation/observation.md) | [Health Care](../model/subjects/care/README.md) |
+| Clinical Finding | [Clinical Finding](../model/subjects/care/observation/observation.md) | [Health Care](../model/subjects/care/README.md) |
+| Treatment Diagnosis | [Treatment Diagnosis](../model/subjects/care/observation/diagnosis.md) | [Health Care](../model/subjects/care/README.md) |
+| Outcome Measure Definition | [Outcome Measure Definition](../model/subjects/measurement/measure/measure.md) | [Measurement and Usage](../model/subjects/measurement/README.md) |
+| Outcome Measure Result | [Outcome Measure Result](../model/subjects/care/observation/observation.md) | [Health Care](../model/subjects/care/README.md) |
+| Therapy Assessment | [Therapy Assessment](../model/subjects/document/evidence/note.md) | [Documents and Evidence](../model/subjects/document/README.md) |
+| Plan of Care | [Plan of Care](../model/subjects/care/care-plan/therapy-plan-of-care.md) | [Health Care](../model/subjects/care/README.md) |
+| Therapy Goal | [Therapy Goal](../model/subjects/care/care-plan/care-goal.md) | [Health Care](../model/subjects/care/README.md) |
+| Goal Progress | [Goal Progress](../model/subjects/care/observation/observation.md) | [Health Care](../model/subjects/care/README.md) |
+| Treatment Plan Item | [Treatment Plan Item](../model/subjects/care/care-plan/planned-activity.md) | [Health Care](../model/subjects/care/README.md) |
+| Plan Approval or Certification | [Plan Approval or Certification](../model/subjects/case/decision/approval.md) | [Cases and Decisions](../model/subjects/case/README.md) |
+| Provider Schedule | [Provider Schedule](../model/subjects/scheduling/appointment/schedule.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Therapy Appointment | [Therapy Appointment](../model/subjects/scheduling/appointment/appointment.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Therapy Visit | [Therapy Visit](../model/subjects/care/encounter/therapy-visit.md) | [Health Care](../model/subjects/care/README.md) |
+| Visit Note | [Visit Note](../model/subjects/document/evidence/note.md) | [Documents and Evidence](../model/subjects/document/README.md) |
 | Intervention Definition | [Intervention Definition](#concepts-applications-typically-add) | Application |
-| Intervention Delivery | [Intervention Delivery](../model/subjects/care/observation/procedure.md) | [Observation](../model/subjects/care/observation/README.md) |
+| Intervention Delivery | [Intervention Delivery](../model/subjects/care/observation/procedure.md) | [Health Care](../model/subjects/care/README.md) |
 | Exercise Definition | [Exercise Definition](#concepts-applications-typically-add) | Application |
 | Exercise Prescription | [Exercise Prescription](#concepts-applications-typically-add) | Application |
 | Home Exercise Program | [Home Exercise Program](#concepts-applications-typically-add) | Application |
 | Home Program Activity | [Home Program Activity](#concepts-applications-typically-add) | Application |
 | Patient Education | [Patient Education](#concepts-applications-typically-add) | Application |
-| Progress Report | [Progress Report](../model/subjects/document/evidence/note.md) | [Evidence](../model/subjects/document/evidence/README.md) |
-| Adverse Event | [Adverse Event](../model/subjects/case/case/incident.md) | [Case](../model/subjects/case/case/README.md) |
-| Clinical Communication | [Clinical Communication](../model/subjects/document/evidence/communication.md) | [Evidence](../model/subjects/document/evidence/README.md) |
-| Discharge | Application detail: [Episode of Care](../model/subjects/care/encounter/episode-of-care.md) finish | Application |
-| Discharge Summary | [Discharge Summary](../model/subjects/document/evidence/note.md) | [Evidence](../model/subjects/document/evidence/README.md) |
-| Coverage | [Coverage](../model/subjects/coverage/coverage/health-coverage.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
-| Therapy Charge | [Therapy Charge](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Claim | [Claim](../model/subjects/coverage/coverage/health-care-claim.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
-| Claim Line | [Claim Line](../model/subjects/coverage/coverage/claim-line.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
-| Adjudication | [Adjudication](../model/subjects/care/claim-adjudication/claim-adjudication.md) | [Claim Adjudication](../model/subjects/care/claim-adjudication/README.md) |
-| Remittance Advice | [Remittance Advice](../model/subjects/care/claim-adjudication/remittance-advice.md) | [Claim Adjudication](../model/subjects/care/claim-adjudication/README.md) |
-| Denial | [Denial](../model/subjects/care/claim-adjudication/claim-denial.md) | [Claim Adjudication](../model/subjects/care/claim-adjudication/README.md) |
-| Appeal | [Appeal](../model/subjects/care/claim-adjudication/appeal.md) | [Claim Adjudication](../model/subjects/care/claim-adjudication/README.md) |
-| Patient Invoice | [Patient Invoice](../model/subjects/finance/invoice/invoice.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |
+| Progress Report | [Progress Report](../model/subjects/document/evidence/note.md) | [Documents and Evidence](../model/subjects/document/README.md) |
+| Adverse Event | [Adverse Event](../model/subjects/case/case/incident.md) | [Cases and Decisions](../model/subjects/case/README.md) |
+| Clinical Communication | [Clinical Communication](../model/subjects/document/evidence/communication.md) | [Documents and Evidence](../model/subjects/document/README.md) |
+| Discharge | Application detail: [Episode of Care](../model/subjects/care/encounter/episode-of-care.md) finish | [Health Care](../model/subjects/care/README.md) |
+| Discharge Summary | [Discharge Summary](../model/subjects/document/evidence/note.md) | [Documents and Evidence](../model/subjects/document/README.md) |
+| Coverage | [Coverage](../model/subjects/coverage/coverage/health-coverage.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Therapy Charge | [Therapy Charge](../model/subjects/finance/invoice/charge.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Claim | [Claim](../model/subjects/coverage/coverage/health-care-claim.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Claim Line | [Claim Line](../model/subjects/coverage/coverage/claim-line.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Adjudication | [Adjudication](../model/subjects/care/claim-adjudication/claim-adjudication.md) | [Health Care](../model/subjects/care/README.md) |
+| Remittance Advice | [Remittance Advice](../model/subjects/care/claim-adjudication/remittance-advice.md) | [Health Care](../model/subjects/care/README.md) |
+| Denial | [Denial](../model/subjects/care/claim-adjudication/claim-denial.md) | [Health Care](../model/subjects/care/README.md) |
+| Appeal | [Appeal](../model/subjects/care/claim-adjudication/appeal.md) | [Health Care](../model/subjects/care/README.md) |
+| Patient Invoice | [Patient Invoice](../model/subjects/finance/invoice/invoice.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Billing and Payments](../model/subjects/finance/README.md) |
 
 ## Concepts applications typically add
 

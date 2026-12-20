@@ -5,7 +5,7 @@ title: "Organization"
 
 # Organization
 
-Subject: [Parties and Roles](../README.md). ABE: [Party](README.md).
+Subject: [Parties and Roles](../README.md).
 
 Also known as: Merchant (E-Commerce).
 

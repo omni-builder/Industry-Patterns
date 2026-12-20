@@ -5,7 +5,7 @@ title: "Booking Change"
 
 # Booking Change
 
-Subject: [Travel](../README.md). ABE: [Booking](README.md).
+Subject: [Travel](../README.md).
 
 ## Definition and detail
 

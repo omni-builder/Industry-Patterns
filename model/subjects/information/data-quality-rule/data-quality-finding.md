@@ -5,7 +5,7 @@ title: "Data Quality Finding"
 
 # Data Quality Finding
 
-Subject: [Information Governance](../README.md). ABE: [Data Quality Rule](README.md).
+Subject: [Information Governance](../README.md).
 
 ## Definition and detail
 

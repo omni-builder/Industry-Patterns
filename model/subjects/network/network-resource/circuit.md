@@ -5,7 +5,7 @@ title: "Circuit"
 
 # Circuit
 
-Subject: [Service Provisioning and Networks](../README.md). ABE: [Network Resource](README.md).
+Subject: [Service Provisioning and Networks](../README.md).
 
 ## Definition and detail
 

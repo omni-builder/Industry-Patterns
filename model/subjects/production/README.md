@@ -6,15 +6,34 @@ The boundary with the business systems above and the control systems below follo
 
 Index: [all subjects](../index.md).
 
-## ABEs
+## Entities
 
-- [Bill of Material](bill-of-material/README.md): 5 concepts
-- [Manufacturing Order](manufacturing-order/README.md): 3 concepts
-- [Planned Order](planned-order/README.md): 4 concepts
-- [Production Run](production-run/README.md): 5 concepts
-- [Routing](routing/README.md): 3 concepts
-- [Standard Cost](standard-cost/README.md): 2 concepts
-- [Work Center](work-center/README.md): 2 concepts
+Each entry is the main entity of a folder; indented beneath it, the entities filed with it.
+
+- [Bill of Material](bill-of-material/bill-of-material.md)
+  - [Engineering Change](bill-of-material/engineering-change.md)
+  - [Engineering Change Order](bill-of-material/engineering-change-order.md)
+  - [Part](bill-of-material/part.md)
+  - [Product Specification](bill-of-material/product-specification.md)
+- [Manufacturing Order](manufacturing-order/manufacturing-order.md)
+  - [Material Requirement](manufacturing-order/material-requirement.md)
+  - [Work Order Operation](manufacturing-order/work-order-operation.md)
+- [Planned Order](planned-order/planned-order.md)
+  - [Master Production Schedule](planned-order/master-production-schedule.md)
+  - [Planning Parameters](planned-order/planning-parameters.md)
+  - [Supply Pegging](planned-order/supply-pegging.md)
+- [Production Run](production-run/production-run.md)
+  - [Operation Execution](production-run/operation-execution.md)
+  - [Product Genealogy](production-run/product-genealogy.md)
+  - [Production Output](production-run/production-output.md)
+  - [Scrap and Rework](production-run/scrap-and-rework.md)
+- [Routing](routing/routing.md)
+  - [Operation Definition](routing/operation-definition.md)
+  - [Recipe or Process Parameter](routing/recipe-or-process-parameter.md)
+- [Standard Cost](standard-cost/standard-cost.md)
+  - [Production Variance](standard-cost/production-variance.md)
+- [Work Center](work-center/work-center.md)
+  - [Capacity Plan](work-center/capacity-plan.md)
 
 ## Use cases
 

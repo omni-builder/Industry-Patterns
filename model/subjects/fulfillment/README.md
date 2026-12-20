@@ -4,11 +4,22 @@ How what was ordered reaches its recipient: fulfillment, fulfillment orders, shi
 
 Index: [all subjects](../index.md).
 
-## ABEs
+## Entities
 
-- [Fulfillment](fulfillment/README.md): 7 concepts
-- [Return](return/README.md): 3 concepts
-- [Service Route](service-route/README.md): 2 concepts
+Each entry is the main entity of a folder; indented beneath it, the entities filed with it.
+
+- [Fulfillment](fulfillment/fulfillment.md)
+  - [Delivery](fulfillment/delivery.md)
+  - [Fulfillment Line](fulfillment/fulfillment-line.md)
+  - [Fulfillment Order](fulfillment/fulfillment-order.md)
+  - [Package](fulfillment/package.md)
+  - [Shipment](fulfillment/shipment.md)
+  - [Shipment Item](fulfillment/shipment-item.md)
+- [Return](return/return.md)
+  - [Return Line](return/return-line.md)
+  - [Sales Return](return/sales-return.md)
+- [Service Route](service-route/service-route.md)
+  - [Route Stop](service-route/route-stop.md)
 
 ## Use cases
 

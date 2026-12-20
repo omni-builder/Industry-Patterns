@@ -5,7 +5,7 @@ title: "Match Candidate"
 
 # Match Candidate
 
-Subject: [Information Governance](../README.md). ABE: [External Identifier](README.md).
+Subject: [Information Governance](../README.md).
 
 ## Definition and detail
 

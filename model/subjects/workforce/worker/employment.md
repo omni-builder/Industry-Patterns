@@ -5,7 +5,7 @@ title: "Employment"
 
 # Employment
 
-Subject: [Workforce](../README.md). ABE: [Worker](README.md).
+Subject: [Workforce](../README.md).
 
 ## Definition and detail
 

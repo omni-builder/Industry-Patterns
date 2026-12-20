@@ -5,7 +5,7 @@ title: "Resource Capability"
 
 # Resource Capability
 
-Subject: [Resources and Assets](../README.md). ABE: [Resource](README.md).
+Subject: [Resources and Assets](../README.md).
 
 ## Definition and detail
 

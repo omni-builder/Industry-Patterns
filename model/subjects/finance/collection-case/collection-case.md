@@ -5,7 +5,7 @@ title: "Collection Case"
 
 # Collection Case
 
-Subject: [Billing and Payments](../README.md). ABE: [Collection Case](README.md).
+Subject: [Billing and Payments](../README.md).
 
 Specializes: [Case](../../case/case/case.md). Inherit its meaning; apply the refinements below in this context.
 

@@ -5,7 +5,7 @@ title: "Appeal"
 
 # Appeal
 
-Subject: [Health Care](../README.md). ABE: [Claim Adjudication](README.md).
+Subject: [Health Care](../README.md).
 
 Specializes: [Dispute](../../case/case/dispute.md). Inherit its meaning; apply the refinements below in this context.
 

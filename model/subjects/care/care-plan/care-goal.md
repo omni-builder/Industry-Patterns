@@ -5,7 +5,7 @@ title: "Care Goal"
 
 # Care Goal
 
-Subject: [Health Care](../README.md). ABE: [Care Plan](README.md).
+Subject: [Health Care](../README.md).
 
 Also known as: Therapy Goal (Physical Therapy).
 

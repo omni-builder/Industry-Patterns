@@ -5,7 +5,7 @@ title: "Audit Event"
 
 # Audit Event
 
-Subject: [Information Governance](../README.md). ABE: [Consent](README.md).
+Subject: [Information Governance](../README.md).
 
 Also known as: Disclosure (Health Care).
 

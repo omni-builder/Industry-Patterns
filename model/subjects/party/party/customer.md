@@ -5,7 +5,7 @@ title: "Customer"
 
 # Customer
 
-Subject: [Parties and Roles](../README.md). ABE: [Party](README.md).
+Subject: [Parties and Roles](../README.md).
 
 Also known as: Customer (Crane Rental), Customer (Equipment Service), Client (Professional Services), Customer (E-Commerce), Customer (Telecommunications).
 

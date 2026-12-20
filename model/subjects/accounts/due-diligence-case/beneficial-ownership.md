@@ -5,7 +5,7 @@ title: "Beneficial Ownership"
 
 # Beneficial Ownership
 
-Subject: [Financial Accounts](../README.md). ABE: [Due Diligence Case](README.md).
+Subject: [Financial Accounts](../README.md).
 
 Specializes: [Party Relationship](../../party/party/party-relationship.md). Inherit its meaning; apply the refinements below in this context.
 

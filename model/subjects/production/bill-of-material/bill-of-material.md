@@ -5,7 +5,7 @@ title: "Bill of Material"
 
 # Bill of Material
 
-Subject: [Production](../README.md). ABE: [Bill of Material](README.md).
+Subject: [Production](../README.md).
 
 ## Definition and detail
 

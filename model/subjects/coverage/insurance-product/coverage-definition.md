@@ -5,7 +5,7 @@ title: "Coverage Definition"
 
 # Coverage Definition
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Insurance Product](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 ## Definition and detail
 

@@ -5,7 +5,7 @@ title: "Medication Order"
 
 # Medication Order
 
-Subject: [Health Care](../README.md). ABE: [Care Plan](README.md).
+Subject: [Health Care](../README.md).
 
 Specializes: [Order](../../request/order/order.md). Inherit its meaning; apply the refinements below in this context.
 

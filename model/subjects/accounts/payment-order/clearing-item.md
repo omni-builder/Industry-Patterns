@@ -5,7 +5,7 @@ title: "Clearing Item"
 
 # Clearing Item
 
-Subject: [Financial Accounts](../README.md). ABE: [Payment Order](README.md).
+Subject: [Financial Accounts](../README.md).
 
 ## Definition and detail
 

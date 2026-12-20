@@ -5,7 +5,7 @@ title: "Alarm"
 
 # Alarm
 
-Subject: [Service Provisioning and Networks](../README.md). ABE: [Outage](README.md).
+Subject: [Service Provisioning and Networks](../README.md).
 
 ## Definition and detail
 

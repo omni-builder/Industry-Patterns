@@ -5,7 +5,7 @@ title: "Scheduled Service"
 
 # Scheduled Service
 
-Subject: [Travel](../README.md). ABE: [Scheduled Service](README.md).
+Subject: [Travel](../README.md).
 
 Also known as: Service Instance (Travel).
 

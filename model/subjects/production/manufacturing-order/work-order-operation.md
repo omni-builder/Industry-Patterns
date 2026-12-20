@@ -5,7 +5,7 @@ title: "Work Order Operation"
 
 # Work Order Operation
 
-Subject: [Production](../README.md). ABE: [Manufacturing Order](README.md).
+Subject: [Production](../README.md).
 
 ## Definition and detail
 

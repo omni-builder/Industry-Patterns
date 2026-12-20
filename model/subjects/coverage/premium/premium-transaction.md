@@ -5,7 +5,7 @@ title: "Premium Transaction"
 
 # Premium Transaction
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Premium](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 ## Definition and detail
 

@@ -5,7 +5,7 @@ title: "Price Rule"
 
 # Price Rule
 
-Subject: [Products, Offerings, and Prices](../README.md). ABE: [Offering](README.md).
+Subject: [Products, Offerings, and Prices](../README.md).
 
 Also known as: Rating Rule (Telecommunications).
 

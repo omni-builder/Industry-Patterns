@@ -5,7 +5,7 @@ title: "Worker"
 
 # Worker
 
-Subject: [Workforce](../README.md). ABE: [Worker](README.md).
+Subject: [Workforce](../README.md).
 
 Also known as: Technician (Equipment Service), Professional (Professional Services).
 

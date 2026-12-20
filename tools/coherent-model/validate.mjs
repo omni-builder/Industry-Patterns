@@ -20,28 +20,18 @@ const index = (items, key, label) => {
   return result;
 };
 const concepts = index(model.concepts, 'path', 'concept');
-const abes = index(model.abes, 'path', 'ABE');
 const subjects = index(model.subjects, 'name', 'subject');
-const memberships = new Map();
-for (const subject of subjects.values()) {
-  check(exists(subject.path), `Missing subject page: ${subject.path}`);
-  for (const p of subject.abes) check(abes.get(p)?.subject === subject.name, `Invalid subject ABE: ${p}`);
-}
-for (const abe of abes.values()) {
-  check(exists(abe.path), `Missing ABE page: ${abe.path}`);
-  const primary = concepts.get(abe.primaryEntity);
-  check(primary?.name === abe.name && abe.entities.includes(abe.primaryEntity), `Invalid primary entity: ${abe.path}`);
-  check(subjects.get(abe.subject)?.abes.includes(abe.path), `Unlisted ABE: ${abe.path}`);
-  check(new Set(abe.entities).size === abe.entities.length, `Duplicate ABE membership: ${abe.path}`);
-  for (const p of abe.entities) {
-    check(concepts.get(p)?.abe === abe.path, `Invalid ABE member: ${p}`);
-    memberships.set(p, (memberships.get(p) ?? 0) + 1);
-  }
-}
+for (const subject of subjects.values()) check(exists(subject.path), `Missing subject page: ${subject.path}`);
+// Entity placement: a concept sits in its subject, in a folder named after its main entity.
+// The folder is a container only: no page of its own, no entry in the manifest.
 for (const concept of concepts.values()) {
   check(exists(concept.path), `Missing concept page: ${concept.path}`);
-  check(memberships.get(concept.path) === 1, `Concept must have one ABE home: ${concept.path}`);
-  check(abes.get(concept.abe)?.subject === concept.subject, `Wrong concept subject: ${concept.path}`);
+  const subject = subjects.get(concept.subject);
+  check(subject, `Unknown concept subject: ${concept.path}`);
+  const folder = path.posix.dirname(concept.path);
+  check(subject && path.posix.dirname(folder) === path.posix.dirname(subject.path), `Concept outside its subject: ${concept.path}`);
+  const mainEntity = `${folder}/${path.posix.basename(folder)}.md`;
+  check(concepts.get(mainEntity)?.subject === concept.subject, `Folder lacks its main entity: ${folder}`);
   const seen = new Set([concept.path]);
   let parent = concept.specializes;
   while (parent) {
@@ -60,8 +50,8 @@ const patterns = index(model.patterns, 'source', 'pattern');
 for (const b of model.bindings) check(patterns.has(b.source), `Binding lacks pattern: ${b.source}`);
 for (const p of model.patterns) {
   check(exists(p.source), `Missing pattern page: ${p.source}`);
-  const expected = new Set(model.bindings.filter(b => b.source === p.source).map(b => concepts.get(b.concept)?.abe));
-  check(expected.size === p.abes.length && p.abes.every(a => expected.has(a)), `Wrong pattern ABE selection: ${p.source}`);
+  const expected = new Set(model.bindings.filter(b => b.source === p.source).map(b => concepts.get(b.concept)?.subject));
+  check(Array.isArray(p.subjects) && expected.size === p.subjects.length && p.subjects.every(s => expected.has(s)), `Wrong pattern subject selection: ${p.source}`);
 }
 for (const a of aliases.aliases) check(model.bindings.some(b => b.source === a.source && b.term === a.term && b.concept === a.canonical), `Alias lacks binding: ${a.term}`);
 for (const r of model.relationships) {
@@ -72,7 +62,7 @@ for (const r of model.relationships) {
 
 
 // Canonical manifest paths must reference the actual coherent tree, not legacy migration roots.
-for (const entry of [...model.subjects, ...model.abes, ...model.concepts]) {
+for (const entry of [...model.subjects, ...model.concepts]) {
   check(entry.path.startsWith('model/subjects/'), `Noncanonical model path: ${entry.path}`);
 }
 for (const relationship of model.relationships) {
@@ -81,6 +71,14 @@ for (const relationship of model.relationships) {
     `Invalid resolved relationship: ${relationship.sourceTerm} → ${relationship.targetTerm}`);
 }
 
+// ABE is retired: no page declares it, and the manifest has no ABEs.
+check(!('abes' in model) && model.concepts.every(c => !('abe' in c)), 'Retired ABE entries remain in the manifest');
+const entityFolders = new Set([...concepts.keys()].map(p => path.posix.dirname(p)));
+for (const folder of entityFolders) for (const file of fs.readdirSync(path.join(root, folder))) {
+  const page = `${folder}/${file}`;
+  if (file.endsWith('.md') && !concepts.has(page)) errors.push(/^type: abe\s*$/m.test(fs.readFileSync(path.join(root, page), 'utf8'))
+    ? `Retired ABE page: ${page}` : `Entity folder holds a page that is no concept: ${page}`);
+}
 for (const legacy of ['patterns', 'knowledge-bases', 'model/domains']) check(!fs.existsSync(path.join(root, legacy)), `Retired folder remains: ${legacy}`);
 const requirements = validateRequirements(root, model);
 errors.push(...requirements.errors);
@@ -89,4 +87,4 @@ errors.push(...requirements.errors);
 const links = validateLinks(root);
 errors.push(...links.errors);
 if (errors.length) { console.error(errors.join('\n')); process.exitCode = 1; }
-else console.log(`Valid: ${subjects.size} Subjects, ${abes.size} ABEs, ${concepts.size} concepts, ${requirements.requirements.length} requirements, ${model.bindings.length} source bindings, ${model.relationships.length} relationships (${model.relationships.filter(r => r.status === 'review').length} for semantic review). Local links checked in ${links.pages} Markdown pages.`);
+else console.log(`Valid: ${subjects.size} Subjects, ${concepts.size} concepts in ${entityFolders.size} entity folders, ${requirements.requirements.length} requirements, ${model.bindings.length} source bindings, ${model.relationships.length} relationships (${model.relationships.filter(r => r.status === 'review').length} for semantic review). Local links checked in ${links.pages} Markdown pages.`);

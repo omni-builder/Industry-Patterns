@@ -5,7 +5,7 @@ title: "Journal Entry Line"
 
 # Journal Entry Line
 
-Subject: [Accounting](../README.md). ABE: [Journal Entry](README.md).
+Subject: [Accounting](../README.md).
 
 Also known as: Ledger Entry (Financial Services).
 

@@ -5,7 +5,7 @@ title: "Rental Agreement Line"
 
 # Rental Agreement Line
 
-Subject: [Agreements and Entitlements](../README.md). ABE: [Agreement](README.md).
+Subject: [Agreements and Entitlements](../README.md).
 
 Also known as: Rental Line (Crane Rental).
 

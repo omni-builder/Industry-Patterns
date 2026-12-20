@@ -5,7 +5,7 @@ title: "Invoice"
 
 # Invoice
 
-Subject: [Billing and Payments](../README.md). ABE: [Invoice](README.md).
+Subject: [Billing and Payments](../README.md).
 
 Also known as: Patient Invoice (Physical Therapy), Patient Statement (Health Care).
 

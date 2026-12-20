@@ -5,7 +5,7 @@ title: "Investment Position"
 
 # Investment Position
 
-Subject: [Financial Accounts](../README.md). ABE: [Financial Instrument](README.md).
+Subject: [Financial Accounts](../README.md).
 
 Also known as: Position (Financial Services).
 

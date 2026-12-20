@@ -5,7 +5,7 @@ title: "Financial Product"
 
 # Financial Product
 
-Subject: [Products, Offerings, and Prices](../README.md). ABE: [Product](README.md).
+Subject: [Products, Offerings, and Prices](../README.md).
 
 Specializes: [Product](product.md). Inherit its meaning; apply the refinements below in this context.
 

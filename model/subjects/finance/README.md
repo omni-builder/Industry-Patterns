@@ -4,8 +4,26 @@ Money owed and settled: charges, invoices, billing accounts, payments and their 
 
 Index: [all subjects](../index.md).
 
-## ABEs
+## Entities
 
-- [Invoice](invoice/README.md): 7 concepts
-- [Payment](payment/README.md): 9 concepts
-- [Collection Case](collection-case/README.md): 3 concepts
+Each entry is the main entity of a folder; indented beneath it, the entities filed with it.
+
+- [Collection Case](collection-case/collection-case.md)
+  - [Dunning Plan](collection-case/dunning-plan.md)
+  - [Payment Arrangement](collection-case/payment-arrangement.md)
+- [Invoice](invoice/invoice.md)
+  - [Adjustment](invoice/adjustment.md)
+  - [Billing Account](invoice/billing-account.md)
+  - [Charge](invoice/charge.md)
+  - [Commission](invoice/commission.md)
+  - [Expense](invoice/expense.md)
+  - [Invoice Line](invoice/invoice-line.md)
+- [Payment](payment/payment.md)
+  - [Disbursement](payment/disbursement.md)
+  - [Payment Allocation](payment/payment-allocation.md)
+  - [Payment Authorization](payment/payment-authorization.md)
+  - [Payment Method](payment/payment-method.md)
+  - [Reconciliation](payment/reconciliation.md)
+  - [Refund](payment/refund.md)
+  - [Settlement](payment/settlement.md)
+  - [Transaction Authorization](payment/transaction-authorization.md)

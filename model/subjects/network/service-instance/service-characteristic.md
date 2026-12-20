@@ -5,7 +5,7 @@ title: "Service Characteristic"
 
 # Service Characteristic
 
-Subject: [Service Provisioning and Networks](../README.md). ABE: [Service Instance](README.md).
+Subject: [Service Provisioning and Networks](../README.md).
 
 ## Definition and detail
 

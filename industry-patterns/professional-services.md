@@ -314,41 +314,41 @@ Candidate further use cases: Submit and Approve Expense Report, Accept Deliverab
 
 This pattern selects and connects concepts in the [coherent model](../model/README.md). The sections below are views of those definitions. Follow the canonical business definitions for relationships, roles, lifecycles, events, and rules; use the variant guidance here to select the relevant detail.
 
-| Source term | Canonical concept | ABE |
+| Source term | Canonical concept | Subject |
 |---|---|---|
-| Client | [Client](../model/subjects/party/party/customer.md) | [Party](../model/subjects/party/party/README.md) |
-| Client Contact | [Client Contact](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
-| Client Account | [Client Account](../model/subjects/party/customer-account/customer-account.md) | [Customer Account](../model/subjects/party/customer-account/README.md) |
-| Service Agreement | [Service Agreement](../model/subjects/agreement/agreement/agreement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Engagement | [Engagement](../model/subjects/agreement/agreement/engagement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Statement of Work | [Statement of Work](../model/subjects/agreement/agreement/engagement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Change Order | [Change Order](../model/subjects/request/order/change-request.md) | [Order](../model/subjects/request/order/README.md) |
-| Rate Card | [Rate Card](../model/subjects/product/offering/price-list.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Billing Rate | [Billing Rate](../model/subjects/product/offering/price.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Billing Milestone | [Billing Milestone](../model/subjects/agreement/agreement/agreement-term.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Service Offering | [Service Offering](../model/subjects/product/offering/service-offering.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Project | [Project](../model/subjects/work/project/project.md) | [Project](../model/subjects/work/project/README.md) |
-| Matter | [Matter](../model/subjects/work/project/project.md) | [Project](../model/subjects/work/project/README.md) |
-| Task | [Task](../model/subjects/work/work-effort/work-effort.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Work Effort | [Work Effort](../model/subjects/work/work-effort/work-effort.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Deliverable | [Deliverable](../model/subjects/work/project/deliverable.md) | [Project](../model/subjects/work/project/README.md) |
-| Project Budget | [Project Budget](../model/subjects/work/project/project-budget.md) | [Project](../model/subjects/work/project/README.md) |
-| Professional | [Professional](../model/subjects/workforce/worker/worker.md) | [Worker](../model/subjects/workforce/worker/README.md) |
-| Skill | [Skill](../model/subjects/workforce/worker/skill.md) | [Worker](../model/subjects/workforce/worker/README.md) |
-| Staffing Request | [Staffing Request](../model/subjects/workforce/staffing-request/staffing-request.md) | [Staffing Request](../model/subjects/workforce/staffing-request/README.md) |
-| Project Assignment | [Project Assignment](../model/subjects/work/work-effort/assignment.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Time Entry | [Time Entry](../model/subjects/workforce/time-entry/time-entry.md) | [Time Entry](../model/subjects/workforce/time-entry/README.md) |
-| Timesheet | [Timesheet](../model/subjects/workforce/time-entry/timesheet.md) | [Time Entry](../model/subjects/workforce/time-entry/README.md) |
-| Expense | [Expense](../model/subjects/finance/invoice/expense.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Approval | [Approval](../model/subjects/case/decision/approval.md) | [Decision](../model/subjects/case/decision/README.md) |
-| Billing Event | [Billing Event](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Write-down or Write-up | [Write-down or Write-up](../model/subjects/finance/invoice/adjustment.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Invoice | [Invoice](../model/subjects/finance/invoice/invoice.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Invoice Line | [Invoice Line](../model/subjects/finance/invoice/invoice-line.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Receivable | [Receivable](../model/subjects/accounting/ledger-account/receivable.md) | [Ledger Account](../model/subjects/accounting/ledger-account/README.md) |
-| Performance Obligation | [Performance Obligation](../model/subjects/accounting/performance-obligation/performance-obligation.md) | [Performance Obligation](../model/subjects/accounting/performance-obligation/README.md) |
-| Contract Balance | [Contract Balance](../model/subjects/accounting/performance-obligation/contract-balance.md) | [Performance Obligation](../model/subjects/accounting/performance-obligation/README.md) |
+| Client | [Client](../model/subjects/party/party/customer.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Client Contact | [Client Contact](../model/subjects/party/party/party-role.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Client Account | [Client Account](../model/subjects/party/customer-account/customer-account.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Service Agreement | [Service Agreement](../model/subjects/agreement/agreement/agreement.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Engagement | [Engagement](../model/subjects/agreement/agreement/engagement.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Statement of Work | [Statement of Work](../model/subjects/agreement/agreement/engagement.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Change Order | [Change Order](../model/subjects/request/order/change-request.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Rate Card | [Rate Card](../model/subjects/product/offering/price-list.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Billing Rate | [Billing Rate](../model/subjects/product/offering/price.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Billing Milestone | [Billing Milestone](../model/subjects/agreement/agreement/agreement-term.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Service Offering | [Service Offering](../model/subjects/product/offering/service-offering.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Project | [Project](../model/subjects/work/project/project.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Matter | [Matter](../model/subjects/work/project/project.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Task | [Task](../model/subjects/work/work-effort/work-effort.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Work Effort | [Work Effort](../model/subjects/work/work-effort/work-effort.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Deliverable | [Deliverable](../model/subjects/work/project/deliverable.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Project Budget | [Project Budget](../model/subjects/work/project/project-budget.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Professional | [Professional](../model/subjects/workforce/worker/worker.md) | [Workforce](../model/subjects/workforce/README.md) |
+| Skill | [Skill](../model/subjects/workforce/worker/skill.md) | [Workforce](../model/subjects/workforce/README.md) |
+| Staffing Request | [Staffing Request](../model/subjects/workforce/staffing-request/staffing-request.md) | [Workforce](../model/subjects/workforce/README.md) |
+| Project Assignment | [Project Assignment](../model/subjects/work/work-effort/assignment.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Time Entry | [Time Entry](../model/subjects/workforce/time-entry/time-entry.md) | [Workforce](../model/subjects/workforce/README.md) |
+| Timesheet | [Timesheet](../model/subjects/workforce/time-entry/timesheet.md) | [Workforce](../model/subjects/workforce/README.md) |
+| Expense | [Expense](../model/subjects/finance/invoice/expense.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Approval | [Approval](../model/subjects/case/decision/approval.md) | [Cases and Decisions](../model/subjects/case/README.md) |
+| Billing Event | [Billing Event](../model/subjects/finance/invoice/charge.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Write-down or Write-up | [Write-down or Write-up](../model/subjects/finance/invoice/adjustment.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Invoice | [Invoice](../model/subjects/finance/invoice/invoice.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Invoice Line | [Invoice Line](../model/subjects/finance/invoice/invoice-line.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Receivable | [Receivable](../model/subjects/accounting/ledger-account/receivable.md) | [Accounting](../model/subjects/accounting/README.md) |
+| Performance Obligation | [Performance Obligation](../model/subjects/accounting/performance-obligation/performance-obligation.md) | [Accounting](../model/subjects/accounting/README.md) |
+| Contract Balance | [Contract Balance](../model/subjects/accounting/performance-obligation/contract-balance.md) | [Accounting](../model/subjects/accounting/README.md) |
 
 ## Concepts applications typically add
 

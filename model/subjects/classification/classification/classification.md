@@ -5,7 +5,7 @@ title: "Classification"
 
 # Classification
 
-Subject: [Classification](../README.md). ABE: [Classification](README.md).
+Subject: [Classification](../README.md).
 
 Also known as: Lift Classification (Crane Rental), Category (E-Commerce), Equipment Category (Equipment Service).
 

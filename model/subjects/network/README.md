@@ -4,16 +4,40 @@ Delivering a technical service: service and resource specifications, service and
 
 Index: [all subjects](../index.md).
 
-## ABEs
+## Entities
 
-- [Interconnect Agreement](interconnect-agreement/README.md): 3 concepts
-- [Network Resource](network-resource/README.md): 7 concepts
-- [Outage](outage/README.md): 3 concepts
-- [Service Activation](service-activation/README.md): 3 concepts
-- [Service Instance](service-instance/README.md): 5 concepts
-- [Service Order](service-order/README.md): 4 concepts
-- [Service Qualification](service-qualification/README.md): 3 concepts
-- [Service Specification](service-specification/README.md): 2 concepts
+Each entry is the main entity of a folder; indented beneath it, the entities filed with it.
+
+- [Interconnect Agreement](interconnect-agreement/interconnect-agreement.md)
+  - [Partner Service](interconnect-agreement/partner-service.md)
+  - [Partner Usage](interconnect-agreement/partner-usage.md)
+- [Network Resource](network-resource/network-resource.md)
+  - [Circuit](network-resource/circuit.md)
+  - [Communication Identifier](network-resource/communication-identifier.md)
+  - [Network Component](network-resource/network-component.md)
+  - [Network Connection](network-resource/network-connection.md)
+  - [Network Endpoint](network-resource/network-endpoint.md)
+  - [SIM Profile](network-resource/sim-profile.md)
+- [Outage](outage/outage.md)
+  - [Alarm](outage/alarm.md)
+  - [Service Impact](outage/service-impact.md)
+- [Service Activation](service-activation/service-activation.md)
+  - [Activation Test](service-activation/activation-test.md)
+  - [Service Configuration](service-activation/service-configuration.md)
+- [Service Instance](service-instance/service-instance.md)
+  - [Customer-Facing Service](service-instance/customer-facing-service.md)
+  - [Resource-Facing Service](service-instance/resource-facing-service.md)
+  - [Service Characteristic](service-instance/service-characteristic.md)
+  - [Service-Resource Assignment](service-instance/service-resource-assignment.md)
+- [Service Order](service-order/service-order.md)
+  - [Port Request](service-order/port-request.md)
+  - [Resource Order](service-order/resource-order.md)
+  - [Service Order Item](service-order/service-order-item.md)
+- [Service Qualification](service-qualification/service-qualification.md)
+  - [Qualification Result](service-qualification/qualification-result.md)
+  - [Serviceability Rule](service-qualification/serviceability-rule.md)
+- [Service Specification](service-specification/service-specification.md)
+  - [Resource Specification](service-specification/resource-specification.md)
 
 ## Use cases
 

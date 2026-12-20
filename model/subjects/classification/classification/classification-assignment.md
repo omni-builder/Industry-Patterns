@@ -5,7 +5,7 @@ title: "Classification Assignment"
 
 # Classification Assignment
 
-Subject: [Classification](../README.md). ABE: [Classification](README.md).
+Subject: [Classification](../README.md).
 
 ## Definition and detail
 

@@ -5,7 +5,7 @@ title: "Service Work Order"
 
 # Service Work Order
 
-Subject: [Work and Projects](../README.md). ABE: [Work Effort](README.md).
+Subject: [Work and Projects](../README.md).
 
 Specializes: [Work Order](work-order.md). Inherit its meaning; apply the refinements below in this context.
 

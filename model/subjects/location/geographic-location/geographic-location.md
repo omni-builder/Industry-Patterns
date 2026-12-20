@@ -5,7 +5,7 @@ title: "Geographic Location"
 
 # Geographic Location
 
-Subject: [Locations and Sites](../README.md). ABE: [Geographic Location](README.md).
+Subject: [Locations and Sites](../README.md).
 
 Also known as: Location (Health Care), Location (Travel).
 

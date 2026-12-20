@@ -5,7 +5,7 @@ title: "Transaction Authorization"
 
 # Transaction Authorization
 
-Subject: [Billing and Payments](../README.md). ABE: [Payment](README.md).
+Subject: [Billing and Payments](../README.md).
 
 Specializes: [Authorization](../../case/decision/authorization.md). Inherit its meaning; apply the refinements below in this context.
 

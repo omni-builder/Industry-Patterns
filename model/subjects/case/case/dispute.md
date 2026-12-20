@@ -5,7 +5,7 @@ title: "Dispute"
 
 # Dispute
 
-Subject: [Cases and Decisions](../README.md). ABE: [Case](README.md).
+Subject: [Cases and Decisions](../README.md).
 
 Also known as: Commercial Dispute (Crane Rental), Dispute (Financial Services), Chargeback (E-Commerce), Billing Dispute (Telecommunications).
 

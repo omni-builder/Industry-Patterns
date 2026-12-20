@@ -5,7 +5,7 @@ title: "Classification Scheme"
 
 # Classification Scheme
 
-Subject: [Classification](../README.md). ABE: [Classification](README.md).
+Subject: [Classification](../README.md).
 
 Also known as: Code System (Health Care).
 

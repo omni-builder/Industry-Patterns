@@ -5,7 +5,7 @@ title: "Offering Condition"
 
 # Offering Condition
 
-Subject: [Products, Offerings, and Prices](../README.md). ABE: [Offering](README.md).
+Subject: [Products, Offerings, and Prices](../README.md).
 
 Also known as: Eligibility Rule (Telecommunications), Fare Rule or Rate Rule (Travel).
 

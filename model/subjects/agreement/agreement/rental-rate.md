@@ -5,7 +5,7 @@ title: "Rental Rate"
 
 # Rental Rate
 
-Subject: [Agreements and Entitlements](../README.md). ABE: [Agreement](README.md).
+Subject: [Agreements and Entitlements](../README.md).
 
 Specializes: [Agreement Term](agreement-term.md). Inherit its meaning; apply the refinements below in this context.
 

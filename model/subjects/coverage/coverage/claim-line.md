@@ -5,7 +5,7 @@ title: "Claim Line"
 
 # Claim Line
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Coverage](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 ## Definition and detail
 

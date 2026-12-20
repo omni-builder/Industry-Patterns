@@ -5,7 +5,7 @@ title: "Traveler Assignment"
 
 # Traveler Assignment
 
-Subject: [Travel](../README.md). ABE: [Booking](README.md).
+Subject: [Travel](../README.md).
 
 Also known as: Passenger Segment (air); Guest Assignment (lodging).
 

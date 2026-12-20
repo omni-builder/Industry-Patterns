@@ -5,7 +5,7 @@ title: "Payment Method"
 
 # Payment Method
 
-Subject: [Billing and Payments](../README.md). ABE: [Payment](README.md).
+Subject: [Billing and Payments](../README.md).
 
 Also known as: Payment Method (E-Commerce), Gift Card or Store Credit (E-Commerce).
 

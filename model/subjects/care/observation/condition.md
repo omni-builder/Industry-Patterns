@@ -5,7 +5,7 @@ title: "Condition"
 
 # Condition
 
-Subject: [Health Care](../README.md). ABE: [Observation](README.md).
+Subject: [Health Care](../README.md).
 
 Also known as: Presenting Concern (Physical Therapy).
 

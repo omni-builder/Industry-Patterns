@@ -5,7 +5,7 @@ title: "Chart of Accounts"
 
 # Chart of Accounts
 
-Subject: [Accounting](../README.md). ABE: [Ledger Account](README.md).
+Subject: [Accounting](../README.md).
 
 ## Definition and detail
 

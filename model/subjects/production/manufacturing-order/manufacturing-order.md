@@ -5,7 +5,7 @@ title: "Manufacturing Order"
 
 # Manufacturing Order
 
-Subject: [Production](../README.md). ABE: [Manufacturing Order](README.md).
+Subject: [Production](../README.md).
 
 Specializes: [Work Order](../../work/work-effort/work-order.md). Inherit its meaning; apply the refinements below in this context.
 

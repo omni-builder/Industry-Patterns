@@ -5,7 +5,7 @@ title: "Transaction Dispute"
 
 # Transaction Dispute
 
-Subject: [Financial Accounts](../README.md). ABE: [Financial Instruction](README.md).
+Subject: [Financial Accounts](../README.md).
 
 Specializes: [Dispute](../../case/case/dispute.md). Inherit its meaning; apply the refinements below in this context.
 

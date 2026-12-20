@@ -5,7 +5,7 @@ title: "Business Event"
 
 # Business Event
 
-Subject: [Work and Projects](../README.md). ABE: [Status Type](README.md).
+Subject: [Work and Projects](../README.md).
 
 ## Definition and detail
 

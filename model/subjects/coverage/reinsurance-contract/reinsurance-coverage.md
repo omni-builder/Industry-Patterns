@@ -5,7 +5,7 @@ title: "Reinsurance Coverage"
 
 # Reinsurance Coverage
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Reinsurance Contract](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 ## Definition and detail
 

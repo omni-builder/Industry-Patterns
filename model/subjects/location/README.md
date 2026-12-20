@@ -4,8 +4,13 @@ Where things happen: geographic locations, facilities with their buildings and s
 
 Index: [all subjects](../index.md).
 
-## ABEs
+## Entities
 
-- [Facility](facility/README.md): 3 concepts
-- [Geographic Location](geographic-location/README.md): 1 concepts
-- [Site](site/README.md): 2 concepts
+Each entry is the main entity of a folder; indented beneath it, the entities filed with it.
+
+- [Facility](facility/facility.md)
+  - [Building](facility/building.md)
+  - [Space](facility/space.md)
+- [Geographic Location](geographic-location/geographic-location.md)
+- [Site](site/site.md)
+  - [Site Assessment](site/site-assessment.md)

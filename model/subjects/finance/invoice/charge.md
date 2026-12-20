@@ -5,7 +5,7 @@ title: "Charge"
 
 # Charge
 
-Subject: [Billing and Payments](../README.md). ABE: [Invoice](README.md).
+Subject: [Billing and Payments](../README.md).
 
 Also known as: Charge Event (Crane Rental), Fee (Financial Services), Charge (Health Care), Therapy Charge (Physical Therapy), Billing Event (Professional Services), Rated Usage (Telecommunications), Charge (Telecommunications), Service Charge (Equipment Service).
 

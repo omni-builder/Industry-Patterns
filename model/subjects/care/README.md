@@ -1,18 +1,40 @@
 # Health Care
 
-Care of a patient and the provider's side of paying for it: patients and providers, encounters and episodes, conditions, observations, diagnoses, procedures, care plans and goals, orders, care teams, and the payer's response to a claim (adjudication, adjustments, remittance, denials and appeals). Coverage, claims, eligibility and prior authorization are specializations in the [Coverage](../coverage/coverage/README.md) and [Decision](../case/decision/README.md) ABEs. One industry owns it; the [physical therapy clinic](../../../industry-patterns/physical-therapy-clinic.md) pattern specializes it.
+Care of a patient and the provider's side of paying for it: patients and providers, encounters and episodes, conditions, observations, diagnoses, procedures, care plans and goals, orders, care teams, and the payer's response to a claim (adjudication, adjustments, remittance, denials and appeals). Coverage, claims, eligibility and prior authorization are specializations filed with [Coverage](../coverage/coverage/coverage.md) and [Decision](../case/decision/decision.md), in other subjects. One industry owns it; the [physical therapy clinic](../../../industry-patterns/physical-therapy-clinic.md) pattern specializes it.
 
 Index: [all subjects](../index.md).
 
-## ABEs
+## Entities
 
-- [Care Plan](care-plan/README.md): 6 concepts
-- [Claim Adjudication](claim-adjudication/README.md): 5 concepts
-- [Encounter](encounter/README.md): 5 concepts
-- [Health Care Organization](health-care-organization/README.md): 3 concepts
-- [Health Care Service](health-care-service/README.md): 1 concepts
-- [Observation](observation/README.md): 5 concepts
-- [Patient](patient/README.md): 2 concepts
+Each entry is the main entity of a folder; indented beneath it, the entities filed with it.
+
+- [Care Plan](care-plan/care-plan.md)
+  - [Care Goal](care-plan/care-goal.md)
+  - [Medication Order](care-plan/medication-order.md)
+  - [Planned Activity](care-plan/planned-activity.md)
+  - [Referral](care-plan/referral.md)
+  - [Therapy Plan of Care](care-plan/therapy-plan-of-care.md)
+- [Claim Adjudication](claim-adjudication/claim-adjudication.md)
+  - [Appeal](claim-adjudication/appeal.md)
+  - [Claim Adjustment](claim-adjudication/claim-adjustment.md)
+  - [Claim Denial](claim-adjudication/claim-denial.md)
+  - [Remittance Advice](claim-adjudication/remittance-advice.md)
+- [Encounter](encounter/encounter.md)
+  - [Care Team](encounter/care-team.md)
+  - [Episode of Care](encounter/episode-of-care.md)
+  - [Medical Case](encounter/medical-case.md)
+  - [Therapy Visit](encounter/therapy-visit.md)
+- [Health Care Organization](health-care-organization/health-care-organization.md)
+  - [Practitioner Role](health-care-organization/practitioner-role.md)
+  - [Provider](health-care-organization/provider.md)
+- [Health Care Service](health-care-service/health-care-service.md)
+- [Observation](observation/observation.md)
+  - [Condition](observation/condition.md)
+  - [Diagnosis](observation/diagnosis.md)
+  - [Procedure](observation/procedure.md)
+  - [Specimen](observation/specimen.md)
+- [Patient](patient/patient.md)
+  - [Related Person](patient/related-person.md)
 
 ## Requirements
 

@@ -5,7 +5,7 @@ title: "Partner Usage"
 
 # Partner Usage
 
-Subject: [Service Provisioning and Networks](../README.md). ABE: [Interconnect Agreement](README.md).
+Subject: [Service Provisioning and Networks](../README.md).
 
 ## Definition and detail
 

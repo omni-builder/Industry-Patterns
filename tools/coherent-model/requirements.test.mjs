@@ -18,7 +18,6 @@ function fixture(t) {
   const model = {
     requirements: 'model/requirements.json',
     subjects: [{ name: 'Care', path: 'model/subjects/care/README.md' }],
-    abes: [{ path: 'model/subjects/care/patient/README.md' }],
     concepts: [{ path: 'model/subjects/care/patient/patient.md' }],
   };
   const entry = { type: 'use-case', name: 'Register Patient', subject: 'Care', path: 'model/subjects/care/use-cases/register.md' };

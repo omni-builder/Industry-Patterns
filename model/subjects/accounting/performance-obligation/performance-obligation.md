@@ -5,7 +5,7 @@ title: "Performance Obligation"
 
 # Performance Obligation
 
-Subject: [Accounting](../README.md). ABE: [Performance Obligation](README.md).
+Subject: [Accounting](../README.md).
 
 ## Definition and detail
 

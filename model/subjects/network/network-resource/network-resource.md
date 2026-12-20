@@ -5,7 +5,7 @@ title: "Network Resource"
 
 # Network Resource
 
-Subject: [Service Provisioning and Networks](../README.md). ABE: [Network Resource](README.md).
+Subject: [Service Provisioning and Networks](../README.md).
 
 Specializes: [Resource](../../resource/resource/resource.md). Inherit its meaning; apply the refinements below in this context.
 

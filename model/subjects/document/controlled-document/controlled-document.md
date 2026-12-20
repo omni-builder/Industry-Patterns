@@ -5,7 +5,7 @@ title: "Controlled Document"
 
 # Controlled Document
 
-Subject: [Documents and Evidence](../README.md). ABE: [Controlled Document](README.md).
+Subject: [Documents and Evidence](../README.md).
 
 ## Definition and detail
 

@@ -547,60 +547,60 @@ Not in the canonical model: specific to one kind of health-care business, or not
 
 This pattern selects and connects concepts in the [coherent model](../model/README.md). The sections below are views of those definitions. Follow the canonical business definitions for relationships, roles, lifecycles, events, and rules; use the variant guidance here to select the relevant detail.
 
-| Source term | Canonical concept | ABE |
+| Source term | Canonical concept | Subject |
 |---|---|---|
-| Patient | [Patient](../model/subjects/care/patient/patient.md) | [Patient](../model/subjects/care/patient/README.md) |
-| Patient Identifier | [Patient Identifier](../model/subjects/information/external-identifier/external-identifier.md) | [External Identifier](../model/subjects/information/external-identifier/README.md) |
-| Related Person | [Related Person](../model/subjects/care/patient/related-person.md) | [Patient](../model/subjects/care/patient/README.md) |
-| Patient Contact | [Patient Contact](../model/subjects/party/contact-mechanism/party-contact.md) | [Contact Mechanism](../model/subjects/party/contact-mechanism/README.md) |
-| Health Care Organization | [Health Care Organization](../model/subjects/care/health-care-organization/health-care-organization.md) | [Health Care Organization](../model/subjects/care/health-care-organization/README.md) |
-| Provider | [Provider](../model/subjects/care/health-care-organization/provider.md) | [Health Care Organization](../model/subjects/care/health-care-organization/README.md) |
-| Practitioner Role | [Practitioner Role](../model/subjects/care/health-care-organization/practitioner-role.md) | [Health Care Organization](../model/subjects/care/health-care-organization/README.md) |
-| Facility | [Facility](../model/subjects/location/facility/facility.md) | [Facility](../model/subjects/location/facility/README.md) |
-| Location | [Location](../model/subjects/location/geographic-location/geographic-location.md) | [Geographic Location](../model/subjects/location/geographic-location/README.md) |
-| Schedule | [Schedule](../model/subjects/scheduling/appointment/schedule.md) | [Appointment](../model/subjects/scheduling/appointment/README.md) |
-| Appointment | [Appointment](../model/subjects/scheduling/appointment/appointment.md) | [Appointment](../model/subjects/scheduling/appointment/README.md) |
-| Appointment Participant | [Appointment Participant](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
-| Referral | [Referral](../model/subjects/care/care-plan/referral.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
-| Encounter | [Encounter](../model/subjects/care/encounter/encounter.md) | [Encounter](../model/subjects/care/encounter/README.md) |
-| Episode of Care | [Episode of Care](../model/subjects/care/encounter/episode-of-care.md) | [Encounter](../model/subjects/care/encounter/README.md) |
-| Medical Case | [Medical Case](../model/subjects/care/encounter/medical-case.md) | [Encounter](../model/subjects/care/encounter/README.md) |
-| Care Team | [Care Team](../model/subjects/care/encounter/care-team.md) | [Encounter](../model/subjects/care/encounter/README.md) |
-| Care Team Member | [Care Team Member](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
-| Clinical Note | [Clinical Note](../model/subjects/document/evidence/note.md) | [Evidence](../model/subjects/document/evidence/README.md) |
-| Supporting Document | [Supporting Document](../model/subjects/document/evidence/evidence.md) | [Evidence](../model/subjects/document/evidence/README.md) |
-| Observation | [Observation](../model/subjects/care/observation/observation.md) | [Observation](../model/subjects/care/observation/README.md) |
-| Condition | [Condition](../model/subjects/care/observation/condition.md) | [Observation](../model/subjects/care/observation/README.md) |
-| Diagnosis | [Diagnosis](../model/subjects/care/observation/diagnosis.md) | [Observation](../model/subjects/care/observation/README.md) |
-| Procedure | [Procedure](../model/subjects/care/observation/procedure.md) | [Observation](../model/subjects/care/observation/README.md) |
-| Specimen | [Specimen](../model/subjects/care/observation/specimen.md) | [Observation](../model/subjects/care/observation/README.md) |
-| Service Request | [Health Care Service Request](../model/subjects/request/request/health-care-service-request.md) | [Request](../model/subjects/request/request/README.md) |
-| Medication Order | [Medication Order](../model/subjects/care/care-plan/medication-order.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
-| Care Plan | [Care Plan](../model/subjects/care/care-plan/care-plan.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
-| Care Goal | [Care Goal](../model/subjects/care/care-plan/care-goal.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
-| Planned Activity | [Planned Activity](../model/subjects/care/care-plan/planned-activity.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
-| Health Care Service | [Health Care Service](../model/subjects/care/health-care-service/health-care-service.md) | [Health Care Service](../model/subjects/care/health-care-service/README.md) |
-| Service Delivery | [Service Delivery](../model/subjects/fulfillment/fulfillment/fulfillment.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
-| Authorization | [Authorization](../model/subjects/case/decision/prior-authorization.md) | [Decision](../model/subjects/case/decision/README.md) |
-| Consent | [Consent](../model/subjects/information/consent/consent.md) | [Consent](../model/subjects/information/consent/README.md) |
-| Access Restriction | [Access Restriction](../model/subjects/information/consent/access-restriction.md) | [Consent](../model/subjects/information/consent/README.md) |
-| Provenance | [Provenance](../model/subjects/information/consent/provenance.md) | [Consent](../model/subjects/information/consent/README.md) |
-| Audit Event | [Audit Event](../model/subjects/information/consent/audit-event.md) | [Consent](../model/subjects/information/consent/README.md) |
-| Disclosure | [Disclosure](../model/subjects/information/consent/audit-event.md) | [Consent](../model/subjects/information/consent/README.md) |
-| Coverage | [Coverage](../model/subjects/coverage/coverage/health-coverage.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
-| Eligibility Verification | [Eligibility Verification](../model/subjects/coverage/coverage/eligibility-verification.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
-| Guarantor | [Guarantor](../model/subjects/party/party/guarantor.md) | [Party](../model/subjects/party/party/README.md) |
-| Patient Account | [Patient Account](../model/subjects/finance/invoice/billing-account.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Fee Schedule | [Fee Schedule](../model/subjects/product/offering/price-list.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Code System | [Code System](../model/subjects/classification/classification/classification-scheme.md) | [Classification](../model/subjects/classification/classification/README.md) |
-| Charge | [Charge](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Patient Responsibility Estimate | [Patient Responsibility Estimate](../model/subjects/request/quote/quote.md) | [Quote](../model/subjects/request/quote/README.md) |
-| Claim | [Claim](../model/subjects/coverage/coverage/health-care-claim.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
-| Claim Line | [Claim Line](../model/subjects/coverage/coverage/claim-line.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
-| Adjudication | [Adjudication](../model/subjects/care/claim-adjudication/claim-adjudication.md) | [Claim Adjudication](../model/subjects/care/claim-adjudication/README.md) |
-| Claim Adjustment | [Claim Adjustment](../model/subjects/care/claim-adjudication/claim-adjustment.md) | [Claim Adjudication](../model/subjects/care/claim-adjudication/README.md) |
-| Remittance Advice | [Remittance Advice](../model/subjects/care/claim-adjudication/remittance-advice.md) | [Claim Adjudication](../model/subjects/care/claim-adjudication/README.md) |
-| Denial | [Denial](../model/subjects/care/claim-adjudication/claim-denial.md) | [Claim Adjudication](../model/subjects/care/claim-adjudication/README.md) |
-| Appeal | [Appeal](../model/subjects/care/claim-adjudication/appeal.md) | [Claim Adjudication](../model/subjects/care/claim-adjudication/README.md) |
-| Patient Statement | [Patient Statement](../model/subjects/finance/invoice/invoice.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |
+| Patient | [Patient](../model/subjects/care/patient/patient.md) | [Health Care](../model/subjects/care/README.md) |
+| Patient Identifier | [Patient Identifier](../model/subjects/information/external-identifier/external-identifier.md) | [Information Governance](../model/subjects/information/README.md) |
+| Related Person | [Related Person](../model/subjects/care/patient/related-person.md) | [Health Care](../model/subjects/care/README.md) |
+| Patient Contact | [Patient Contact](../model/subjects/party/contact-mechanism/party-contact.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Health Care Organization | [Health Care Organization](../model/subjects/care/health-care-organization/health-care-organization.md) | [Health Care](../model/subjects/care/README.md) |
+| Provider | [Provider](../model/subjects/care/health-care-organization/provider.md) | [Health Care](../model/subjects/care/README.md) |
+| Practitioner Role | [Practitioner Role](../model/subjects/care/health-care-organization/practitioner-role.md) | [Health Care](../model/subjects/care/README.md) |
+| Facility | [Facility](../model/subjects/location/facility/facility.md) | [Locations and Sites](../model/subjects/location/README.md) |
+| Location | [Location](../model/subjects/location/geographic-location/geographic-location.md) | [Locations and Sites](../model/subjects/location/README.md) |
+| Schedule | [Schedule](../model/subjects/scheduling/appointment/schedule.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Appointment | [Appointment](../model/subjects/scheduling/appointment/appointment.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Appointment Participant | [Appointment Participant](../model/subjects/party/party/party-role.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Referral | [Referral](../model/subjects/care/care-plan/referral.md) | [Health Care](../model/subjects/care/README.md) |
+| Encounter | [Encounter](../model/subjects/care/encounter/encounter.md) | [Health Care](../model/subjects/care/README.md) |
+| Episode of Care | [Episode of Care](../model/subjects/care/encounter/episode-of-care.md) | [Health Care](../model/subjects/care/README.md) |
+| Medical Case | [Medical Case](../model/subjects/care/encounter/medical-case.md) | [Health Care](../model/subjects/care/README.md) |
+| Care Team | [Care Team](../model/subjects/care/encounter/care-team.md) | [Health Care](../model/subjects/care/README.md) |
+| Care Team Member | [Care Team Member](../model/subjects/party/party/party-role.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Clinical Note | [Clinical Note](../model/subjects/document/evidence/note.md) | [Documents and Evidence](../model/subjects/document/README.md) |
+| Supporting Document | [Supporting Document](../model/subjects/document/evidence/evidence.md) | [Documents and Evidence](../model/subjects/document/README.md) |
+| Observation | [Observation](../model/subjects/care/observation/observation.md) | [Health Care](../model/subjects/care/README.md) |
+| Condition | [Condition](../model/subjects/care/observation/condition.md) | [Health Care](../model/subjects/care/README.md) |
+| Diagnosis | [Diagnosis](../model/subjects/care/observation/diagnosis.md) | [Health Care](../model/subjects/care/README.md) |
+| Procedure | [Procedure](../model/subjects/care/observation/procedure.md) | [Health Care](../model/subjects/care/README.md) |
+| Specimen | [Specimen](../model/subjects/care/observation/specimen.md) | [Health Care](../model/subjects/care/README.md) |
+| Service Request | [Health Care Service Request](../model/subjects/request/request/health-care-service-request.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Medication Order | [Medication Order](../model/subjects/care/care-plan/medication-order.md) | [Health Care](../model/subjects/care/README.md) |
+| Care Plan | [Care Plan](../model/subjects/care/care-plan/care-plan.md) | [Health Care](../model/subjects/care/README.md) |
+| Care Goal | [Care Goal](../model/subjects/care/care-plan/care-goal.md) | [Health Care](../model/subjects/care/README.md) |
+| Planned Activity | [Planned Activity](../model/subjects/care/care-plan/planned-activity.md) | [Health Care](../model/subjects/care/README.md) |
+| Health Care Service | [Health Care Service](../model/subjects/care/health-care-service/health-care-service.md) | [Health Care](../model/subjects/care/README.md) |
+| Service Delivery | [Service Delivery](../model/subjects/fulfillment/fulfillment/fulfillment.md) | [Fulfillment and Logistics](../model/subjects/fulfillment/README.md) |
+| Authorization | [Authorization](../model/subjects/case/decision/prior-authorization.md) | [Cases and Decisions](../model/subjects/case/README.md) |
+| Consent | [Consent](../model/subjects/information/consent/consent.md) | [Information Governance](../model/subjects/information/README.md) |
+| Access Restriction | [Access Restriction](../model/subjects/information/consent/access-restriction.md) | [Information Governance](../model/subjects/information/README.md) |
+| Provenance | [Provenance](../model/subjects/information/consent/provenance.md) | [Information Governance](../model/subjects/information/README.md) |
+| Audit Event | [Audit Event](../model/subjects/information/consent/audit-event.md) | [Information Governance](../model/subjects/information/README.md) |
+| Disclosure | [Disclosure](../model/subjects/information/consent/audit-event.md) | [Information Governance](../model/subjects/information/README.md) |
+| Coverage | [Coverage](../model/subjects/coverage/coverage/health-coverage.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Eligibility Verification | [Eligibility Verification](../model/subjects/coverage/coverage/eligibility-verification.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Guarantor | [Guarantor](../model/subjects/party/party/guarantor.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Patient Account | [Patient Account](../model/subjects/finance/invoice/billing-account.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Fee Schedule | [Fee Schedule](../model/subjects/product/offering/price-list.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Code System | [Code System](../model/subjects/classification/classification/classification-scheme.md) | [Classification](../model/subjects/classification/README.md) |
+| Charge | [Charge](../model/subjects/finance/invoice/charge.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Patient Responsibility Estimate | [Patient Responsibility Estimate](../model/subjects/request/quote/quote.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Claim | [Claim](../model/subjects/coverage/coverage/health-care-claim.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Claim Line | [Claim Line](../model/subjects/coverage/coverage/claim-line.md) | [Insurance Coverage and Claims](../model/subjects/coverage/README.md) |
+| Adjudication | [Adjudication](../model/subjects/care/claim-adjudication/claim-adjudication.md) | [Health Care](../model/subjects/care/README.md) |
+| Claim Adjustment | [Claim Adjustment](../model/subjects/care/claim-adjudication/claim-adjustment.md) | [Health Care](../model/subjects/care/README.md) |
+| Remittance Advice | [Remittance Advice](../model/subjects/care/claim-adjudication/remittance-advice.md) | [Health Care](../model/subjects/care/README.md) |
+| Denial | [Denial](../model/subjects/care/claim-adjudication/claim-denial.md) | [Health Care](../model/subjects/care/README.md) |
+| Appeal | [Appeal](../model/subjects/care/claim-adjudication/appeal.md) | [Health Care](../model/subjects/care/README.md) |
+| Patient Statement | [Patient Statement](../model/subjects/finance/invoice/invoice.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Billing and Payments](../model/subjects/finance/README.md) |

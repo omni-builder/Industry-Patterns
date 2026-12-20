@@ -5,7 +5,7 @@ title: "Work Instruction"
 
 # Work Instruction
 
-Subject: [Work and Projects](../README.md). ABE: [Work Effort](README.md).
+Subject: [Work and Projects](../README.md).
 
 ## Definition and detail
 

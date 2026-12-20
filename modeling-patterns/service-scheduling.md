@@ -322,18 +322,18 @@ When this pattern is recognized, AI should:
 
 This pattern selects and connects concepts in the [coherent model](../model/README.md). The sections below are views of those definitions. Industry lifecycles, events, baseline rules, and variant choices continue to constrain the selected concepts.
 
-| Source term | Canonical concept | ABE |
+| Source term | Canonical concept | Subject |
 |---|---|---|
-| Service | [Service](../model/subjects/product/product/service.md) | [Product](../model/subjects/product/product/README.md) |
-| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Request](../model/subjects/request/request/README.md) |
-| Service Plan | [Service Plan](../model/subjects/request/request/service-plan.md) | [Request](../model/subjects/request/request/README.md) |
-| Demand | [Demand](../model/subjects/scheduling/demand/demand.md) | [Demand](../model/subjects/scheduling/demand/README.md) |
-| Resource | [Resource](../model/subjects/resource/resource/resource.md) | [Resource](../model/subjects/resource/resource/README.md) |
-| Requirement | [Requirement](../model/subjects/scheduling/demand/requirement.md) | [Demand](../model/subjects/scheduling/demand/README.md) |
-| Capability | [Resource Capability](../model/subjects/resource/resource/resource-capability.md) | [Resource](../model/subjects/resource/resource/README.md) |
-| Availability | [Availability](../model/subjects/resource/resource/availability.md) | [Resource](../model/subjects/resource/resource/README.md) |
-| Constraint | [Constraint](../model/subjects/scheduling/demand/constraint.md) | [Demand](../model/subjects/scheduling/demand/README.md) |
-| Assignment | [Assignment](../model/subjects/work/work-effort/assignment.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Service Event | [Service Event](../model/subjects/work/service-event/service-event.md) | [Service Event](../model/subjects/work/service-event/README.md) |
-| Reservation | [Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Reservation](../model/subjects/scheduling/reservation/README.md) |
-| Schedule | [Schedule](../model/subjects/scheduling/appointment/schedule.md) | [Appointment](../model/subjects/scheduling/appointment/README.md) |
+| Service | [Service](../model/subjects/product/product/service.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Service Plan | [Service Plan](../model/subjects/request/request/service-plan.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Demand | [Demand](../model/subjects/scheduling/demand/demand.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Resource | [Resource](../model/subjects/resource/resource/resource.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Requirement | [Requirement](../model/subjects/scheduling/demand/requirement.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Capability | [Resource Capability](../model/subjects/resource/resource/resource-capability.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Availability | [Availability](../model/subjects/resource/resource/availability.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Constraint | [Constraint](../model/subjects/scheduling/demand/constraint.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Assignment | [Assignment](../model/subjects/work/work-effort/assignment.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Service Event | [Service Event](../model/subjects/work/service-event/service-event.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Reservation | [Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Schedule | [Schedule](../model/subjects/scheduling/appointment/schedule.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |

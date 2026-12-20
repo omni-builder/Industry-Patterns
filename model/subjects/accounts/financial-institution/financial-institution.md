@@ -5,7 +5,7 @@ title: "Financial Institution"
 
 # Financial Institution
 
-Subject: [Financial Accounts](../README.md). ABE: [Financial Institution](README.md).
+Subject: [Financial Accounts](../README.md).
 
 Specializes: [Organization](../../party/party/organization.md). Inherit its meaning; apply the refinements below in this context.
 

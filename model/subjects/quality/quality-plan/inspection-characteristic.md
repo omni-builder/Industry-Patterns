@@ -5,7 +5,7 @@ title: "Inspection Characteristic"
 
 # Inspection Characteristic
 
-Subject: [Quality and Inspection](../README.md). ABE: [Quality Plan](README.md).
+Subject: [Quality and Inspection](../README.md).
 
 Also known as: Checklist Item (Equipment Service).
 

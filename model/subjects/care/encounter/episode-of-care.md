@@ -5,7 +5,7 @@ title: "Episode of Care"
 
 # Episode of Care
 
-Subject: [Health Care](../README.md). ABE: [Encounter](README.md).
+Subject: [Health Care](../README.md).
 
 Also known as: Therapy Episode (Physical Therapy).
 

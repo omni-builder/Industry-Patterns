@@ -5,7 +5,7 @@ title: "Agreement"
 
 # Agreement
 
-Subject: [Agreements and Entitlements](../README.md). ABE: [Agreement](README.md).
+Subject: [Agreements and Entitlements](../README.md).
 
 Also known as: Master Service Agreement (Crane Rental), Equipment Agreement (Equipment Service), Service Agreement (Professional Services), Customer Agreement (Telecommunications), Supplier Agreement (Travel), Distribution Agreement (Travel).
 

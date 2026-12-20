@@ -5,7 +5,7 @@ title: "Planned Activity"
 
 # Planned Activity
 
-Subject: [Health Care](../README.md). ABE: [Care Plan](README.md).
+Subject: [Health Care](../README.md).
 
 Also known as: Treatment Plan Item (Physical Therapy).
 

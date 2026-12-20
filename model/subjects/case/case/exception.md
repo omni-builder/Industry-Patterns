@@ -5,7 +5,7 @@ title: "Exception"
 
 # Exception
 
-Subject: [Cases and Decisions](../README.md). ABE: [Case](README.md).
+Subject: [Cases and Decisions](../README.md).
 
 Also known as: Reconciliation Exception (Financial Services).
 

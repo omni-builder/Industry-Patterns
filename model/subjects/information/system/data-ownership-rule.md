@@ -5,7 +5,7 @@ title: "Data Ownership Rule"
 
 # Data Ownership Rule
 
-Subject: [Information Governance](../README.md). ABE: [System](README.md).
+Subject: [Information Governance](../README.md).
 
 ## Definition and detail
 

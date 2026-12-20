@@ -5,7 +5,7 @@ title: "Care Team"
 
 # Care Team
 
-Subject: [Health Care](../README.md). ABE: [Encounter](README.md).
+Subject: [Health Care](../README.md).
 
 ## Definition and detail
 

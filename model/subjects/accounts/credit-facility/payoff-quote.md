@@ -5,7 +5,7 @@ title: "Payoff Quote"
 
 # Payoff Quote
 
-Subject: [Financial Accounts](../README.md). ABE: [Credit Facility](README.md).
+Subject: [Financial Accounts](../README.md).
 
 ## Definition and detail
 

@@ -5,7 +5,7 @@ title: "Service Event"
 
 # Service Event
 
-Subject: [Work and Projects](../README.md). ABE: [Service Event](README.md).
+Subject: [Work and Projects](../README.md).
 
 Also known as: Service Visit (Equipment Service).
 

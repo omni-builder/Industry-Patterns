@@ -5,7 +5,7 @@ title: "Price List"
 
 # Price List
 
-Subject: [Products, Offerings, and Prices](../README.md). ABE: [Offering](README.md).
+Subject: [Products, Offerings, and Prices](../README.md).
 
 Also known as: Rate Card (Crane Rental), Pricing Plan (Financial Services), Rate Card (Professional Services), Rate Plan (Travel), Fee Schedule (Health Care).
 

@@ -343,9 +343,9 @@ Expand the canonical domain with capabilities and actor-goal use cases such as R
 
 This pattern selects and connects concepts in the [coherent model](../model/README.md). The sections below are views of those definitions. Follow the canonical business definitions for relationships, roles, lifecycles, events, and rules; use the variant guidance here to select the relevant detail.
 
-| Source term | Canonical concept | ABE |
+| Source term | Canonical concept | Subject |
 |---|---|---|
-| System | [System](../model/subjects/information/system/system.md) | [System](../model/subjects/information/system/README.md) |
+| System | [System](../model/subjects/information/system/system.md) | [Information Governance](../model/subjects/information/README.md) |
 | Source Dataset | [Source Dataset](#) | Application |
 | Source Entity | [Source Entity](#) | Application |
 | Source Field | [Source Field](#) | Application |
@@ -354,20 +354,20 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Canonical Attribute | [Canonical Attribute](#) | Application |
 | Target Store | [Target Store](#) | Application |
 | Target Record | [Target Record](#) | Application |
-| External Identifier | [External Identifier](../model/subjects/information/external-identifier/external-identifier.md) | [External Identifier](../model/subjects/information/external-identifier/README.md) |
-| Record Link | [Record Link](../model/subjects/information/external-identifier/record-link.md) | [External Identifier](../model/subjects/information/external-identifier/README.md) |
-| Match Candidate | [Match Candidate](../model/subjects/information/external-identifier/match-candidate.md) | [External Identifier](../model/subjects/information/external-identifier/README.md) |
-| Match Decision | [Match Decision](../model/subjects/information/external-identifier/match-decision.md) | [External Identifier](../model/subjects/information/external-identifier/README.md) |
-| Golden Record | [Golden Record](../model/subjects/information/external-identifier/golden-record.md) | [External Identifier](../model/subjects/information/external-identifier/README.md) |
-| Merge/Split History | [Merge/Split History](../model/subjects/information/external-identifier/merge-split-history.md) | [External Identifier](../model/subjects/information/external-identifier/README.md) |
+| External Identifier | [External Identifier](../model/subjects/information/external-identifier/external-identifier.md) | [Information Governance](../model/subjects/information/README.md) |
+| Record Link | [Record Link](../model/subjects/information/external-identifier/record-link.md) | [Information Governance](../model/subjects/information/README.md) |
+| Match Candidate | [Match Candidate](../model/subjects/information/external-identifier/match-candidate.md) | [Information Governance](../model/subjects/information/README.md) |
+| Match Decision | [Match Decision](../model/subjects/information/external-identifier/match-decision.md) | [Information Governance](../model/subjects/information/README.md) |
+| Golden Record | [Golden Record](../model/subjects/information/external-identifier/golden-record.md) | [Information Governance](../model/subjects/information/README.md) |
+| Merge/Split History | [Merge/Split History](../model/subjects/information/external-identifier/merge-split-history.md) | [Information Governance](../model/subjects/information/README.md) |
 | Mapping Specification | [Mapping Specification](#) | Application |
 | Field Mapping | [Field Mapping](#) | Application |
 | Value Mapping | [Value Mapping](#) | Application |
 | Transformation Rule | [Transformation Rule](#) | Application |
 | Default Rule | [Default Rule](#) | Application |
 | Data Profile | [Data Profile](#) | Application |
-| Data Quality Rule | [Data Quality Rule](../model/subjects/information/data-quality-rule/data-quality-rule.md) | [Data Quality Rule](../model/subjects/information/data-quality-rule/README.md) |
-| Data Quality Finding | [Data Quality Finding](../model/subjects/information/data-quality-rule/data-quality-finding.md) | [Data Quality Rule](../model/subjects/information/data-quality-rule/README.md) |
+| Data Quality Rule | [Data Quality Rule](../model/subjects/information/data-quality-rule/data-quality-rule.md) | [Information Governance](../model/subjects/information/README.md) |
+| Data Quality Finding | [Data Quality Finding](../model/subjects/information/data-quality-rule/data-quality-finding.md) | [Information Governance](../model/subjects/information/README.md) |
 | Semantic Issue | [Semantic Issue](#) | Application |
 | Migration Plan | [Migration Plan](#) | Application |
 | Migration Wave | [Migration Wave](#) | Application |
@@ -380,15 +380,15 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Lineage Record | [Lineage Record](#) | Application |
 | Reconciliation | [Reconciliation](#) | Application |
 | Control Evidence | [Control Evidence](#) | Application |
-| System of Record Assignment | [System of Record Assignment](../model/subjects/information/system/system-of-record-assignment.md) | [System](../model/subjects/information/system/README.md) |
-| Data Ownership Rule | [Data Ownership Rule](../model/subjects/information/system/data-ownership-rule.md) | [System](../model/subjects/information/system/README.md) |
+| System of Record Assignment | [System of Record Assignment](../model/subjects/information/system/system-of-record-assignment.md) | [Information Governance](../model/subjects/information/README.md) |
+| Data Ownership Rule | [Data Ownership Rule](../model/subjects/information/system/data-ownership-rule.md) | [Information Governance](../model/subjects/information/README.md) |
 | Synchronization Contract | [Synchronization Contract](#) | Application |
 | Change Capture | [Change Capture](#) | Application |
 | Conflict | [Conflict](#) | Application |
 | Cutover Event | [Cutover Event](#) | Application |
 | Rollback Point | [Rollback Point](#) | Application |
 | Archive Package | [Archive Package](#) | Application |
-| Retention Policy | [Retention Policy](../model/subjects/information/system/retention-policy.md) | [System](../model/subjects/information/system/README.md) |
+| Retention Policy | [Retention Policy](../model/subjects/information/system/retention-policy.md) | [Information Governance](../model/subjects/information/README.md) |
 | Decommission Plan | [Decommission Plan](#) | Application |
 
 ## Concepts

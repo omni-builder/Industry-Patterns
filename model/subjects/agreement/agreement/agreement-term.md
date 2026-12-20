@@ -5,7 +5,7 @@ title: "Agreement Term"
 
 # Agreement Term
 
-Subject: [Agreements and Entitlements](../README.md). ABE: [Agreement](README.md).
+Subject: [Agreements and Entitlements](../README.md).
 
 Also known as: Billing Milestone (Professional Services).
 

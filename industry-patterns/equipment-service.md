@@ -465,49 +465,49 @@ Recommended verification scenarios include: covered warranty repair whose cause 
 
 This pattern selects and connects concepts in the [coherent model](../model/README.md). The sections below are views of those definitions. Follow the canonical business definitions for relationships, roles, lifecycles, events, and rules; use the variant guidance here to select the relevant detail.
 
-| Source term | Canonical concept | ABE |
+| Source term | Canonical concept | Subject |
 |---|---|---|
-| Customer | [Customer](../model/subjects/party/party/customer.md) | [Party](../model/subjects/party/party/README.md) |
-| Contact | [Contact](../model/subjects/party/contact-mechanism/party-contact.md) | [Contact Mechanism](../model/subjects/party/contact-mechanism/README.md) |
-| Equipment Category | [Equipment Category](../model/subjects/classification/classification/classification.md) | [Classification](../model/subjects/classification/classification/README.md) |
-| Equipment Model | [Equipment Model](../model/subjects/resource/equipment-model/equipment-model.md) | [Equipment Model](../model/subjects/resource/equipment-model/README.md) |
-| Equipment | [Equipment](../model/subjects/resource/equipment-model/equipment.md) | [Equipment Model](../model/subjects/resource/equipment-model/README.md) |
-| Meter Reading (Standard) | [Meter Reading](../model/subjects/measurement/usage-record/usage-record.md) | [Usage Record](../model/subjects/measurement/usage-record/README.md) |
-| Equipment Meter (Standard) | [Equipment Meter](../model/subjects/resource/equipment-model/equipment-meter.md) | [Equipment Model](../model/subjects/resource/equipment-model/README.md) |
-| Service Site (Standard) | [Service Site](../model/subjects/location/site/site.md) | [Site](../model/subjects/location/site/README.md) |
-| Service Type | [Service Type](../model/subjects/product/product/service.md) | [Product](../model/subjects/product/product/README.md) |
-| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Request](../model/subjects/request/request/README.md) |
-| Maintenance Requirement (Standard) | [Maintenance Requirement](../model/subjects/resource/equipment-model/maintenance-requirement.md) | [Equipment Model](../model/subjects/resource/equipment-model/README.md) |
-| Service Plan (Standard) | [Service Plan](../model/subjects/request/request/service-plan.md) | [Request](../model/subjects/request/request/README.md) |
-| Service Work Order (Standard) | [Service Work Order](../model/subjects/work/work-effort/service-work-order.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Warranty or Service Entitlement (Standard) | [Warranty or Service Entitlement](../model/subjects/agreement/agreement/warranty-or-service-entitlement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Service Level Agreement (Standard) | [Service Level Agreement](../model/subjects/agreement/agreement/service-level-agreement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Service Level Clock (Standard) | [Service Level Clock](../model/subjects/work/work-effort/service-level-clock.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Technician | [Technician](../model/subjects/workforce/worker/worker.md) | [Worker](../model/subjects/workforce/worker/README.md) |
-| Skill | [Skill](../model/subjects/workforce/worker/skill.md) | [Worker](../model/subjects/workforce/worker/README.md) |
-| Technician Skill | [Technician Skill](../model/subjects/workforce/worker/worker-skill.md) | [Worker](../model/subjects/workforce/worker/README.md) |
-| Skill Requirement | [Skill Requirement](../model/subjects/scheduling/demand/requirement.md) | [Demand](../model/subjects/scheduling/demand/README.md) |
-| Technician Availability (Standard) | [Technician Availability](../model/subjects/resource/resource/availability.md) | [Resource](../model/subjects/resource/resource/README.md) |
-| Test Equipment (Enterprise) | [Test Equipment](../model/subjects/resource/equipment-model/equipment.md) | [Equipment Model](../model/subjects/resource/equipment-model/README.md) |
-| Service Request Assignment | [Service Request Assignment](../model/subjects/work/work-effort/assignment.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Work Effort | [Work Effort](../model/subjects/work/work-effort/work-effort.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Service Visit (Standard) | [Service Visit](../model/subjects/work/service-event/service-event.md) | [Service Event](../model/subjects/work/service-event/README.md) |
-| Time Entry | [Time Entry](../model/subjects/workforce/time-entry/time-entry.md) | [Time Entry](../model/subjects/workforce/time-entry/README.md) |
-| Service Outcome and Finding (Standard) | [Service Outcome and Finding](../model/subjects/work/work-effort/outcome.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Inspection Checklist (Standard) | [Inspection Checklist](../model/subjects/quality/quality-plan/quality-plan.md) | [Quality Plan](../model/subjects/quality/quality-plan/README.md) |
-| Checklist Item (Standard) | [Checklist Item](../model/subjects/quality/quality-plan/inspection-characteristic.md) | [Quality Plan](../model/subjects/quality/quality-plan/README.md) |
-| Service Evidence (Standard) | [Service Evidence](../model/subjects/document/evidence/evidence.md) | [Evidence](../model/subjects/document/evidence/README.md) |
-| Status History | [Status History](../model/subjects/work/status-type/status-history.md) | [Status Type](../model/subjects/work/status-type/README.md) |
-| Parts Requirement (Standard) | [Parts Requirement](../model/subjects/production/manufacturing-order/material-requirement.md) | [Manufacturing Order](../model/subjects/production/manufacturing-order/README.md) |
-| Parts Used (Standard) | [Parts Used](../model/subjects/resource/inventory-item/inventory-transaction.md) | [Inventory Item](../model/subjects/resource/inventory-item/README.md) |
-| Van Stock (Standard) | [Van Stock](../model/subjects/resource/inventory-item/inventory-item.md) | [Inventory Item](../model/subjects/resource/inventory-item/README.md) |
-| Return Material Authorization (Enterprise) | [Return Material Authorization](../model/subjects/fulfillment/return/return.md) | [Return](../model/subjects/fulfillment/return/README.md) |
-| Equipment Agreement | [Equipment Agreement](../model/subjects/agreement/agreement/agreement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Agreement Role | [Agreement Role](../model/subjects/agreement/agreement/agreement-role.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Agreement Term | [Agreement Term](../model/subjects/agreement/agreement/agreement-term.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Service Quote (Standard) | [Service Quote](../model/subjects/request/quote/quote.md) | [Quote](../model/subjects/request/quote/README.md) |
-| Service Charge (Standard) | [Service Charge](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Invoice (Standard) | [Invoice](../model/subjects/finance/invoice/invoice.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
+| Customer | [Customer](../model/subjects/party/party/customer.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Contact | [Contact](../model/subjects/party/contact-mechanism/party-contact.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Equipment Category | [Equipment Category](../model/subjects/classification/classification/classification.md) | [Classification](../model/subjects/classification/README.md) |
+| Equipment Model | [Equipment Model](../model/subjects/resource/equipment-model/equipment-model.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Equipment | [Equipment](../model/subjects/resource/equipment-model/equipment.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Meter Reading (Standard) | [Meter Reading](../model/subjects/measurement/usage-record/usage-record.md) | [Measurement and Usage](../model/subjects/measurement/README.md) |
+| Equipment Meter (Standard) | [Equipment Meter](../model/subjects/resource/equipment-model/equipment-meter.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Service Site (Standard) | [Service Site](../model/subjects/location/site/site.md) | [Locations and Sites](../model/subjects/location/README.md) |
+| Service Type | [Service Type](../model/subjects/product/product/service.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Maintenance Requirement (Standard) | [Maintenance Requirement](../model/subjects/resource/equipment-model/maintenance-requirement.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Service Plan (Standard) | [Service Plan](../model/subjects/request/request/service-plan.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Service Work Order (Standard) | [Service Work Order](../model/subjects/work/work-effort/service-work-order.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Warranty or Service Entitlement (Standard) | [Warranty or Service Entitlement](../model/subjects/agreement/agreement/warranty-or-service-entitlement.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Service Level Agreement (Standard) | [Service Level Agreement](../model/subjects/agreement/agreement/service-level-agreement.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Service Level Clock (Standard) | [Service Level Clock](../model/subjects/work/work-effort/service-level-clock.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Technician | [Technician](../model/subjects/workforce/worker/worker.md) | [Workforce](../model/subjects/workforce/README.md) |
+| Skill | [Skill](../model/subjects/workforce/worker/skill.md) | [Workforce](../model/subjects/workforce/README.md) |
+| Technician Skill | [Technician Skill](../model/subjects/workforce/worker/worker-skill.md) | [Workforce](../model/subjects/workforce/README.md) |
+| Skill Requirement | [Skill Requirement](../model/subjects/scheduling/demand/requirement.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Technician Availability (Standard) | [Technician Availability](../model/subjects/resource/resource/availability.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Test Equipment (Enterprise) | [Test Equipment](../model/subjects/resource/equipment-model/equipment.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Service Request Assignment | [Service Request Assignment](../model/subjects/work/work-effort/assignment.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Work Effort | [Work Effort](../model/subjects/work/work-effort/work-effort.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Service Visit (Standard) | [Service Visit](../model/subjects/work/service-event/service-event.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Time Entry | [Time Entry](../model/subjects/workforce/time-entry/time-entry.md) | [Workforce](../model/subjects/workforce/README.md) |
+| Service Outcome and Finding (Standard) | [Service Outcome and Finding](../model/subjects/work/work-effort/outcome.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Inspection Checklist (Standard) | [Inspection Checklist](../model/subjects/quality/quality-plan/quality-plan.md) | [Quality and Inspection](../model/subjects/quality/README.md) |
+| Checklist Item (Standard) | [Checklist Item](../model/subjects/quality/quality-plan/inspection-characteristic.md) | [Quality and Inspection](../model/subjects/quality/README.md) |
+| Service Evidence (Standard) | [Service Evidence](../model/subjects/document/evidence/evidence.md) | [Documents and Evidence](../model/subjects/document/README.md) |
+| Status History | [Status History](../model/subjects/work/status-type/status-history.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Parts Requirement (Standard) | [Parts Requirement](../model/subjects/production/manufacturing-order/material-requirement.md) | [Production](../model/subjects/production/README.md) |
+| Parts Used (Standard) | [Parts Used](../model/subjects/resource/inventory-item/inventory-transaction.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Van Stock (Standard) | [Van Stock](../model/subjects/resource/inventory-item/inventory-item.md) | [Resources and Assets](../model/subjects/resource/README.md) |
+| Return Material Authorization (Enterprise) | [Return Material Authorization](../model/subjects/fulfillment/return/return.md) | [Fulfillment and Logistics](../model/subjects/fulfillment/README.md) |
+| Equipment Agreement | [Equipment Agreement](../model/subjects/agreement/agreement/agreement.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Agreement Role | [Agreement Role](../model/subjects/agreement/agreement/agreement-role.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Agreement Term | [Agreement Term](../model/subjects/agreement/agreement/agreement-term.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Service Quote (Standard) | [Service Quote](../model/subjects/request/quote/quote.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Service Charge (Standard) | [Service Charge](../model/subjects/finance/invoice/charge.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Invoice (Standard) | [Invoice](../model/subjects/finance/invoice/invoice.md) | [Billing and Payments](../model/subjects/finance/README.md) |
 
 ## Concepts applications typically add
 

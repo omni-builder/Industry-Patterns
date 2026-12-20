@@ -5,7 +5,7 @@ title: "Staffing Request"
 
 # Staffing Request
 
-Subject: [Workforce](../README.md). ABE: [Staffing Request](README.md).
+Subject: [Workforce](../README.md).
 
 Specializes: [Demand](../../scheduling/demand/demand.md). Inherit its meaning; apply the refinements below in this context.
 

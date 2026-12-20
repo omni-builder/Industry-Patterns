@@ -5,7 +5,7 @@ title: "Expense"
 
 # Expense
 
-Subject: [Billing and Payments](../README.md). ABE: [Invoice](README.md).
+Subject: [Billing and Payments](../README.md).
 
 ## Definition and detail
 

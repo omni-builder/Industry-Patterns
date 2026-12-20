@@ -4,7 +4,12 @@ Recorded information: documents, notes, evidence, and communications.
 
 Index: [all subjects](../index.md).
 
-## ABEs
+## Entities
 
-- [Evidence](evidence/README.md): 3 concepts
-- [Controlled Document](controlled-document/README.md): 2 concepts
+Each entry is the main entity of a folder; indented beneath it, the entities filed with it.
+
+- [Controlled Document](controlled-document/controlled-document.md)
+  - [Lift Plan](controlled-document/lift-plan.md)
+- [Evidence](evidence/evidence.md)
+  - [Communication](evidence/communication.md)
+  - [Note](evidence/note.md)

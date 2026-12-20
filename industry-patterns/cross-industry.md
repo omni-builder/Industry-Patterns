@@ -358,49 +358,49 @@ For a new industry pattern:
 
 This pattern selects and connects concepts in the [coherent model](../model/README.md). The sections below are views of those definitions. Industry lifecycles, events, baseline rules, and variant choices continue to constrain the selected concepts.
 
-| Source term | Canonical concept | ABE |
+| Source term | Canonical concept | Subject |
 |---|---|---|
-| Party | [Party](../model/subjects/party/party/party.md) | [Party](../model/subjects/party/party/README.md) |
-| Person | [Person](../model/subjects/party/party/person.md) | [Party](../model/subjects/party/party/README.md) |
-| Organization | [Organization](../model/subjects/party/party/organization.md) | [Party](../model/subjects/party/party/README.md) |
-| Party Role | [Party Role](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
-| Party Relationship | [Party Relationship](../model/subjects/party/party/party-relationship.md) | [Party](../model/subjects/party/party/README.md) |
-| Contact Mechanism | [Contact Mechanism](../model/subjects/party/contact-mechanism/contact-mechanism.md) | [Contact Mechanism](../model/subjects/party/contact-mechanism/README.md) |
-| Party Contact | [Party Contact](../model/subjects/party/contact-mechanism/party-contact.md) | [Contact Mechanism](../model/subjects/party/contact-mechanism/README.md) |
-| Geographic Location | [Geographic Location](../model/subjects/location/geographic-location/geographic-location.md) | [Geographic Location](../model/subjects/location/geographic-location/README.md) |
-| Classification Scheme | [Classification Scheme](../model/subjects/classification/classification/classification-scheme.md) | [Classification](../model/subjects/classification/classification/README.md) |
-| Classification | [Classification](../model/subjects/classification/classification/classification.md) | [Classification](../model/subjects/classification/classification/README.md) |
-| Classification Assignment | [Classification Assignment](../model/subjects/classification/classification/classification-assignment.md) | [Classification](../model/subjects/classification/classification/README.md) |
-| Product | [Product](../model/subjects/product/product/product.md) | [Product](../model/subjects/product/product/README.md) |
-| Product Component | [Product Component](../model/subjects/product/product/product-component.md) | [Product](../model/subjects/product/product/README.md) |
-| Service | [Service](../model/subjects/product/product/service.md) | [Product](../model/subjects/product/product/README.md) |
-| Offering | [Offering](../model/subjects/product/offering/offering.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Price | [Price](../model/subjects/product/offering/price.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Agreement | [Agreement](../model/subjects/agreement/agreement/agreement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Agreement Role | [Agreement Role](../model/subjects/agreement/agreement/agreement-role.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Agreement Term | [Agreement Term](../model/subjects/agreement/agreement/agreement-term.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Commitment | [Commitment](../model/subjects/agreement/agreement/commitment.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Entitlement | [Entitlement](../model/subjects/agreement/agreement/entitlement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Subscription | [Subscription](../model/subjects/agreement/agreement/subscription.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Request | [Request](../model/subjects/request/request/request.md) | [Request](../model/subjects/request/request/README.md) |
-| Order | [Order](../model/subjects/request/order/order.md) | [Order](../model/subjects/request/order/README.md) |
-| Order Line | [Order Line](../model/subjects/request/order/order-line.md) | [Order](../model/subjects/request/order/README.md) |
-| Fulfillment | [Fulfillment](../model/subjects/fulfillment/fulfillment/fulfillment.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
-| Business Event | [Business Event](../model/subjects/work/status-type/business-event.md) | [Status Type](../model/subjects/work/status-type/README.md) |
-| Work Effort | [Work Effort](../model/subjects/work/work-effort/work-effort.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Assignment | [Assignment](../model/subjects/work/work-effort/assignment.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Outcome | [Outcome](../model/subjects/work/work-effort/outcome.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Status Type | [Status Type](../model/subjects/work/status-type/status-type.md) | [Status Type](../model/subjects/work/status-type/README.md) |
-| Status Transition | [Status Transition](../model/subjects/work/status-type/status-transition.md) | [Status Type](../model/subjects/work/status-type/README.md) |
-| Status History | [Status History](../model/subjects/work/status-type/status-history.md) | [Status Type](../model/subjects/work/status-type/README.md) |
-| Charge | [Charge](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Invoice | [Invoice](../model/subjects/finance/invoice/invoice.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Invoice Line | [Invoice Line](../model/subjects/finance/invoice/invoice-line.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Payment Allocation | [Payment Allocation](../model/subjects/finance/payment/payment-allocation.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Measure | [Measure](../model/subjects/measurement/measure/measure.md) | [Measure](../model/subjects/measurement/measure/README.md) |
-| Measurement | [Measurement](../model/subjects/measurement/measure/measurement.md) | [Measure](../model/subjects/measurement/measure/README.md) |
-| Analytic Fact | [Analytic Fact](../model/subjects/measurement/measure/analytic-fact.md) | [Measure](../model/subjects/measurement/measure/README.md) |
+| Party | [Party](../model/subjects/party/party/party.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Person | [Person](../model/subjects/party/party/person.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Organization | [Organization](../model/subjects/party/party/organization.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Party Role | [Party Role](../model/subjects/party/party/party-role.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Party Relationship | [Party Relationship](../model/subjects/party/party/party-relationship.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Contact Mechanism | [Contact Mechanism](../model/subjects/party/contact-mechanism/contact-mechanism.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Party Contact | [Party Contact](../model/subjects/party/contact-mechanism/party-contact.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Geographic Location | [Geographic Location](../model/subjects/location/geographic-location/geographic-location.md) | [Locations and Sites](../model/subjects/location/README.md) |
+| Classification Scheme | [Classification Scheme](../model/subjects/classification/classification/classification-scheme.md) | [Classification](../model/subjects/classification/README.md) |
+| Classification | [Classification](../model/subjects/classification/classification/classification.md) | [Classification](../model/subjects/classification/README.md) |
+| Classification Assignment | [Classification Assignment](../model/subjects/classification/classification/classification-assignment.md) | [Classification](../model/subjects/classification/README.md) |
+| Product | [Product](../model/subjects/product/product/product.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Product Component | [Product Component](../model/subjects/product/product/product-component.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Service | [Service](../model/subjects/product/product/service.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Offering | [Offering](../model/subjects/product/offering/offering.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Price | [Price](../model/subjects/product/offering/price.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Agreement | [Agreement](../model/subjects/agreement/agreement/agreement.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Agreement Role | [Agreement Role](../model/subjects/agreement/agreement/agreement-role.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Agreement Term | [Agreement Term](../model/subjects/agreement/agreement/agreement-term.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Commitment | [Commitment](../model/subjects/agreement/agreement/commitment.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Entitlement | [Entitlement](../model/subjects/agreement/agreement/entitlement.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Subscription | [Subscription](../model/subjects/agreement/agreement/subscription.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Request | [Request](../model/subjects/request/request/request.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Order | [Order](../model/subjects/request/order/order.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Order Line | [Order Line](../model/subjects/request/order/order-line.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Fulfillment | [Fulfillment](../model/subjects/fulfillment/fulfillment/fulfillment.md) | [Fulfillment and Logistics](../model/subjects/fulfillment/README.md) |
+| Business Event | [Business Event](../model/subjects/work/status-type/business-event.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Work Effort | [Work Effort](../model/subjects/work/work-effort/work-effort.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Assignment | [Assignment](../model/subjects/work/work-effort/assignment.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Outcome | [Outcome](../model/subjects/work/work-effort/outcome.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Status Type | [Status Type](../model/subjects/work/status-type/status-type.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Status Transition | [Status Transition](../model/subjects/work/status-type/status-transition.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Status History | [Status History](../model/subjects/work/status-type/status-history.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Charge | [Charge](../model/subjects/finance/invoice/charge.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Invoice | [Invoice](../model/subjects/finance/invoice/invoice.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Invoice Line | [Invoice Line](../model/subjects/finance/invoice/invoice-line.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Payment Allocation | [Payment Allocation](../model/subjects/finance/payment/payment-allocation.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Measure | [Measure](../model/subjects/measurement/measure/measure.md) | [Measurement and Usage](../model/subjects/measurement/README.md) |
+| Measurement | [Measurement](../model/subjects/measurement/measure/measurement.md) | [Measurement and Usage](../model/subjects/measurement/README.md) |
+| Analytic Fact | [Analytic Fact](../model/subjects/measurement/measure/analytic-fact.md) | [Measurement and Usage](../model/subjects/measurement/README.md) |
 
 ## Concepts applications typically add
 

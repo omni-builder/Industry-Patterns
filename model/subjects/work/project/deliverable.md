@@ -5,7 +5,7 @@ title: "Deliverable"
 
 # Deliverable
 
-Subject: [Work and Projects](../README.md). ABE: [Project](README.md).
+Subject: [Work and Projects](../README.md).
 
 ## Definition and detail
 

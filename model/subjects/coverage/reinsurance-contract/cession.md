@@ -5,7 +5,7 @@ title: "Cession"
 
 # Cession
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Reinsurance Contract](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 ## Definition and detail
 

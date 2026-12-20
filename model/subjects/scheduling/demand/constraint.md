@@ -5,7 +5,7 @@ title: "Constraint"
 
 # Constraint
 
-Subject: [Scheduling and Reservations](../README.md). ABE: [Demand](README.md).
+Subject: [Scheduling and Reservations](../README.md).
 
 ## Definition and detail
 

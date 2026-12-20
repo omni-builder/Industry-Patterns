@@ -5,7 +5,7 @@ title: "Planned Order"
 
 # Planned Order
 
-Subject: [Production](../README.md). ABE: [Planned Order](README.md).
+Subject: [Production](../README.md).
 
 ## Definition and detail
 

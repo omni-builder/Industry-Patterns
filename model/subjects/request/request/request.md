@@ -5,7 +5,7 @@ title: "Request"
 
 # Request
 
-Subject: [Requests, Quotes, and Orders](../README.md). ABE: [Request](README.md).
+Subject: [Requests, Quotes, and Orders](../README.md).
 
 ## Definition and detail
 

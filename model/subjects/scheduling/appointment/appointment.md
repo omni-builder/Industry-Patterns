@@ -5,7 +5,7 @@ title: "Appointment"
 
 # Appointment
 
-Subject: [Scheduling and Reservations](../README.md). ABE: [Appointment](README.md).
+Subject: [Scheduling and Reservations](../README.md).
 
 Also known as: Service Appointment (Scheduling), Appointment (Health Care), Therapy Appointment (Physical Therapy).
 

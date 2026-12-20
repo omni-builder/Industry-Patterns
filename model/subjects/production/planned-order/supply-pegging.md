@@ -5,7 +5,7 @@ title: "Supply Pegging"
 
 # Supply Pegging
 
-Subject: [Production](../README.md). ABE: [Planned Order](README.md).
+Subject: [Production](../README.md).
 
 ## Definition and detail
 

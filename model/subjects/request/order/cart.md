@@ -5,7 +5,7 @@ title: "Cart"
 
 # Cart
 
-Subject: [Requests, Quotes, and Orders](../README.md). ABE: [Order](README.md).
+Subject: [Requests, Quotes, and Orders](../README.md).
 
 Specializes: [Request](../request/request.md). Inherit its meaning; apply the refinements below in this context.
 

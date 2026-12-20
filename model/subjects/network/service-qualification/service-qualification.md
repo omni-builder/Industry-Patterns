@@ -5,7 +5,7 @@ title: "Service Qualification"
 
 # Service Qualification
 
-Subject: [Service Provisioning and Networks](../README.md). ABE: [Service Qualification](README.md).
+Subject: [Service Provisioning and Networks](../README.md).
 
 ## Definition and detail
 

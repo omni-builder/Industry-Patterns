@@ -5,7 +5,7 @@ title: "Customer Account"
 
 # Customer Account
 
-Subject: [Parties and Roles](../README.md). ABE: [Customer Account](README.md).
+Subject: [Parties and Roles](../README.md).
 
 Also known as: Customer Account (Crane Rental), Customer Profile (Financial Services), Client Account (Professional Services), Corporate Account (Travel).
 

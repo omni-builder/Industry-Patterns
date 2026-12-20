@@ -5,7 +5,7 @@ title: "Equipment Compatibility"
 
 # Equipment Compatibility
 
-Subject: [Resources and Assets](../README.md). ABE: [Equipment Model](README.md).
+Subject: [Resources and Assets](../README.md).
 
 ## Definition and detail
 

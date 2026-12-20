@@ -5,7 +5,7 @@ title: "Sales Return"
 
 # Sales Return
 
-Subject: [Fulfillment and Logistics](../README.md). ABE: [Return](README.md).
+Subject: [Fulfillment and Logistics](../README.md).
 
 Specializes: [Return](return.md). Inherit its meaning; apply the refinements below in this context.
 

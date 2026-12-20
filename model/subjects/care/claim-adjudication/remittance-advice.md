@@ -5,7 +5,7 @@ title: "Remittance Advice"
 
 # Remittance Advice
 
-Subject: [Health Care](../README.md). ABE: [Claim Adjudication](README.md).
+Subject: [Health Care](../README.md).
 
 Also known as: Remittance Advice (Physical Therapy).
 

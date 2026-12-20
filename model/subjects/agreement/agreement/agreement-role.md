@@ -5,7 +5,7 @@ title: "Agreement Role"
 
 # Agreement Role
 
-Subject: [Agreements and Entitlements](../README.md). ABE: [Agreement](README.md).
+Subject: [Agreements and Entitlements](../README.md).
 
 Also known as: Policy Party (Insurance), Subscription Party (Telecommunications).
 

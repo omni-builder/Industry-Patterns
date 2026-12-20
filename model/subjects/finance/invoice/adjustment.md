@@ -5,7 +5,7 @@ title: "Adjustment"
 
 # Adjustment
 
-Subject: [Billing and Payments](../README.md). ABE: [Invoice](README.md).
+Subject: [Billing and Payments](../README.md).
 
 Also known as: Order Adjustment (E-Commerce), Adjustment (Financial Services), Write-down or Write-up (Professional Services), Adjustment (Telecommunications).
 

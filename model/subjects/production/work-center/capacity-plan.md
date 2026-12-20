@@ -5,7 +5,7 @@ title: "Capacity Plan"
 
 # Capacity Plan
 
-Subject: [Production](../README.md). ABE: [Work Center](README.md).
+Subject: [Production](../README.md).
 
 ## Definition and detail
 

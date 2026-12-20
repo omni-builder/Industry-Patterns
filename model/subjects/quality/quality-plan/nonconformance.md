@@ -5,7 +5,7 @@ title: "Nonconformance"
 
 # Nonconformance
 
-Subject: [Quality and Inspection](../README.md). ABE: [Quality Plan](README.md).
+Subject: [Quality and Inspection](../README.md).
 
 ## Definition and detail
 

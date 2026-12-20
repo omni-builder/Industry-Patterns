@@ -5,7 +5,7 @@ title: "Settlement"
 
 # Settlement
 
-Subject: [Billing and Payments](../README.md). ABE: [Payment](README.md).
+Subject: [Billing and Payments](../README.md).
 
 Also known as: Settlement (Financial Services), Settlement (Telecommunications), Supplier Settlement (Travel), Settlement (E-Commerce).
 

@@ -5,7 +5,7 @@ title: "Ancillary Service"
 
 # Ancillary Service
 
-Subject: [Travel](../README.md). ABE: [Scheduled Service](README.md).
+Subject: [Travel](../README.md).
 
 ## Definition and detail
 

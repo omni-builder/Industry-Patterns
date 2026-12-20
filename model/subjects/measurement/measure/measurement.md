@@ -5,7 +5,7 @@ title: "Measurement"
 
 # Measurement
 
-Subject: [Measurement and Usage](../README.md). ABE: [Measure](README.md).
+Subject: [Measurement and Usage](../README.md).
 
 Also known as: Process Measurement (Manufacturing), Performance Measurement (Telecommunications).
 

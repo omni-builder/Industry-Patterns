@@ -5,7 +5,7 @@ title: "Commitment"
 
 # Commitment
 
-Subject: [Agreements and Entitlements](../README.md). ABE: [Agreement](README.md).
+Subject: [Agreements and Entitlements](../README.md).
 
 Also known as: Minimum Term Commitment (Telecommunications).
 

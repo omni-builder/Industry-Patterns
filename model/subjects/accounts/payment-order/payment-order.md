@@ -5,7 +5,7 @@ title: "Payment Order"
 
 # Payment Order
 
-Subject: [Financial Accounts](../README.md). ABE: [Payment Order](README.md).
+Subject: [Financial Accounts](../README.md).
 
 Specializes: [Financial Instruction](../financial-instruction/financial-instruction.md). Inherit its meaning; apply the refinements below in this context.
 

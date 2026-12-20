@@ -5,7 +5,7 @@ title: "Lift Plan"
 
 # Lift Plan
 
-Subject: [Documents and Evidence](../README.md). ABE: [Controlled Document](README.md).
+Subject: [Documents and Evidence](../README.md).
 
 Specializes: [Controlled Document](controlled-document.md). Inherit its meaning; apply the refinements below in this context.
 

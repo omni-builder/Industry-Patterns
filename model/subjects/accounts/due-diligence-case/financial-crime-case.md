@@ -5,7 +5,7 @@ title: "Financial Crime Case"
 
 # Financial Crime Case
 
-Subject: [Financial Accounts](../README.md). ABE: [Due Diligence Case](README.md).
+Subject: [Financial Accounts](../README.md).
 
 Specializes: [Case](../../case/case/case.md). Inherit its meaning; apply the refinements below in this context.
 

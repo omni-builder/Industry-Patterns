@@ -31,6 +31,8 @@ Design adds:
 - Integration
 - Data Model
 
+There is no grouping concept between Capability and Entity. MDE retired its Aggregate Business Entity (ABE) in Method 0.7.0: the capability groups the entities, and composition (an entity's Relationships row, Kind `composition`) says which are parts of others. An entity with parts may have a folder named after it; the folder only keeps the files together.
+
 Architecture currently records durable structural decisions and diagrams but does not define a first-class Module or logical Interface concept.
 
 ## Structural comparison
@@ -38,7 +40,7 @@ Architecture currently records durable structural decisions and diagrams but doe
 | Concern | SID | BIAN | Current MDE | Assessment |
 |---|---|---|---|---|
 | Broad semantic area | Domain | Business Area / Business Domain | Domain | Covered |
-| Mid-level semantic aggregate | **ABE** | Service Domain / business-information groupings play related but different roles | Missing | **Add ABE** |
+| Mid-level semantic aggregate | **ABE** | Service Domain / business-information groupings play related but different roles | None: main entities, with the entities composed with them | Covered without a new concept: a SID ABE maps to a subject, or to a main entity with the entities filed with it |
 | Detailed business concept | Business Entity | Business Object | Entity | Covered |
 | Business ability | Adjacent TM Forum frameworks align capabilities/functions | Business Capability | Capability | Covered |
 | Bounded implementation/function owner | ODA components/functions outside SID proper | **Service Domain** is an atomic functional capacity | Only generic Architecture | **Add Module** |
@@ -50,7 +52,7 @@ Architecture currently records durable structural decisions and diagrams but doe
 | State/lifecycle | Entity status/state patterns | Control Record state machines | Entity states/transitions | Covered |
 | Roles | Party/business roles | Roles/capabilities | Role | Covered |
 | Specialization | UML generalization; abstract Pattern ABEs/BEs | Specialization in metamodel | Only implicit in Entity relationships | **Strengthen** |
-| Aggregate containment | Domain → ABE → ABE/BE | Business structures and Control Record decomposition | Capability currently lists Entities | **ABE should own this layer** |
+| Aggregate containment | Domain → ABE → ABE/BE | Business structures and Control Record decomposition | Capability lists its Entities; composition says which are parts of others | Covered by composition |
 | Relationship semantics | UML associations, cardinality, aggregation/generalization | UML relationships | Relationship prose in Entity | **Strengthen relationship structure** |
 | Pattern abstraction | Patterns domain contains abstract ABEs/BEs requiring specialization | Functional Patterns + Generic Artifacts | Industry Pattern reference only | Useful, but no new application meta-type yet |
 | Specification vs instance | EntitySpec/Entity and CharacteristicSpec/value patterns | Business Object vs contextual Control Record information | Entity spec vs runtime instance is implicit | Covered conceptually; may need clearer declaration |
@@ -64,12 +66,14 @@ SID also has a Patterns domain containing abstract ABEs and Business Entities th
 
 Important ideas for MDE:
 
-1. Domain → ABE → Entity is explicit.
-2. ABE is a first-class modeling construct.
-3. ABEs may nest.
+1. In SID, Domain → ABE → Entity is explicit.
+2. In SID, the ABE is a first-class modeling construct.
+3. In SID, ABEs may nest.
 4. Relationships have formal UML semantics rather than only prose.
 5. Abstract concepts and specialization are explicit.
 6. Generic patterns can be reused across domains.
+
+MDE keeps the purpose of SID's middle level (reasoning at a useful granularity, before going inside the detail) without the construct: it starts from main entities and how they connect, says nesting by composition, and treats an entity's folder as a container only.
 
 ## BIAN observations
 
@@ -102,28 +106,16 @@ Important ideas for MDE:
 
 ## Recommended MDE changes
 
-### 1. Add ABE — high confidence
+### 1. SID's ABE — not a concept in MDE
 
-ABE is the clearest missing requirements modeling concept.
+SID's ABE was first proposed here as a new requirements concept. MDE had such a concept and retired it in Method 0.7.0: it was a type with no file, defined by a folder convention, between the capability and the entity. The capability already groups entities, and composition, which the requirements state, says what is part of what.
 
-Proposed definition:
+What SID's ABE offers is kept in other terms:
 
-> **Aggregate Business Entity (ABE): a first-class semantic aggregate containing a cohesive set of related business concepts at a level between Domain and Entity.**
-
-Proposed hierarchy:
-
-```text
-Domain
-  contains ABE[]
-
-ABE
-  contains ABE[]
-  contains Entity[]
-```
-
-An ABE may contain multiple levels of detail. Strategy selects only the detail required by the application.
-
-ABE should be useful in ordinary application modeling, not only in the Industry Patterns repository.
+- **Main entities first.** Reasoning starts at the main entities (those no composition makes another's part) and how they connect, before going inside one.
+- **Parts by composition.** That an entity belongs to another is its parent's Relationships row, Kind `composition`; nesting is a composition of a composition.
+- **Levels of detail on the main entity.** A main entity's spec states its `## Levels`; Strategy selects only the detail required by the application.
+- **A folder as a container.** An entity with parts may have a folder named after it, holding its spec and its parts'. The folder has no definition of its own. The Industry Patterns catalog files its entities the same way.
 
 ### 2. Add Module — high confidence
 
@@ -144,9 +136,9 @@ Module
 
 A Module is architectural, not a business requirement.
 
-It should not be confused with ABE:
+It should not be confused with a subject or a main entity:
 
-- ABE organizes business meaning.
+- A subject and its entities organize business meaning.
 - Module organizes implementation ownership.
 
 ### 3. Add logical Interface — high confidence
@@ -191,7 +183,7 @@ Without creating a new first-class Relationship concept yet, the Entity relation
 - specialization/generalization;
 - optional effective dating.
 
-This is particularly important for imported reference models and cross-ABE analysis.
+This is particularly important for imported reference models and for analysis across main entities.
 
 ### 5. Make specialization explicit — medium confidence
 
@@ -219,7 +211,7 @@ MDE already has the separate Industry Patterns repository and Strategy can recog
 
 For now, a new application-level `Pattern` concept type would add complexity without a demonstrated need.
 
-Pattern provenance should remain recorded on Domain/ABE/model artifacts.
+Pattern provenance should remain recorded on Domain and model artifacts.
 
 ## Concepts that should NOT be copied directly
 
@@ -233,11 +225,11 @@ MDE already distinguishes entity definitions from runtime instances. Dynamic cha
 
 ### BIAN Control Record
 
-Control Record is central to BIAN's Service Domain pattern, but MDE already has Entity, ABE, Module, state, and operations. Adopting Control Record would impose BIAN's functional architecture unnecessarily.
+Control Record is central to BIAN's Service Domain pattern, but MDE already has Entity, composition, Module, state, and operations. Adopting Control Record would impose BIAN's functional architecture unnecessarily.
 
 ### BIAN Behavior Qualifier
 
-Behavior Qualifiers refine a Service Domain's Control Record and operations. MDE can express comparable detail through Entity operations, ABE detail, Business Rules, and Interface operations.
+Behavior Qualifiers refine a Service Domain's Control Record and operations. MDE can express comparable detail through Entity operations, a main entity's levels of detail, Business Rules, and Interface operations.
 
 ### BIAN Functional Pattern / Action Term
 
@@ -253,8 +245,6 @@ Keep the change small.
 
 ```text
 Domain
-  ↓
-ABE
   ↓
 Entity
 
@@ -288,13 +278,13 @@ Data Model
 
 ```text
 Capability
-  uses → ABE
+  groups → Entity (main entities first)
 
-ABE
-  contains → Entity
+Entity
+  composition → Entity (its parts)
 
 Module
-  implements/owns → ABE / Entity
+  implements/owns → Entity
 
 Module
   provides/requires → Interface
@@ -310,16 +300,17 @@ API Contract
 
 The comparison does not suggest that MDE needs a large number of new concepts.
 
-It suggests **three strong additions**:
+It suggests **two strong additions**:
 
-1. **ABE** — semantic aggregation between Domain and Entity.
-2. **Module** — bounded realization and ownership.
-3. **Interface** — logical contract between Modules or Integrations.
+1. **Module** — bounded realization and ownership.
+2. **Interface** — logical contract between Modules or Integrations.
 
 Two existing areas should be strengthened rather than expanded with new types:
 
-4. Entity relationship semantics.
-5. Entity specialization / abstraction.
+3. Entity relationship semantics, including composition.
+4. Entity specialization / abstraction.
+
+SID's ABE is not among them: MDE retired the ABE in Method 0.7.0, and a SID ABE maps to a subject, or to a main entity with the entities filed with it.
 
 Most other SID and BIAN meta-model constructs can be mapped onto existing MDE concepts or retained as source-specific ideas for the reference-model analyzer.
 

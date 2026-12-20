@@ -5,7 +5,7 @@ title: "Serviceability Rule"
 
 # Serviceability Rule
 
-Subject: [Service Provisioning and Networks](../README.md). ABE: [Service Qualification](README.md).
+Subject: [Service Provisioning and Networks](../README.md).
 
 ## Definition and detail
 

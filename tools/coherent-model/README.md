@@ -9,7 +9,7 @@ node tools/coherent-model/validate.mjs
 node --test tools/coherent-model/*.test.mjs
 ```
 
-The validator checks the [manifest](../../model/model.json) against canonical files, Domain and ABE membership, one ABE home per concept, primary entities, specialization ancestry, source bindings, pattern selections, aliases, and relationship endpoint/status consistency.
+The validator checks the [manifest](../../model/model.json) against canonical files, subject membership, entity placement (each concept in its subject, in a folder named after its main entity; a folder holds only entity pages and has no page of its own), specialization ancestry, source bindings, pattern selections, aliases, and relationship endpoint/status consistency.
 
 It also checks the [requirements registry](../../model/requirements.json): unique paths, domain ownership, requirement type and title, inventory completeness, and use-case operation references. Local inline Markdown links, reference-link destinations, and heading fragments are checked across repository Markdown pages, including discovery indexes, docs, domain requirements, and tools. Fenced code examples, installed dependencies, Git internals, and generated `output/` directories are excluded. External URLs are not fetched. A nonzero exit code indicates a structural or local-link failure.
 

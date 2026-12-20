@@ -5,7 +5,7 @@ title: "Hold"
 
 # Hold
 
-Subject: [Financial Accounts](../README.md). ABE: [Financial Agreement](README.md).
+Subject: [Financial Accounts](../README.md).
 
 ## Definition and detail
 

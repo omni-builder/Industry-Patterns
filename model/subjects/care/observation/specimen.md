@@ -5,7 +5,7 @@ title: "Specimen"
 
 # Specimen
 
-Subject: [Health Care](../README.md). ABE: [Observation](README.md).
+Subject: [Health Care](../README.md).
 
 ## Definition and detail
 

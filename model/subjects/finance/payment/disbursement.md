@@ -5,7 +5,7 @@ title: "Disbursement"
 
 # Disbursement
 
-Subject: [Billing and Payments](../README.md). ABE: [Payment](README.md).
+Subject: [Billing and Payments](../README.md).
 
 Specializes: [Payment](payment.md). Inherit its meaning; apply the refinements below in this context.
 

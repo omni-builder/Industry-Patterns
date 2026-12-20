@@ -5,7 +5,7 @@ title: "Space"
 
 # Space
 
-Subject: [Locations and Sites](../README.md). ABE: [Facility](README.md).
+Subject: [Locations and Sites](../README.md).
 
 ## Definition and detail
 

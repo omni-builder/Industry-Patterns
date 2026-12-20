@@ -5,7 +5,7 @@ title: "Shipment"
 
 # Shipment
 
-Subject: [Fulfillment and Logistics](../README.md). ABE: [Fulfillment](README.md).
+Subject: [Fulfillment and Logistics](../README.md).
 
 Also known as: Transport Movement (Crane Rental), Shipment (E-Commerce).
 

@@ -5,7 +5,7 @@ title: "Release for Service"
 
 # Release for Service
 
-Subject: [Cases and Decisions](../README.md). ABE: [Decision](README.md).
+Subject: [Cases and Decisions](../README.md).
 
 Specializes: [Decision](decision.md). Inherit its meaning; apply the refinements below in this context.
 

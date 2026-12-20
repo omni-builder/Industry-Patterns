@@ -20,7 +20,6 @@ export function validateRequirements(root, model) {
   if (!Array.isArray(requirements)) return { errors: ['Requirements registry must contain an array'], requirements: [] };
   const subjects = new Map(model.subjects.map(d => [d.name, d]));
   const concepts = new Set(model.concepts.map(c => c.path));
-  const abes = new Set(model.abes.map(a => a.path));
   const registered = new Set();
   for (const entry of requirements) {
     if (!entry || typeof entry !== 'object') { errors.push('Invalid requirement entry'); continue; }
@@ -31,9 +30,10 @@ export function validateRequirements(root, model) {
     check(subject && folder, `Unknown requirement subject/type: ${entry.path}`);
     const expected = subject && folder ? path.posix.join(path.posix.dirname(subject.path), folder) + '/' : null;
     check(expected && typeof entry.path === 'string' && entry.path.startsWith(expected), `Wrong requirement owner: ${entry.path}`);
-    check(!concepts.has(entry.path) && !abes.has(entry.path), `Requirement duplicates structural identity: ${entry.path}`);
-    if (entry.relatedAbes !== undefined) {
-      check(Array.isArray(entry.relatedAbes) && entry.relatedAbes.every(a => abes.has(a)), `Unknown capability ABE: ${entry.path}`);
+    check(!concepts.has(entry.path), `Requirement duplicates structural identity: ${entry.path}`);
+    check(entry.relatedAbes === undefined, `Retired relatedAbes: ${entry.path}`);
+    if (entry.relatedEntities !== undefined) {
+      check(Array.isArray(entry.relatedEntities) && entry.relatedEntities.every(a => concepts.has(a)), `Unknown capability entity: ${entry.path}`);
     }
     const file = local(entry.path);
     if (!file || !fs.existsSync(file) || !fs.statSync(file).isFile()) { errors.push(`Missing requirement page: ${entry.path}`); continue; }

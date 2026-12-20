@@ -5,7 +5,7 @@ title: "Fare Component"
 
 # Fare Component
 
-Subject: [Travel](../README.md). ABE: [Booking](README.md).
+Subject: [Travel](../README.md).
 
 ## Definition and detail
 

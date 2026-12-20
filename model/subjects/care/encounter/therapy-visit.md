@@ -5,7 +5,7 @@ title: "Therapy Visit"
 
 # Therapy Visit
 
-Subject: [Health Care](../README.md). ABE: [Encounter](README.md).
+Subject: [Health Care](../README.md).
 
 Specializes: [Encounter](encounter.md). Inherit its meaning; apply the refinements below in this context.
 

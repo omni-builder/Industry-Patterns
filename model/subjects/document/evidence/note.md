@@ -5,7 +5,7 @@ title: "Note"
 
 # Note
 
-Subject: [Documents and Evidence](../README.md). ABE: [Evidence](README.md).
+Subject: [Documents and Evidence](../README.md).
 
 Also known as: Clinical Note (Health Care), Claim Note (Insurance), Therapy Assessment (Physical Therapy), Visit Note (Physical Therapy), Progress Report (Physical Therapy), Discharge Summary (Physical Therapy).
 

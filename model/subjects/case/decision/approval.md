@@ -5,7 +5,7 @@ title: "Approval"
 
 # Approval
 
-Subject: [Cases and Decisions](../README.md). ABE: [Decision](README.md).
+Subject: [Cases and Decisions](../README.md).
 
 Also known as: Plan Approval or Certification (Physical Therapy).
 

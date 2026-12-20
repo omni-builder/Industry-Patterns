@@ -5,7 +5,7 @@ title: "Decision"
 
 # Decision
 
-Subject: [Cases and Decisions](../README.md). ABE: [Decision](README.md).
+Subject: [Cases and Decisions](../README.md).
 
 Also known as: Readiness Review (Crane Rental), Underwriting Decision (Insurance), Fraud Review (E-Commerce).
 

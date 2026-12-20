@@ -5,7 +5,7 @@ title: "Claim Assessment"
 
 # Claim Assessment
 
-Subject: [Insurance Coverage and Claims](../README.md). ABE: [Coverage](README.md).
+Subject: [Insurance Coverage and Claims](../README.md).
 
 ## Definition and detail
 

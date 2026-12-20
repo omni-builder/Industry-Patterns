@@ -5,7 +5,7 @@ title: "Care Plan"
 
 # Care Plan
 
-Subject: [Health Care](../README.md). ABE: [Care Plan](README.md).
+Subject: [Health Care](../README.md).
 
 ## Definition and detail
 

@@ -5,7 +5,7 @@ title: "System of Record Assignment"
 
 # System of Record Assignment
 
-Subject: [Information Governance](../README.md). ABE: [System](README.md).
+Subject: [Information Governance](../README.md).
 
 ## Definition and detail
 

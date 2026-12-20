@@ -5,7 +5,7 @@ title: "Observation"
 
 # Observation
 
-Subject: [Health Care](../README.md). ABE: [Observation](README.md).
+Subject: [Health Care](../README.md).
 
 Specializes: [Measurement](../../measurement/measure/measurement.md). Inherit its meaning; apply the refinements below in this context.
 

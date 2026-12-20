@@ -5,7 +5,7 @@ title: "Interconnect Agreement"
 
 # Interconnect Agreement
 
-Subject: [Service Provisioning and Networks](../README.md). ABE: [Interconnect Agreement](README.md).
+Subject: [Service Provisioning and Networks](../README.md).
 
 Specializes: [Agreement](../../agreement/agreement/agreement.md). Inherit its meaning; apply the refinements below in this context.
 

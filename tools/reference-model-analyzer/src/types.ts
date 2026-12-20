@@ -121,7 +121,7 @@ export type MdeCatalog = {
     interfaces: ReferenceInterface[];
     warnings: string[];
 };
-export type MatchClassification = 'match' | 'specialization' | 'extension' | 'candidate-abe' | 'candidate-entity' | 'source-specific' | 'conflict';
+export type MatchClassification = 'match' | 'specialization' | 'extension' | 'candidate-main-entity' | 'candidate-entity' | 'source-specific' | 'conflict';
 export type AnalysisMatch = {
     source: {
         system: string;

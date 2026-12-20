@@ -5,7 +5,7 @@ title: "Dunning Plan"
 
 # Dunning Plan
 
-Subject: [Billing and Payments](../README.md). ABE: [Collection Case](README.md).
+Subject: [Billing and Payments](../README.md).
 
 ## Definition and detail
 

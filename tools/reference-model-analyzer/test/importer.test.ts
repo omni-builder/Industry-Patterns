@@ -138,7 +138,8 @@ test('coherent catalog loads canonical paths, logical attributes and relationshi
     const businessAliases = JSON.parse(await readFile(path.resolve(tool, '../../model/terminology-aliases.json'), 'utf8')).aliases;
     const m = await loadCatalog(manifestPath);
     assert.deepEqual(m.concepts.map(c => c.path).sort(), manifest.concepts.map((c: { path: string }) => c.path).sort());
-    assert.deepEqual(m.abes.map(a => a.path).sort(), manifest.abes.map((a: { path: string }) => a.path).sort());
+    // Each entity folder is a comparison context, named after its main entity.
+    assert.deepEqual(m.abes.map(a => a.path).sort(), [...new Set(manifest.concepts.map((c: { path: string }) => { const d = path.posix.dirname(c.path); return `${d}/${path.posix.basename(d)}.md`; }))].sort());
     for (const alias of businessAliases) {
         assert.ok(m.concepts.find(c => c.path === alias.canonical)?.scopedAliases?.some(a => a.term === alias.term && a.source === alias.source), `Missing business alias: ${alias.term} (${alias.source})`);
     }

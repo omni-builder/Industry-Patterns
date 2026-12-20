@@ -5,7 +5,7 @@ title: "Offering"
 
 # Offering
 
-Subject: [Products, Offerings, and Prices](../README.md). ABE: [Offering](README.md).
+Subject: [Products, Offerings, and Prices](../README.md).
 
 Also known as: Rental Offering (Crane Rental), Offering (E-Commerce), Financial Offering (Financial Services), Insurance Offering (Insurance), Product Offering (Telecommunications).
 

@@ -631,78 +631,78 @@ The order-to-cash slice is written (see [Candidate capabilities and use cases](#
 
 This pattern selects and connects concepts in the [coherent model](../model/README.md). The sections below are views of those definitions. Follow the canonical business definitions for relationships, roles, lifecycles, events, and rules; use the variant guidance here to select the relevant detail.
 
-| Source term | Canonical concept | ABE |
+| Source term | Canonical concept | Subject |
 |---|---|---|
-| Telecommunications Product | [Telecommunications Product](../model/subjects/product/product/product.md) | [Product](../model/subjects/product/product/README.md) |
-| Product Version | [Product Version](../model/subjects/product/product/product-version.md) | [Product](../model/subjects/product/product/README.md) |
-| Product Offering | [Product Offering](../model/subjects/product/offering/offering.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Product Offering Price | [Product Offering Price](../model/subjects/product/offering/price.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Eligibility Rule | [Eligibility Rule](../model/subjects/product/offering/offering-condition.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Product Component | [Product Component](../model/subjects/product/product/product-component.md) | [Product](../model/subjects/product/product/README.md) |
-| Channel | [Channel](../model/subjects/product/offering/channel.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Service Specification | [Service Specification](../model/subjects/network/service-specification/service-specification.md) | [Service Specification](../model/subjects/network/service-specification/README.md) |
-| Resource Specification | [Resource Specification](../model/subjects/network/service-specification/resource-specification.md) | [Service Specification](../model/subjects/network/service-specification/README.md) |
-| Customer | [Customer](../model/subjects/party/party/customer.md) | [Party](../model/subjects/party/party/README.md) |
-| Customer Account | [Customer Account](../model/subjects/party/customer-account/customer-account.md) | [Customer Account](../model/subjects/party/customer-account/README.md) |
-| Billing Account | [Billing Account](../model/subjects/finance/invoice/billing-account.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Customer Agreement | [Customer Agreement](../model/subjects/agreement/agreement/agreement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Subscription | [Subscription](../model/subjects/agreement/agreement/subscription.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Subscription Party | [Subscription Party](../model/subjects/agreement/agreement/agreement-role.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Minimum Term Commitment | [Minimum Term Commitment](../model/subjects/agreement/agreement/commitment.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Product Instance | [Product Instance](../model/subjects/product/product-instance/product-instance.md) | [Product Instance](../model/subjects/product/product-instance/README.md) |
-| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Request](../model/subjects/request/request/README.md) |
-| Service Location | [Service Location](../model/subjects/location/site/site.md) | [Site](../model/subjects/location/site/README.md) |
-| Service Qualification | [Service Qualification](../model/subjects/network/service-qualification/service-qualification.md) | [Service Qualification](../model/subjects/network/service-qualification/README.md) |
-| Qualification Result | [Qualification Result](../model/subjects/network/service-qualification/qualification-result.md) | [Service Qualification](../model/subjects/network/service-qualification/README.md) |
-| Serviceability Rule | [Serviceability Rule](../model/subjects/network/service-qualification/serviceability-rule.md) | [Service Qualification](../model/subjects/network/service-qualification/README.md) |
-| Telecommunications Quote | [Telecommunications Quote](../model/subjects/request/quote/quote.md) | [Quote](../model/subjects/request/quote/README.md) |
-| Product Order | [Product Order](../model/subjects/request/order/product-order.md) | [Order](../model/subjects/request/order/README.md) |
-| Product Order Item | [Product Order Item](../model/subjects/request/order/product-order-item.md) | [Order](../model/subjects/request/order/README.md) |
-| Service Order | [Service Order](../model/subjects/network/service-order/service-order.md) | [Service Order](../model/subjects/network/service-order/README.md) |
-| Service Order Item | [Service Order Item](../model/subjects/network/service-order/service-order-item.md) | [Service Order](../model/subjects/network/service-order/README.md) |
-| Resource Order | [Resource Order](../model/subjects/network/service-order/resource-order.md) | [Service Order](../model/subjects/network/service-order/README.md) |
-| Port Request | [Port Request](../model/subjects/network/service-order/port-request.md) | [Service Order](../model/subjects/network/service-order/README.md) |
-| Service Instance | [Service Instance](../model/subjects/network/service-instance/service-instance.md) | [Service Instance](../model/subjects/network/service-instance/README.md) |
-| Customer-Facing Service | [Customer-Facing Service](../model/subjects/network/service-instance/customer-facing-service.md) | [Service Instance](../model/subjects/network/service-instance/README.md) |
-| Resource-Facing Service | [Resource-Facing Service](../model/subjects/network/service-instance/resource-facing-service.md) | [Service Instance](../model/subjects/network/service-instance/README.md) |
-| Service Characteristic | [Service Characteristic](../model/subjects/network/service-instance/service-characteristic.md) | [Service Instance](../model/subjects/network/service-instance/README.md) |
-| Network Resource | [Network Resource](../model/subjects/network/network-resource/network-resource.md) | [Network Resource](../model/subjects/network/network-resource/README.md) |
-| Network Component | [Network Component](../model/subjects/network/network-resource/network-component.md) | [Network Resource](../model/subjects/network/network-resource/README.md) |
-| Network Endpoint | [Network Endpoint](../model/subjects/network/network-resource/network-endpoint.md) | [Network Resource](../model/subjects/network/network-resource/README.md) |
-| Circuit | [Circuit](../model/subjects/network/network-resource/circuit.md) | [Network Resource](../model/subjects/network/network-resource/README.md) |
-| Network Connection | [Network Connection](../model/subjects/network/network-resource/network-connection.md) | [Network Resource](../model/subjects/network/network-resource/README.md) |
-| Service-Resource Assignment | [Service-Resource Assignment](../model/subjects/network/service-instance/service-resource-assignment.md) | [Service Instance](../model/subjects/network/service-instance/README.md) |
-| Communication Identifier | [Communication Identifier](../model/subjects/network/network-resource/communication-identifier.md) | [Network Resource](../model/subjects/network/network-resource/README.md) |
-| SIM Profile | [SIM Profile](../model/subjects/network/network-resource/sim-profile.md) | [Network Resource](../model/subjects/network/network-resource/README.md) |
-| Resource Reservation | [Resource Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Reservation](../model/subjects/scheduling/reservation/README.md) |
-| Provisioning Task | [Provisioning Task](../model/subjects/work/work-effort/work-effort.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Field Work Order | [Field Work Order](../model/subjects/work/work-effort/work-order.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
-| Service Configuration | [Service Configuration](../model/subjects/network/service-activation/service-configuration.md) | [Service Activation](../model/subjects/network/service-activation/README.md) |
-| Activation Test | [Activation Test](../model/subjects/network/service-activation/activation-test.md) | [Service Activation](../model/subjects/network/service-activation/README.md) |
-| Service Activation | [Service Activation](../model/subjects/network/service-activation/service-activation.md) | [Service Activation](../model/subjects/network/service-activation/README.md) |
-| Trouble Ticket | [Trouble Ticket](../model/subjects/case/case/case.md) | [Case](../model/subjects/case/case/README.md) |
-| Alarm | [Alarm](../model/subjects/network/outage/alarm.md) | [Outage](../model/subjects/network/outage/README.md) |
-| Service Impact | [Service Impact](../model/subjects/network/outage/service-impact.md) | [Outage](../model/subjects/network/outage/README.md) |
-| Performance Measurement | [Performance Measurement](../model/subjects/measurement/measure/measurement.md) | [Measure](../model/subjects/measurement/measure/README.md) |
-| Service Level Agreement | [Service Level Agreement](../model/subjects/agreement/agreement/service-level-agreement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Outage | [Outage](../model/subjects/network/outage/outage.md) | [Outage](../model/subjects/network/outage/README.md) |
-| Usage Event | [Usage Event](../model/subjects/measurement/usage-record/usage-record.md) | [Usage Record](../model/subjects/measurement/usage-record/README.md) |
-| Mediation Record | [Mediation Record](../model/subjects/measurement/usage-record/usage-record.md) | [Usage Record](../model/subjects/measurement/usage-record/README.md) |
-| Rating Rule | [Rating Rule](../model/subjects/product/offering/price-rule.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Rated Usage | [Rated Usage](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Allowance or Bucket | [Allowance or Bucket](../model/subjects/agreement/agreement/allowance-or-bucket.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Charge | [Charge](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Invoice | [Invoice](../model/subjects/finance/invoice/invoice.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Adjustment | [Adjustment](../model/subjects/finance/invoice/adjustment.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Billing Dispute | [Billing Dispute](../model/subjects/case/case/dispute.md) | [Case](../model/subjects/case/case/README.md) |
-| Dunning Treatment | [Dunning Treatment](../model/subjects/finance/collection-case/collection-case.md) | [Collection Case](../model/subjects/finance/collection-case/README.md) |
-| Dunning Plan | [Dunning Plan](../model/subjects/finance/collection-case/dunning-plan.md) | [Collection Case](../model/subjects/finance/collection-case/README.md) |
-| Payment Arrangement | [Payment Arrangement](../model/subjects/finance/collection-case/payment-arrangement.md) | [Collection Case](../model/subjects/finance/collection-case/README.md) |
-| Interconnect Agreement | [Interconnect Agreement](../model/subjects/network/interconnect-agreement/interconnect-agreement.md) | [Interconnect Agreement](../model/subjects/network/interconnect-agreement/README.md) |
-| Partner Service | [Partner Service](../model/subjects/network/interconnect-agreement/partner-service.md) | [Interconnect Agreement](../model/subjects/network/interconnect-agreement/README.md) |
-| Partner Usage | [Partner Usage](../model/subjects/network/interconnect-agreement/partner-usage.md) | [Interconnect Agreement](../model/subjects/network/interconnect-agreement/README.md) |
-| Settlement | [Settlement](../model/subjects/finance/payment/settlement.md) | [Payment](../model/subjects/finance/payment/README.md) |
+| Telecommunications Product | [Telecommunications Product](../model/subjects/product/product/product.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Product Version | [Product Version](../model/subjects/product/product/product-version.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Product Offering | [Product Offering](../model/subjects/product/offering/offering.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Product Offering Price | [Product Offering Price](../model/subjects/product/offering/price.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Eligibility Rule | [Eligibility Rule](../model/subjects/product/offering/offering-condition.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Product Component | [Product Component](../model/subjects/product/product/product-component.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Channel | [Channel](../model/subjects/product/offering/channel.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Service Specification | [Service Specification](../model/subjects/network/service-specification/service-specification.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Resource Specification | [Resource Specification](../model/subjects/network/service-specification/resource-specification.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Customer | [Customer](../model/subjects/party/party/customer.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Customer Account | [Customer Account](../model/subjects/party/customer-account/customer-account.md) | [Parties and Roles](../model/subjects/party/README.md) |
+| Billing Account | [Billing Account](../model/subjects/finance/invoice/billing-account.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Customer Agreement | [Customer Agreement](../model/subjects/agreement/agreement/agreement.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Subscription | [Subscription](../model/subjects/agreement/agreement/subscription.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Subscription Party | [Subscription Party](../model/subjects/agreement/agreement/agreement-role.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Minimum Term Commitment | [Minimum Term Commitment](../model/subjects/agreement/agreement/commitment.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Product Instance | [Product Instance](../model/subjects/product/product-instance/product-instance.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Service Location | [Service Location](../model/subjects/location/site/site.md) | [Locations and Sites](../model/subjects/location/README.md) |
+| Service Qualification | [Service Qualification](../model/subjects/network/service-qualification/service-qualification.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Qualification Result | [Qualification Result](../model/subjects/network/service-qualification/qualification-result.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Serviceability Rule | [Serviceability Rule](../model/subjects/network/service-qualification/serviceability-rule.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Telecommunications Quote | [Telecommunications Quote](../model/subjects/request/quote/quote.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Product Order | [Product Order](../model/subjects/request/order/product-order.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Product Order Item | [Product Order Item](../model/subjects/request/order/product-order-item.md) | [Requests, Quotes, and Orders](../model/subjects/request/README.md) |
+| Service Order | [Service Order](../model/subjects/network/service-order/service-order.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Service Order Item | [Service Order Item](../model/subjects/network/service-order/service-order-item.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Resource Order | [Resource Order](../model/subjects/network/service-order/resource-order.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Port Request | [Port Request](../model/subjects/network/service-order/port-request.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Service Instance | [Service Instance](../model/subjects/network/service-instance/service-instance.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Customer-Facing Service | [Customer-Facing Service](../model/subjects/network/service-instance/customer-facing-service.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Resource-Facing Service | [Resource-Facing Service](../model/subjects/network/service-instance/resource-facing-service.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Service Characteristic | [Service Characteristic](../model/subjects/network/service-instance/service-characteristic.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Network Resource | [Network Resource](../model/subjects/network/network-resource/network-resource.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Network Component | [Network Component](../model/subjects/network/network-resource/network-component.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Network Endpoint | [Network Endpoint](../model/subjects/network/network-resource/network-endpoint.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Circuit | [Circuit](../model/subjects/network/network-resource/circuit.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Network Connection | [Network Connection](../model/subjects/network/network-resource/network-connection.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Service-Resource Assignment | [Service-Resource Assignment](../model/subjects/network/service-instance/service-resource-assignment.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Communication Identifier | [Communication Identifier](../model/subjects/network/network-resource/communication-identifier.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| SIM Profile | [SIM Profile](../model/subjects/network/network-resource/sim-profile.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Resource Reservation | [Resource Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Scheduling and Reservations](../model/subjects/scheduling/README.md) |
+| Provisioning Task | [Provisioning Task](../model/subjects/work/work-effort/work-effort.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Field Work Order | [Field Work Order](../model/subjects/work/work-effort/work-order.md) | [Work and Projects](../model/subjects/work/README.md) |
+| Service Configuration | [Service Configuration](../model/subjects/network/service-activation/service-configuration.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Activation Test | [Activation Test](../model/subjects/network/service-activation/activation-test.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Service Activation | [Service Activation](../model/subjects/network/service-activation/service-activation.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Trouble Ticket | [Trouble Ticket](../model/subjects/case/case/case.md) | [Cases and Decisions](../model/subjects/case/README.md) |
+| Alarm | [Alarm](../model/subjects/network/outage/alarm.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Service Impact | [Service Impact](../model/subjects/network/outage/service-impact.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Performance Measurement | [Performance Measurement](../model/subjects/measurement/measure/measurement.md) | [Measurement and Usage](../model/subjects/measurement/README.md) |
+| Service Level Agreement | [Service Level Agreement](../model/subjects/agreement/agreement/service-level-agreement.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Outage | [Outage](../model/subjects/network/outage/outage.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Usage Event | [Usage Event](../model/subjects/measurement/usage-record/usage-record.md) | [Measurement and Usage](../model/subjects/measurement/README.md) |
+| Mediation Record | [Mediation Record](../model/subjects/measurement/usage-record/usage-record.md) | [Measurement and Usage](../model/subjects/measurement/README.md) |
+| Rating Rule | [Rating Rule](../model/subjects/product/offering/price-rule.md) | [Products, Offerings, and Prices](../model/subjects/product/README.md) |
+| Rated Usage | [Rated Usage](../model/subjects/finance/invoice/charge.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Allowance or Bucket | [Allowance or Bucket](../model/subjects/agreement/agreement/allowance-or-bucket.md) | [Agreements and Entitlements](../model/subjects/agreement/README.md) |
+| Charge | [Charge](../model/subjects/finance/invoice/charge.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Invoice | [Invoice](../model/subjects/finance/invoice/invoice.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Adjustment | [Adjustment](../model/subjects/finance/invoice/adjustment.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Billing Dispute | [Billing Dispute](../model/subjects/case/case/dispute.md) | [Cases and Decisions](../model/subjects/case/README.md) |
+| Dunning Treatment | [Dunning Treatment](../model/subjects/finance/collection-case/collection-case.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Dunning Plan | [Dunning Plan](../model/subjects/finance/collection-case/dunning-plan.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Payment Arrangement | [Payment Arrangement](../model/subjects/finance/collection-case/payment-arrangement.md) | [Billing and Payments](../model/subjects/finance/README.md) |
+| Interconnect Agreement | [Interconnect Agreement](../model/subjects/network/interconnect-agreement/interconnect-agreement.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Partner Service | [Partner Service](../model/subjects/network/interconnect-agreement/partner-service.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Partner Usage | [Partner Usage](../model/subjects/network/interconnect-agreement/partner-usage.md) | [Service Provisioning and Networks](../model/subjects/network/README.md) |
+| Settlement | [Settlement](../model/subjects/finance/payment/settlement.md) | [Billing and Payments](../model/subjects/finance/README.md) |
 
 ## Concepts applications typically add
 

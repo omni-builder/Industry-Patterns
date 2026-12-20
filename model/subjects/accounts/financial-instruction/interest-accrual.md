@@ -5,7 +5,7 @@ title: "Interest Accrual"
 
 # Interest Accrual
 
-Subject: [Financial Accounts](../README.md). ABE: [Financial Instruction](README.md).
+Subject: [Financial Accounts](../README.md).
 
 ## Definition and detail
 

@@ -5,7 +5,7 @@ title: "Merge/Split History"
 
 # Merge/Split History
 
-Subject: [Information Governance](../README.md). ABE: [External Identifier](README.md).
+Subject: [Information Governance](../README.md).
 
 ## Definition and detail
 

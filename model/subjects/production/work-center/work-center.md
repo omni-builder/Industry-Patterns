@@ -5,7 +5,7 @@ title: "Work Center"
 
 # Work Center
 
-Subject: [Production](../README.md). ABE: [Work Center](README.md).
+Subject: [Production](../README.md).
 
 Specializes: [Resource](../../resource/resource/resource.md). Inherit its meaning; apply the refinements below in this context.
 
