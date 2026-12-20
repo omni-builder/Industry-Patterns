@@ -24,3 +24,8 @@ Logical attributes: Scheme Identifier; Scheme Name; Scheme Version; Scheme Statu
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
 | Classification Scheme | contains | [Classification](classification.md) | 1:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+
+## Integrity rules
+
+1. A published scheme version is not edited: adding, renaming, or retiring categories publishes a new version with its own effective date.
+2. A scheme states whether its categories are mutually exclusive for a subject, since assignment rules depend on it.

@@ -34,6 +34,8 @@ Logical attributes: Application Identifier; Application Number; Application Type
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| Applicant (review) | submits | Product Application | 1:M | [financial-services](../../../../industry-patterns/financial-services.md) |
-| Applicant (review) | submits | Insurance Application | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
+| [Applicant](../../party/party/party.md) | submits | Product Application | 1:M | [financial-services](../../../../industry-patterns/financial-services.md) |
+| [Applicant](../../party/party/party-role.md) | submits | Insurance Application | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
 | Insurance Application | describes | [Risk Item](../../coverage/underwriting-case/risk-item.md) | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
+| Product Application | establishes | [Financial Agreement](../../accounts/financial-agreement/financial-agreement.md) | 1:0..M | [financial-services](../../../../industry-patterns/financial-services.md) |
+| Product Application | triggers | [Due Diligence Case](../../accounts/due-diligence-case/due-diligence-case.md) | 1:0..1 | [financial-services](../../../../industry-patterns/financial-services.md) |

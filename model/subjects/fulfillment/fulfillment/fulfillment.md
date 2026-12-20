@@ -32,7 +32,8 @@ Logical attributes: Fulfillment Identifier; Fulfillment Type; Fulfillment Status
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| Fulfillment | satisfies | Order Line or Commitment (review) | M:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+| Fulfillment | satisfies | [Order Line](../../request/order/order-line.md) | M:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+| Fulfillment | satisfies | [Commitment](../../agreement/agreement/commitment.md) | M:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
 | Service Delivery | occurs within | Encounter, Episode, or Case (review) | M:1 | [health-care](../../../../industry-patterns/health-care.md) |
 | Service Delivery | produces | [Charge](../../finance/invoice/charge.md) | 1:M | [health-care](../../../../industry-patterns/health-care.md) |
 | [Travel Document](../../travel/travel-document/travel-document.md) | authorizes | Fulfillment | 1:M | [travel](../../../../industry-patterns/travel.md) |

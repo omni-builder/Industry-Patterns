@@ -11,3 +11,4 @@ Subject: [Fulfillment and Logistics](../README.md). Primary entity: [Return](ret
 
 - [Return](return.md) (primary)
 - [Return Line](return-line.md)
+- [Sales Return](sales-return.md)

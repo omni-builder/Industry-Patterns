@@ -10,3 +10,4 @@ Subject: [Financial Accounts](../README.md). Primary entity: [Financial Institut
 ## Entities
 
 - [Financial Institution](financial-institution.md) (primary)
+- [Business Day Calendar](business-day-calendar.md)

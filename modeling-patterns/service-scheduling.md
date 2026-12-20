@@ -40,45 +40,79 @@ Examples include physical therapy visits, chiropractic treatment, lawn mowing, s
 
 Canonical concept: [Service](../model/subjects/product/product/service.md).
 
+What is to be delivered (a therapy visit type, a lawn cut, an annual crane inspection); its definition carries the default duration and the requirements every occurrence inherits.
+
 ### Service Request
 
 Canonical concept: [Service Request](../model/subjects/request/request/service-request.md).
+
+Demand that arises when the need does: a breakdown call, an ad-hoc booking. It is assessed (urgency, entitlement, feasibility) before it becomes Demand.
 
 ### Service Plan
 
 Canonical concept: [Service Plan](../model/subjects/request/request/service-plan.md).
 
+A governing plan that generates Demand over time (twice weekly for six weeks, every 250 operating hours); it stays in force and is paused, changed, or ended, rather than disappearing once appointments exist.
+
 ### Demand
 
 Canonical concept: [Demand](../model/subjects/scheduling/demand/demand.md).
+
+The unit the scheduler works on: one occurrence of need with its window, priority, and requirements, whatever created it.
 
 ### Resource
 
 Canonical concept: [Resource](../model/subjects/resource/resource/resource.md).
 
+Anything with limited capacity that can be allocated: a person, team, room, vehicle, crane, or device.
+
 ### Requirement
 
 Canonical concept: [Requirement](../model/subjects/scheduling/demand/requirement.md).
+
+What a Demand needs from the resources serving it (a skill, a capacity, a room type, a certification), stated as hard or soft.
 
 ### Capability
 
 Canonical concept: [Resource Capability](../model/subjects/resource/resource/resource-capability.md).
 
+What a resource can do, with its effective dates and evidence; matching it to Requirements is one of the scheduling constraints.
+
 ### Availability
 
 Canonical concept: [Availability](../model/subjects/resource/resource/availability.md).
+
+When a resource can be used, derived from its working schedule less reservations and absences; it is calculated, not set by hand.
 
 ### Constraint
 
 Canonical concept: [Constraint](../model/subjects/scheduling/demand/constraint.md).
 
+A business rule a schedule must satisfy (hard) or should prefer (soft): time windows, travel, workload limits, continuity of provider.
+
 ### Assignment
 
 Canonical concept: [Assignment](../model/subjects/work/work-effort/assignment.md).
 
+The planned allocation of resources to a Demand, checked against every hard constraint; it is not proof that the service happened.
+
 ### Service Event
 
 Canonical concept: [Service Event](../model/subjects/work/service-event/service-event.md).
+
+What actually happened: arrival, start, end, who attended, and the result; it closes the Demand and is the basis for billing and outcome tracking.
+
+### Reservation
+
+Canonical concept: [Reservation](../model/subjects/scheduling/reservation/reservation.md).
+
+A hold on a resource's capacity for a Demand, tentative or confirmed; confirmed reservations are what availability is reduced by, and a resource never carries a status "reserved".
+
+### Schedule
+
+Canonical concept: [Schedule](../model/subjects/scheduling/appointment/schedule.md).
+
+The published working pattern of a resource, service, or location from which availability starts; revising it lists the bookings it displaces instead of cancelling them silently.
 
 ## Recurring service
 
@@ -134,30 +168,13 @@ Availability and suitability are different dimensions:
 
 ## Dynamic configuration
 
-The core product should not hard-code industry scheduling rules.
+Scheduling rules differ by organization and change over time, so they are business data, not fixed facts of the model. The stable concepts are Demand, Resource, Requirement, Constraint, Availability, Reservation, Assignment, Service Event, and Recurrence; each business states its own:
 
-The stable runtime should understand only the generic concepts: Demand, Resource, Requirement, Constraint, Availability, Assignment, Service Event, and Recurrence.
-
-Business configuration defines the changing semantics:
-
-```text
-Core Runtime
-  Scheduling Engine
-  Recurrence Engine
-  Constraint Evaluation
-  Resource Model
-  Demand Model
-          ↑
-Business Configuration
-  Resource Types
-  Capabilities
-  Demand Types
-  Requirement Types
-  Constraint Rules
-  Scheduling Policies
-  Preferences
-  Scoring / Priorities
-```
+- resource types and capabilities;
+- demand types and the requirements each carries;
+- constraint rules, marked hard or soft;
+- scheduling policies (booking horizon, lead time, overbooking, cancellation);
+- preferences and the priority among them.
 
 Examples of configuration-time rules:
 
@@ -169,13 +186,13 @@ Examples of configuration-time rules:
 - a boardroom request requires capacity for at least twelve people and video conferencing;
 - preserve the same provider for a recurring series when possible.
 
-Configuration should be versioned where rule changes can affect future or explain past assignments.
+Rules are effective-dated where a change can affect future assignments or must explain past ones.
 
 ## AI configuration role
 
-AI should primarily configure and evolve the explicit business model rather than act as an opaque scheduler.
+AI should state and evolve the explicit business rules rather than act as an opaque scheduler.
 
-A user may describe operations conversationally. AI translates that description into explicit configuration for review and execution.
+A user may describe operations conversationally. AI translates that description into explicit rules for the business to review.
 
 Example:
 
@@ -202,13 +219,11 @@ Preferences
   Prefer stable recurring time
 ```
 
-The deterministic runtime executes the resulting configuration and should be able to explain why an Assignment was accepted, rejected, or preferred.
+Each Assignment should then be explainable: which rules accepted it, rejected the alternatives, or made it preferred.
 
-## Operational questions and dashboard guidance
+## Operational questions and measures
 
-A role's primary Page should not merely mirror entities. Its purpose is to expose the factors that determine success for that role.
-
-For scheduling and service operations, useful critical-success perspectives include:
+Each role in a scheduling operation is judged by a few factors; the measures that matter follow from them, not from the list of concepts. Useful critical-success perspectives include:
 
 - **Flow:** backlog, aging work, urgent unscheduled demand;
 - **Bottlenecks:** scarce capabilities, constrained locations, unavailable equipment, congested periods;
@@ -218,47 +233,7 @@ For scheduling and service operations, useful critical-success perspectives incl
 - **Forward risk:** future demand versus supply, emerging capability shortages, recurring commitments that exceed capacity;
 - **Economics:** revenue, margin, billable utilization, resource return, maintenance cost, downtime, cash-flow implications where relevant.
 
-The conceptual design sequence is:
-
-```text
-Role
-  ↓
-Responsibilities / Goals
-  ↓
-Critical Success Factors
-  ↓
-Management Questions
-  ↓
-Measures / Signals
-  ↓
-Primary Page
-```
-
-A dashboard remains a Page, not a separate first-class concept. A Role may identify a Page as its application entry point.
-
-## Prototype implementation guidance
-
-For fast prototyping, keep the domain model and data independent of a production database.
-
-Recommended shape:
-
-```text
-MDE Model Definition
-        +
-JSON Instance Data
-        ↓
-In-Memory Query Layer
-        ↓
-Generated SQL / Derived Views
-        ↓
-Prototype Pages
-```
-
-JSON can remain the prototype data source. A SQL engine such as DuckDB can query JSON directly, infer structure, or use column definitions generated from the MDE model. Physical database tables are not required for the prototype.
-
-The MDE model remains the authoritative schema. Derived concepts such as backlog, utilization, bottleneck, capacity shortfall, schedule risk, and ROI should normally be calculated by queries or views rather than stored as primary entities.
-
-This supports rapid AI-driven changes to the model, data, rules, and pages while preserving powerful analytical queries.
+Derive measures in this order: role → responsibilities and goals → critical success factors → management questions → [Measures](../model/subjects/measurement/measure/measure.md). Backlog, utilization, bottleneck, capacity shortfall, and schedule risk are derived measures with lineage to the operational records, not concepts of their own.
 
 ## Example bindings
 
@@ -297,7 +272,21 @@ Demand             -> Meeting / Event Need
 Resource           -> Room
 Capability         -> Capacity / Layout / AV / Accessibility
 Availability       -> Reservable Time
-Assignment         -> Reservation
+Reservation        -> Room Booking
+```
+
+### Crane rental
+
+See the [crane rental pattern](../industry-patterns/crane-rental-orchestration.md).
+
+```text
+Service Request    -> Lift Request
+Demand             -> Job Order and its Resource Requirements
+Resource           -> Crane Asset / Component / Operator / Rigger
+Capability         -> Capacity Class / Configuration / Operator Certification
+Reservation        -> Crane Reservation (tentative against a quote, confirmed against an agreement)
+Assignment         -> Crew Assignment
+Service Event      -> Lift Activity
 ```
 
 ## Invariants
@@ -308,10 +297,11 @@ Assignment         -> Reservation
 4. Capability and requirement definitions are effective-dated or versioned when their meaning changes over time.
 5. Planned Assignment and actual Service Event remain distinct.
 6. Recurring plans remain traceable to the Demand occurrences they generate.
-7. The origin of Demand remains traceable even when all sources use the same scheduling engine.
-8. The configuration version used to produce or validate a schedule should be explainable when rule evolution matters.
+7. The origin of Demand remains traceable even when every source feeds the same scheduling process.
+8. The rule versions used to produce or validate a schedule are recorded when rule changes matter.
 9. Derived operational measures retain lineage to authoritative operational data.
 10. Industry-specific terminology specializes the pattern without changing these underlying semantics.
+11. Availability is derived from the Schedule, confirmed Reservations, and absences; it is never a status set on the Resource.
 
 ## AI recognition and application
 
@@ -323,8 +313,8 @@ When this pattern is recognized, AI should:
 4. separate hard constraints from preferences;
 5. identify simultaneous resource bundles;
 6. determine whether recurrence is calendar-, quantity-, condition-, or event-driven;
-7. identify role-level critical success factors for primary operational Pages;
-8. make business-specific rules explicit configuration;
+7. identify each role's critical success factors and the measures that follow;
+8. state business-specific rules explicitly, as hard or soft constraints;
 9. reuse existing domain concepts before introducing new generic entities;
 10. validate the model with representative scheduling scenarios.
 
@@ -345,3 +335,5 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Constraint | [Constraint](../model/subjects/scheduling/demand/constraint.md) | [Demand](../model/subjects/scheduling/demand/README.md) |
 | Assignment | [Assignment](../model/subjects/work/work-effort/assignment.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
 | Service Event | [Service Event](../model/subjects/work/service-event/service-event.md) | [Service Event](../model/subjects/work/service-event/README.md) |
+| Reservation | [Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Reservation](../model/subjects/scheduling/reservation/README.md) |
+| Schedule | [Schedule](../model/subjects/scheduling/appointment/schedule.md) | [Appointment](../model/subjects/scheduling/appointment/README.md) |

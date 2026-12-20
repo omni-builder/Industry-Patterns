@@ -24,3 +24,13 @@ Logical attributes: Event Identifier; Event Type; Occurred At; Recorded At; Sour
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
 | Business Event | may trigger | [Work Effort](../work-effort/work-effort.md) | 1:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+
+## Operations
+
+- record
+- reverse
+
+## Integrity rules
+
+1. A Business Event records both when it occurred and when it was recorded; Recorded At is not earlier than Occurred At.
+2. A recorded event is never edited; a correction is a later reversing event that references it.

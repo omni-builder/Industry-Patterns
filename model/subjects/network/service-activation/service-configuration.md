@@ -11,10 +11,15 @@ Subject: [Service Provisioning and Networks](../README.md). ABE: [Service Activa
 
 A versioned representation of intended or actual Service characteristics and resource relationships.
 
-Logical attributes: Configuration Identifier; Service; Version; Configuration Status; Effective From; Effective Through; Source Order; Applied At.
+Logical attributes: Configuration Identifier; Service; Version; Intended or Actual; Configuration Status; Effective From; Effective Through; Source Order; Applied At; Approved By.
 
 ## Source terminology
 
 | Source | Term |
 |---|---|
 | [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-configuration) | Service Configuration |
+
+## Integrity rules
+
+1. An applied configuration version is never edited; a change is a new version from a service order item or an approved network change.
+2. When the actual configuration discovered from the network differs from the intended one, the difference is recorded and resolved (realigned or accepted), not overwritten silently.

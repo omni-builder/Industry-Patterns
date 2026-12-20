@@ -11,3 +11,4 @@ Subject: [Travel](../README.md). Primary entity: [Scheduled Service](scheduled-s
 
 - [Scheduled Service](scheduled-service.md) (primary)
 - [Ancillary Service](ancillary-service.md)
+- [Inventory Allotment](inventory-allotment.md)

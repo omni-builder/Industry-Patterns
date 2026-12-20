@@ -24,5 +24,14 @@ Logical attributes: Catalog Identifier; Catalog Name; Catalog Type; Catalog Stat
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
 | [Channel](channel.md) | presents | Catalog | M:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
-| Catalog | contains | [Category](../../../../industry-patterns/e-commerce.md#concepts-applications-typically-add) | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
+| Catalog | contains | [Category](../../classification/classification/classification.md) | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | Catalog | publishes | [Offering](offering.md) | M:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
+
+## Operations
+
+- publish
+- retire
+
+## Integrity rules
+
+1. A Catalog presents only Offerings that are Active for the catalog's market, currency, and dates; publishing a catalog with an inactive Offering lists it as unavailable, not as orderable.

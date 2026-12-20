@@ -7,7 +7,7 @@ title: "Facility"
 
 Subject: [Locations and Sites](../README.md). ABE: [Facility](README.md).
 
-Also known as: Facility (Health Care), Manufacturing Facility (Manufacturing).
+Also known as: Facility (Health Care), Manufacturing Facility (Manufacturing), Fulfillment Location (E-Commerce).
 
 ## Definition and detail
 
@@ -17,13 +17,16 @@ Logical attributes: Facility Identifier; Facility Name; Facility Type; Facility 
 
 ### In industries
 
+- **Fulfillment Location** (E-Commerce): A warehouse, a store that ships or offers pickup, or a drop-ship supplier from which orders are fulfilled; sourcing chooses among locations by stock, distance, cost, and capacity. Attributes: Location Identifier; Location Type; Address; Ships Indicator; Pickup Indicator; Daily Capacity; Cut-Off Time; Time Zone.
 - **Facility** (Health Care): A physical or virtual environment operated for care delivery by a Health Care Organization. It contains Locations and hosts Appointments, Encounters, and Service Deliveries.
 - **Manufacturing Facility** (Manufacturing): A plant, factory, workshop, laboratory, or contract-manufacturing location. Attributes: Facility Identifier; Facility Name; Facility Type; Status; Time Zone; Address; Operating Calendar.
+- **Clinic Location** (Physical Therapy): A site where the clinic treats Patients (gym, treatment rooms, aquatic pool), with its own address, place-of-service code and, for Medicare, its own enrolled practice location; the claim reports the location where the service was furnished. See [Clinic Location](../../../../industry-patterns/physical-therapy-clinic.md#clinic-location).
 
 ## Source terminology
 
 | Source | Term |
 |---|---|
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#fulfillment-location) | Fulfillment Location |
 | [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#facility) | Facility |
 | [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#manufacturing-facility) | Manufacturing Facility |
 
@@ -31,8 +34,11 @@ Logical attributes: Facility Identifier; Facility Name; Facility Type; Facility 
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
+| [Inventory Item](../../resource/inventory-item/inventory-item.md) | is held at | Fulfillment Location | M:1 | [e-commerce](../../../../industry-patterns/e-commerce.md) |
+| [Fulfillment Order](../../fulfillment/fulfillment/fulfillment-order.md) | is sourced from | Fulfillment Location | M:1 | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | [Health Care Organization](../../care/health-care-organization/health-care-organization.md) | operates | Facility | 1:M | [health-care](../../../../industry-patterns/health-care.md) |
 | Facility | contains | [Location](../geographic-location/geographic-location.md) | 1:M recursive | [health-care](../../../../industry-patterns/health-care.md) |
+| Facility | contains | [Work Center](../../production/work-center/work-center.md) | 1:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |
 
 ## Operations
 

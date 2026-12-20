@@ -11,11 +11,11 @@ Specializes: [Change Request](../../request/order/change-request.md). Inherit it
 
 ## Definition and detail
 
-A governed proposal and decision changing a Product, Part, BOM, Specification, process, document, or effectivity.
+A governed request (an engineering change request, ECR) to change a Product, Part, BOM, Routing, Specification, or controlling document, with the problem or opportunity it addresses, its impact analysis, and the decision on it. Approving an Engineering Change authorizes the change; it changes no definition by itself. The change is carried out by one or more [Engineering Change Orders](engineering-change-order.md), and one order may implement several approved requests.
 
-Logical attributes: Change Identifier; Change Number; Change Type; Change Status; Requested Date; Reason; Impact; Disposition; Approved Date; Effective Date.
+Logical attributes: Change Identifier; Change Number; Change Class (form-fit-function, documentation only, process only); Reason Category (defect, cost reduction, customer request, regulatory, supplier change, obsolescence); Requested By; Requested Date; Proposed Change; Affected Items (proposed); Impact (cost, inventory, open orders, field units, certification); Priority; Change Status; Decision; Decided By; Decided Date.
 
-Rule: Product, Product Version, Part, Part Revision, Specification, and BOM Version are distinct. Historical production must retain the definitions effective when work was executed.
+Product, Product Version, Part, Part Revision, Specification, and BOM Version are distinct. Historical production must retain the definitions effective when work was executed.
 
 ## Source terminology
 
@@ -27,4 +27,30 @@ Rule: Product, Product Version, Part, Part Revision, Specification, and BOM Vers
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| Engineering Change | changes | Product, Part, BOM, Routing, or Specification (review) | M:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |
+| Engineering Change | is implemented by | [Engineering Change Order](engineering-change-order.md) | M:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |
+| [Corrective Action](../../quality/quality-plan/corrective-action.md) | may initiate | Engineering Change | 1:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |
+
+## Lifecycle
+
+- **Submitted → Under Review**: the change analyst accepts the request and starts impact analysis.
+- **Under Review → Approved**: the change board for the change class approves it; the request waits to be incorporated into an Engineering Change Order.
+- **Under Review → Rejected**: the board declines it, with a reason. Terminal.
+- **Approved → Incorporated**: the request is attached to a released Engineering Change Order.
+- **Incorporated → Closed**: every order implementing it is implemented. Terminal.
+- **Submitted or Under Review → Withdrawn**: the requester withdraws it. Terminal.
+
+## Operations
+
+- submit
+- analyze-impact
+- approve
+- reject
+- incorporate
+- withdraw
+
+## Integrity rules
+
+1. Approval requires the approvers the change class names: a form-fit-function change needs design engineering, manufacturing engineering, and quality; a documentation-only change needs the document owner. Approval by fewer is refused.
+2. A request cannot be approved without an impact analysis that states the effect on on-hand and on-order inventory, open Manufacturing Orders, and units already shipped.
+3. A rejection or withdrawal records its reason; a rejected request is not reopened, a new request is submitted instead.
+4. An approved request changes no Product, Part, BOM, Routing, or Specification until an [Engineering Change Order](engineering-change-order.md) implementing it is released.

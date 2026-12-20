@@ -40,3 +40,4 @@ Logical attributes: Product Identifier; Product Name; Product Type; Product Stat
 | Product | has | [Product Variant](product-variant.md) | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | Product | has | [Product Version](product-version.md) | 1:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |
 | Telecommunications Product | has | [Product Version](product-version.md) | 1:M | [telecommunications](../../../../industry-patterns/telecommunications.md) |
+| [Supplier](../../party/party/party-role.md) | defines | Travel Product | 1:M | [travel](../../../../industry-patterns/travel.md) |

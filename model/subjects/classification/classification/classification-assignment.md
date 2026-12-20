@@ -20,3 +20,15 @@ Rule: use classification when categories vary by organization, jurisdiction, or 
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#classification-assignment) | Classification Assignment |
+
+## Operations
+
+- assign
+- reclassify
+- end-assignment
+
+## Integrity rules
+
+1. In a scheme whose categories are mutually exclusive, a subject has at most one assignment from that scheme on any date; a new one ends the previous one the day before it starts.
+2. An assignment may use only a Classification that is active on the assignment's effective-from date.
+3. Reclassification ends the old assignment and starts a new one; the old assignment and its source are kept, so reports for past periods use the classification then in force.

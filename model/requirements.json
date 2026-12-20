@@ -64,7 +64,9 @@
       "path": "model/subjects/care/capabilities/revenue-cycle.md",
       "relatedAbes": [
         "model/subjects/care/health-care-service/README.md",
-        "model/subjects/coverage/coverage/README.md"
+        "model/subjects/coverage/coverage/README.md",
+        "model/subjects/care/claim-adjudication/README.md",
+        "model/subjects/case/decision/README.md"
       ]
     },
     {
@@ -291,12 +293,6 @@
     },
     {
       "type": "use-case",
-      "name": "Record Claim Adjudication",
-      "subject": "Health Care",
-      "path": "model/subjects/care/use-cases/record-claim-adjudication.md"
-    },
-    {
-      "type": "use-case",
       "name": "Record Observation",
       "subject": "Health Care",
       "path": "model/subjects/care/use-cases/record-observation.md"
@@ -306,12 +302,6 @@
       "name": "Register Patient",
       "subject": "Health Care",
       "path": "model/subjects/care/use-cases/register-patient.md"
-    },
-    {
-      "type": "use-case",
-      "name": "Request Service Authorization",
-      "subject": "Health Care",
-      "path": "model/subjects/care/use-cases/request-service-authorization.md"
     },
     {
       "type": "use-case",
@@ -330,12 +320,6 @@
       "name": "Submit Claim",
       "subject": "Health Care",
       "path": "model/subjects/care/use-cases/submit-claim.md"
-    },
-    {
-      "type": "use-case",
-      "name": "Verify Coverage",
-      "subject": "Health Care",
-      "path": "model/subjects/care/use-cases/verify-coverage.md"
     },
     {
       "type": "workflow",
@@ -360,6 +344,467 @@
       "name": "Patient Access To Care",
       "subject": "Health Care",
       "path": "model/subjects/care/workflows/patient-access-to-care.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Shop and Book Offer",
+      "subject": "Travel",
+      "path": "model/subjects/travel/use-cases/shop-and-book-offer.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Issue Ticket and EMD",
+      "subject": "Travel",
+      "path": "model/subjects/travel/use-cases/issue-ticket-and-emd.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Handle Voluntary Change",
+      "subject": "Travel",
+      "path": "model/subjects/travel/use-cases/handle-voluntary-change.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Handle Schedule Change or Disruption",
+      "subject": "Travel",
+      "path": "model/subjects/travel/use-cases/handle-schedule-change-or-disruption.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Cancel and Refund Booking",
+      "subject": "Travel",
+      "path": "model/subjects/travel/use-cases/cancel-and-refund-booking.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Report Loss",
+      "subject": "Insurance Coverage and Claims",
+      "path": "model/subjects/coverage/use-cases/report-loss.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Open Claim",
+      "subject": "Insurance Coverage and Claims",
+      "path": "model/subjects/coverage/use-cases/open-claim.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Determine Coverage",
+      "subject": "Insurance Coverage and Claims",
+      "path": "model/subjects/coverage/use-cases/determine-coverage.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Change Reserve",
+      "subject": "Insurance Coverage and Claims",
+      "path": "model/subjects/coverage/use-cases/change-reserve.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Approve Settlement",
+      "subject": "Insurance Coverage and Claims",
+      "path": "model/subjects/coverage/use-cases/approve-settlement.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Issue Claim Payment",
+      "subject": "Insurance Coverage and Claims",
+      "path": "model/subjects/coverage/use-cases/issue-claim-payment.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Pursue Recovery",
+      "subject": "Insurance Coverage and Claims",
+      "path": "model/subjects/coverage/use-cases/pursue-recovery.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Issue Endorsement",
+      "subject": "Insurance Coverage and Claims",
+      "path": "model/subjects/coverage/use-cases/issue-endorsement.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Set Up Engagement",
+      "subject": "Agreements and Entitlements",
+      "path": "model/subjects/agreement/use-cases/set-up-engagement.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Process Change Order",
+      "subject": "Agreements and Entitlements",
+      "path": "model/subjects/agreement/use-cases/process-change-order.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Bill Engagement",
+      "subject": "Agreements and Entitlements",
+      "path": "model/subjects/agreement/use-cases/bill-engagement.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Recognize Engagement Revenue",
+      "subject": "Agreements and Entitlements",
+      "path": "model/subjects/agreement/use-cases/recognize-engagement-revenue.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Staff Project",
+      "subject": "Workforce",
+      "path": "model/subjects/workforce/use-cases/staff-project.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Submit and Approve Timesheet",
+      "subject": "Workforce",
+      "path": "model/subjects/workforce/use-cases/submit-and-approve-timesheet.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Submit Lift Request",
+      "subject": "Scheduling and Reservations",
+      "path": "model/subjects/scheduling/use-cases/submit-lift-request.md",
+      "relatedAbes": [
+        "model/subjects/scheduling/demand/README.md",
+        "model/subjects/request/request/README.md",
+        "model/subjects/location/site/README.md"
+      ]
+    },
+    {
+      "type": "use-case",
+      "name": "Reserve Crane and Crew",
+      "subject": "Scheduling and Reservations",
+      "path": "model/subjects/scheduling/use-cases/reserve-crane-and-crew.md",
+      "relatedAbes": [
+        "model/subjects/scheduling/reservation/README.md",
+        "model/subjects/agreement/agreement/README.md",
+        "model/subjects/work/work-effort/README.md"
+      ]
+    },
+    {
+      "type": "use-case",
+      "name": "Build and Accept Rental Quote",
+      "subject": "Agreements and Entitlements",
+      "path": "model/subjects/agreement/use-cases/build-and-accept-rental-quote.md",
+      "relatedAbes": [
+        "model/subjects/agreement/agreement/README.md",
+        "model/subjects/request/quote/README.md",
+        "model/subjects/product/offering/README.md"
+      ]
+    },
+    {
+      "type": "use-case",
+      "name": "Approve Lift Plan",
+      "subject": "Documents and Evidence",
+      "path": "model/subjects/document/use-cases/approve-lift-plan.md",
+      "relatedAbes": [
+        "model/subjects/document/controlled-document/README.md",
+        "model/subjects/classification/classification/README.md",
+        "model/subjects/location/site/README.md"
+      ]
+    },
+    {
+      "type": "use-case",
+      "name": "Release Equipment for Service",
+      "subject": "Cases and Decisions",
+      "path": "model/subjects/case/use-cases/release-equipment-for-service.md",
+      "relatedAbes": [
+        "model/subjects/case/decision/README.md",
+        "model/subjects/quality/quality-plan/README.md",
+        "model/subjects/resource/equipment-model/README.md"
+      ]
+    },
+    {
+      "type": "use-case",
+      "name": "Record On-Rent and Off-Rent",
+      "subject": "Agreements and Entitlements",
+      "path": "model/subjects/agreement/use-cases/record-on-rent-and-off-rent.md",
+      "relatedAbes": [
+        "model/subjects/agreement/agreement/README.md",
+        "model/subjects/measurement/usage-record/README.md",
+        "model/subjects/fulfillment/return/README.md"
+      ]
+    },
+    {
+      "type": "use-case",
+      "name": "Invoice Rental Charges",
+      "subject": "Agreements and Entitlements",
+      "path": "model/subjects/agreement/use-cases/invoice-rental-charges.md",
+      "relatedAbes": [
+        "model/subjects/agreement/agreement/README.md",
+        "model/subjects/finance/invoice/README.md",
+        "model/subjects/case/case/README.md"
+      ]
+    },
+    {
+      "type": "use-case",
+      "name": "Open Account",
+      "subject": "Financial Accounts",
+      "path": "model/subjects/accounts/use-cases/open-account.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Place or Release Hold",
+      "subject": "Financial Accounts",
+      "path": "model/subjects/accounts/use-cases/place-or-release-hold.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Post Transaction",
+      "subject": "Financial Accounts",
+      "path": "model/subjects/accounts/use-cases/post-transaction.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Accrue and Capitalize Interest",
+      "subject": "Financial Accounts",
+      "path": "model/subjects/accounts/use-cases/accrue-and-capitalize-interest.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Apply Loan Payment",
+      "subject": "Financial Accounts",
+      "path": "model/subjects/accounts/use-cases/apply-loan-payment.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Resolve Transaction Dispute",
+      "subject": "Financial Accounts",
+      "path": "model/subjects/accounts/use-cases/resolve-transaction-dispute.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Investigate Monitoring Alert",
+      "subject": "Financial Accounts",
+      "path": "model/subjects/accounts/use-cases/investigate-monitoring-alert.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Reconcile Account",
+      "subject": "Financial Accounts",
+      "path": "model/subjects/accounts/use-cases/reconcile-account.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Capture Product Order",
+      "subject": "Service Provisioning and Networks",
+      "path": "model/subjects/network/use-cases/capture-product-order.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Decompose and Fulfil Service Order",
+      "subject": "Service Provisioning and Networks",
+      "path": "model/subjects/network/use-cases/decompose-and-fulfil-service-order.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Port In Number",
+      "subject": "Service Provisioning and Networks",
+      "path": "model/subjects/network/use-cases/port-in-number.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Rate Usage and Close Bill Cycle",
+      "subject": "Service Provisioning and Networks",
+      "path": "model/subjects/network/use-cases/rate-usage-and-close-bill-cycle.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Apply Dunning",
+      "subject": "Service Provisioning and Networks",
+      "path": "model/subjects/network/use-cases/apply-dunning.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Check Out Cart",
+      "subject": "Requests, Quotes, and Orders",
+      "path": "model/subjects/request/use-cases/check-out-cart.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Authorize and Capture Payment",
+      "subject": "Requests, Quotes, and Orders",
+      "path": "model/subjects/request/use-cases/authorize-and-capture-payment.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Handle Chargeback",
+      "subject": "Requests, Quotes, and Orders",
+      "path": "model/subjects/request/use-cases/handle-chargeback.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Allocate and Ship Order",
+      "subject": "Fulfillment and Logistics",
+      "path": "model/subjects/fulfillment/use-cases/allocate-and-ship-order.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Process Return and Refund",
+      "subject": "Fulfillment and Logistics",
+      "path": "model/subjects/fulfillment/use-cases/process-return-and-refund.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Close Manufacturing Order",
+      "subject": "Production",
+      "path": "model/subjects/production/use-cases/close-manufacturing-order.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Firm and Convert Planned Order",
+      "subject": "Production",
+      "path": "model/subjects/production/use-cases/firm-and-convert-planned-order.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Implement Engineering Change",
+      "subject": "Production",
+      "path": "model/subjects/production/use-cases/implement-engineering-change.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Issue Material",
+      "subject": "Production",
+      "path": "model/subjects/production/use-cases/issue-material.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Release Manufacturing Order",
+      "subject": "Production",
+      "path": "model/subjects/production/use-cases/release-manufacturing-order.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Report Operation Completion",
+      "subject": "Production",
+      "path": "model/subjects/production/use-cases/report-operation-completion.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Record Nonconformance and Disposition",
+      "subject": "Quality and Inspection",
+      "path": "model/subjects/quality/use-cases/record-nonconformance-and-disposition.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Bill Service Work",
+      "subject": "Work and Projects",
+      "path": "model/subjects/work/use-cases/bill-service-work.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Complete Service Visit",
+      "subject": "Work and Projects",
+      "path": "model/subjects/work/use-cases/complete-service-visit.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Generate Maintenance Work from Meter Reading",
+      "subject": "Work and Projects",
+      "path": "model/subjects/work/use-cases/generate-maintenance-work-from-meter-reading.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Log Service Request",
+      "subject": "Work and Projects",
+      "path": "model/subjects/work/use-cases/log-service-request.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Obtain Approval for Billable Work",
+      "subject": "Work and Projects",
+      "path": "model/subjects/work/use-cases/obtain-approval-for-billable-work.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Schedule and Dispatch Technician",
+      "subject": "Work and Projects",
+      "path": "model/subjects/work/use-cases/schedule-and-dispatch-technician.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Verify Eligibility And Benefits",
+      "subject": "Health Care",
+      "path": "model/subjects/care/use-cases/verify-eligibility-and-benefits.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Request Prior Authorization",
+      "subject": "Health Care",
+      "path": "model/subjects/care/use-cases/request-prior-authorization.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Post Remittance",
+      "subject": "Health Care",
+      "path": "model/subjects/care/use-cases/post-remittance.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Work Claim Denial",
+      "subject": "Health Care",
+      "path": "model/subjects/care/use-cases/work-claim-denial.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Merge Patient Records",
+      "subject": "Health Care",
+      "path": "model/subjects/care/use-cases/merge-patient-records.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Invoke Emergency Access",
+      "subject": "Health Care",
+      "path": "model/subjects/care/use-cases/invoke-emergency-access.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Conduct Initial Evaluation",
+      "subject": "Health Care",
+      "path": "model/subjects/care/use-cases/conduct-initial-evaluation.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Certify Plan Of Care",
+      "subject": "Health Care",
+      "path": "model/subjects/care/use-cases/certify-plan-of-care.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Record Therapy Visit And Derive Billable Units",
+      "subject": "Health Care",
+      "path": "model/subjects/care/use-cases/record-therapy-visit.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Report Therapy Progress",
+      "subject": "Health Care",
+      "path": "model/subjects/care/use-cases/report-therapy-progress.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Discharge Therapy Episode",
+      "subject": "Health Care",
+      "path": "model/subjects/care/use-cases/discharge-therapy-episode.md"
+    },
+    {
+      "type": "business-rule",
+      "name": "Emergency Access Requires Review",
+      "subject": "Health Care",
+      "path": "model/subjects/care/rules/emergency-access-requires-review.md"
+    },
+    {
+      "type": "business-rule",
+      "name": "Disclosures Must Be Accountable",
+      "subject": "Health Care",
+      "path": "model/subjects/care/rules/disclosures-must-be-accountable.md"
+    },
+    {
+      "type": "workflow",
+      "name": "Physical Therapy Episode",
+      "subject": "Health Care",
+      "path": "model/subjects/care/workflows/physical-therapy-episode.md"
     }
   ]
 }

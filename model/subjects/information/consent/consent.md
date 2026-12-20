@@ -16,6 +16,7 @@ Logical attributes: Consent Identifier; Consent Type; Consent Status; Decision; 
 ### In industries
 
 - **Consent** (Health Care): A Patient's or authorized representative's permission, refusal, or directive concerning care, disclosure, research, or another specified activity. It concerns a Patient and authorizes or refuses a defined purpose, actor, information scope, or service.
+- **Advance Beneficiary Notice** (Physical Therapy): Medicare's written notice, signed before a service the provider expects Medicare to deny as not medically necessary, naming the service, the reason and the estimated cost, with the Patient's chosen option. Without a valid notice the provider cannot bill the Patient for the denied service; claim lines carry modifier GA when a notice is on file. See [Advance Beneficiary Notice](../../../../industry-patterns/physical-therapy-clinic.md#advance-beneficiary-notice).
 
 ## Source terminology
 

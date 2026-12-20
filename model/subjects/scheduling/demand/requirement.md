@@ -39,3 +39,15 @@ Logical attributes: Requirement Identifier; Requirement Type; Resource Type; Req
 | [Job Order](../../work/work-effort/work-order.md) | has | Resource Requirement | 1:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
 | Resource Requirement | fulfilled by | [Reservation](../reservation/reservation.md) | 1:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
 | [Operation Definition](../../production/routing/operation-definition.md) | has | Resource Requirement | 1:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |
+
+## Operations
+
+- define
+- derive
+- waive
+
+## Integrity rules
+
+1. Each Requirement is marked hard or soft. A hard requirement must be met by every Assignment or Reservation that serves the demand; a soft one only ranks candidates.
+2. A stated requirement derived from a defined one keeps a reference to it, so a later change to the definition does not silently change demands already scheduled.
+3. Waiving a hard requirement for one demand records who waived it, why, and under which authority.

@@ -19,6 +19,7 @@ Logical attributes: Authorization Identifier; Provider Reference; Requested Amou
 
 ### In industries
 
+- **Payment Authorization** (E-Commerce): The issuer's hold of funds for one tender of an order ([Order Payment](../../request/order/order-payment.md)). It may be captured in several partial captures as shipments leave, increased by an incremental authorization where the scheme allows, reversed (voided) for the uncaptured remainder, and lapses after its validity (commonly about 7 days for cards), so a backorder or preorder is reauthorized before capture. Attributes: Authorization Identifier; Provider Reference; Authorized Amount; Captured Amount; Reversed Amount; Currency; Authorization Status; Authorized At; Expires At; 3-D Secure Result; Address and Security Code Check Results.
 - **Payment Authorization** (Travel): Approval to reserve spending capacity for a Booking or change. Attributes: Authorization Identifier; Provider Reference; Amount; Currency; Authorization Status; Authorized At; Expires At.
 
 ## Source terminology
@@ -32,5 +33,5 @@ Logical attributes: Authorization Identifier; Provider Reference; Requested Amou
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| [Order](../../request/order/order.md) | receives | Payment Authorization | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
+| [Order Payment](../../request/order/order-payment.md) | is authorized by | Payment Authorization | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | Payment Authorization | may produce | [Payment](payment.md) | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |

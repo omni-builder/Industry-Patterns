@@ -31,4 +31,6 @@ Logical attributes: Approval Identifier; Approval Subject Type; Approval Status;
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| Time Entry, Expense, or Deliverable (review) | receives | Approval | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
+| [Timesheet](../../workforce/time-entry/timesheet.md) | receives | Approval | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
+| [Expense](../../finance/invoice/expense.md) | receives | Approval | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
+| [Deliverable](../../work/project/deliverable.md) | receives | Approval | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |

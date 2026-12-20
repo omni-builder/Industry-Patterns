@@ -26,3 +26,7 @@ Logical attributes: Traveler Identifier; Traveler Type; Name; Date of Birth wher
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
 | [Itinerary](itinerary.md) | includes | Traveler | M:M | [travel](../../../../industry-patterns/travel.md) |
+| [Traveler Assignment](../booking/traveler-assignment.md) | assigns | Traveler | M:1 | [travel](../../../../industry-patterns/travel.md) |
+| [Ticket](../travel-document/ticket.md) | is issued to | Traveler | M:1 | [travel](../../../../industry-patterns/travel.md) |
+| [Electronic Miscellaneous Document](../travel-document/electronic-miscellaneous-document.md) | is issued to | Traveler | M:1 | [travel](../../../../industry-patterns/travel.md) |
+| [Traveler Compensation](../disruption/traveler-compensation.md) | is owed to | Traveler | M:1 | [travel](../../../../industry-patterns/travel.md) |

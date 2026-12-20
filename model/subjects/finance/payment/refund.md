@@ -19,6 +19,7 @@ Logical attributes: Refund Identifier; Refund Reference; Refund Amount; Currency
 
 ### In industries
 
+- **Refund** (E-Commerce): Money returned to the customer against a captured [Order Payment](../../request/order/order-payment.md), to the original tender, for a return, a cancellation after capture, a price adjustment, or goodwill. It never exceeds the amount captured on that tender less earlier refunds and chargebacks; money only authorized is voided instead. Attributes: Refund Identifier; Order Payment; Return; Amount; Currency; Reason; Refund Status; Requested At; Completed At; Provider Reference.
 - **Refund** (Travel): A return of money or credit arising from cancellation, change, disruption, overpayment, or service failure. Attributes: Refund Identifier; Refund Type; Refund Status; Requested At; Approved At; Completed At; Amount; Currency; Beneficiary; Reason.
 
 ## Source terminology
@@ -32,5 +33,7 @@ Logical attributes: Refund Identifier; Refund Reference; Refund Amount; Currency
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| [Return](../../fulfillment/return/return.md) | may cause | Refund | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
-| Cancellation or Booking Change (review) | may produce | Refund | 1:M | [travel](../../../../industry-patterns/travel.md) |
+| [Return](../../fulfillment/return/sales-return.md) | may cause | Refund | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
+| [Order Payment](../../request/order/order-payment.md) | is refunded by | Refund | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
+| [Cancellation](../../request/order/cancellation.md) | may produce | Refund | 1:M | [travel](../../../../industry-patterns/travel.md) |
+| [Booking Change](../../travel/booking/booking-change.md) | may produce | Refund | 1:M | [travel](../../../../industry-patterns/travel.md) |

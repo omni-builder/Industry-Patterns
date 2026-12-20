@@ -28,3 +28,26 @@ Logical attributes: Incident Identifier; Incident Type; Incident Status; Occurre
 | [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#incident) | Incident |
 | [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#damage-report) | Damage Report |
 | [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#adverse-event) | Adverse Event |
+
+## Lifecycle
+
+- **Reported → Under Investigation**: the severity calls for an investigation, or the responsible manager opens one.
+- **Reported or Under Investigation → Actions Assigned**: corrective and preventive actions are recorded with owners and due dates.
+- **Actions Assigned → Closed**: every action is complete and verified; terminal.
+- **Reported → Closed**: an incident of low severity is closed with its immediate action only, where policy allows.
+
+## Operations
+
+- report
+- classify-severity
+- investigate
+- assign-action
+- notify-authority
+- close
+
+## Integrity rules
+
+1. An Incident records when it occurred and when it was reported; a report later than the organization's reporting limit (**default:** end of the shift in which it occurred) is flagged.
+2. Where the incident type and severity make it reportable to an authority, the notification and its time are recorded before the deadline the jurisdiction sets (in the US, OSHA requires a work-related fatality to be reported within 8 hours and an in-patient hospitalization, amputation, or loss of an eye within 24 hours).
+3. An Incident involving equipment withdraws that equipment's [Release for Service](../decision/release-for-service.md) until it is inspected again.
+4. An Incident cannot be closed while any assigned action is open.

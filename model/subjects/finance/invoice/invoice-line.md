@@ -35,6 +35,8 @@ Logical attributes: Invoice Line Identifier; Line Number; Description; Quantity;
 | [Invoice](invoice.md) | contains | Invoice Line | 1:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
 | Invoice Line | explains | [Charge](charge.md) | M:1 | [cross-industry](../../../../industry-patterns/cross-industry.md) |
 | [Invoice](invoice.md) | contains | Invoice Line | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
+| [Billing Rate](../../product/offering/price.md) | prices | Invoice Line | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
+| Invoice Line | bills | [Billing Event](charge.md) | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
 
 ## Integrity rules
 

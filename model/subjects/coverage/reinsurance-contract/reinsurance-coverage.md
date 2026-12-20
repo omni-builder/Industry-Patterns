@@ -24,3 +24,4 @@ Logical attributes: Reinsurance Coverage Identifier; Coverage Type; Attachment P
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
 | [Reinsurance Contract](reinsurance-contract.md) | contains | Reinsurance Coverage | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
+| Reinsurance Coverage | receives | [Cession](cession.md) | 1:M | [insurance](../../../../industry-patterns/insurance.md) |

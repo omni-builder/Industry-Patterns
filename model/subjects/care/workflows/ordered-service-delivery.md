@@ -23,8 +23,8 @@ Provider; Patient; Care Coordinator; Billing Specialist; Payer Reviewer.
 
 1. [Order Service](../use-cases/order-service.md).
 2. [Capture Consent](../use-cases/capture-consent.md) when required.
-3. [Request Service Authorization](../use-cases/request-service-authorization.md) when required.
-4. Schedule or coordinate performance.
+3. [Request Prior Authorization](../use-cases/request-prior-authorization.md) when the Payer requires it; the request is held for scheduling until approved.
+4. [Schedule Appointment](../use-cases/schedule-appointment.md) for the performance, within the authorized dates and quantity.
 5. [Complete Service Delivery](../use-cases/complete-service-delivery.md).
 
 ## Resulting States / Transitions

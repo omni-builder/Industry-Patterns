@@ -12,3 +12,4 @@ Subject: [Travel](../README.md). Primary entity: [Disruption](disruption.md).
 - [Disruption](disruption.md) (primary)
 - [Duty of Care Case](duty-of-care-case.md)
 - [Reaccommodation](reaccommodation.md)
+- [Traveler Compensation](traveler-compensation.md)

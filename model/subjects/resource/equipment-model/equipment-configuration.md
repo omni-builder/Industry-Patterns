@@ -29,6 +29,7 @@ Logical attributes: Configuration Identifier; Configuration Type; Status; Equipm
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| [Lift Plan](../../../../industry-patterns/crane-rental-orchestration.md#concepts-applications-typically-add) | specifies | Crane Configuration | 1:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
-| Crane Configuration | uses | Crane Asset or Equipment Model (review) | M:1 | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
+| [Lift Plan](../../document/controlled-document/lift-plan.md) | specifies | Crane Configuration | 1:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
+| Crane Configuration | is defined for | [Equipment Model](equipment-model.md) | M:1 | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
+| Crane Configuration | is assembled on | [Crane Asset](equipment.md) | M:0..1 | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
 | Crane Configuration | contains | [Equipment Component](equipment-component.md) | M:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |

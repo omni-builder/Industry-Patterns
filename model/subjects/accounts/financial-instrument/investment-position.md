@@ -20,6 +20,7 @@ Logical attributes: Position Identifier; Position Date; Account or Portfolio; In
 | Source | Term |
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#position) | Position |
+| [BIAN 14.0.0](../../../../references/bian-14.0.0/README.md) service domain | Securities Position Keeping; Customer Position |
 
 ## Relationships
 

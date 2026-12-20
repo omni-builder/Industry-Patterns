@@ -42,3 +42,26 @@ The scheduler should not depend on how the Demand was created.
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
 | Manufacturing Requirement | produces | [Manufacturing Order](../../production/manufacturing-order/manufacturing-order.md) | 1:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |
+| [Supply Pegging](../../production/planned-order/supply-pegging.md) | pegs demand | Manufacturing Requirement | M:1 | [manufacturing](../../../../industry-patterns/manufacturing.md) |
+
+## Lifecycle
+
+- **Open → Scheduled**: Assignments or Reservations covering every hard Requirement are confirmed.
+- **Scheduled → Open**: a confirmed resource is lost (cancelled, substituted without a replacement, out of service).
+- **Scheduled → Fulfilled**: the service events or deliveries that satisfy it are recorded; terminal.
+- **Open or Scheduled → Cancelled**: the source cancels the need; its reservations are released; terminal.
+
+## Operations
+
+- capture
+- prioritize
+- schedule
+- reschedule
+- fulfill
+- cancel
+
+## Integrity rules
+
+1. Earliest Start cannot be later than Latest Finish, and a Duration longer than that window is refused.
+2. A Demand keeps a reference to its source (the request, plan, order, or event that created it); scheduling results are traceable to it.
+3. Cancelling a Demand releases every reservation held for it.

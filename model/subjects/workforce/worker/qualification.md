@@ -15,7 +15,8 @@ Logical attributes: Qualification Identifier; Qualification Type; Holder; Issuer
 
 ### In industries
 
-- **Qualification** (Crane Rental): An operator, rigger, signal person, or inspector certification, verified before a Crew Assignment.
+- **Qualification** (Crane Rental): Operator certification by crane type and capacity (in the US, OSHA 1926.1427, for example through NCCCO), rigger and signal-person qualification, and inspector competence, each with an expiry; checked for every work date before a Crew Assignment is confirmed. Attributes: Certification Body; Crane Type; Capacity Range; Expiration Date; Practical Exam Date.
+- **Producer License** (Insurance): A license issued by a jurisdiction to an agent, broker or agency for stated lines of authority (property, casualty, life, health), with a license number and expiry. A producer may sell or service a Policy, and be paid commission on it, only while licensed for the line in the policy’s jurisdiction; see [Policy](../../coverage/policy/policy.md).
 
 ## Source terminology
 

@@ -39,3 +39,4 @@ Logical attributes: Measurement Identifier; Measured Value; Measured At; Period 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
 | [Therapy Episode](../../../../industry-patterns/physical-therapy-clinic.md#concepts-applications-typically-add) | has | Outcome Measure Result | 1:M | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
+| [Operation Execution](../../production/production-run/operation-execution.md) | records | Process Measurement | 1:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |

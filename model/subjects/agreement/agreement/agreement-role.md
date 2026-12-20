@@ -40,6 +40,15 @@ Examples: buyer, seller, policyholder, insurer, client, provider, guarantor, or 
 | [Party](../../party/party/party.md) | participates through | Agreement Role | 1:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
 | [Policy](../../coverage/policy/policy.md) | has | Policy Party | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
 
+## Operations
+
+- add-party
+- replace-party
+- end-role
+
 ## Integrity rules
 
-- An Agreement Role must be active within the relevant Agreement period.
+1. An Agreement Role must be active within the relevant Agreement period.
+2. Each role the Agreement type requires has at least one Party in it from execution onward; a change that would leave a required role empty is refused.
+3. A Party accepting an Agreement on behalf of an Organization must hold signing authority for it on the date of acceptance (a recorded [Party Relationship](../../party/party/party-relationship.md) or delegation); acceptance by a Party without it does not execute the Agreement.
+4. Replacing a Party in a role (assignment or novation) ends the old role on a stated date and starts a new one; the old role is kept, never overwritten.

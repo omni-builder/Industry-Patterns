@@ -26,7 +26,7 @@ Patient; Related Person; Care Coordinator; Providers.
 3. Order and deliver planned services.
 4. Record observations and outcomes.
 5. [Coordinate Medical Case](../use-cases/coordinate-medical-case.md).
-6. Review goals and finish, revise, or continue.
+6. Review goals and finish, revise, or continue. For a physical-therapy episode, see [Physical Therapy Episode](physical-therapy-episode.md).
 
 ## Resulting States / Transitions
 

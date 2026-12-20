@@ -1,7 +1,7 @@
 ---
 type: use-case
 title: "Coordinate Medical Case"
-description: "Resolve a Patient-related case through assigned, evidence-based work."
+description: "Manage a clinical or care-management case for one Patient across encounters and organizations: open it, assign it, gather evidence, decide, resolve and close."
 tags: [health-care, canonical-model, use-case]
 ---
 
@@ -9,64 +9,67 @@ tags: [health-care, canonical-model, use-case]
 
 ## Goal
 
-Resolve a Patient-related case through assigned, evidence-based work.
+A problem that spans several visits, Providers or organizations (a complex discharge, a care-management enrollment, a workers' compensation injury, a utilization review) has one owner, its evidence in one place, and a recorded outcome.
 
 ## Actors
 
-Care Coordinator and Providers.
+[Care Coordinator](../roles/care-coordinator.md) (primary); [Provider](../roles/provider.md)s involved; Patient and [Related Person](../roles/related-person.md); external case managers (payer, employer, workers' compensation adjuster).
 
 ## Trigger
 
-A condition, event, investigation, or service need requires managed coordination.
+A referral to care management, a hospital discharge, a high-risk flag, a workers' compensation claim, or a payer's case-management request.
 
 ## Preconditions
 
-Patient and case reason are known.
+The Patient is identified; the coordinator is authorized for the case type.
 
 ## Input
 
-Case type, priority, evidence, participants, required decisions.
+Reason for the case; related encounters, conditions and documents; participants.
 
 ## Context
 
-Care Coordination.
+Case management is billed or reported in some programs (chronic care, transitional care, workers' compensation) and is the basis for decisions like readiness to return to work. The coordinator works with information from many sources and must share only what each participant needs.
 
 ## Flow
 
-1. Open Case.
-2. Assign coordinator and participants.
-3. Gather evidence.
-4. Coordinate requests and decisions.
-5. Record outcome and rationale.
-6. Resolve and close.
+1. The coordinator opens the case for the Patient with its type and reason ([Medical Case.open](../encounter/medical-case.md#operations)). *Rules:* [Medical Case](../encounter/medical-case.md#integrity-rules) rule 1.
+2. The case is assigned to an owner and the participants are recorded ([Medical Case.assign](../encounter/medical-case.md#operations); [Care Team.add-member](../encounter/care-team.md#operations)).
+3. Evidence is gathered from encounters, results and outside records ([Medical Case.add-evidence](../encounter/medical-case.md#operations)). *Rules:* [minimum-necessary-access](../rules/minimum-necessary-access.md); [consent-evaluated-by-purpose-scope-and-time](../rules/consent-evaluated-by-purpose-scope-and-time.md).
+4. The team agrees the plan ([Create Care Plan](create-care-plan.md)) and the coordinator tracks its activities.
+5. The coordinator records the outcome, the decision reason and the supporting evidence ([Medical Case.resolve](../encounter/medical-case.md#operations)). *Rules:* [Medical Case](../encounter/medical-case.md#integrity-rules) rule 2; [case-resolution-requires-evidence](../rules/case-resolution-requires-evidence.md).
+6. The case is closed and the team dissolved where no ongoing care needs it ([Medical Case.close](../encounter/medical-case.md#operations)).
 
 ## Alternatives / Conditions
 
-Escalation; transfer; insufficient evidence; reopening.
+- 3a. Information from a substance-use-disorder program or another sensitive source is needed: the Patient's consent for that disclosure is checked first ([Capture Consent](capture-consent.md)).
+- 3b. An external case manager asks for records: only what the purpose needs is disclosed, and the disclosure is accounted for. *Rules:* [disclosures-must-be-accountable](../rules/disclosures-must-be-accountable.md).
+- 5a. The Patient declines the program: the case is closed with that outcome.
+- 6a. The problem returns: the case is reopened ([Medical Case.reopen](../encounter/medical-case.md#operations)).
 
 ## Outcome
 
-Case reaches a documented outcome.
+A resolved and closed case with its outcome and evidence.
 
 ## Output
 
-Case resolution and evidence.
+Case record; participants; evidence; outcome.
 
 ## Postconditions
 
-Resolution is traceable and auditable.
+Disclosures made in the case are accounted for.
 
 ## Related Use Cases
 
-See the capability and workflow files that sequence this use case.
+[Create Care Plan](create-care-plan.md); [Capture Consent](capture-consent.md); [Review Access Audit](review-access-audit.md).
 
 ## Invoked Entity Operations
 
-[MedicalCase.open](../encounter/medical-case.md#operations); [MedicalCase.assign](../encounter/medical-case.md#operations); [MedicalCase.resolve](../encounter/medical-case.md#operations); [MedicalCase.close](../encounter/medical-case.md#operations)
-
+[Medical Case.open](../encounter/medical-case.md#operations); [Medical Case.assign](../encounter/medical-case.md#operations); [Medical Case.add-evidence](../encounter/medical-case.md#operations); [Medical Case.resolve](../encounter/medical-case.md#operations); [Medical Case.close](../encounter/medical-case.md#operations); [Medical Case.reopen](../encounter/medical-case.md#operations); [Care Team.add-member](../encounter/care-team.md#operations)
 
 ## Role definitions
 
 - [Care Coordinator](../roles/care-coordinator.md)
-- [Patient](../roles/patient.md)
 - [Provider](../roles/provider.md)
+- [Patient](../roles/patient.md)
+- [Related Person](../roles/related-person.md)

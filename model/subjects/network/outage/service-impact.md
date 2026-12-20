@@ -11,7 +11,7 @@ Subject: [Service Provisioning and Networks](../README.md). ABE: [Outage](README
 
 An assessment of which Services, Customers, locations, or obligations are affected by an Event or Resource condition.
 
-Logical attributes: Impact Identifier; Event; Service; Impact Type; Severity; Start Time; End Time; Customer Impact; SLA Impact.
+Logical attributes: Impact Identifier; Event; Customer-Facing Service; Impact Type; Severity; Start Time; End Time; Customer Impact; SLA Impact; Credit Due.
 
 ## Source terminology
 
@@ -23,4 +23,10 @@ Logical attributes: Impact Identifier; Event; Service; Impact Type; Severity; St
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| Alarm or Outage (review) | creates | Service Impact | 1:M | [telecommunications](../../../../industry-patterns/telecommunications.md) |
+| [Outage](outage.md) | causes | Service Impact | 1:M | [telecommunications](../../../../industry-patterns/telecommunications.md) |
+| [Alarm](alarm.md) | may indicate | Service Impact | 1:M | [telecommunications](../../../../industry-patterns/telecommunications.md) |
+
+## Integrity rules
+
+1. An impact names the affected [Customer-Facing Services](../service-instance/customer-facing-service.md), found through their service-resource assignments at the time of the event, not today's assignments.
+2. Where an SLA applies, the impact's duration is measured against it and any credit due is calculated from the SLA terms, not set by hand.

@@ -16,6 +16,7 @@ Logical attributes: Audit Event Identifier; Event Type; Occurred At; Actor; Acti
 ### In industries
 
 - **Audit Event** (Health Care): Evidence of access to or action upon protected health information; it references the Patient, the actor, the operation, the record, and the policy context.
+- **Disclosure** (Health Care): A release of protected health information outside the organization, recorded with date, recipient, purpose, what was disclosed and the authority (Patient authorization, legal requirement, public-health report). Disclosures other than for treatment, payment and health-care operations, or those the Patient authorized, are listed in the Patient's accounting of disclosures for six years. See [disclosures-must-be-accountable](../../care/rules/disclosures-must-be-accountable.md).
 
 ## Source terminology
 

@@ -9,14 +9,17 @@ Subject: [Service Provisioning and Networks](../README.md). ABE: [Service Qualif
 
 ## Definition and detail
 
-A governed rule determining commercial or technical availability.
+A governed rule determining commercial or technical availability of a service: which technology, speed, or offering is available in which geography, at which distance or signal level, under which conditions.
 
-Logical attributes: Rule Identifier; Rule Type; Version; Geography; Technology; Eligibility Condition; Effective From; Effective Through.
-
-Rule: commercial eligibility, geographic coverage, technical feasibility, available capacity, and committed delivery date are independent decisions.
+Logical attributes: Rule Identifier; Rule Type; Version; Geography; Technology; Eligibility Condition; Result; Effective From; Effective Through.
 
 ## Source terminology
 
 | Source | Term |
 |---|---|
 | [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#serviceability-rule) | Serviceability Rule |
+
+## Integrity rules
+
+1. Commercial eligibility, geographic coverage, technical feasibility, available capacity, and committed delivery date are independent decisions; one rule decides one of them.
+2. A rule change is a new version with its own effective dates; qualifications already done keep the version they used.

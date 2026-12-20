@@ -14,4 +14,5 @@ Subject: [Resources and Assets](../README.md). Primary entity: [Equipment Model]
 - [Equipment Compatibility](equipment-compatibility.md)
 - [Equipment Component](equipment-component.md)
 - [Equipment Configuration](equipment-configuration.md)
+- [Equipment Meter](equipment-meter.md)
 - [Maintenance Requirement](maintenance-requirement.md)

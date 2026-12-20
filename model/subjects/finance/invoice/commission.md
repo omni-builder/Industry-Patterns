@@ -7,7 +7,7 @@ title: "Commission"
 
 Subject: [Billing and Payments](../README.md). ABE: [Invoice](README.md).
 
-Also known as: Commission (Insurance), Commission or Markup (Travel).
+Also known as: Commission (Insurance), Commission or Markup (Travel), Commission (E-Commerce).
 
 ## Definition and detail
 
@@ -17,6 +17,7 @@ Logical attributes: Commission Identifier; Commission Type; Basis Amount; Rate; 
 
 ### In industries
 
+- **Commission** (E-Commerce): The marketplace's fee on each seller's sale, usually a percentage of the item price by category, reversed in proportion on refunds. Attributes: Commission Identifier; Seller; Order Line; Rate; Amount; Currency; Reversed Amount.
 - **Commission** (Insurance): Compensation payable to a Producer for placing or servicing a Policy. Attributes: Commission Identifier; Commission Type; Basis Amount; Rate; Commission Amount; Status; Earned Date; Payable Date.
 - **Commission or Markup** (Travel): Distributor compensation or price adjustment. Attributes: Compensation Identifier; Type; Basis Amount; Rate; Amount; Currency; Status; Recipient.
 
@@ -24,6 +25,7 @@ Logical attributes: Commission Identifier; Commission Type; Basis Amount; Rate; 
 
 | Source | Term |
 |---|---|
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#commission) | Commission |
 | [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#commission) | Commission |
 | [industry-patterns/travel.md](../../../../industry-patterns/travel.md#commission-or-markup) | Commission or Markup |
 
@@ -31,4 +33,4 @@ Logical attributes: Commission Identifier; Commission Type; Basis Amount; Rate; 
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| Producer (review) | earns | Commission | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
+| [Producer](../../party/party/party-role.md) | earns | Commission | 1:M | [insurance](../../../../industry-patterns/insurance.md) |

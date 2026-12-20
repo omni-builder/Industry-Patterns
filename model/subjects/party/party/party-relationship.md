@@ -20,3 +20,14 @@ Examples: Organization employs Person; Organization owns Organization; Agent rep
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#party-relationship) | Party Relationship |
+
+## Operations
+
+- relate
+- end-relationship
+
+## Integrity rules
+
+1. A relationship type allows only certain role pairs (employment: an organization employs a person; representation: an agent represents a principal); a relationship between other role types is refused.
+2. A relationship's effective period lies within the effective periods of both Parties.
+3. Acts that rely on a relationship (signing for an organization, acting as a guardian or agent) check that it was in force on the date of the act.

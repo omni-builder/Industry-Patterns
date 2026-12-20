@@ -12,4 +12,5 @@ Subject: [Financial Accounts](../README.md). Primary entity: [Financial Instruct
 - [Financial Instruction](financial-instruction.md) (primary)
 - [Financial Transaction](financial-transaction.md)
 - [Interest Accrual](interest-accrual.md)
+- [Transaction Dispute](transaction-dispute.md)
 - [Transaction Relationship](transaction-relationship.md)

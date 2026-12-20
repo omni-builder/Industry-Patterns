@@ -19,6 +19,7 @@ Logical attributes: Authorization Identifier; Authorization Type; Authorization 
 - **Authorization** (Health Care) and **Therapy Authorization** (Physical Therapy): A payer's or other funding authority's approval before service: see [Prior Authorization](prior-authorization.md).
 - **Mandate** (Financial Services): A standing authority granted by an account holder: see [Mandate](../../accounts/financial-agreement/mandate.md).
 - **Authorization** (Financial Services): A per-transaction approve-or-decline decision with an amount and expiry: see [Transaction Authorization](../../finance/payment/transaction-authorization.md), which e-commerce and travel [Payment Authorization](../../finance/payment/payment-authorization.md) specializes.
+- **Authority Limit** (Insurance): The amount up to which a person or role may set reserves, issue claim payments, authorize settlements, deny claims, or bind risks: see [Authority Limit](../../coverage/loss-event/authority-limit.md).
 
 ## Source terminology
 

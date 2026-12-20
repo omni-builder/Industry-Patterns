@@ -6,3 +6,4 @@ Reusable business requirements in the [Health Care domain](../../../../industry-
 - [Longitudinal Care Coordination](longitudinal-care-coordination.md)
 - [Ordered Service Delivery](ordered-service-delivery.md)
 - [Patient Access To Care](patient-access-to-care.md)
+- [Physical Therapy Episode](physical-therapy-episode.md)

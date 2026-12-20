@@ -7,7 +7,7 @@ title: "Appointment"
 
 Subject: [Scheduling and Reservations](../README.md). ABE: [Appointment](README.md).
 
-Also known as: Service Appointment (Scheduling), Appointment (Health Care).
+Also known as: Service Appointment (Scheduling), Appointment (Health Care), Therapy Appointment (Physical Therapy).
 
 ## Definition and detail
 
@@ -17,13 +17,15 @@ Logical attributes: Appointment Identifier; Appointment Type; Appointment Status
 
 ### In industries
 
-- **Appointment** (Health Care): A planned allocation of time and resources for a Patient to receive or discuss care. It includes the Patient, Provider, Location, and other participants, and may result in Encounters. Its statuses follow FHIR: proposed; booked; arrived; in-progress; fulfilled; waitlisted; no-show; cancelled. Attributes: Appointment Identifier; Appointment Type; Appointment Status; Scheduled Start; Scheduled End; Priority; Reason; Channel; Cancellation Reason.
+- **Appointment** (Health Care): A planned allocation of time and resources for a Patient to receive or discuss care, with the Patient, Provider, Location and other participants; it may result in Encounters. Health care names the statuses as FHIR does: *proposed* and *pending* (Requested), *booked* (Confirmed), *arrived* and *checked-in*, *fulfilled* (Completed), *cancelled*, *no-show*, *waitlist*. Arrival is a status of its own because check-in work (identity, coverage, copayment, forms) happens between arrival (**Confirmed → Arrived**) and the start of care; a Patient with no suitable slot can be **Waitlisted** before confirmation. Rules: an appointment for a service that needs a referral or prior authorization under the Patient's coverage is flagged when booked without one, and the flag is cleared or overridden with a reason before check-in; a no-show or late-cancellation fee may be charged to the Patient only under a written policy applied the same way to all patients, and is never billed to Medicare or Medicaid (Medicaid programs generally prohibit charging their enrollees for missed appointments). Attributes: Appointment Identifier; Appointment Type; Appointment Status; Scheduled Start; Scheduled End; Priority; Reason; Channel; Referral; Service Request; Cancellation Reason; Cancelled By; Cancellation Notice (hours before start).
+- **Therapy Appointment** (Physical Therapy): One treatment slot in a series booked to the plan-of-care frequency (for example 2 visits a week for 6 weeks). A late cancellation (inside the notice period the clinic sets, commonly 24 hours) and a no-show are recorded as [Attendance Events](attendance-event.md); repeated ones can lead to administrative discharge under the clinic's attendance policy. Attributes: Appointment Identifier; Series reference; Visit Type; Therapist; Treatment Area or Resource; Scheduled Start; Scheduled End; Status; Cancellation Reason; Notice Hours.
 
 ## Source terminology
 
 | Source | Term |
 |---|---|
 | [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#appointment) | Appointment |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#therapy-appointment) | Therapy Appointment |
 
 ## Relationships
 
@@ -31,6 +33,7 @@ Logical attributes: Appointment Identifier; Appointment Type; Appointment Status
 |---|---|---|---|---|
 | Appointment | includes | [Appointment Participant](../../party/party/party-role.md) | 1:M | [health-care](../../../../industry-patterns/health-care.md) |
 | Appointment | may result in | [Encounter](../../care/encounter/encounter.md) | 1:0..M | [health-care](../../../../industry-patterns/health-care.md) |
+| Therapy Appointment | may result in | [Therapy Visit](../../care/encounter/therapy-visit.md) | 1:0..1 | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
 
 ## Lifecycle
 

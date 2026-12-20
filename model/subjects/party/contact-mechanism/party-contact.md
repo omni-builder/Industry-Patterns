@@ -29,3 +29,8 @@ Examples of purpose: billing, shipping, legal, service, emergency, personal, or 
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#party-contact) | Party Contact |
 | [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#contact) | Contact |
 | [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#patient-contact) | Patient Contact |
+
+## Integrity rules
+
+1. A Party has at most one primary Party Contact per purpose on any date.
+2. A communication for a purpose uses the Party's contact for that purpose; when there is none, it uses the primary general contact and records the fallback.

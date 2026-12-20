@@ -31,3 +31,13 @@ Rule: a status field alone is sufficient only when transition rules and history 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
 | Business subject (review) | records | Status History | 1:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+
+## Operations
+
+- record
+
+## Integrity rules
+
+1. Every status transition of a tracked subject creates exactly one Status History entry, with the from and to status, the time, the actor, and the reason where the transition requires one.
+2. Entries are never edited or deleted; an erroneous transition is corrected by a further transition, which is itself recorded.
+3. A subject's entries do not overlap in time: each entry's Entered At equals the previous entry's Exited At.

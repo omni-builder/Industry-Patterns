@@ -20,3 +20,15 @@ Examples: baggage, seat, meal, lounge, transfer, insurance, equipment, early che
 | Source | Term |
 |---|---|
 | [industry-patterns/travel.md](../../../../industry-patterns/travel.md#ancillary-service) | Ancillary Service |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Offer Item](../booking/offer-item.md) | proposes | Ancillary Service | M:0..1 | [travel](../../../../industry-patterns/travel.md) |
+| [Electronic Miscellaneous Document](../travel-document/electronic-miscellaneous-document.md) | pays for | Ancillary Service | M:0..1 | [travel](../../../../industry-patterns/travel.md) |
+
+## Integrity rules
+
+1. A paid ancillary on air travel is delivered only against an issued [EMD](../travel-document/electronic-miscellaneous-document.md) (or a fare that includes it); an ancillary booked but unpaid is released at the ticketing time limit.
+2. An ancillary depends on the Segment or stay it belongs to: when that Segment is cancelled or changed, the ancillary is cancelled, moved, or refunded with it.

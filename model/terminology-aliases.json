@@ -150,7 +150,7 @@
     {
       "term": "Adjudication",
       "source": "industry-patterns/health-care.md",
-      "canonical": "model/subjects/coverage/coverage/claim-assessment.md"
+      "canonical": "model/subjects/care/claim-adjudication/claim-adjudication.md"
     },
     {
       "term": "Payment",
@@ -190,7 +190,7 @@
     {
       "term": "Adjudication",
       "source": "industry-patterns/physical-therapy-clinic.md",
-      "canonical": "model/subjects/coverage/coverage/claim-assessment.md"
+      "canonical": "model/subjects/care/claim-adjudication/claim-adjudication.md"
     },
     {
       "term": "Payment",
@@ -296,11 +296,6 @@
       "term": "Transport Movement",
       "source": "industry-patterns/crane-rental-orchestration.md",
       "canonical": "model/subjects/fulfillment/fulfillment/shipment.md"
-    },
-    {
-      "term": "Release for Service",
-      "source": "industry-patterns/crane-rental-orchestration.md",
-      "canonical": "model/subjects/case/decision/decision.md"
     },
     {
       "term": "Equipment Usage Record",
@@ -420,7 +415,7 @@
     {
       "term": "Ledger Entry",
       "source": "industry-patterns/financial-services.md",
-      "canonical": "model/subjects/accounting/journal-entry/journal-entry.md"
+      "canonical": "model/subjects/accounting/journal-entry/journal-entry-line.md"
     },
     {
       "term": "Fee",
@@ -635,7 +630,7 @@
     {
       "term": "Outcome Measure Result",
       "source": "industry-patterns/physical-therapy-clinic.md",
-      "canonical": "model/subjects/measurement/measure/measurement.md"
+      "canonical": "model/subjects/care/observation/observation.md"
     },
     {
       "term": "Plan Approval or Certification",
@@ -693,11 +688,6 @@
       "canonical": "model/subjects/product/offering/price.md"
     },
     {
-      "term": "Service Offering",
-      "source": "industry-patterns/professional-services.md",
-      "canonical": "model/subjects/product/offering/offering.md"
-    },
-    {
       "term": "Client Account",
       "source": "industry-patterns/professional-services.md",
       "canonical": "model/subjects/party/customer-account/customer-account.md"
@@ -743,16 +733,6 @@
       "canonical": "model/subjects/request/quote/quote.md"
     },
     {
-      "term": "Product Order",
-      "source": "industry-patterns/telecommunications.md",
-      "canonical": "model/subjects/request/order/order.md"
-    },
-    {
-      "term": "Product Order Item",
-      "source": "industry-patterns/telecommunications.md",
-      "canonical": "model/subjects/request/order/order-line.md"
-    },
-    {
       "term": "Resource Reservation",
       "source": "industry-patterns/telecommunications.md",
       "canonical": "model/subjects/scheduling/reservation/reservation.md"
@@ -793,11 +773,6 @@
       "canonical": "model/subjects/finance/invoice/charge.md"
     },
     {
-      "term": "Payment and Adjustment",
-      "source": "industry-patterns/telecommunications.md",
-      "canonical": "model/subjects/finance/invoice/adjustment.md"
-    },
-    {
       "term": "Travel Product",
       "source": "industry-patterns/travel.md",
       "canonical": "model/subjects/product/product/product.md"
@@ -820,7 +795,7 @@
     {
       "term": "Travel Offer",
       "source": "industry-patterns/travel.md",
-      "canonical": "model/subjects/product/offering/offering.md"
+      "canonical": "model/subjects/request/quote/quote.md"
     },
     {
       "term": "Fare or Rate",
@@ -848,11 +823,6 @@
       "canonical": "model/subjects/finance/payment/settlement.md"
     },
     {
-      "term": "Booking Change",
-      "source": "industry-patterns/travel.md",
-      "canonical": "model/subjects/request/order/change-request.md"
-    },
-    {
       "term": "Service Request",
       "source": "industry-patterns/health-care.md",
       "canonical": "model/subjects/request/request/health-care-service-request.md"
@@ -876,6 +846,466 @@
       "term": "Settlement",
       "source": "industry-patterns/insurance.md",
       "canonical": "model/subjects/coverage/loss-event/claim-settlement.md"
+    },
+    {
+      "term": "Travel Arranger",
+      "source": "industry-patterns/travel.md",
+      "canonical": "model/subjects/party/party/party-role.md"
+    },
+    {
+      "term": "Supplier",
+      "source": "industry-patterns/travel.md",
+      "canonical": "model/subjects/party/party/party-role.md"
+    },
+    {
+      "term": "Agency",
+      "source": "industry-patterns/travel.md",
+      "canonical": "model/subjects/party/party/party-role.md"
+    },
+    {
+      "term": "Corporate Account",
+      "source": "industry-patterns/travel.md",
+      "canonical": "model/subjects/party/customer-account/customer-account.md"
+    },
+    {
+      "term": "Distribution Channel",
+      "source": "industry-patterns/travel.md",
+      "canonical": "model/subjects/product/offering/channel.md"
+    },
+    {
+      "term": "Rate Plan",
+      "source": "industry-patterns/travel.md",
+      "canonical": "model/subjects/product/offering/price-list.md"
+    },
+    {
+      "term": "Supplier Agreement",
+      "source": "industry-patterns/travel.md",
+      "canonical": "model/subjects/agreement/agreement/agreement.md"
+    },
+    {
+      "term": "Distribution Agreement",
+      "source": "industry-patterns/travel.md",
+      "canonical": "model/subjects/agreement/agreement/agreement.md"
+    },
+    {
+      "term": "Insurer",
+      "source": "industry-patterns/insurance.md",
+      "canonical": "model/subjects/party/party/party-role.md"
+    },
+    {
+      "term": "Producer",
+      "source": "industry-patterns/insurance.md",
+      "canonical": "model/subjects/party/party/party-role.md"
+    },
+    {
+      "term": "Applicant",
+      "source": "industry-patterns/insurance.md",
+      "canonical": "model/subjects/party/party/party-role.md"
+    },
+    {
+      "term": "Lift Request",
+      "source": "industry-patterns/crane-rental-orchestration.md",
+      "canonical": "model/subjects/request/request/service-request.md"
+    },
+    {
+      "term": "Lift Classification",
+      "source": "industry-patterns/crane-rental-orchestration.md",
+      "canonical": "model/subjects/classification/classification/classification.md"
+    },
+    {
+      "term": "Rental Offering",
+      "source": "industry-patterns/crane-rental-orchestration.md",
+      "canonical": "model/subjects/product/offering/offering.md"
+    },
+    {
+      "term": "Rental Line",
+      "source": "industry-patterns/crane-rental-orchestration.md",
+      "canonical": "model/subjects/agreement/agreement/rental-agreement-line.md"
+    },
+    {
+      "term": "Certificate of Insurance",
+      "source": "industry-patterns/crane-rental-orchestration.md",
+      "canonical": "model/subjects/document/evidence/evidence.md"
+    },
+    {
+      "term": "Master Service Agreement",
+      "source": "industry-patterns/crane-rental-orchestration.md",
+      "canonical": "model/subjects/agreement/agreement/agreement.md"
+    },
+    {
+      "term": "Setup Activity",
+      "source": "industry-patterns/crane-rental-orchestration.md",
+      "canonical": "model/subjects/work/work-effort/work-effort.md"
+    },
+    {
+      "term": "Lift Activity",
+      "source": "industry-patterns/crane-rental-orchestration.md",
+      "canonical": "model/subjects/work/work-effort/work-effort.md"
+    },
+    {
+      "term": "Teardown Activity",
+      "source": "industry-patterns/crane-rental-orchestration.md",
+      "canonical": "model/subjects/work/work-effort/work-effort.md"
+    },
+    {
+      "term": "Product Offering Price",
+      "source": "industry-patterns/telecommunications.md",
+      "canonical": "model/subjects/product/offering/price.md"
+    },
+    {
+      "term": "Eligibility Rule",
+      "source": "industry-patterns/telecommunications.md",
+      "canonical": "model/subjects/product/offering/offering-condition.md"
+    },
+    {
+      "term": "Minimum Term Commitment",
+      "source": "industry-patterns/telecommunications.md",
+      "canonical": "model/subjects/agreement/agreement/commitment.md"
+    },
+    {
+      "term": "Mediation Record",
+      "source": "industry-patterns/telecommunications.md",
+      "canonical": "model/subjects/measurement/usage-record/usage-record.md"
+    },
+    {
+      "term": "Billing Dispute",
+      "source": "industry-patterns/telecommunications.md",
+      "canonical": "model/subjects/case/case/dispute.md"
+    },
+    {
+      "term": "Warranty",
+      "source": "industry-patterns/manufacturing.md",
+      "canonical": "model/subjects/agreement/agreement/warranty-or-service-entitlement.md"
+    },
+    {
+      "term": "Equipment Category",
+      "source": "industry-patterns/equipment-service.md",
+      "canonical": "model/subjects/classification/classification/classification.md"
+    },
+    {
+      "term": "Equipment Meter (Standard)",
+      "source": "industry-patterns/equipment-service.md",
+      "canonical": "model/subjects/resource/equipment-model/equipment-meter.md"
+    },
+    {
+      "term": "Service Site (Standard)",
+      "source": "industry-patterns/equipment-service.md",
+      "canonical": "model/subjects/location/site/site.md"
+    },
+    {
+      "term": "Service Work Order (Standard)",
+      "source": "industry-patterns/equipment-service.md",
+      "canonical": "model/subjects/work/work-effort/service-work-order.md"
+    },
+    {
+      "term": "Service Level Agreement (Standard)",
+      "source": "industry-patterns/equipment-service.md",
+      "canonical": "model/subjects/agreement/agreement/service-level-agreement.md"
+    },
+    {
+      "term": "Service Level Clock (Standard)",
+      "source": "industry-patterns/equipment-service.md",
+      "canonical": "model/subjects/work/work-effort/service-level-clock.md"
+    },
+    {
+      "term": "Test Equipment (Enterprise)",
+      "source": "industry-patterns/equipment-service.md",
+      "canonical": "model/subjects/resource/equipment-model/equipment.md"
+    },
+    {
+      "term": "Inspection Checklist (Standard)",
+      "source": "industry-patterns/equipment-service.md",
+      "canonical": "model/subjects/quality/quality-plan/quality-plan.md"
+    },
+    {
+      "term": "Checklist Item (Standard)",
+      "source": "industry-patterns/equipment-service.md",
+      "canonical": "model/subjects/quality/quality-plan/inspection-characteristic.md"
+    },
+    {
+      "term": "Service Evidence (Standard)",
+      "source": "industry-patterns/equipment-service.md",
+      "canonical": "model/subjects/document/evidence/evidence.md"
+    },
+    {
+      "term": "Parts Requirement (Standard)",
+      "source": "industry-patterns/equipment-service.md",
+      "canonical": "model/subjects/production/manufacturing-order/material-requirement.md"
+    },
+    {
+      "term": "Parts Used (Standard)",
+      "source": "industry-patterns/equipment-service.md",
+      "canonical": "model/subjects/resource/inventory-item/inventory-transaction.md"
+    },
+    {
+      "term": "Van Stock (Standard)",
+      "source": "industry-patterns/equipment-service.md",
+      "canonical": "model/subjects/resource/inventory-item/inventory-item.md"
+    },
+    {
+      "term": "Return Material Authorization (Enterprise)",
+      "source": "industry-patterns/equipment-service.md",
+      "canonical": "model/subjects/fulfillment/return/return.md"
+    },
+    {
+      "term": "Service Quote (Standard)",
+      "source": "industry-patterns/equipment-service.md",
+      "canonical": "model/subjects/request/quote/quote.md"
+    },
+    {
+      "term": "Service Charge (Standard)",
+      "source": "industry-patterns/equipment-service.md",
+      "canonical": "model/subjects/finance/invoice/charge.md"
+    },
+    {
+      "term": "Invoice (Standard)",
+      "source": "industry-patterns/equipment-service.md",
+      "canonical": "model/subjects/finance/invoice/invoice.md"
+    },
+    {
+      "term": "Institution Unit",
+      "source": "industry-patterns/financial-services.md",
+      "canonical": "model/subjects/party/party/organization-unit.md"
+    },
+    {
+      "term": "Loan Payment Application",
+      "source": "industry-patterns/financial-services.md",
+      "canonical": "model/subjects/finance/payment/payment-allocation.md"
+    },
+    {
+      "term": "Merchant",
+      "source": "industry-patterns/e-commerce.md",
+      "canonical": "model/subjects/party/party/organization.md"
+    },
+    {
+      "term": "Category",
+      "source": "industry-patterns/e-commerce.md",
+      "canonical": "model/subjects/classification/classification/classification.md"
+    },
+    {
+      "term": "Tax",
+      "source": "industry-patterns/e-commerce.md",
+      "canonical": "model/subjects/product/offering/price-component.md"
+    },
+    {
+      "term": "Fraud Review",
+      "source": "industry-patterns/e-commerce.md",
+      "canonical": "model/subjects/case/decision/decision.md"
+    },
+    {
+      "term": "Fulfillment Location",
+      "source": "industry-patterns/e-commerce.md",
+      "canonical": "model/subjects/location/facility/facility.md"
+    },
+    {
+      "term": "Gift Card or Store Credit",
+      "source": "industry-patterns/e-commerce.md",
+      "canonical": "model/subjects/finance/payment/payment-method.md"
+    },
+    {
+      "term": "Chargeback",
+      "source": "industry-patterns/e-commerce.md",
+      "canonical": "model/subjects/case/case/dispute.md"
+    },
+    {
+      "term": "Payout",
+      "source": "industry-patterns/e-commerce.md",
+      "canonical": "model/subjects/finance/payment/disbursement.md"
+    },
+    {
+      "term": "Return",
+      "source": "industry-patterns/e-commerce.md",
+      "canonical": "model/subjects/fulfillment/return/sales-return.md"
+    },
+    {
+      "term": "Client Contact",
+      "source": "industry-patterns/professional-services.md",
+      "canonical": "model/subjects/party/party/party-role.md"
+    },
+    {
+      "term": "Statement of Work",
+      "source": "industry-patterns/professional-services.md",
+      "canonical": "model/subjects/agreement/agreement/engagement.md"
+    },
+    {
+      "term": "Change Order",
+      "source": "industry-patterns/professional-services.md",
+      "canonical": "model/subjects/request/order/change-request.md"
+    },
+    {
+      "term": "Rate Card",
+      "source": "industry-patterns/professional-services.md",
+      "canonical": "model/subjects/product/offering/price-list.md"
+    },
+    {
+      "term": "Billing Milestone",
+      "source": "industry-patterns/professional-services.md",
+      "canonical": "model/subjects/agreement/agreement/agreement-term.md"
+    },
+    {
+      "term": "Write-down or Write-up",
+      "source": "industry-patterns/professional-services.md",
+      "canonical": "model/subjects/finance/invoice/adjustment.md"
+    },
+    {
+      "term": "Supporting Document",
+      "source": "industry-patterns/health-care.md",
+      "canonical": "model/subjects/document/evidence/evidence.md"
+    },
+    {
+      "term": "Disclosure",
+      "source": "industry-patterns/health-care.md",
+      "canonical": "model/subjects/information/consent/audit-event.md"
+    },
+    {
+      "term": "Patient Account",
+      "source": "industry-patterns/health-care.md",
+      "canonical": "model/subjects/finance/invoice/billing-account.md"
+    },
+    {
+      "term": "Fee Schedule",
+      "source": "industry-patterns/health-care.md",
+      "canonical": "model/subjects/product/offering/price-list.md"
+    },
+    {
+      "term": "Code System",
+      "source": "industry-patterns/health-care.md",
+      "canonical": "model/subjects/classification/classification/classification-scheme.md"
+    },
+    {
+      "term": "Patient Responsibility Estimate",
+      "source": "industry-patterns/health-care.md",
+      "canonical": "model/subjects/request/quote/quote.md"
+    },
+    {
+      "term": "Denial",
+      "source": "industry-patterns/health-care.md",
+      "canonical": "model/subjects/care/claim-adjudication/claim-denial.md"
+    },
+    {
+      "term": "Patient Statement",
+      "source": "industry-patterns/health-care.md",
+      "canonical": "model/subjects/finance/invoice/invoice.md"
+    },
+    {
+      "term": "Physical Therapy Clinic",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/care/health-care-organization/health-care-organization.md"
+    },
+    {
+      "term": "Clinic Location",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/location/facility/facility.md"
+    },
+    {
+      "term": "Therapy Provider",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/care/health-care-organization/provider.md"
+    },
+    {
+      "term": "Therapy Resource",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/resource/resource/resource.md"
+    },
+    {
+      "term": "Advance Beneficiary Notice",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/information/consent/consent.md"
+    },
+    {
+      "term": "Therapy Episode",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/care/encounter/episode-of-care.md"
+    },
+    {
+      "term": "Presenting Concern",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/care/observation/condition.md"
+    },
+    {
+      "term": "Functional Limitation",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/care/observation/observation.md"
+    },
+    {
+      "term": "Therapy Evaluation",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/care/encounter/therapy-visit.md"
+    },
+    {
+      "term": "Subjective History",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/care/observation/observation.md"
+    },
+    {
+      "term": "Clinical Finding",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/care/observation/observation.md"
+    },
+    {
+      "term": "Treatment Diagnosis",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/care/observation/diagnosis.md"
+    },
+    {
+      "term": "Therapy Assessment",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/document/evidence/note.md"
+    },
+    {
+      "term": "Plan of Care",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/care/care-plan/therapy-plan-of-care.md"
+    },
+    {
+      "term": "Therapy Goal",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/care/care-plan/care-goal.md"
+    },
+    {
+      "term": "Goal Progress",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/care/observation/observation.md"
+    },
+    {
+      "term": "Treatment Plan Item",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/care/care-plan/planned-activity.md"
+    },
+    {
+      "term": "Provider Schedule",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/scheduling/appointment/schedule.md"
+    },
+    {
+      "term": "Therapy Appointment",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/scheduling/appointment/appointment.md"
+    },
+    {
+      "term": "Visit Note",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/document/evidence/note.md"
+    },
+    {
+      "term": "Intervention Delivery",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/care/observation/procedure.md"
+    },
+    {
+      "term": "Progress Report",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/document/evidence/note.md"
+    },
+    {
+      "term": "Discharge Summary",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/document/evidence/note.md"
+    },
+    {
+      "term": "Denial",
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "canonical": "model/subjects/care/claim-adjudication/claim-denial.md"
     }
   ]
 }

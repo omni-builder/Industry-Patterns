@@ -29,3 +29,5 @@ Logical attributes: Expense Identifier; Expense Date; Expense Type; Expense Amou
 |---|---|---|---|---|
 | [Project](../../work/project/project.md) | incurs | Expense | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
 | [Professional](../../workforce/worker/worker.md) | submits | Expense | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
+| Expense | receives | [Approval](../../case/decision/approval.md) | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
+| Expense | produces | [Billing Event](charge.md) | 1:0..1 | [professional-services](../../../../industry-patterns/professional-services.md) |

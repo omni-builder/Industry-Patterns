@@ -21,8 +21,8 @@ Patient; Related Person; Scheduler; Provider.
 
 ## Steps
 
-1. [Register Patient](../use-cases/register-patient.md) when needed.
-2. [Verify Coverage](../use-cases/verify-coverage.md) when applicable.
+1. [Register Patient](../use-cases/register-patient.md) when needed; possible duplicates go to [Merge Patient Records](../use-cases/merge-patient-records.md).
+2. [Verify Eligibility And Benefits](../use-cases/verify-eligibility-and-benefits.md) for the service type and date; [Request Prior Authorization](../use-cases/request-prior-authorization.md) when a benefit requires it.
 3. [Schedule Appointment](../use-cases/schedule-appointment.md).
 4. [Check In Patient](../use-cases/check-in-patient.md).
 5. [Conduct Encounter](../use-cases/conduct-encounter.md).

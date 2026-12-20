@@ -6,6 +6,10 @@ Index: [all subjects](../index.md).
 
 ## ABEs
 
-- [Order](order/README.md): 6 concepts
+- [Order](order/README.md): 9 concepts
 - [Quote](quote/README.md): 2 concepts
 - [Request](request/README.md): 6 concepts
+
+## Use cases
+
+- [E-commerce order use cases](use-cases/README.md)

@@ -15,6 +15,7 @@ Logical attributes: Payment Identifier; Payment Date; Payment Amount; Currency; 
 
 ### In industries
 
+- **Payment** (Telecommunications): A payment by direct debit, card, bank transfer, or at a store, allocated to the oldest open items of a billing account; a payment that clears the overdue amount during dunning lifts restriction or suspension. Attributes: Payment Identifier; Billing Account; Payment Date; Amount; Currency; Method; Payment Status; Reference.
 - **Payment** (Crane Rental): Funds received and allocated to Invoices or other obligations. Attributes: Payment Identifier; Payment Date; Amount; Currency; Method; Status; Customer; Reference; Allocation.
 - **Payment** (E-Commerce): A captured or received transfer of value. Attributes: Payment Identifier; Provider Reference; Payment Date; Amount; Currency; Payment Method Type; Payment Status.
 - **Payment** (Health Care): A transfer of funds settling an adjudicated Claim, Invoice, or Patient balance. Attributes: Payment Identifier; Payment Date; Payment Amount; Currency; Payment Type; Payment Status; Remittance Reference.
@@ -27,6 +28,7 @@ Logical attributes: Payment Identifier; Payment Date; Payment Amount; Currency; 
 
 | Source | Term |
 |---|---|
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#payment) | Payment |
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#payment) | Payment |
 | [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#payment) | Payment |
 | [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#payment) | Payment |
@@ -40,11 +42,14 @@ Logical attributes: Payment Identifier; Payment Date; Payment Amount; Currency; 
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
+| [Billing Account](../invoice/billing-account.md) | receives | Payment | 1:M | [telecommunications](../../../../industry-patterns/telecommunications.md) |
+| [Order Payment](../../request/order/order-payment.md) | is captured as | Payment | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | [Invoice](../invoice/invoice.md) | receives | Payment | M:M through allocation | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
 | Payment | applies through | [Payment Allocation](payment-allocation.md) | 1:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
 | [Payment Authorization](payment-authorization.md) | may produce | Payment | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | Payment | applies through | [Payment Allocation](payment-allocation.md) | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | [Adjudication](../../coverage/coverage/claim-assessment.md) | may produce | Payment | 1:M | [health-care](../../../../industry-patterns/health-care.md) |
 | Adjudication or Invoice (review) | receives | Payment | 1:M | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
-| [Invoice](../invoice/invoice.md) | is settled by | Payment | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
+| [Invoice](../invoice/invoice.md) | is settled by | Payment | M:M through Payment Allocation | [professional-services](../../../../industry-patterns/professional-services.md) |
 | [Booking](../../travel/booking/booking.md) | receives | Payment | M:M through Payment Allocation | [travel](../../../../industry-patterns/travel.md) |
+| [Billing Account](../invoice/billing-account.md) | receives | Payment | 1:M | [insurance](../../../../industry-patterns/insurance.md) |

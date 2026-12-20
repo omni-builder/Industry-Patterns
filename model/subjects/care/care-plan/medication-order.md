@@ -20,3 +20,19 @@ Logical attributes: Medication Order Identifier; Medication Code; Order Status; 
 | Source | Term |
 |---|---|
 | [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#medication-order) | Medication Order |
+
+## Lifecycle
+
+- **Draft → Active**: the prescriber signs the order.
+- **Active → On Hold** and back; **Active → Completed** when the course or the dispensed quantity and repeats are used; **Active → Stopped** or **Cancelled** by the prescriber with a reason. Completed, Stopped and Cancelled are terminal.
+
+## Operations
+
+- draft
+- sign
+- hold
+- stop
+
+## Integrity rules
+
+1. An order cannot be signed without medication, dose, route, frequency and duration or quantity, by a prescriber whose scope includes prescribing it.

@@ -24,3 +24,14 @@ Logical attributes: Entitlement Identifier; Entitlement Type; Entitlement Status
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
 | [Subscription](subscription.md) | grants | Entitlement | 1:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+
+## Lifecycle
+
+- **Pending → Active**: the granting agreement, purchase, or authority takes effect.
+- **Active → Expired**: the period ends or the limit is used up. Terminal.
+- **Pending or Active → Cancelled**: the grant is withdrawn. Terminal.
+
+## Integrity rules
+
+1. An entitlement gives its right only while Active and within its effective period.
+2. Use recorded against an entitlement with a quantity or limit cannot exceed it; use beyond the limit is refused or recorded as outside the entitlement.

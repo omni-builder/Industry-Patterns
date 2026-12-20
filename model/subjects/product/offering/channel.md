@@ -7,6 +7,8 @@ title: "Channel"
 
 Subject: [Products, Offerings, and Prices](../README.md). ABE: [Offering](README.md).
 
+Also known as: Distribution Channel (Travel).
+
 ## Definition and detail
 
 A customer-facing context through which Offerings are presented or sold.
@@ -19,11 +21,13 @@ Examples: website, mobile application, marketplace, call center, social storefro
 
 | Source | Term |
 |---|---|
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#distribution-channel) | Distribution Channel |
 | [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#channel) | Channel |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#channel) | Channel |
 
 ## Relationships
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| Merchant (review) | operates | Channel | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
+| [Merchant](../../party/party/organization.md) | operates | Channel | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | Channel | presents | [Catalog](catalog.md) | M:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |

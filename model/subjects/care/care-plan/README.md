@@ -14,3 +14,4 @@ Subject: [Health Care](../README.md). Primary entity: [Care Plan](care-plan.md).
 - [Medication Order](medication-order.md)
 - [Planned Activity](planned-activity.md)
 - [Referral](referral.md)
+- [Therapy Plan of Care](therapy-plan-of-care.md) (specializes Care Plan)

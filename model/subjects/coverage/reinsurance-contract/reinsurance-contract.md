@@ -13,7 +13,7 @@ Specializes: [Agreement](../../agreement/agreement/agreement.md). Inherit its me
 
 An Agreement under which a Reinsurer accepts defined insurance risk from an Insurer.
 
-Logical attributes: Reinsurance Contract Identifier; Contract Number; Contract Type; Status; Effective Date; Expiration Date; Currency; Reinsurer.
+Logical attributes: Reinsurance Contract Identifier; Contract Number; Contract Type (treaty or facultative; proportional or excess of loss); Attachment Basis (risks attaching or losses occurring); Status; Effective Date; Expiration Date; Currency; Reinsurer; Hours Clause (catastrophe contracts).
 
 ## Source terminology
 

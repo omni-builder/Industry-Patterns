@@ -33,3 +33,15 @@ Logical attributes: Delivery Identifier; Delivery Status; Shipment; Delivered At
 |---|---|---|---|---|
 | Delivery | completes | [Transport Movement](shipment.md) | M:1 | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
 | [Shipment](shipment.md) | results in | Delivery | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
+
+## Operations
+
+- record-delivery
+- record-failed-attempt
+- record-refusal
+
+## Integrity rules
+
+1. A delivery records its evidence (signature, photo, safe-place description, pickup code, or receiving crew) and the time; the delivery time starts any return window or rental period that counts from delivery.
+2. Delivery to someone other than the named recipient (a neighbor, a locker, a site gatekeeper) records who received it.
+3. After the carrier's maximum failed attempts (commonly three), the goods are held for collection or returned to sender; the customer is told before the holding period ends.

@@ -35,3 +35,4 @@ Logical attributes: Service Identifier; Service Name; Service Type; Service Stat
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
 | Travel Service | occurs as | [Service Instance](../../travel/scheduled-service/scheduled-service.md) | 1:M | [travel](../../../../industry-patterns/travel.md) |
+| [Supplier](../../party/party/party-role.md) | defines | Travel Service | 1:M | [travel](../../../../industry-patterns/travel.md) |

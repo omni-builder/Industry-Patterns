@@ -7,5 +7,9 @@ Index: [all subjects](../index.md).
 ## ABEs
 
 - [Fulfillment](fulfillment/README.md): 7 concepts
-- [Return](return/README.md): 2 concepts
+- [Return](return/README.md): 3 concepts
 - [Service Route](service-route/README.md): 2 concepts
+
+## Use cases
+
+- [E-commerce fulfillment and return use cases](use-cases/README.md)

@@ -12,3 +12,4 @@ Subject: [Resources and Assets](../README.md). Primary entity: [Inventory Item](
 - [Inventory Item](inventory-item.md) (primary)
 - [Inventory Transaction](inventory-transaction.md)
 - [Material Lot](material-lot.md)
+- [Serialized Unit](serialized-unit.md)

@@ -29,3 +29,8 @@ Rule: cart price, availability, tax, and delivery values are estimates until che
 |---|---|---|---|---|
 | [Cart](cart.md) | contains | Cart Line | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | Cart Line | selects | [Offering](../../product/offering/offering.md) | M:1 | [e-commerce](../../../../industry-patterns/e-commerce.md) |
+
+## Integrity rules
+
+1. The quantity lies within the Offering's minimum and maximum quantity per order; a larger quantity is reduced to the maximum and the customer is told.
+2. A line for an Offering that is no longer active in the channel stays in the cart but cannot be checked out.

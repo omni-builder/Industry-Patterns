@@ -1,13 +1,17 @@
 # Travel
 
-Travel itineraries and bookings: itineraries, segments, bookings and tickets, traveler documents, disruptions and reaccommodation. One industry owns it.
+Travel itineraries and bookings: offers and their items, bookings (passenger name records and orders), traveler assignments, fares, tickets, miscellaneous documents and vouchers, allotments, booking changes, disruptions, reaccommodation, and compensation. One industry owns it.
 
 Index: [all subjects](../index.md).
 
 ## ABEs
 
-- [Booking](booking/README.md): 3 concepts
-- [Disruption](disruption/README.md): 3 concepts
-- [Scheduled Service](scheduled-service/README.md): 2 concepts
-- [Travel Document](travel-document/README.md): 3 concepts
+- [Booking](booking/README.md): 6 concepts
+- [Disruption](disruption/README.md): 4 concepts
+- [Scheduled Service](scheduled-service/README.md): 3 concepts
+- [Travel Document](travel-document/README.md): 5 concepts
 - [Traveler](traveler/README.md): 5 concepts
+
+## Use cases
+
+- [Travel use cases](use-cases/README.md)

@@ -24,3 +24,21 @@ Logical attributes: Price Rule Identifier; Rule Type; Version; Condition; Unit; 
 | Source | Term |
 |---|---|
 | [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#rating-rule) | Rating Rule |
+
+## Lifecycle
+
+- **Draft → Active**: approved with its effective dates.
+- **Active → Superseded**: a new version takes over from its Effective From date; the old version still rates events that occurred before that date. Terminal for new events.
+
+## Operations
+
+- approve
+- rate
+- supersede
+
+## Integrity rules
+
+1. An event is rated with the rule version effective at the event's start time, not at the time it is processed; a late event (received after the bill run for its period) is rated with the old version and billed on the next invoice.
+2. Where conditions of several rules hold, the rule with the highest priority applies; two rules with the same priority whose conditions overlap are refused at approval.
+3. Units are rounded as the rule states before the rate is applied (for example voice per started 60 seconds, or 60 seconds then per second; data per started 1 KB or 1 MB), and the rounded quantity is kept on the result.
+4. Included allowances are consumed before any chargeable rate applies; the rated result records how much came from each allowance and how much was charged.

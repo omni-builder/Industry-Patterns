@@ -25,5 +25,5 @@ Logical attributes: Product Identifier; Product Name; Product Type; Line of Busi
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| Insurer (review) | defines | Insurance Product | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
+| [Insurer](../../party/party/party-role.md) | defines | Insurance Product | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
 | Insurance Product | has | [Product Version](../../product/product/product-version.md) | 1:M | [insurance](../../../../industry-patterns/insurance.md) |

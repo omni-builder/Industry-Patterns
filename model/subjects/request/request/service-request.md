@@ -9,7 +9,7 @@ Subject: [Requests, Quotes, and Orders](../README.md). ABE: [Request](README.md)
 
 Specializes: [Request](request.md). Inherit its meaning; apply the refinements below in this context.
 
-Also known as: Service Request (Equipment Service), Service Request (Financial Services), Service Request (Telecommunications).
+Also known as: Lift Request (Crane Rental), Service Request (Equipment Service), Service Request (Financial Services), Service Request (Telecommunications).
 
 ## Definition and detail
 
@@ -21,6 +21,7 @@ Typical examples: equipment breakdown, repair request, account servicing request
 
 ### In industries
 
+- **Lift Request** (Crane Rental): A customer's request for a crane rental or a lift: the site, the dates, the service model (bare, operated, managed lift), and the loads to be lifted with their weights and weight sources. It is qualified before a site survey or quote is started: it must name the customer, site, period, and service model, give enough load information to choose a crane class, and pass the customer's credit check. Attributes: Request Identifier; Request Status; Customer; Job Site; Requested Start; Requested End; Service Model; Load Requirements; Maximum Radius; Hook Height; Site Contact; Source Channel.
 - **Service Request** (Equipment Service): On-demand expression of need for service on one Equipment item, from a Contact, with priority, location (workshop or on site), requested date, and lifecycle. Binds the **Service Request** and **Demand** roles of the scheduling pattern.
 - **Service Request** (Financial Services): A Customer request concerning an Account, Transaction, access, document, limit, or profile. Attributes: Service Request Identifier; Request Type; Request Status; Received Date; Customer; Account; Priority; Assigned Role; Resolution Date.
 - **Service Request** (Health Care): a clinical request or order for a Patient, with its own lifecycle and rules; see [Health Care Service Request](health-care-service-request.md).
@@ -31,6 +32,7 @@ Typical examples: equipment breakdown, repair request, account servicing request
 | Source | Term |
 |---|---|
 | [modeling-patterns/service-scheduling.md](../../../../modeling-patterns/service-scheduling.md#service-request) | Service Request |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#lift-request) | Lift Request |
 | [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-request) | Service Request |
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#service-request) | Service Request |
 | [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-request) | Service Request |
@@ -39,4 +41,32 @@ Typical examples: equipment breakdown, repair request, account servicing request
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
+| Lift Request | concerns | [Job Site](../../location/site/site.md) | M:1 | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
+| Lift Request | contains | [Load Requirement](../../../../industry-patterns/crane-rental-orchestration.md#concepts-applications-typically-add) | 1:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
 | Service Request | receives | [Service Qualification](../../network/service-qualification/service-qualification.md) | 1:M | [telecommunications](../../../../industry-patterns/telecommunications.md) |
+| Service Request | creates | [Service Work Order](../../work/work-effort/service-work-order.md) | 1:M | [equipment-service](../../../../industry-patterns/equipment-service.md) |
+
+## Lifecycle
+
+- **Submitted → Qualifying**: the request is received from a channel and checked for completeness and eligibility.
+- **Qualifying → Information Requested → Qualifying**: missing information is requested from the requester; the request waits until it is supplied or the waiting period ends.
+- **Qualifying → Qualified**: the request names the requester, the subject of service, the requested service, and the desired date, and passes the eligibility checks of the context (for example credit, entitlement, or coverage).
+- **Qualifying or Information Requested → Declined**: the request cannot or will not be served, with a reason. Terminal.
+- **Any open state → Withdrawn**: the requester withdraws it. Terminal.
+- **Qualified → Converted**: it is converted into the Quote, Order, Work Order, or Case that serves it. Terminal.
+
+## Operations
+
+- submit
+- qualify
+- request-information
+- decline
+- withdraw
+- convert
+
+## Integrity rules
+
+1. A Service Request is converted only when Qualified, and records what it was converted into; one request may be converted into several follow-on records (for example a Quote and a site survey), each linked back to it.
+2. A Declined request records the reason and is reported to the requester; it is not deleted.
+3. A request waiting for information that is not supplied within the waiting period set by the context is declined or withdrawn, not left open indefinitely.
+4. The requested date, priority, and requester as received are kept even when qualification changes them; changes are recorded with who made them and why.

@@ -13,7 +13,9 @@ Specializes: [Case](../../case/case/case.md). Inherit its meaning; apply the ref
 
 A managed body of work concerning a Patient's condition, event, investigation, authorization, or service need.
 
-Logical attributes: Case Identifier; Case Type; Case Status; Opened Date; Closed Date; Priority; Case Reason; Outcome.
+Logical attributes: Case Identifier; Case Type (care management, utilization review, injury or liability case, transition of care); Case Status; Patient; Opened Date; Closed Date; Priority; Case Reason; Case Manager; Outcome.
+
+Examples: a care-management case for a high-risk Patient, a workers' compensation injury case with an employer and adjuster, a transition from hospital to home care.
 
 ## Source terminology
 
@@ -26,10 +28,16 @@ Logical attributes: Case Identifier; Case Type; Case Status; Opened Date; Closed
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
 | Medical Case | concerns | [Patient](../patient/patient.md) | M:1 | [health-care](../../../../industry-patterns/health-care.md) |
+| [Care Team](care-team.md) | supports | Medical Case | M:M | [health-care](../../../../industry-patterns/health-care.md) |
 
-## Business participation
+## Lifecycle
 
-Concerns one Patient; is supported by a Care Team; groups Requests, Decisions, and evidence.
+- **Open → Assigned**: a case manager accepts it.
+- **Assigned → Investigating**: evidence, requests and decisions are gathered.
+- **Investigating → Decision Required → Resolved**: the decision is recorded with its outcome and evidence.
+- **Resolved → Closed**: follow-up tasks are complete; terminal unless reopened.
+- **Closed → Open** (reopened): new information about the same matter arrives.
+- **Open or Assigned → Closed** with a cancellation reason when the case was opened in error or is no longer needed.
 
 ## Operations
 
@@ -40,10 +48,7 @@ Concerns one Patient; is supported by a Care Team; groups Requests, Decisions, a
 - close
 - reopen
 
-## States
+## Integrity rules
 
-open; assigned; investigating; decision-required; resolved; closed
-
-## Rules
-
-- [case-resolution-requires-evidence](../rules/case-resolution-requires-evidence.md)
+1. A Medical Case concerns exactly one Patient.
+2. A case cannot be resolved without a recorded outcome, decision reason and supporting evidence ([case-resolution-requires-evidence](../rules/case-resolution-requires-evidence.md)); an administrative closure records a cancellation reason instead.

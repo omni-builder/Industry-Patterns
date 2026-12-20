@@ -50,3 +50,5 @@ Logical attributes: Product Version Identifier; Version or Revision; Status; Eff
 | [Telecommunications Product](product.md) | has | Product Version | 1:M | [telecommunications](../../../../industry-patterns/telecommunications.md) |
 | Product Version | contains | [Product Component](product-component.md) | 1:M | [telecommunications](../../../../industry-patterns/telecommunications.md) |
 | [Product Offering](../offering/offering.md) | offers | Product Version | M:1 | [telecommunications](../../../../industry-patterns/telecommunications.md) |
+| Product Version | governed by | [Bill of Material](../../production/bill-of-material/bill-of-material.md) | 1:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |
+| Product Version | governed by | [Routing](../../production/routing/routing.md) | 1:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |

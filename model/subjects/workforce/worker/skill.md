@@ -26,4 +26,10 @@ Logical attributes: Skill Identifier; Skill Name; Skill Category; Certification 
 | Source | Term |
 |---|---|
 | [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#skill) | Skill |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#detailed-logical-model) | Skill |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#skill) | Skill |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Staffing Request](../staffing-request/staffing-request.md) | requires | Skill | M:M | [professional-services](../../../../industry-patterns/professional-services.md) |

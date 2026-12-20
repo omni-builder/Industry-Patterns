@@ -7,4 +7,4 @@ Index: [all subjects](../index.md).
 ## ABEs
 
 - [Case](case/README.md): 4 concepts
-- [Decision](decision/README.md): 5 concepts
+- [Decision](decision/README.md): 6 concepts

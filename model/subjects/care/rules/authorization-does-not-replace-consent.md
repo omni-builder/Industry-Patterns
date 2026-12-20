@@ -1,7 +1,7 @@
 ---
 type: business-rule
 title: "Authorization Does Not Replace Consent"
-description: "Payer or organizational Authorization does not substitute for Patient Consent or clinical authority."
+description: "A Payer's prior authorization does not substitute for the Patient's consent, a valid clinical order, or a required referral."
 tags: [health-care, canonical-model, business-rule]
 ---
 
@@ -9,25 +9,25 @@ tags: [health-care, canonical-model, business-rule]
 
 ## Statement
 
-Payer or organizational Authorization does not substitute for Patient Consent or clinical authority.
+An approved Prior Authorization permits the Payer's funding of a service; it does not establish the Patient's consent to it, a valid signed order for it, the referral the Payer or state may also require, or the Provider's scope to perform it.
 
 ## Applies To
 
-Service authorization and delivery.
+Scheduling, check-in and service delivery for services under a prior authorization.
 
 ## Condition
 
-An Authorization exists.
+An approved Prior Authorization exists for the service.
 
 ## Constraint / Result
 
-Evaluate consent and clinical authority independently.
+Consent to treat (and informed consent for procedures), the signed order, any required referral and the Provider's scope are each checked on their own; a service with an authorization but without any of them is refused.
 
 ## Exceptions
 
-Only where governing law explicitly provides authority.
+Only where governing law provides authority without consent (for example emergency treatment of an incapacitated Patient), recorded with the legal basis.
 
 ## Canonical entities
 
-- [Authorization](../../case/decision/authorization.md)
+- [Prior Authorization](../../case/decision/prior-authorization.md)
 - [Consent](../../information/consent/consent.md)

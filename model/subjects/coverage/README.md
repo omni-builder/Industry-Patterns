@@ -8,8 +8,12 @@ Index: [all subjects](../index.md).
 
 - [Coverage](coverage/README.md): 8 concepts
 - [Insurance Product](insurance-product/README.md): 5 concepts
-- [Loss Event](loss-event/README.md): 5 concepts
+- [Loss Event](loss-event/README.md): 9 concepts
 - [Policy](policy/README.md): 7 concepts
 - [Premium](premium/README.md): 2 concepts
 - [Reinsurance Contract](reinsurance-contract/README.md): 4 concepts
 - [Underwriting Case](underwriting-case/README.md): 4 concepts
+
+## Requirements
+
+- [Use cases](use-cases/README.md): the claim slice from first notice of loss to payment and recovery, and midterm policy change.

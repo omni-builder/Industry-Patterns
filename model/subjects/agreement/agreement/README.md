@@ -18,6 +18,8 @@ Subject: [Agreements and Entitlements](../README.md). Primary entity: [Agreement
 - [Engagement](engagement.md)
 - [Entitlement](entitlement.md)
 - [Rental Agreement](rental-agreement.md)
+- [Rental Agreement Line](rental-agreement-line.md)
+- [Rental Rate](rental-rate.md)
 - [Service Level Agreement](service-level-agreement.md)
 - [Subscription](subscription.md)
 - [Warranty or Service Entitlement](warranty-or-service-entitlement.md)

@@ -9,7 +9,7 @@ Subject: [Service Provisioning and Networks](../README.md). ABE: [Service Instan
 
 ## Definition and detail
 
-An effective value configuring or describing a Service.
+An effective value configuring or describing a Service: a bandwidth, a profile, a feature flag, a static address, a quality class.
 
 Logical attributes: Characteristic Identifier; Characteristic Name; Value; Unit; Effective From; Effective Through; Source; Configuration Status.
 
@@ -24,3 +24,8 @@ Logical attributes: Characteristic Identifier; Characteristic Name; Value; Unit;
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
 | [Service Instance](service-instance.md) | has | Service Characteristic | 1:M | [telecommunications](../../../../industry-patterns/telecommunications.md) |
+
+## Integrity rules
+
+1. A value must be one the Service Specification version allows for that characteristic (its value list, range, and unit).
+2. At most one value of a single-valued characteristic is effective at any instant; a change closes the old value and opens the new one on the same date.

@@ -1,7 +1,7 @@
 ---
 type: business-rule
 title: "Claim Totals Must Reconcile"
-description: "Claim totals must equal the sum of valid Claim Lines and declared adjustments under consistent currency and rounding rules."
+description: "A claim's total charge equals the sum of its line charges, and every adjudication posted to it balances charges, payments and adjustments."
 tags: [health-care, canonical-model, business-rule]
 ---
 
@@ -9,24 +9,25 @@ tags: [health-care, canonical-model, business-rule]
 
 ## Statement
 
-Claim totals must equal the sum of valid Claim Lines and declared adjustments under consistent currency and rounding rules.
+A Health Care Claim's total charge equals the sum of its line charges; every Claim Adjudication posted to it balances (line charge minus adjustments equals line paid), and the claim's open balance equals total charge minus payments and adjustments posted from all of its adjudications.
 
 ## Applies To
 
-Claim validation, correction, and adjudication.
+Claim scrubbing, remittance posting, and claim closure.
 
 ## Condition
 
-Before submission or closure.
+Before submission, before posting an adjudication, and before closing the claim.
 
 ## Constraint / Result
 
-Reconcile totals or block the transition.
+A claim whose totals do not reconcile is not submitted; an adjudication that does not balance is held; a claim cannot be closed while its open balance is not zero, and the remaining balance is moved to the next Payer, to patient responsibility, or written off with a reason.
 
 ## Exceptions
 
-Explicit payer rounding rules.
+None; Payer rounding is reflected in the adjustments the Payer sends.
 
 ## Canonical entities
 
-- [Claim](../../coverage/coverage/claim.md)
+- [Health Care Claim](../../coverage/coverage/health-care-claim.md)
+- [Claim Adjudication](../claim-adjudication/claim-adjudication.md)

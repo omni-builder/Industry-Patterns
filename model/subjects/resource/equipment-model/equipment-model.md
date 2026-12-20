@@ -26,3 +26,10 @@ Logical attributes: Model Identifier; Manufacturer; Model Name; Equipment Type; 
 |---|---|
 | [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#equipment-model) | Equipment Model |
 | [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#equipment-model) | Equipment Model |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Equipment](equipment.md) | is an instance of | Equipment Model | M:1 | [equipment-service](../../../../industry-patterns/equipment-service.md) |
+| [Maintenance Requirement](maintenance-requirement.md) | applies to | Equipment Model | M:1 | [equipment-service](../../../../industry-patterns/equipment-service.md) |

@@ -20,3 +20,9 @@ Sensitive document values require restricted access and appropriate protection.
 | Source | Term |
 |---|---|
 | [industry-patterns/travel.md](../../../../industry-patterns/travel.md#traveler-document) | Traveler Document |
+
+## Integrity rules
+
+1. A Traveler Document supplied for an international Segment must be valid on the travel date and for any period beyond it that the destination requires (commonly six months after arrival), and must carry any visa or travel authorization the destination or transit points require for the Traveler's nationality.
+2. The name, date of birth, nationality, and document number supplied as advance passenger information match the document exactly; a mismatch is corrected before check-in.
+3. Document values are disclosed only to the Suppliers and authorities that require them for the Segments booked.

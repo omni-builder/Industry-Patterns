@@ -1,6 +1,6 @@
 # Health Care rules
 
-Reusable business requirements in the [Health Care domain](../../../../industry-patterns/health-care.md). References resolve to canonical definitions; application architecture is defined separately.
+Reusable business requirements in the [Health Care subject](../README.md), used by the [Health Care](../../../../industry-patterns/health-care.md) and [Physical Therapy Clinic](../../../../industry-patterns/physical-therapy-clinic.md) patterns. Rules that govern one concept are stated on that concept's page under *Integrity rules*; the pages here are the rules that cut across concepts. References resolve to canonical definitions; application architecture is defined separately.
 
 - [Appointment Must Respect Availability](appointment-must-respect-availability.md)
 - [Audit Events Are Immutable](audit-events-are-immutable.md)
@@ -13,6 +13,8 @@ Reusable business requirements in the [Health Care domain](../../../../industry-
 - [Clinical Assertion Requires Provenance](clinical-assertion-requires-provenance.md)
 - [Consent Evaluated By Purpose Scope And Time](consent-evaluated-by-purpose-scope-and-time.md)
 - [Coverage Must Be Effective On Service Date](coverage-must-be-effective-on-service-date.md)
+- [Disclosures Must Be Accountable](disclosures-must-be-accountable.md)
+- [Emergency Access Requires Review](emergency-access-requires-review.md)
 - [Encounter End Cannot Precede Start](encounter-end-cannot-precede-start.md)
 - [Episode Must Concern One Patient](episode-must-concern-one-patient.md)
 - [Finalized Records Preserve History](finalized-records-preserve-history.md)
