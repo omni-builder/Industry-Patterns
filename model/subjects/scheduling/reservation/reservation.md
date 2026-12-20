@@ -7,16 +7,17 @@ title: "Reservation"
 
 Subject: [Scheduling and Reservations](../README.md). ABE: [Reservation](README.md).
 
-Also known as: Inventory Reservation (E-Commerce), Material Reservation (Manufacturing), Resource Reservation (Telecommunications), Reservation (Travel).
+Also known as: Reservation (Crane Rental), Inventory Reservation (E-Commerce), Material Reservation (Manufacturing), Resource Reservation (Telecommunications), Reservation (Travel).
 
 ## Definition and detail
 
-A time-bounded allocation of a Resource to a Job Order.
+A time-bounded commitment of a resource, capacity, or stock to a demand (an order, booking, job, or appointment), holding it so that it cannot be committed elsewhere until the reservation is used, released, or expires.
 
-Logical attributes: Reservation Identifier; Reservation Status; Resource; Job Order; Reserved From; Reserved Through; Quantity; Priority; Conflict Status.
+Logical attributes: Reservation Identifier; Reservation Status; Reserved Resource, Capacity, or Stock; Demand Reference; Quantity; Reserved From; Reserved Through; Expires At; Priority.
 
 ### In industries
 
+- **Reservation** (Crane Rental): A time-bounded allocation of an asset, component, person, or service to a Job Order, fulfilling one of its Resource Requirements. Attributes: Reservation Identifier; Reservation Status; Resource; Job Order; Reserved From; Reserved Through; Quantity; Priority; Conflict Status.
 - **Inventory Reservation** (E-Commerce): A time-bounded hold of inventory for a Cart, Order Line, or Fulfillment Order. Attributes: Reservation Identifier; Reserved Quantity; Reservation Status; Reserved At; Expires At; Released At.
 - **Material Reservation** (Manufacturing): A planned allocation of inventory to a Manufacturing Order or Operation. Attributes: Reservation Identifier; Order; Material Requirement; Inventory Item; Reserved Quantity; Status; Reserved At; Released At.
 - **Resource Reservation** (Telecommunications): A temporary allocation of resource or capacity for an Order. Attributes: Reservation Identifier; Resource or Pool; Quantity; Service Order; Reserved From; Reserved Through; Status; Expiration.

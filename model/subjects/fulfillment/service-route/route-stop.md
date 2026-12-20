@@ -13,4 +13,4 @@ A sequenced planned visit to a service location on a route, with a service time 
 
 ## Relationships
 
-Belongs to a Service Route, optionally references Service Site, Service Request, Service Plan, and actual Service Event. The planned stop is not the actual completed visit.
+It belongs to a Service Route, optionally references Service Site, Service Request, Service Plan, and actual Service Event. The planned stop is not the actual completed visit.

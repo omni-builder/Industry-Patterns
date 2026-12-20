@@ -7,17 +7,18 @@ title: "Return"
 
 Subject: [Fulfillment and Logistics](../README.md). ABE: [Return](README.md).
 
-Also known as: Return (E-Commerce).
+Also known as: Return (Crane Rental), Return (E-Commerce).
 
 ## Definition and detail
 
-The return of Equipment or Components to a Provider-controlled location or transfer of custody.
+Goods or equipment returned by a customer or user to the provider, recorded with the reason for the return, the condition in which they arrive, and what is done with them (the disposition: restock, repair, scrap, or refuse).
 
-Logical attributes: Return Identifier; Return Status; Returned At; Asset List; Receiving Location; Received By; Meter Reading; Fuel Level; Condition Summary.
+Logical attributes: Return Identifier; Return Number; Return Status; Return Reason; Requested At; Authorized At; Returned At; Receiving Location; Received By; Condition; Disposition.
 
 ### In industries
 
-- **Return** (E-Commerce): Authorization and tracking for goods or value being returned after fulfillment. Attributes: Return Identifier; Return Number; Return Status; Requested At; Authorized At; Received At; Return Method; Return Reason.
+- **Return** (Crane Rental): The off-hire return of rented Equipment or Components to a provider-controlled location, or transfer of custody back to the provider, with the readings that settle usage and charges. Attributes: Return Identifier; Return Status; Returned At; Asset List; Receiving Location; Received By; Meter Reading; Fuel Level; Condition Summary.
+- **Return** (E-Commerce): Authorization (a return merchandise authorization) and tracking for goods or value being returned after fulfillment. Attributes: Return Identifier; Return Number; Return Status; Requested At; Authorized At; Received At; Return Method; Return Reason.
 
 ## Source terminology
 

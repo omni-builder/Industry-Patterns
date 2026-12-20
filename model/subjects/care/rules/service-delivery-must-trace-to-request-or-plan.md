@@ -29,4 +29,4 @@ Emergency basis must be explicitly recorded.
 
 ## Canonical entities
 
-- [Service Request](../../request/request/service-request.md)
+- [Health Care Service Request](../../request/request/health-care-service-request.md)

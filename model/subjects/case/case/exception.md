@@ -11,9 +11,13 @@ Also known as: Reconciliation Exception (Financial Services).
 
 ## Definition and detail
 
-An unmatched, inconsistent, duplicated, or out-of-balance item requiring resolution.
+A detected deviation from what a process expected (an unmatched, inconsistent, duplicated, or out-of-balance item) held until someone resolves it.
 
-Logical attributes: Exception Identifier; Exception Type; Exception Status; Detected Time; Amount Difference; Currency; Assigned Role; Resolution; Resolved Time.
+Logical attributes: Exception Identifier; Exception Type; Exception Status; Detected Time; Assigned Role; Resolution; Resolved Time.
+
+### In industries
+
+- **Reconciliation Exception** (Financial Services): An unmatched, inconsistent, duplicated, or out-of-balance item found by a Reconciliation. Attributes: Exception Identifier; Exception Type; Exception Status; Detected Time; Amount Difference; Currency; Assigned Role; Resolution; Resolved Time.
 
 ## Source terminology
 

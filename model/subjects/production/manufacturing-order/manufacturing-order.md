@@ -15,6 +15,8 @@ An authorized order to produce a defined quantity of a Product Version.
 
 Logical attributes: Order Identifier; Order Number; Order Type; Order Status; Product Version; Ordered Quantity; Unit; Facility; Planned Start; Planned End; Due Date; Priority.
 
+Planned demand (a [Manufacturing Requirement](../../scheduling/demand/demand.md)), scheduled work, the Manufacturing Order, its [Production Runs](../production-run/production-run.md), and the actual [Production Output](../production-run/production-output.md) are separate stages of commitment and execution; do not merge them into one record with a status.
+
 ## Source terminology
 
 | Source | Term |

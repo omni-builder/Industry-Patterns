@@ -17,10 +17,10 @@ Logical attributes: Quality Rule Identifier; Rule Name; Quality Dimension; Rule 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/legacy-conversion.md](../../../../modeling-patterns/data-migration.md#data-quality-rule) | Data Quality Rule |
+| [modeling-patterns/data-migration.md](../../../../modeling-patterns/data-migration.md#data-quality-rule) | Data Quality Rule |
 
 ## Relationships
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| Data Quality Rule | produces | [Data Quality Finding](data-quality-finding.md) | 1:M | [legacy-conversion](../../../../modeling-patterns/data-migration.md) |
+| Data Quality Rule | produces | [Data Quality Finding](data-quality-finding.md) | 1:M | [data-migration](../../../../modeling-patterns/data-migration.md) |

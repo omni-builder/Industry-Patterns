@@ -25,4 +25,4 @@ Logical attributes: Reinsurance Claim Identifier; Status; Reported Date; Gross L
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| [Claim](../coverage/claim.md) | may produce | Reinsurance Claim | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
+| [Claim](../coverage/insurance-claim.md) | may produce | Reinsurance Claim | 1:M | [insurance](../../../../industry-patterns/insurance.md) |

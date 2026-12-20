@@ -11,11 +11,13 @@ Also known as: Product Application (Financial Services), Insurance Application (
 
 ## Definition and detail
 
-A request to establish or change a Financial Agreement or Account.
+A formal request by an applicant to be accepted for a product, agreement, account, coverage, or service, supplying the information and declarations the provider needs to decide on it.
 
-Logical attributes: Application Identifier; Application Number; Application Type; Application Status; Submitted Date; Requested Product Version; Applicant; Channel; Decision Date.
+Logical attributes: Application Identifier; Application Number; Application Type; Application Status; Submitted Date; Applicant; Requested Product or Service; Channel; Decision; Decision Date.
 
 ### In industries
+
+- **Product Application** (Financial Services): A request to establish or change a Financial Agreement or Account. Attributes: Application Identifier; Application Number; Application Type; Application Status; Submitted Date; Requested Product Version; Applicant; Channel; Decision Date.
 
 - **Insurance Application** (Insurance): A formal request for insurance containing applicant declarations and risk information. Attributes: Application Identifier; Application Number; Application Type; Application Status; Submitted Date; Requested Effective Date; Applicant; Product Version; Source Channel.
 - **Patient Intake** (Physical Therapy): A controlled collection of demographic, contact, medical, functional, financial, consent, and administrative information before care begins. Attributes: Intake Identifier; Intake Status; Started Date; Completed Date; Source; Preferred Communication; Accessibility Need; Responsible Staff.

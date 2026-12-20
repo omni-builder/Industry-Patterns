@@ -15,4 +15,5 @@ Subject: [Financial Accounts](../README.md). Primary entity: [Financial Agreemen
 - [Balance](balance.md)
 - [Hold](hold.md)
 - [Limit](limit.md)
+- [Mandate](mandate.md)
 - [Statement](statement.md)

@@ -11,12 +11,13 @@ Also known as: Readiness Review (Crane Rental), Release for Service (Crane Renta
 
 ## Definition and detail
 
-A controlled decision that defined prerequisites are satisfied for dispatch, setup, or Lift execution.
+A recorded determination by an authorized Party on a stated question, with its outcome, its rationale, and the evidence and authority it relied on.
 
-Logical attributes: Review Identifier; Review Type; Review Status; Performed At; Reviewer; Job Order; Findings; Outstanding Items; Decision; Rationale.
+Logical attributes: Decision Identifier; Decision Type; Decision Status; Decided At; Decided By; Subject reference; Outcome; Rationale; Authority Reference.
 
 ### In industries
 
+- **Readiness Review** (Crane Rental): A controlled decision that defined prerequisites are satisfied for dispatch, setup, or Lift execution. Attributes: Review Identifier; Review Type; Review Status; Performed At; Reviewer; Job Order; Findings; Outstanding Items; Decision; Rationale.
 - **Release for Service** (Crane Rental): An authorized decision that Equipment and required conditions are acceptable for a defined operational scope and time. Attributes: Release Identifier; Release Status; Released At; Released By; Asset; Configuration; Job Order; Scope; Conditions; Expiration.
 - **Underwriting Decision** (Insurance): An explainable decision to accept, decline, refer, postpone, cancel, non-renew, or offer modified terms. Attributes: Decision Identifier; Decision Type; Decision Status; Decision Date; Decided By; Reason Code; Rationale; Authority Reference; Expiration Date.
 

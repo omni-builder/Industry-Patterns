@@ -17,4 +17,4 @@ Logical attributes: Ownership Rule Identifier; Subject Scope; Attribute Scope; O
 
 | Source | Term |
 |---|---|
-| [industry-patterns/legacy-conversion.md](../../../../modeling-patterns/data-migration.md#data-ownership-rule) | Data Ownership Rule |
+| [modeling-patterns/data-migration.md](../../../../modeling-patterns/data-migration.md#data-ownership-rule) | Data Ownership Rule |

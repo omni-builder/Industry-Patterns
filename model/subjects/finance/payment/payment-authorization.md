@@ -7,6 +7,8 @@ title: "Payment Authorization"
 
 Subject: [Billing and Payments](../README.md). ABE: [Payment](README.md).
 
+Specializes: [Transaction Authorization](transaction-authorization.md). Inherit its meaning; apply the refinements below in this context.
+
 Also known as: Payment Authorization (Travel).
 
 ## Definition and detail

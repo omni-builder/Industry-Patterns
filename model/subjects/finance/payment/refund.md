@@ -7,6 +7,8 @@ title: "Refund"
 
 Subject: [Billing and Payments](../README.md). ABE: [Payment](README.md).
 
+Specializes: [Disbursement](disbursement.md). Inherit its meaning; apply the refinements below in this context.
+
 Also known as: Refund (Travel).
 
 ## Definition and detail

@@ -28,4 +28,4 @@ Logical attributes: Party Identifier; Party Type; Display Name; Legal Name; Part
 | Party | uses | [Contact Mechanism](../contact-mechanism/contact-mechanism.md) | M:M through Party Contact | [cross-industry](../../../../industry-patterns/cross-industry.md) |
 | Party | participates through | [Agreement Role](../../agreement/agreement/agreement-role.md) | 1:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
 | Party | has | [Customer Profile](../customer-account/customer-account.md) | 1:M by institution | [financial-services](../../../../industry-patterns/financial-services.md) |
-| Party | grants | [Mandate](../../case/decision/authorization.md) | 1:M | [financial-services](../../../../industry-patterns/financial-services.md) |
+| Party | grants | [Mandate](../../accounts/financial-agreement/mandate.md) | 1:M | [financial-services](../../../../industry-patterns/financial-services.md) |

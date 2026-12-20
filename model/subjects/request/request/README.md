@@ -12,5 +12,6 @@ Subject: [Requests, Quotes, and Orders](../README.md). Primary entity: [Request]
 - [Request](request.md) (primary)
 - [Application](application.md)
 - [Application Answer](application-answer.md)
+- [Health Care Service Request](health-care-service-request.md)
 - [Service Plan](service-plan.md)
 - [Service Request](service-request.md)

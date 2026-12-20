@@ -32,4 +32,4 @@ Logical attributes: Policy Identifier; Policy Number; Policy Type; Policy Status
 | Policy | contains | [Coverage](../coverage/coverage.md) | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
 | Policy | changes through | [Policy Transaction](policy-transaction.md) | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
 | [Billing Account](../../finance/invoice/billing-account.md) | bills | Policy | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
-| Policy | responds to | [Claim](../coverage/claim.md) | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
+| Policy | responds to | [Claim](../coverage/insurance-claim.md) | 1:M | [insurance](../../../../industry-patterns/insurance.md) |

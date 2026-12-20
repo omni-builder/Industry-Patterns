@@ -82,7 +82,7 @@ Canonical concept: [Price Component](../model/subjects/product/offering/price-co
 
 ### Fare Rule or Rate Rule
 
-Canonical concept: [Price Rule](../model/subjects/product/offering/price-rule.md) (as Fare Rule or Rate Rule).
+Canonical concept: [Offering Condition](../model/subjects/product/offering/offering-condition.md) (as Fare Rule or Rate Rule).
 
 ### Ancillary Service
 
@@ -327,7 +327,7 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Offer Item | [Offer Item](../model/subjects/travel/booking/offer-item.md) | [Booking](../model/subjects/travel/booking/README.md) |
 | Fare or Rate | [Fare or Rate](../model/subjects/product/offering/price.md) | [Offering](../model/subjects/product/offering/README.md) |
 | Price Component | [Price Component](../model/subjects/product/offering/price-component.md) | [Offering](../model/subjects/product/offering/README.md) |
-| Fare Rule or Rate Rule | [Fare Rule or Rate Rule](../model/subjects/product/offering/price-rule.md) | [Offering](../model/subjects/product/offering/README.md) |
+| Fare Rule or Rate Rule | [Fare Rule or Rate Rule](../model/subjects/product/offering/offering-condition.md) | [Offering](../model/subjects/product/offering/README.md) |
 | Ancillary Service | [Ancillary Service](../model/subjects/travel/scheduled-service/ancillary-service.md) | [Scheduled Service](../model/subjects/travel/scheduled-service/README.md) |
 | Traveler | [Traveler](../model/subjects/travel/traveler/traveler.md) | [Traveler](../model/subjects/travel/traveler/README.md) |
 | Traveler Document | [Traveler Document](../model/subjects/travel/traveler/traveler-document.md) | [Traveler](../model/subjects/travel/traveler/README.md) |

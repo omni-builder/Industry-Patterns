@@ -17,11 +17,11 @@ Logical attributes: System Identifier; System Name; System Type; System Status; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/legacy-conversion.md](../../../../modeling-patterns/data-migration.md#system) | System |
+| [modeling-patterns/data-migration.md](../../../../modeling-patterns/data-migration.md#system) | System |
 
 ## Relationships
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| System | provides | [Source Dataset](../../../../modeling-patterns/data-migration.md) | 1:M | [legacy-conversion](../../../../modeling-patterns/data-migration.md) |
-| [System of Record Assignment](system-of-record-assignment.md) | assigns authority to | System | M:1 | [legacy-conversion](../../../../modeling-patterns/data-migration.md) |
+| System | provides | [Source Dataset](../../../../modeling-patterns/data-migration.md) | 1:M | [data-migration](../../../../modeling-patterns/data-migration.md) |
+| [System of Record Assignment](system-of-record-assignment.md) | assigns authority to | System | M:1 | [data-migration](../../../../modeling-patterns/data-migration.md) |

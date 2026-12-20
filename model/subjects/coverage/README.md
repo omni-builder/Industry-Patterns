@@ -6,9 +6,9 @@ Index: [all subjects](../index.md).
 
 ## ABEs
 
-- [Coverage](coverage/README.md): 5 concepts
+- [Coverage](coverage/README.md): 8 concepts
 - [Insurance Product](insurance-product/README.md): 5 concepts
-- [Loss Event](loss-event/README.md): 4 concepts
+- [Loss Event](loss-event/README.md): 5 concepts
 - [Policy](policy/README.md): 7 concepts
 - [Premium](premium/README.md): 2 concepts
 - [Reinsurance Contract](reinsurance-contract/README.md): 4 concepts

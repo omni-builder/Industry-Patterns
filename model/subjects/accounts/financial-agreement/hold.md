@@ -18,3 +18,9 @@ Logical attributes: Hold Identifier; Hold Type; Hold Status; Amount; Currency; P
 | Source | Term |
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#hold) | Hold |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Account](account.md) | has | Hold | 1:M | [financial-services](../../../../industry-patterns/financial-services.md) |

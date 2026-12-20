@@ -11,9 +11,13 @@ Also known as: Clinical Communication (Physical Therapy).
 
 ## Definition and detail
 
-A communication with a Patient, Provider, caregiver, Payer, employer, or case manager concerning care.
+A message or conversation exchanged between parties about a business matter, recorded with its sender, recipients, time, and subject.
 
-Logical attributes: Communication Identifier; Communication Type; Status; Occurred At; Sender; Recipient; Subject; Summary; Episode; Follow-up Required.
+Logical attributes: Communication Identifier; Communication Type; Status; Occurred At; Sender; Recipient; Subject; Summary; Context reference; Follow-up Required.
+
+### In industries
+
+- **Clinical Communication** (Physical Therapy): A communication with a Patient, Provider, caregiver, Payer, employer, or case manager concerning care in a therapy Episode. Attributes: Communication Identifier; Communication Type; Status; Occurred At; Sender; Recipient; Subject; Summary; Episode; Follow-up Required.
 
 ## Source terminology
 

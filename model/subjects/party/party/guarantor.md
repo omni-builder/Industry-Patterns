@@ -9,9 +9,13 @@ Subject: [Parties and Roles](../README.md). ABE: [Party](README.md).
 
 ## Definition and detail
 
-A Party accepting financial responsibility for some or all Patient charges.
+A Party that accepts financial responsibility for some or all of another Party's obligations or charges if that Party does not pay.
 
-Logical attributes: Guarantor Identifier; Relationship to Patient; Responsibility Status; Effective From; Effective Through.
+Logical attributes: Guarantor Identifier; Guaranteed Party; Responsibility Status; Effective From; Effective Through.
+
+### In industries
+
+- **Guarantor** (Health Care): A Party accepting financial responsibility for some or all Patient charges. Attributes: Guarantor Identifier; Relationship to Patient; Responsibility Status; Effective From; Effective Through.
 
 ## Source terminology
 

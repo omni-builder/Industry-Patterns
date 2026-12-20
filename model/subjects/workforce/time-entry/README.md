@@ -10,3 +10,4 @@ Subject: [Workforce](../README.md). Primary entity: [Time Entry](time-entry.md).
 ## Entities
 
 - [Time Entry](time-entry.md) (primary)
+- [Timesheet](timesheet.md)

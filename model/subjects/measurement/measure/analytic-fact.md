@@ -13,7 +13,7 @@ A measurable business occurrence at an explicitly declared grain.
 
 Logical attributes: Fact Identifier; Fact Type; Occurred Date; Quantity; Amount; Duration; Source Record reference.
 
-Rule: operational concepts remain authoritative; analytic facts and dimensions are derived projections with declared lineage.
+Operational concepts remain authoritative; analytic facts and dimensions are derived projections of them.
 
 ## Source terminology
 

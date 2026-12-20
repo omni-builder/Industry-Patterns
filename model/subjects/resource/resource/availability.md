@@ -16,7 +16,7 @@ The periods and capacity during which a Resource may be allocated.
 ### In industries
 
 - **Asset Availability** (Crane Rental): A derived or declared state indicating whether an Asset may be reserved or dispatched. Attributes: Availability Identifier; Asset; Availability Status; Effective From; Effective Through; Reason; Source; Restriction.
-- **Technician Availability** (Equipment Service): Working periods, absences, and capacity during which a Technician can be assigned. Binds **Availability**.
+- **Technician Availability** (Equipment Service): Working periods, absences, and capacity during which a Technician can be assigned.
 - **Availability** (Travel): A statement or calculation of capacity available for a Product, Service Instance, room type, vehicle class, or allotment. Attributes: Availability Identifier; Inventory Type; Available Quantity; Held Quantity; Sold Quantity; Availability Status; Checked At; Source.
 
 ## Source terminology

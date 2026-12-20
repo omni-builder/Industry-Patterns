@@ -46,7 +46,6 @@ Logical attributes: Offering Identifier; Offering Name; Offering Status; Availab
 | [Category](../../../../industry-patterns/e-commerce.md#concepts-applications-typically-add) | classifies | Offering | M:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | Offering | offers | Product or Product Variant (review) | M:1 | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | [Catalog](catalog.md) | publishes | Offering | M:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
-| Offering | has | [Price](price.md) | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | [Cart Line](../../request/order/cart-line.md) | selects | Offering | M:1 | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | [Order Line](../../request/order/order-line.md) | snapshots | Offering | M:1 | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | Financial Offering | makes available | [Product Version](../product/product-version.md) | M:1 | [financial-services](../../../../industry-patterns/financial-services.md) |

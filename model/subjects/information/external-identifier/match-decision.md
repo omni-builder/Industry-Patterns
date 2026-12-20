@@ -17,4 +17,4 @@ Logical attributes: Decision Identifier; Decision Type; Decision Status; Decided
 
 | Source | Term |
 |---|---|
-| [industry-patterns/legacy-conversion.md](../../../../modeling-patterns/data-migration.md#match-decision) | Match Decision |
+| [modeling-patterns/data-migration.md](../../../../modeling-patterns/data-migration.md#match-decision) | Match Decision |

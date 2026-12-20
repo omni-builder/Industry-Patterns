@@ -23,4 +23,4 @@ Logical attributes: Recovery Identifier; Recovery Type; Recovery Status; Expecte
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| [Claim](../coverage/claim.md) | may produce | Recovery | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
+| [Claim](../coverage/insurance-claim.md) | may produce | Recovery | 1:M | [insurance](../../../../industry-patterns/insurance.md) |

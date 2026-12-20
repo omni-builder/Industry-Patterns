@@ -36,7 +36,6 @@ Logical attributes: Order Identifier; Order Number; Order Type; Order Status; Or
 | Order | contains | [Order Line](order-line.md) | 1:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
 | [Cart](cart.md) | converts to | Order | 1:0..1 | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | Customer (review) | places | Order | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
-| Order | contains | [Order Line](order-line.md) | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | Order | uses | [Order Address](../../../../industry-patterns/e-commerce.md#concepts-applications-typically-add) | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | Order | receives | [Payment Authorization](../../finance/payment/payment-authorization.md) | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | Order | releases | [Fulfillment Order](../../fulfillment/fulfillment/fulfillment-order.md) | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |

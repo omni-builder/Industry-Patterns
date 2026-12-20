@@ -11,16 +11,17 @@ Also known as: Equipment Usage Record (Crane Rental), Meter Reading (Equipment S
 
 ## Definition and detail
 
-A measured period or quantity of Asset use or availability.
+A record of the measured use or consumption of a product, service, or asset: a quantity used over a period, or a meter reading at a point in time from which use over a period is derived. Usage records are the evidence for usage-based charging and maintenance.
 
-Logical attributes: Usage Identifier; Asset; Job Order; Usage Type; Start Time; End Time; Meter Start; Meter End; Operating Hours; Standby Hours; Source; Verification Status.
+Logical attributes: Usage Identifier; Usage Type; Used Item (Product, Service, or Asset); Period Start; Period End; Reading Time; Quantity; Unit; Source; Verification Status.
 
 ### In industries
 
+- **Equipment Usage Record** (Crane Rental): A measured period of a rented Asset's use or availability on a Job Order, from meter readings, separating operating from standby time for charging. Attributes: Usage Identifier; Asset; Job Order; Usage Type; Start Time; End Time; Meter Start; Meter End; Operating Hours; Standby Hours; Source; Verification Status.
 - **Meter Reading** (Equipment Service): Recorded operating hours, mileage, or cycles at a point in time, with source and reader. Drives usage-based maintenance.
 - **Machine Entry** (Manufacturing): A Machine Asset's recorded runtime, setup, idle time, or cycle activity. Attributes: Machine Entry Identifier; Asset; Operation Execution; Start Time; End Time; Runtime; Cycle Count; Downtime; Source.
 - **Product Usage** (Manufacturing): A measured or reported use, cycle, operating condition, consumption, or performance event. Attributes: Usage Identifier; Product Unit; Usage Type; Observed At; Value; Unit; Location; Source.
-- **Usage Event** (Telecommunications): A raw or source-received record of service consumption or network activity. Attributes: Usage Event Identifier; Event Type; Source; Source Reference; Start Time; End Time; Quantity; Unit; Origin; Destination; Service Identifier; Received At.
+- **Usage Event** (Telecommunications): A raw or source-received record of service consumption or network activity, such as a call detail record (CDR). Attributes: Usage Event Identifier; Event Type; Source; Source Reference; Start Time; End Time; Quantity; Unit; Origin; Destination; Service Identifier; Received At.
 
 ## Source terminology
 

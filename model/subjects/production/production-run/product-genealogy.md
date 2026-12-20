@@ -13,8 +13,6 @@ A traceable relationship showing which inputs, lots, serials, resources, and pro
 
 Logical attributes: Genealogy Identifier; Parent Output; Input Material or Output; Quantity; Operation; Consumed At; Traceability Type.
 
-Rule: inspection, conformance decision, nonconformance, disposition, and corrective action require separate lifecycles.
-
 ## Source terminology
 
 | Source | Term |

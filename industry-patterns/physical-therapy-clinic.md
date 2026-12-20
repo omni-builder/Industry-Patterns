@@ -86,7 +86,7 @@ Canonical concept: [Eligibility Verification](../model/subjects/coverage/coverag
 
 ### Therapy Authorization
 
-Canonical concept: [Authorization](../model/subjects/case/decision/authorization.md) (as Therapy Authorization).
+Canonical concept: [Prior Authorization](../model/subjects/case/decision/prior-authorization.md) (as Therapy Authorization).
 
 ### Attendance Event
 
@@ -232,7 +232,7 @@ Application detail: not in the canonical model; an application adds it ([concept
 
 ### Coverage
 
-Canonical concept: [Coverage](../model/subjects/coverage/coverage/coverage.md).
+Canonical concept: [Health Coverage](../model/subjects/coverage/coverage/health-coverage.md) (as Coverage).
 
 ### Therapy Charge
 
@@ -240,7 +240,7 @@ Canonical concept: [Charge](../model/subjects/finance/invoice/charge.md) (as The
 
 ### Claim
 
-Canonical concept: [Claim](../model/subjects/coverage/coverage/claim.md).
+Canonical concept: [Health Care Claim](../model/subjects/coverage/coverage/health-care-claim.md) (as Claim).
 
 ### Claim Line
 
@@ -416,7 +416,7 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Patient Intake | [Patient Intake](../model/subjects/request/request/application.md) | [Request](../model/subjects/request/request/README.md) |
 | Intake Response | [Intake Response](../model/subjects/request/request/application-answer.md) | [Request](../model/subjects/request/request/README.md) |
 | Eligibility Verification | [Eligibility Verification](../model/subjects/coverage/coverage/eligibility-verification.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
-| Therapy Authorization | [Therapy Authorization](../model/subjects/case/decision/authorization.md) | [Decision](../model/subjects/case/decision/README.md) |
+| Therapy Authorization | [Therapy Authorization](../model/subjects/case/decision/prior-authorization.md) | [Decision](../model/subjects/case/decision/README.md) |
 | Attendance Event | [Attendance Event](../model/subjects/scheduling/appointment/attendance-event.md) | [Appointment](../model/subjects/scheduling/appointment/README.md) |
 | Therapy Episode | [Therapy Episode](#concepts-applications-typically-add) | Application |
 | Presenting Concern | [Presenting Concern](#concepts-applications-typically-add) | Application |
@@ -449,9 +449,9 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Clinical Communication | [Clinical Communication](../model/subjects/document/evidence/communication.md) | [Evidence](../model/subjects/document/evidence/README.md) |
 | Discharge | [Discharge](#concepts-applications-typically-add) | Application |
 | Discharge Summary | [Discharge Summary](#concepts-applications-typically-add) | Application |
-| Coverage | [Coverage](../model/subjects/coverage/coverage/coverage.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
+| Coverage | [Coverage](../model/subjects/coverage/coverage/health-coverage.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
 | Therapy Charge | [Therapy Charge](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Claim | [Claim](../model/subjects/coverage/coverage/claim.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
+| Claim | [Claim](../model/subjects/coverage/coverage/health-care-claim.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
 | Claim Line | [Claim Line](../model/subjects/coverage/coverage/claim-line.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
 | Adjudication | [Adjudication](../model/subjects/coverage/coverage/claim-assessment.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
 | Patient Invoice | [Patient Invoice](../model/subjects/finance/invoice/invoice.md) | [Invoice](../model/subjects/finance/invoice/README.md) |

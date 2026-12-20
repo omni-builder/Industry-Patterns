@@ -114,7 +114,7 @@ See [canonical relationships](behavior/professional-services.md#relationship-mod
 - **Skill** — Canonical concept: [Skill](../model/subjects/workforce/worker/skill.md).
 - **Resource Plan** — Canonical concept: [Resource Plan](#concepts-applications-typically-add).
 - **Client Account** — Canonical concept: [Client Account](../model/subjects/party/customer-account/customer-account.md).
-- **Matter** — Canonical concept: [Matter](../model/subjects/case/case/case.md).
+- **Matter** — Canonical concept: [Matter](../model/subjects/work/project/project.md).
 - **Work Effort** — Canonical concept: [Work Effort](../model/subjects/work/work-effort/work-effort.md).
 - **Billing Event** — Canonical concept: [Billing Event](../model/subjects/finance/invoice/charge.md).
 
@@ -148,7 +148,7 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Skill | [Skill](../model/subjects/workforce/worker/skill.md) | [Worker](../model/subjects/workforce/worker/README.md) |
 | Resource Plan | [Resource Plan](#concepts-applications-typically-add) | Application |
 | Client Account | [Client Account](../model/subjects/party/customer-account/customer-account.md) | [Customer Account](../model/subjects/party/customer-account/README.md) |
-| Matter | [Matter](../model/subjects/case/case/case.md) | [Case](../model/subjects/case/case/README.md) |
+| Matter | [Matter](../model/subjects/work/project/project.md) | [Project](../model/subjects/work/project/README.md) |
 | Work Effort | [Work Effort](../model/subjects/work/work-effort/work-effort.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
 | Billing Event | [Billing Event](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
 

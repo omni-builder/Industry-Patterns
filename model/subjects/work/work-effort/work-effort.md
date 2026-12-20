@@ -17,7 +17,7 @@ Logical attributes: Work Effort Identifier; Work Type; Work Name; Work Status; P
 
 ### In industries
 
-- **Work Effort** (Equipment Service): Planned or performed unit of work within a request, hierarchical (phase → task) and sequenced, optionally assigned to one of the request's Technicians. Specializes cross-industry Work Effort.
+- **Work Effort** (Equipment Service): Planned or performed unit of work within a request, hierarchical (phase → task) and sequenced, optionally assigned to one of the request's Technicians.
 - **Task** (Professional Services): Unit of work within a Project. Attributes: Task Identifier; Task Name; Task Description; Task Status; Planned Start Date; Planned End Date; Estimated Hours; Actual Hours.
 - **Work Effort** (Professional Services): generalized task, phase, milestone, activity, or matter step; may contain child Work Efforts.
 - **Provisioning Task** (Telecommunications): A unit of configuration, activation, installation, testing, or recovery work. Attributes: Task Identifier; Task Type; Task Status; Service or Resource Order; Assigned Role or System; Planned Start; Actual Start; Completed At; Result.

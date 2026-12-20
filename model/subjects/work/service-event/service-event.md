@@ -17,7 +17,7 @@ An Assignment is planned allocation; a Service Event records what actually happe
 
 ### In industries
 
-- **Service Visit** (Equipment Service): The actual bounded occurrence at a location: arrival, start, end, attended technicians, result (completed, partially completed, no access, rescheduled). Binds **Service Event**. Distinct from the Assignment that planned it.
+- **Service Visit** (Equipment Service): The actual bounded occurrence at a location: arrival, start, end, attended technicians, result (completed, partially completed, no access, rescheduled). Distinct from the Assignment that planned it.
 
 ## Source terminology
 

@@ -11,7 +11,7 @@ Also known as: Assignment (Scheduling), Crew Assignment (Crane Rental), Service 
 
 ## Definition and detail
 
-The allocation of a Party Role or resource to a Work Effort with a stated responsibility.
+The allocation of a party, party role, or resource to work or a responsibility (a Work Effort, a demand, a case, or a project) for a period, with a stated role.
 
 Logical attributes: Assignment Identifier; Assignment Role; Assignment Status; Allocation; Assigned From; Assigned Through.
 
@@ -19,7 +19,7 @@ Logical attributes: Assignment Identifier; Assignment Role; Assignment Status; A
 
 - **Assignment** (Scheduling): The commitment of one or more Resources to a Demand for a defined period and context.
 - **Crew Assignment** (Crane Rental): A Person's scheduled operational role on a Job Order, movement, setup, or Lift. Attributes: Assignment Identifier; Person; Role; Job Order; Shift; Start Time; End Time; Status; Qualification Verification; Supervisor.
-- **Service Request Assignment** (Equipment Service): Commitment of a Technician to a Service Request (and, in Standard, to a period). A request may need several Technicians who together cover all required Skills. Binds **Assignment**.
+- **Service Request Assignment** (Equipment Service): Commitment of a Technician to a Service Request (and, in Standard, to a period). A request may need several Technicians who together cover all required Skills.
 - **Claim Assignment** (Insurance): Allocation of responsibility for a Claim, Exposure, investigation, or task. Attributes: Assignment Identifier; Assignment Type; Assigned Role or Party; Assignment Status; Assigned Date; Due Date; Authority Limit.
 - **Provider Assignment** (Physical Therapy): A Provider's responsibility within an Episode, Plan of Care, Visit, or program. Attributes: Assignment Identifier; Assignment Role; Assignment Status; Assigned Date; Effective From; Effective Through; Supervising Provider; Responsibility.
 - **Project Assignment** (Professional Services): A Professional's role and responsibility on a Project. Attributes: Assignment Identifier; Assignment Role; Assignment Status; Assignment Start Date; Assignment End Date; Allocation Percentage; Planned Hours; Billing Rate Override.

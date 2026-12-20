@@ -13,17 +13,10 @@ An explainable component of an Invoice linked to its source Charge or business e
 
 Logical attributes: Invoice Line Identifier; Line Number; Description; Quantity; Unit Price; Line Amount; Tax Amount.
 
-## Crane Rental context
+### In industries
 
-A billed line tracing to one or more Charge Events.
-
-Logical attributes: Invoice Line Identifier; Line Number; Charge Type; Description; Quantity; Unit; Rate; Amount; Tax; Source Reference.
-
-## Professional Services context
-
-One explainable component of an Invoice.
-
-Logical attributes: Invoice Line Identifier; Line Number; Description; Quantity; Unit Rate; Line Amount; Line Type.
+- **Invoice Line** (Crane Rental): A billed line tracing to one or more Charge Events. Attributes: Invoice Line Identifier; Line Number; Charge Type; Description; Quantity; Unit; Rate; Amount; Tax; Source Reference.
+- **Invoice Line** (Professional Services): One explainable component of an Invoice. Attributes: Invoice Line Identifier; Line Number; Description; Quantity; Unit Rate; Line Amount; Line Type.
 
 ## Source terminology
 

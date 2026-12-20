@@ -6,5 +6,5 @@ Index: [all subjects](../index.md).
 
 ## ABEs
 
-- [Offering](offering/README.md): 10 concepts
+- [Offering](offering/README.md): 11 concepts
 - [Product](product/README.md): 6 concepts

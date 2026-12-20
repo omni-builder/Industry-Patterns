@@ -14,3 +14,6 @@ Subject: [Insurance Coverage and Claims](../README.md). Primary entity: [Coverag
 - [Claim Assessment](claim-assessment.md)
 - [Claim Line](claim-line.md)
 - [Eligibility Verification](eligibility-verification.md)
+- [Health Care Claim](health-care-claim.md)
+- [Health Coverage](health-coverage.md)
+- [Insurance Claim](insurance-claim.md)

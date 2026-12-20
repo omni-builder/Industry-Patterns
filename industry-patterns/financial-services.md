@@ -108,7 +108,7 @@ Canonical concept: [Account Relationship](../model/subjects/accounts/financial-a
 
 ### Mandate
 
-Canonical concept: [Authorization](../model/subjects/case/decision/authorization.md) (as Mandate).
+Canonical concept: [Mandate](../model/subjects/accounts/financial-agreement/mandate.md).
 
 ### Limit
 
@@ -130,7 +130,7 @@ Canonical concept: [Financial Instruction](../model/subjects/accounts/financial-
 
 ### Authorization
 
-Canonical concept: [Authorization](../model/subjects/case/decision/authorization.md).
+Canonical concept: [Transaction Authorization](../model/subjects/finance/payment/transaction-authorization.md) (as Authorization).
 
 ### Financial Transaction
 
@@ -384,12 +384,12 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Account | [Account](../model/subjects/accounts/financial-agreement/account.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
 | Account Party | [Account Party](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
 | Account Relationship | [Account Relationship](../model/subjects/accounts/financial-agreement/account-relationship.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
-| Mandate | [Mandate](../model/subjects/case/decision/authorization.md) | [Decision](../model/subjects/case/decision/README.md) |
+| Mandate | [Mandate](../model/subjects/accounts/financial-agreement/mandate.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
 | Limit | [Limit](../model/subjects/accounts/financial-agreement/limit.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
 | Hold | [Hold](../model/subjects/accounts/financial-agreement/hold.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
 | Balance | [Balance](../model/subjects/accounts/financial-agreement/balance.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
 | Financial Instruction | [Financial Instruction](../model/subjects/accounts/financial-instruction/financial-instruction.md) | [Financial Instruction](../model/subjects/accounts/financial-instruction/README.md) |
-| Authorization | [Authorization](../model/subjects/case/decision/authorization.md) | [Decision](../model/subjects/case/decision/README.md) |
+| Authorization | [Authorization](../model/subjects/finance/payment/transaction-authorization.md) | [Payment](../model/subjects/finance/payment/README.md) |
 | Financial Transaction | [Financial Transaction](../model/subjects/accounts/financial-instruction/financial-transaction.md) | [Financial Instruction](../model/subjects/accounts/financial-instruction/README.md) |
 | Transaction Relationship | [Transaction Relationship](../model/subjects/accounts/financial-instruction/transaction-relationship.md) | [Financial Instruction](../model/subjects/accounts/financial-instruction/README.md) |
 | Ledger Account | [Ledger Account](../model/subjects/accounting/ledger-account/ledger-account.md) | [Ledger Account](../model/subjects/accounting/ledger-account/README.md) |

@@ -11,7 +11,7 @@ Also known as: Site Survey (Crane Rental).
 
 ## Definition and detail
 
-An assessment of conditions, access, measurements, requirements and risks at a Service Site before work is estimated or scheduled.
+An assessment of conditions, access, measurements, requirements, and risks at a [Site](site.md) before work is estimated or scheduled.
 
 ### In industries
 
@@ -29,7 +29,7 @@ An assessment of conditions, access, measurements, requirements and risks at a S
 |---|---|---|---|---|
 | [Lift Request](../../../../industry-patterns/crane-rental-orchestration.md#concepts-applications-typically-add) | receives | Site Survey | 1:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
 
-## Relationships and rules
+## Integrity rules
 
-- Belongs to or references a Service Site.
-- Preserve the original record when accepted or consumed; distinguish planned, actual and financial quantities.
+1. A Site Assessment references the [Site](site.md) it assesses.
+2. An assessment that an estimate or plan relied on is kept as it was recorded; a later reassessment is a new Site Assessment.

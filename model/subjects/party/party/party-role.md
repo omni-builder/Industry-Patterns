@@ -49,7 +49,7 @@ Rule: a Party is not permanently equated with one role. The same Party may perfo
 | [Payment Order](../../accounts/payment-order/payment-order.md) | has | Payment Party | 1:M | [financial-services](../../../../industry-patterns/financial-services.md) |
 | [Appointment](../../scheduling/appointment/appointment.md) | includes | Appointment Participant | 1:M | [health-care](../../../../industry-patterns/health-care.md) |
 | [Care Team](../../care/encounter/care-team.md) | contains | Care Team Member | 1:M | [health-care](../../../../industry-patterns/health-care.md) |
-| [Claim](../../coverage/coverage/claim.md) | has | Claim Party | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
+| [Claim](../../coverage/coverage/insurance-claim.md) | has | Claim Party | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
 | [Booking](../../travel/booking/booking.md) | has | Booking Party | 1:M | [travel](../../../../industry-patterns/travel.md) |
 
 ## Integrity rules

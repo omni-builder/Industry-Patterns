@@ -9,9 +9,11 @@ Subject: [Production](../README.md). ABE: [Production Run](README.md).
 
 ## Definition and detail
 
-A disposition of nonconforming material or output.
+The scrapping or reworking of nonconforming or rejected material or output, carried out under the disposition decided for it. Scrap removes the quantity from use and records its loss and cost; rework sends it through additional work so that it meets its requirement.
 
-Logical attributes: Disposition Identifier; Disposition Type; Quantity; Unit; Reason; Source Output; Authorized By; Destination; Cost.
+The disposition decision itself (use as is, rework, repair, scrap, return to supplier) is made on the [Nonconformance](../../quality/quality-plan/nonconformance.md); Scrap and Rework records what was done to carry it out.
+
+Logical attributes: Scrap or Rework Identifier; Type (Scrap or Rework); Quantity; Unit; Reason; Source Output; Nonconformance; Authorized By; Destination; Cost.
 
 ## Source terminology
 

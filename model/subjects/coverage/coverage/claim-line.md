@@ -9,15 +9,13 @@ Subject: [Insurance Coverage and Claims](../README.md). ABE: [Coverage](README.m
 
 ## Definition and detail
 
-A detailed service or charge submitted within a Claim.
+One billed service or charge within a [Health Care Claim](health-care-claim.md), adjudicated on its own.
 
 Logical attributes: Claim Line Identifier; Line Number; Service Code; Service Date; Quantity; Claimed Amount; Diagnosis reference; Authorization reference.
 
-## Physical Therapy context
+### In industries
 
-A detailed service or charge within a Claim.
-
-Logical attributes: Claim Line Identifier; Line Number; Service Code; Service Date; Units; Claimed Amount; Diagnosis Reference; Authorization Reference; Rendering Provider; Charge Reference.
+- **Claim Line** (Physical Therapy): A billed therapy service or charge within a Claim, measured in units. Attributes: Claim Line Identifier; Line Number; Service Code; Service Date; Units; Claimed Amount; Diagnosis Reference; Authorization Reference; Rendering Provider; Charge Reference.
 
 ## Source terminology
 
@@ -30,14 +28,14 @@ Logical attributes: Claim Line Identifier; Line Number; Service Code; Service Da
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| [Claim](claim.md) | contains | Claim Line | 1:M | [health-care](../../../../industry-patterns/health-care.md) |
+| [Claim](health-care-claim.md) | contains | Claim Line | 1:M | [health-care](../../../../industry-patterns/health-care.md) |
 | Claim Line | references | Charge or Service Delivery (review) | M:1 | [health-care](../../../../industry-patterns/health-care.md) |
-| [Claim](claim.md) | contains | Claim Line | 1:M | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
+| [Claim](health-care-claim.md) | contains | Claim Line | 1:M | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
 | Claim Line | references | [Therapy Charge](../../finance/invoice/charge.md) | M:1 | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
 
 ## Business participation
 
-Belongs to one Claim; references a Service Delivery or Charge; receives line adjudication.
+Belongs to one Health Care Claim; references a Service Delivery or Charge; receives line adjudication.
 
 ## Operations
 

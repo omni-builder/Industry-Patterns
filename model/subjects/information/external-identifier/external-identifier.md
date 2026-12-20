@@ -26,7 +26,7 @@ Rule: preserve External Identifiers as mappings; do not make mutable or system-s
 | Source | Term |
 |---|---|
 | [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#patient-identifier) | Patient Identifier |
-| [industry-patterns/legacy-conversion.md](../../../../modeling-patterns/data-migration.md#external-identifier) | External Identifier |
+| [modeling-patterns/data-migration.md](../../../../modeling-patterns/data-migration.md#external-identifier) | External Identifier |
 
 ## Relationships
 

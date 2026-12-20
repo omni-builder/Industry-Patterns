@@ -19,11 +19,11 @@ Link types include exact match, probable match, created from, supersedes, duplic
 
 | Source | Term |
 |---|---|
-| [industry-patterns/legacy-conversion.md](../../../../modeling-patterns/data-migration.md#record-link) | Record Link |
+| [modeling-patterns/data-migration.md](../../../../modeling-patterns/data-migration.md#record-link) | Record Link |
 
 ## Relationships
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| [Source Record](../../../../modeling-patterns/data-migration.md) | corresponds through | Record Link | 1:M | [legacy-conversion](../../../../modeling-patterns/data-migration.md) |
-| Target Record or Golden Record (review) | corresponds through | Record Link | 1:M | [legacy-conversion](../../../../modeling-patterns/data-migration.md) |
+| [Source Record](../../../../modeling-patterns/data-migration.md) | corresponds through | Record Link | 1:M | [data-migration](../../../../modeling-patterns/data-migration.md) |
+| Target Record or Golden Record (review) | corresponds through | Record Link | 1:M | [data-migration](../../../../modeling-patterns/data-migration.md) |

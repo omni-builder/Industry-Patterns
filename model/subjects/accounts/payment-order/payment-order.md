@@ -7,9 +7,11 @@ title: "Payment Order"
 
 Subject: [Financial Accounts](../README.md). ABE: [Payment Order](README.md).
 
+Specializes: [Financial Instruction](../financial-instruction/financial-instruction.md). Inherit its meaning; apply the refinements below in this context.
+
 ## Definition and detail
 
-An Instruction to transfer money from a Payer to a Payee.
+A Financial Instruction to transfer money from a Payer to a Payee.
 
 Logical attributes: Payment Order Identifier; Payment Type; Payment Status; Initiated Time; Requested Execution Date; Payer; Payee; Amount; Currency; Purpose; End-to-End Reference.
 

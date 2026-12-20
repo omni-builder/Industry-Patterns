@@ -13,7 +13,10 @@ Specializes: [Offering](offering.md). Inherit its meaning; apply the refinements
 
 A bundle of offerings or prepaid service entitlements with usage allowance, expiration and renewal rules.
 
-## Relationships and rules
+## Relationships
 
-- Belongs to or references a Service Offering.
-- Preserve the original record when accepted or consumed; distinguish planned, actual and financial quantities.
+- Belongs to or references a [Service Offering](service-offering.md).
+
+## Integrity rules
+
+1. A sold or consumed Service Package keeps its original allowance and terms; usage is recorded against it rather than changing it, and planned, consumed, and billed quantities are kept apart.

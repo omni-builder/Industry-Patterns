@@ -11,14 +11,16 @@ Also known as: Resource Requirement (Crane Rental), Skill Requirement (Equipment
 
 ## Definition and detail
 
-A condition that Demand places on candidate Resources or on the complete Assignment.
+A condition that a [Demand](demand.md), or a definition of work, places on the resources that may serve it (a capability, quantity, qualification, location, or period), or on the complete Assignment.
 
-Requirements are configuration-time business definitions rather than fixed application fields.
+A Requirement may be defined in advance for a type of work (the skills a service type needs, the resources an operation needs), or stated for one demand (a job's need for a crane of a given capacity on given dates). A stated requirement is often derived from a defined one; both are business data, not fixed application fields.
+
+Logical attributes: Requirement Identifier; Requirement Type; Resource Type; Required Capability; Quantity; Period or Duration; Location; Priority; Substitution Rule.
 
 ### In industries
 
 - **Resource Requirement** (Crane Rental): A required asset, component, person, service, or capacity for a Job Order. Attributes: Requirement Identifier; Resource Type; Required Capability; Quantity; Start Time; End Time; Location; Priority; Substitution Rule.
-- **Skill Requirement** (Equipment Service): Configuration mapping (Service Type × Equipment Category → Skill set) used to derive the Skills a request requires. Binds the **Requirement** role.
+- **Skill Requirement** (Equipment Service): Configuration mapping (Service Type × Equipment Category → Skill set) defined in advance and used to derive the Skills a request requires.
 - **Resource Requirement** (Manufacturing): A required capability, labor role, machine, tool, material, instruction, or condition for an Operation. Attributes: Requirement Identifier; Resource Type; Required Capability; Quantity; Duration; Qualification; Alternate Group.
 
 ## Source terminology

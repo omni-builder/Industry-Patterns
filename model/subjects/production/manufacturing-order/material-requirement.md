@@ -13,8 +13,6 @@ An order-specific need for a Part Revision or material.
 
 Logical attributes: Material Requirement Identifier; Part Revision; Required Quantity; Issued Quantity; Unit; Need Date; Source BOM Component; Substitute Status.
 
-Rule: planned demand, scheduled work, Manufacturing Order, Production Run, and actual output are separate states of commitment and execution.
-
 ## Source terminology
 
 | Source | Term |

@@ -15,9 +15,9 @@ Logical attributes: Status History Identifier; Entered At; Exited At; Reason; Ch
 
 Rule: a status field alone is sufficient only when transition rules and history are not material. Otherwise, use the full lifecycle pattern.
 
-## Equipment Service context
+### In industries
 
-Immutable record of every status transition on tracked entities: subject, from/to status, when, who, and reason. Specializes cross-industry Status History.
+- **Status History** (Equipment Service): Immutable record of every status transition on tracked entities: subject, from and to status, when, who, and reason.
 
 ## Source terminology
 

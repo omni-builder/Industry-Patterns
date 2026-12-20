@@ -11,15 +11,17 @@ Also known as: Job Order (Crane Rental), Maintenance Work Order (Crane Rental), 
 
 ## Definition and detail
 
-An authorized operational order to plan and perform a rental or lifting engagement.
+An authorized instruction to perform defined work: what is to be done, for whom, where, when, and which party is accountable for it. A Work Order authorizes and controls work; the [Work Efforts](work-effort.md) and [Assignments](assignment.md) under it plan and record how the work is done.
 
-Logical attributes: Job Order Identifier; Job Number; Job Status; Agreement; Project; Site; Scheduled Start; Scheduled End; Service Model; Responsible Branch; Coordinator.
+Logical attributes: Work Order Identifier; Work Order Number; Work Order Type; Work Order Status; Scope; Requested For; Accountable Party; Location or Site; Priority; Scheduled Start; Scheduled End; Actual Start; Actual End; Authorization Reference.
 
 ### In industries
 
+- **Job Order** (Crane Rental): An authorized operational order to plan and perform a rental or lifting engagement under a Rental Agreement, within a Project, at a Job Site. Attributes: Job Order Identifier; Job Number; Job Status; Agreement; Project; Site; Scheduled Start; Scheduled End; Service Model; Responsible Branch; Coordinator.
 - **Maintenance Work Order** (Crane Rental): A controlled request to inspect, service, repair, certify, or restore an Asset. Attributes: Work Order Identifier; Work Order Type; Status; Asset; Opened Date; Priority; Reason; Assigned Technician; Planned Completion; Actual Completion; Release Decision.
 - **Maintenance Work Order** (Manufacturing): A controlled request to inspect, calibrate, service, or repair a Machine Asset or Tool. Attributes: Maintenance Order Identifier; Type; Status; Asset or Tool; Priority; Opened Date; Due Date; Started Date; Completed Date; Release Decision.
 - **Field Work Order** (Telecommunications): An instruction for on-site installation, repair, survey, replacement, or recovery. Attributes: Work Order Identifier; Work Type; Status; Site; Appointment; Assigned Technician; Required Skill; Equipment; Planned Start; Completed At.
+- **Manufacturing Order** (Manufacturing): an order to produce a quantity of a product; see [Manufacturing Order](../../production/manufacturing-order/manufacturing-order.md), which specializes Work Order.
 
 ## Source terminology
 

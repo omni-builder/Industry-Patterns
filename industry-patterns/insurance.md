@@ -172,7 +172,7 @@ Canonical concept: [Loss Event](../model/subjects/coverage/loss-event/loss-event
 
 ### Claim
 
-Canonical concept: [Claim](../model/subjects/coverage/coverage/claim.md).
+Canonical concept: [Insurance Claim](../model/subjects/coverage/coverage/insurance-claim.md) (as Claim).
 
 ### Claim Party
 
@@ -204,11 +204,11 @@ Canonical concept: [Reserve](../model/subjects/coverage/loss-event/reserve.md).
 
 ### Settlement
 
-Canonical concept: [Settlement](../model/subjects/finance/payment/settlement.md).
+Canonical concept: [Claim Settlement](../model/subjects/coverage/loss-event/claim-settlement.md) (as Settlement).
 
 ### Claim Payment
 
-Canonical concept: [Payment](../model/subjects/finance/payment/payment.md) (as Claim Payment).
+Canonical concept: [Disbursement](../model/subjects/finance/payment/disbursement.md) (as Claim Payment).
 
 ### Recovery
 
@@ -377,7 +377,7 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |
 | Commission | [Commission](../model/subjects/finance/invoice/commission.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
 | Loss Event | [Loss Event](../model/subjects/coverage/loss-event/loss-event.md) | [Loss Event](../model/subjects/coverage/loss-event/README.md) |
-| Claim | [Claim](../model/subjects/coverage/coverage/claim.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
+| Claim | [Claim](../model/subjects/coverage/coverage/insurance-claim.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
 | Claim Party | [Claim Party](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
 | Claim Exposure | [Claim Exposure](../model/subjects/coverage/loss-event/claim-exposure.md) | [Loss Event](../model/subjects/coverage/loss-event/README.md) |
 | Claim Assignment | [Claim Assignment](../model/subjects/work/work-effort/assignment.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
@@ -385,8 +385,8 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Evidence Item | [Evidence Item](../model/subjects/document/evidence/evidence.md) | [Evidence](../model/subjects/document/evidence/README.md) |
 | Claim Note | [Claim Note](../model/subjects/document/evidence/note.md) | [Evidence](../model/subjects/document/evidence/README.md) |
 | Reserve | [Reserve](../model/subjects/coverage/loss-event/reserve.md) | [Loss Event](../model/subjects/coverage/loss-event/README.md) |
-| Settlement | [Settlement](../model/subjects/finance/payment/settlement.md) | [Payment](../model/subjects/finance/payment/README.md) |
-| Claim Payment | [Claim Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |
+| Settlement | [Settlement](../model/subjects/coverage/loss-event/claim-settlement.md) | [Loss Event](../model/subjects/coverage/loss-event/README.md) |
+| Claim Payment | [Claim Payment](../model/subjects/finance/payment/disbursement.md) | [Payment](../model/subjects/finance/payment/README.md) |
 | Recovery | [Recovery](../model/subjects/coverage/loss-event/recovery.md) | [Loss Event](../model/subjects/coverage/loss-event/README.md) |
 | Reinsurance Contract | [Reinsurance Contract](../model/subjects/coverage/reinsurance-contract/reinsurance-contract.md) | [Reinsurance Contract](../model/subjects/coverage/reinsurance-contract/README.md) |
 | Reinsurance Coverage | [Reinsurance Coverage](../model/subjects/coverage/reinsurance-contract/reinsurance-coverage.md) | [Reinsurance Contract](../model/subjects/coverage/reinsurance-contract/README.md) |

@@ -11,11 +11,11 @@ Also known as: Manufacturing Requirement (Manufacturing).
 
 ## Definition and detail
 
-A schedulable requirement to perform a Service.
+A need for work, service, capacity, or goods by a required time, which planning or scheduling must satisfy.
 
-Logical attributes may include: Demand Identifier; Service; Subject; Client; Priority; Duration; Earliest Start; Latest Finish; Location Requirement; Requirement Set; Source; Status.
+Logical attributes: Demand Identifier; Demand Type; Subject; Requested For; Quantity; Priority; Duration; Earliest Start; Latest Finish; Location Requirement; Requirement Set; Source; Status.
 
-Demand may originate from:
+Demand for a service may originate from:
 
 - an on-demand Service Request;
 - a Recurring Service Plan;

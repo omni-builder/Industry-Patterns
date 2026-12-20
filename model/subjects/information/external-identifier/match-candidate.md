@@ -17,4 +17,4 @@ Logical attributes: Candidate Identifier; Match Score; Match Method; Candidate S
 
 | Source | Term |
 |---|---|
-| [industry-patterns/legacy-conversion.md](../../../../modeling-patterns/data-migration.md#match-candidate) | Match Candidate |
+| [modeling-patterns/data-migration.md](../../../../modeling-patterns/data-migration.md#match-candidate) | Match Candidate |

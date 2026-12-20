@@ -12,3 +12,5 @@ Subject: [Cases and Decisions](../README.md). Primary entity: [Decision](decisio
 - [Decision](decision.md) (primary)
 - [Approval](approval.md)
 - [Authorization](authorization.md)
+- [Permit](permit.md)
+- [Prior Authorization](prior-authorization.md)

@@ -34,7 +34,6 @@ Logical attributes: Order Line Identifier; Line Number; Quantity; Unit of Measur
 |---|---|---|---|---|
 | [Order](order.md) | contains | Order Line | 1:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
 | Order Line | requests | [Offering](../../product/offering/offering.md) | M:1 | [cross-industry](../../../../industry-patterns/cross-industry.md) |
-| [Order](order.md) | contains | Order Line | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | Order Line | snapshots | [Offering](../../product/offering/offering.md) | M:1 | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | Order Line | receives | [Inventory Reservation](../../scheduling/reservation/reservation.md) | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | [Fulfillment Line](../../fulfillment/fulfillment/fulfillment-line.md) | satisfies | Order Line | M:1 | [e-commerce](../../../../industry-patterns/e-commerce.md) |

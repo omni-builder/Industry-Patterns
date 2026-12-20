@@ -8,7 +8,7 @@ Index: [all subjects](../index.md).
 
 - [Credit Facility](credit-facility/README.md): 5 concepts
 - [Due Diligence Case](due-diligence-case/README.md): 3 concepts
-- [Financial Agreement](financial-agreement/README.md): 7 concepts
+- [Financial Agreement](financial-agreement/README.md): 8 concepts
 - [Financial Institution](financial-institution/README.md): 1 concepts
 - [Financial Instruction](financial-instruction/README.md): 4 concepts
 - [Financial Instrument](financial-instrument/README.md): 4 concepts

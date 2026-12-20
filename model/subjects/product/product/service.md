@@ -18,11 +18,8 @@ Logical attributes: Service Identifier; Service Name; Service Type; Service Stat
 ### In industries
 
 - **Service Type** (Equipment Service): Configured classification of service work (repair, preventive maintenance, inspection, overhaul).
+- **Service** (Service Scheduling modeling pattern): An act or capability delivered for a client, beneficiary, site, asset, or other subject; what a Service Request or Service Plan asks for.
 - **Travel Service** (Travel): A service capability supplied to a Traveler. Attributes: Service Identifier; Service Name; Service Type; Service Status; Supplier; Origin or Location; Destination; Standard Duration; Service Class.
-
-## Service Scheduling context
-
-An act or capability delivered for a client, beneficiary, site, asset, or other subject.
 
 ## Source terminology
 

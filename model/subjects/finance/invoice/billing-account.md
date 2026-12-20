@@ -7,16 +7,17 @@ title: "Billing Account"
 
 Subject: [Billing and Payments](../README.md). ABE: [Invoice](README.md).
 
-Also known as: Billing Account (Telecommunications).
+Also known as: Billing Account (Insurance), Billing Account (Telecommunications).
 
 ## Definition and detail
 
-A financial account grouping Policy charges, invoices, payments, credits, and balances.
+The account that groups a customer's charges, invoices, payments, credits, and balance under one responsible Party and one billing arrangement.
 
 Logical attributes: Billing Account Identifier; Account Number; Account Status; Billing Method; Billing Frequency; Currency; Responsible Party.
 
 ### In industries
 
+- **Billing Account** (Insurance): A financial account grouping Policy charges (premium, taxes, fees), invoices, payments, credits, and balances for one or more Policies. Attributes: Billing Account Identifier; Account Number; Account Status; Billing Method; Billing Frequency; Currency; Responsible Party.
 - **Billing Account** (Telecommunications): A grouping of recurring, usage, one-time, adjustment, tax, invoice, and payment activity. Attributes: Billing Account Identifier; Billing Account Number; Status; Bill Cycle; Currency; Payment Terms; Responsible Party; Delivery Preference.
 
 ## Source terminology

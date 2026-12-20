@@ -18,30 +18,10 @@ Logical attributes: Invoice Identifier; Invoice Number; Invoice Date; Due Date; 
 ### In industries
 
 - **Patient Invoice** (Physical Therapy): A request for payment of Patient or guarantor responsibility. Attributes: Invoice Identifier; Invoice Number; Invoice Date; Due Date; Invoice Status; Patient or Guarantor; Amount; Currency; Source Charges.
-
-## Crane Rental context
-
-A request for payment under an Agreement for one or more approved Charge Events.
-
-Logical attributes: Invoice Identifier; Invoice Number; Invoice Date; Due Date; Invoice Status; Customer; Agreement; Currency; Subtotal; Tax; Total.
-
-## Insurance context
-
-A request for payment of premium, tax, fees, or adjustments.
-
-Logical attributes: Invoice Identifier; Invoice Number; Invoice Date; Due Date; Invoice Status; Total Amount; Currency.
-
-## Professional Services context
-
-Billing document sent to a Client.
-
-Logical attributes: Invoice Identifier; Invoice Number; Invoice Date; Invoice Status; Invoice Total Amount; Due Date.
-
-## Telecommunications context
-
-A request for payment grouping approved Charges.
-
-Logical attributes: Invoice Identifier; Invoice Number; Invoice Date; Due Date; Billing Account; Invoice Status; Currency; Previous Balance; New Charges; Tax; Total Due.
+- **Invoice** (Crane Rental): A request for payment under an Agreement for one or more approved Charge Events. Attributes: Invoice Identifier; Invoice Number; Invoice Date; Due Date; Invoice Status; Customer; Agreement; Currency; Subtotal; Tax; Total.
+- **Invoice** (Insurance): A request for payment of premium, tax, fees, or adjustments. Attributes: Invoice Identifier; Invoice Number; Invoice Date; Due Date; Invoice Status; Total Amount; Currency.
+- **Invoice** (Professional Services): Billing document sent to a Client. Attributes: Invoice Identifier; Invoice Number; Invoice Date; Invoice Status; Invoice Total Amount; Due Date.
+- **Invoice** (Telecommunications): A request for payment grouping approved Charges. Attributes: Invoice Identifier; Invoice Number; Invoice Date; Due Date; Billing Account; Invoice Status; Currency; Previous Balance; New Charges; Tax; Total Due.
 
 ## Source terminology
 

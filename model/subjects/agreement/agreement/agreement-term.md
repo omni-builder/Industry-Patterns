@@ -13,9 +13,9 @@ A structured condition of an Agreement.
 
 Logical attributes: Agreement Term Identifier; Term Type; Term Value; Unit; Effective From; Effective Through.
 
-## Equipment Service context
+### In industries
 
-Structured clause: payment schedule, renewal, warranty, penalty, insurance, return, with value, unit, and effective period.
+- **Agreement Term** (Equipment Service): Structured clause: payment schedule, renewal, warranty, penalty, insurance, return, with value, unit, and effective period.
 
 ## Source terminology
 

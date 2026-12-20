@@ -27,7 +27,7 @@ Episodes, managed cases, care teams, goals, planned activities, follow-up, and t
 - [episode-of-care](../encounter/episode-of-care.md)
 - [medical-case](../encounter/medical-case.md)
 - [care-plan](../care-plan/care-plan.md)
-- [service-request](../../request/request/service-request.md)
+- [health-care-service-request](../../request/request/health-care-service-request.md)
 - [service-delivery](../../fulfillment/fulfillment/fulfillment.md)
 
 ## Use Cases

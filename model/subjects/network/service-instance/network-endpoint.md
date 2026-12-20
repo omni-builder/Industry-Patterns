@@ -23,4 +23,5 @@ Logical attributes: Endpoint Identifier; Endpoint Type; Status; Resource; Locati
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| [Circuit](circuit.md) | connects | Network Endpoint | M:M | [telecommunications](../../../../industry-patterns/telecommunications.md) |
+| [Circuit](circuit.md) | terminates at A end | Network Endpoint | M:1 | [telecommunications](../../../../industry-patterns/telecommunications.md) |
+| [Circuit](circuit.md) | terminates at Z end | Network Endpoint | M:1 | [telecommunications](../../../../industry-patterns/telecommunications.md) |

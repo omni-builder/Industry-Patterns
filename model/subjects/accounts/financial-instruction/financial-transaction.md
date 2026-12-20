@@ -23,7 +23,7 @@ Logical attributes: Transaction Identifier; Transaction Type; Transaction Status
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| Instruction (review) | produces | Financial Transaction | 1:0..M | [financial-services](../../../../industry-patterns/financial-services.md) |
+| [Instruction](financial-instruction.md) | produces | Financial Transaction | 1:0..M | [financial-services](../../../../industry-patterns/financial-services.md) |
 | Financial Transaction | produces | [Ledger Entry](../../accounting/journal-entry/journal-entry.md) | 1:M | [financial-services](../../../../industry-patterns/financial-services.md) |
 | Financial Transaction | relates to | Financial Transaction | M:M | [financial-services](../../../../industry-patterns/financial-services.md) |
 | [Payment Order](../payment-order/payment-order.md) | produces | Financial Transaction | 1:M | [financial-services](../../../../industry-patterns/financial-services.md) |

@@ -26,7 +26,7 @@ Encounters, conditions, observations, service requests, service delivery, and cl
 - [encounter](../encounter/encounter.md)
 - [condition](../observation/condition.md)
 - [observation](../observation/observation.md)
-- [service-request](../../request/request/service-request.md)
+- [health-care-service-request](../../request/request/health-care-service-request.md)
 - [service-delivery](../../fulfillment/fulfillment/fulfillment.md)
 
 ## Use Cases

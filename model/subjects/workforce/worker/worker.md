@@ -11,9 +11,13 @@ Also known as: Technician (Equipment Service), Professional (Professional Servic
 
 ## Definition and detail
 
-Staff member who performs service work. Active or Inactive; never deleted.
+A person who performs work for an organization, as an employee, contractor, partner, or other engaged party, under an [Employment](employment.md) or other engagement.
+
+Logical attributes: Worker Identifier; Person; Worker Type; Worker Status; Home Organization Unit; Start Date; End Date.
 
 ### In industries
+
+- **Technician** (Equipment Service): A staff member who performs service work, holding Skills and assigned to Service Requests. A Technician is Active or Inactive and never deleted, so that service history keeps who did the work.
 
 - **Professional** (Professional Services): Staff member, contractor, partner, consultant, lawyer, accountant, or other service provider. Attributes: Professional Identifier; Professional Name; Professional Role; Professional Status; Standard Billing Rate; Standard Cost Rate; Email Address.
 

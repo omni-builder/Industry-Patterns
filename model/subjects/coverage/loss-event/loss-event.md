@@ -23,4 +23,4 @@ Logical attributes: Loss Event Identifier; Event Type; Occurred Start; Occurred 
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| Loss Event | gives rise to | [Claim](../coverage/claim.md) | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
+| Loss Event | gives rise to | [Claim](../coverage/insurance-claim.md) | 1:M | [insurance](../../../../industry-patterns/insurance.md) |

@@ -15,17 +15,10 @@ Logical attributes: Allocation Identifier; Allocated Amount; Allocation Date; Al
 
 Rule: keep Payment separate from its allocation so one payment may settle several invoices and one invoice may receive several payments.
 
-## E-Commerce context
+### In industries
 
-Application of a Payment to an Order, Invoice, or Charge.
-
-Logical attributes: Allocation Identifier; Allocated Amount; Allocation Date; Allocation Status.
-
-## Travel context
-
-Application of a Payment to Booking Items, invoices, fees, or change collections.
-
-Logical attributes: Allocation Identifier; Allocation Type; Allocated Amount; Allocation Date; Status.
+- **Payment Allocation** (E-Commerce): Application of a Payment to an Order, Invoice, or Charge. Attributes: Allocation Identifier; Allocated Amount; Allocation Date; Allocation Status.
+- **Payment Allocation** (Travel): Application of a Payment to Booking Items, invoices, fees, or change collections. Attributes: Allocation Identifier; Allocation Type; Allocated Amount; Allocation Date; Status.
 
 ## Source terminology
 

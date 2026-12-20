@@ -7,15 +7,17 @@ title: "Product Version"
 
 Subject: [Products, Offerings, and Prices](../README.md). ABE: [Product](README.md).
 
-Also known as: Product Version (Insurance), Product Version (Manufacturing), Part Revision (Manufacturing), Product Version (Telecommunications).
+Also known as: Product Version (Financial Services), Product Version (Insurance), Product Version (Manufacturing), Part Revision (Manufacturing), Product Version (Telecommunications).
 
 ## Definition and detail
 
-A versioned set of eligibility, terms, rates, fees, limits, disclosures, accounting rules, and servicing behavior.
+A dated, controlled revision of a Product definition: what the Product is, or the terms on which it is provided, from its effective date until a later revision supersedes it. Records made under one revision keep referring to it.
 
-Logical attributes: Product Version Identifier; Version; Status; Effective From; Effective Through; Approval Reference; Superseded By.
+Logical attributes: Product Version Identifier; Version or Revision; Status; Effective From; Effective Through; Approval or Change Reference; Superseded By.
 
 ### In industries
+
+- **Product Version** (Financial Services): A versioned set of eligibility, terms, rates, fees, limits, disclosures, accounting rules, and servicing behavior for a Financial Product. Attributes: Product Version Identifier; Version; Status; Effective From; Effective Through; Approval Reference; Superseded By.
 
 - **Product Version** (Insurance): A versioned set of product terms, available Coverages, rules, forms, rating behavior, and underwriting requirements. Attributes: Product Version Identifier; Version; Status; Effective From; Effective Through; Approval Reference; Superseded By.
 - **Product Version** (Manufacturing): An effective version or revision of a Product definition. Attributes: Product Version Identifier; Revision; Status; Effective From; Effective Through; Release Date; Superseded By.

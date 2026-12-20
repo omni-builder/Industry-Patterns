@@ -11,9 +11,13 @@ Also known as: Estimate Line (Service Management), Quote Line (Crane Rental).
 
 ## Definition and detail
 
-A priced estimate component describing labor, material, equipment, travel or fixed-fee work.
+One proposed item of a Quote: a product, service, labor, material, equipment, travel, or fixed-fee element with its quantity and price.
+
+Logical attributes: Quote Line Identifier; Line Number; Line Type; Description; Quantity; Unit; Unit Price; Amount; Optional Indicator.
 
 ### In industries
+
+- **Estimate Line** (Service Management): A priced component of a Service Estimate describing labor, material, equipment, travel, or fixed-fee work.
 
 - **Quote Line** (Crane Rental): A proposed equipment, labor, transport, accessory, permit, planning, or other charge. Attributes: Quote Line Identifier; Line Type; Description; Quantity; Unit; Rate; Amount; Rate Card Reference; Tax Treatment; Optional Indicator.
 
@@ -29,7 +33,6 @@ A priced estimate component describing labor, material, equipment, travel or fix
 |---|---|---|---|---|
 | [Quote](quote.md) | contains | Quote Line | 1:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
 
-## Relationships and rules
+## Integrity rules
 
-- Belongs to or references a Service Estimate.
-- Preserve the original record when accepted or consumed; distinguish planned, actual and financial quantities.
+1. The lines of an accepted Quote are not changed; planned, actual, and invoiced quantities are recorded on the work and billing records, not by editing the Quote Line.

@@ -135,12 +135,12 @@
     {
       "term": "Coverage",
       "source": "industry-patterns/health-care.md",
-      "canonical": "model/subjects/coverage/coverage/coverage.md"
+      "canonical": "model/subjects/coverage/coverage/health-coverage.md"
     },
     {
       "term": "Claim",
       "source": "industry-patterns/health-care.md",
-      "canonical": "model/subjects/coverage/coverage/claim.md"
+      "canonical": "model/subjects/coverage/coverage/health-care-claim.md"
     },
     {
       "term": "Claim Line",
@@ -175,12 +175,12 @@
     {
       "term": "Coverage",
       "source": "industry-patterns/physical-therapy-clinic.md",
-      "canonical": "model/subjects/coverage/coverage/coverage.md"
+      "canonical": "model/subjects/coverage/coverage/health-coverage.md"
     },
     {
       "term": "Claim",
       "source": "industry-patterns/physical-therapy-clinic.md",
-      "canonical": "model/subjects/coverage/coverage/claim.md"
+      "canonical": "model/subjects/coverage/coverage/health-care-claim.md"
     },
     {
       "term": "Claim Line",
@@ -275,7 +275,7 @@
     {
       "term": "Permit",
       "source": "industry-patterns/crane-rental-orchestration.md",
-      "canonical": "model/subjects/case/decision/authorization.md"
+      "canonical": "model/subjects/case/decision/permit.md"
     },
     {
       "term": "Readiness Review",
@@ -296,11 +296,6 @@
       "term": "Transport Movement",
       "source": "industry-patterns/crane-rental-orchestration.md",
       "canonical": "model/subjects/fulfillment/fulfillment/shipment.md"
-    },
-    {
-      "term": "Inspection Finding",
-      "source": "industry-patterns/crane-rental-orchestration.md",
-      "canonical": "model/subjects/quality/quality-plan/inspection-result.md"
     },
     {
       "term": "Release for Service",
@@ -331,11 +326,6 @@
       "term": "Charge Event",
       "source": "industry-patterns/crane-rental-orchestration.md",
       "canonical": "model/subjects/finance/invoice/charge.md"
-    },
-    {
-      "term": "Timesheet",
-      "source": "industry-patterns/crane-rental-orchestration.md",
-      "canonical": "model/subjects/workforce/time-entry/time-entry.md"
     },
     {
       "term": "Commercial Dispute",
@@ -425,7 +415,7 @@
     {
       "term": "Mandate",
       "source": "industry-patterns/financial-services.md",
-      "canonical": "model/subjects/case/decision/authorization.md"
+      "canonical": "model/subjects/accounts/financial-agreement/mandate.md"
     },
     {
       "term": "Ledger Entry",
@@ -535,7 +525,7 @@
     {
       "term": "Claim Payment",
       "source": "industry-patterns/insurance.md",
-      "canonical": "model/subjects/finance/payment/payment.md"
+      "canonical": "model/subjects/finance/payment/disbursement.md"
     },
     {
       "term": "Part Revision",
@@ -635,7 +625,7 @@
     {
       "term": "Therapy Authorization",
       "source": "industry-patterns/physical-therapy-clinic.md",
-      "canonical": "model/subjects/case/decision/authorization.md"
+      "canonical": "model/subjects/case/decision/prior-authorization.md"
     },
     {
       "term": "Outcome Measure Definition",
@@ -715,7 +705,7 @@
     {
       "term": "Matter",
       "source": "industry-patterns/professional-services.md",
-      "canonical": "model/subjects/case/case/case.md"
+      "canonical": "model/subjects/work/project/project.md"
     },
     {
       "term": "Billing Event",
@@ -840,7 +830,7 @@
     {
       "term": "Fare Rule or Rate Rule",
       "source": "industry-patterns/travel.md",
-      "canonical": "model/subjects/product/offering/price-rule.md"
+      "canonical": "model/subjects/product/offering/offering-condition.md"
     },
     {
       "term": "Booking Party",
@@ -861,6 +851,31 @@
       "term": "Booking Change",
       "source": "industry-patterns/travel.md",
       "canonical": "model/subjects/request/order/change-request.md"
+    },
+    {
+      "term": "Service Request",
+      "source": "industry-patterns/health-care.md",
+      "canonical": "model/subjects/request/request/health-care-service-request.md"
+    },
+    {
+      "term": "Authorization",
+      "source": "industry-patterns/financial-services.md",
+      "canonical": "model/subjects/finance/payment/transaction-authorization.md"
+    },
+    {
+      "term": "Authorization",
+      "source": "industry-patterns/health-care.md",
+      "canonical": "model/subjects/case/decision/prior-authorization.md"
+    },
+    {
+      "term": "Claim",
+      "source": "industry-patterns/insurance.md",
+      "canonical": "model/subjects/coverage/coverage/insurance-claim.md"
+    },
+    {
+      "term": "Settlement",
+      "source": "industry-patterns/insurance.md",
+      "canonical": "model/subjects/coverage/loss-event/claim-settlement.md"
     }
   ]
 }

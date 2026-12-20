@@ -13,6 +13,8 @@ Evidence that material, output, process, or equipment failed a requirement.
 
 Logical attributes: Nonconformance Identifier; Type; Status; Detected At; Source; Requirement; Severity; Quantity; Containment; Disposition.
 
+The Disposition is the decision on what to do with the nonconforming item (use as is, rework, repair, scrap, return to supplier); carrying it out is recorded separately, for example as [Scrap and Rework](../../production/production-run/scrap-and-rework.md). Inspection, the conformance decision, the Nonconformance, its disposition, and the [Corrective Action](corrective-action.md) each have their own lifecycle; do not merge them into one record.
+
 ## Source terminology
 
 | Source | Term |

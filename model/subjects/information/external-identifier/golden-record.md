@@ -17,4 +17,4 @@ Logical attributes: Golden Record Identifier; Concept Type; Golden Record Status
 
 | Source | Term |
 |---|---|
-| [industry-patterns/legacy-conversion.md](../../../../modeling-patterns/data-migration.md#golden-record) | Golden Record |
+| [modeling-patterns/data-migration.md](../../../../modeling-patterns/data-migration.md#golden-record) | Golden Record |

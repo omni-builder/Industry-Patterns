@@ -45,7 +45,8 @@ Rule: Customer, Subscriber, Account Holder, Service User, Contact, and authentic
 | Service Instance | instantiates | Service Specification | M:1 |
 | Service Instance | has | Service Characteristic | 1:M |
 | Service Instance | uses | Network Resource | M:M through assignment |
-| Circuit | connects | Network Endpoint | M:M |
+| Circuit | terminates at A end | Network Endpoint | M:1 |
+| Circuit | terminates at Z end | Network Endpoint | M:1 |
 | Resource Reservation | reserves | Network Resource or capacity | M:1 |
 | Service Order | contains | Provisioning Task | 1:M |
 | Service Activation | activates | Service Instance | M:1 |

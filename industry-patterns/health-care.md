@@ -146,7 +146,7 @@ Canonical concept: [Specimen](../model/subjects/care/observation/specimen.md).
 
 ### Service Request
 
-Canonical concept: [Service Request](../model/subjects/request/request/service-request.md).
+Canonical concept: [Health Care Service Request](../model/subjects/request/request/health-care-service-request.md) (as Service Request), a specialization of [Service Request](../model/subjects/request/request/service-request.md).
 
 ### Medication Order
 
@@ -176,7 +176,7 @@ Canonical concept: [Fulfillment](../model/subjects/fulfillment/fulfillment/fulfi
 
 ### Authorization
 
-Canonical concept: [Authorization](../model/subjects/case/decision/authorization.md).
+Canonical concept: [Prior Authorization](../model/subjects/case/decision/prior-authorization.md) (as Authorization).
 
 ## Consent, privacy, and provenance
 
@@ -200,7 +200,7 @@ Canonical concept: [Audit Event](../model/subjects/information/consent/audit-eve
 
 ### Coverage
 
-Canonical concept: [Coverage](../model/subjects/coverage/coverage/coverage.md).
+Canonical concept: [Health Coverage](../model/subjects/coverage/coverage/health-coverage.md) (as Coverage).
 
 ### Guarantor
 
@@ -212,7 +212,7 @@ Canonical concept: [Charge](../model/subjects/finance/invoice/charge.md).
 
 ### Claim
 
-Canonical concept: [Claim](../model/subjects/coverage/coverage/claim.md).
+Canonical concept: [Health Care Claim](../model/subjects/coverage/coverage/health-care-claim.md) (as Claim).
 
 ### Claim Line
 
@@ -357,22 +357,22 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Diagnosis | [Diagnosis](../model/subjects/care/observation/diagnosis.md) | [Observation](../model/subjects/care/observation/README.md) |
 | Procedure | [Procedure](../model/subjects/care/observation/procedure.md) | [Observation](../model/subjects/care/observation/README.md) |
 | Specimen | [Specimen](../model/subjects/care/observation/specimen.md) | [Observation](../model/subjects/care/observation/README.md) |
-| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Request](../model/subjects/request/request/README.md) |
+| Service Request | [Health Care Service Request](../model/subjects/request/request/health-care-service-request.md) | [Request](../model/subjects/request/request/README.md) |
 | Medication Order | [Medication Order](../model/subjects/care/care-plan/medication-order.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
 | Care Plan | [Care Plan](../model/subjects/care/care-plan/care-plan.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
 | Care Goal | [Care Goal](../model/subjects/care/care-plan/care-goal.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
 | Planned Activity | [Planned Activity](../model/subjects/care/care-plan/planned-activity.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
 | Health Care Service | [Health Care Service](../model/subjects/care/health-care-service/health-care-service.md) | [Health Care Service](../model/subjects/care/health-care-service/README.md) |
 | Service Delivery | [Service Delivery](../model/subjects/fulfillment/fulfillment/fulfillment.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
-| Authorization | [Authorization](../model/subjects/case/decision/authorization.md) | [Decision](../model/subjects/case/decision/README.md) |
+| Authorization | [Authorization](../model/subjects/case/decision/prior-authorization.md) | [Decision](../model/subjects/case/decision/README.md) |
 | Consent | [Consent](../model/subjects/information/consent/consent.md) | [Consent](../model/subjects/information/consent/README.md) |
 | Access Restriction | [Access Restriction](../model/subjects/information/consent/access-restriction.md) | [Consent](../model/subjects/information/consent/README.md) |
 | Provenance | [Provenance](../model/subjects/information/consent/provenance.md) | [Consent](../model/subjects/information/consent/README.md) |
 | Audit Event | [Audit Event](../model/subjects/information/consent/audit-event.md) | [Consent](../model/subjects/information/consent/README.md) |
-| Coverage | [Coverage](../model/subjects/coverage/coverage/coverage.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
+| Coverage | [Coverage](../model/subjects/coverage/coverage/health-coverage.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
 | Guarantor | [Guarantor](../model/subjects/party/party/guarantor.md) | [Party](../model/subjects/party/party/README.md) |
 | Charge | [Charge](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Claim | [Claim](../model/subjects/coverage/coverage/claim.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
+| Claim | [Claim](../model/subjects/coverage/coverage/health-care-claim.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
 | Claim Line | [Claim Line](../model/subjects/coverage/coverage/claim-line.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
 | Adjudication | [Adjudication](../model/subjects/coverage/coverage/claim-assessment.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
 | Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |

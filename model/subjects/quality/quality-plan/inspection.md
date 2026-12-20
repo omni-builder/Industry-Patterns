@@ -31,6 +31,6 @@ Logical attributes: Inspection Identifier; Inspection Type; Status; Inspected At
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
 | Asset or Setup (review) | receives | Inspection | 1:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
-| Inspection | contains | [Inspection Finding](inspection-result.md) | 1:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
+| Inspection | contains | [Inspection Finding](inspection-finding.md) | 1:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
 | [Production Output](../../production/production-run/production-output.md) | receives | Inspection | 1:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |
 | Inspection | contains | [Inspection Result](inspection-result.md) | 1:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |

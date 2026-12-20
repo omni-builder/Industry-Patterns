@@ -13,11 +13,6 @@ Specializes: [Offering](offering.md). Inherit its meaning; apply the refinements
 
 A defined service option with price, estimated duration, scope, eligibility and availability.
 
-## Relationships
+## Integrity rules
 
-- Reuses canonical Party, Agreement, Service Request, Work Effort, Scheduling, and Finance concepts where applicable.
-- Has zero or more associated records or references; the application must confirm cardinalities and ownership.
-
-## Rules
-
-Maintain immutable history when an accepted commercial offer, site assessment or service definition is revised. Do not equate planned work with executed work.
+1. When an accepted Service Offering's definition is revised, the revision is a new version; Quotes, Orders, and Agreements already accepted keep the version they were accepted under.

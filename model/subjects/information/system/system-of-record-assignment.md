@@ -17,11 +17,11 @@ Logical attributes: Assignment Identifier; Scope; Authority Type; System; Effect
 
 | Source | Term |
 |---|---|
-| [industry-patterns/legacy-conversion.md](../../../../modeling-patterns/data-migration.md#system-of-record-assignment) | System of Record Assignment |
+| [modeling-patterns/data-migration.md](../../../../modeling-patterns/data-migration.md#system-of-record-assignment) | System of Record Assignment |
 
 ## Relationships
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| System of Record Assignment | assigns authority to | [System](system.md) | M:1 | [legacy-conversion](../../../../modeling-patterns/data-migration.md) |
-| [Cutover Event](../../../../modeling-patterns/data-migration.md) | activates | System of Record Assignment | 1:M | [legacy-conversion](../../../../modeling-patterns/data-migration.md) |
+| System of Record Assignment | assigns authority to | [System](system.md) | M:1 | [data-migration](../../../../modeling-patterns/data-migration.md) |
+| [Cutover Event](../../../../modeling-patterns/data-migration.md) | activates | System of Record Assignment | 1:M | [data-migration](../../../../modeling-patterns/data-migration.md) |

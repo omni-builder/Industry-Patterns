@@ -9,11 +9,11 @@ Subject: [Billing and Payments](../README.md). ABE: [Payment](README.md).
 
 ## Definition and detail
 
-A tokenized or referenced means by which a Customer intends to pay.
+A means by which a Party pays or is paid, such as a card, bank account, or wallet, held as a reference with a masked display.
 
 Logical attributes: Payment Method Identifier; Method Type; Provider; Masked Display; Token Reference; Expiration; Method Status.
 
-Never store raw payment-card credentials in the domain model.
+The business records a reference to the means of payment, never the full card credentials.
 
 ## Source terminology
 

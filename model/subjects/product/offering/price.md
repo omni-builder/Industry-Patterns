@@ -17,14 +17,9 @@ Logical attributes: Price Identifier; Price Type; Amount; Currency; Unit of Meas
 
 ### In industries
 
+- **Price** (E-Commerce): A monetary amount applicable to an Offering under stated conditions, which may depend on quantity and customer segment. Attributes: Price Identifier; Price Type; Amount; Currency; Unit of Measure; Minimum Quantity; Customer Segment; Effective From; Effective Through.
 - **Billing Rate** (Professional Services): Rate used to bill professional work. Attributes: Billing Rate Identifier; Rate Name; Rate Type; Billing Rate Amount; Currency; Effective Date; Expiration Date.
-- **Fare or Rate** (Travel): A governed price basis and commercial condition for a Travel Service. Attributes: Fare or Rate Identifier; Code; Type; Amount; Currency; Cabin or Room Class; Occupancy; Effective From; Effective Through; Rule Reference.
-
-## E-Commerce context
-
-A monetary amount applicable to an Offering under stated conditions.
-
-Logical attributes: Price Identifier; Price Type; Amount; Currency; Unit of Measure; Minimum Quantity; Customer Segment; Effective From; Effective Through.
+- **Fare or Rate** (Travel): A governed price basis and commercial condition for a Travel Service. Its conditions of sale are [Offering Conditions](offering-condition.md) (Fare Rules or Rate Rules). Attributes: Fare or Rate Identifier; Code; Type; Amount; Currency; Cabin or Room Class; Occupancy; Effective From; Effective Through; Rule Reference.
 
 ## Source terminology
 
@@ -40,6 +35,5 @@ Logical attributes: Price Identifier; Price Type; Amount; Currency; Unit of Meas
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
 | [Offering](offering.md) | has | Price | 1:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
-| [Offering](offering.md) | has | Price | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | Billing Rate | prices | Project Assignment or Invoice Line (review) | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
 | Fare or Rate | prices | [Offer Item](../../travel/booking/offer-item.md) | 1:M | [travel](../../../../industry-patterns/travel.md) |

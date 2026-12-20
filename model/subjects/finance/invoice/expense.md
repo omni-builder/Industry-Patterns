@@ -9,9 +9,13 @@ Subject: [Billing and Payments](../README.md). ABE: [Invoice](README.md).
 
 ## Definition and detail
 
-Reimbursable or non-reimbursable project cost.
+A cost a Party incurs in doing the business's work, recorded for reimbursement, rebilling to a customer, or cost tracking.
 
 Logical attributes: Expense Identifier; Expense Date; Expense Type; Expense Amount; Billable Indicator; Expense Status; Expense Description.
+
+### In industries
+
+- **Expense** (Professional Services): Reimbursable or non-reimbursable project cost, billable to the Client when the Engagement allows. Attributes: Expense Identifier; Expense Date; Expense Type; Expense Amount; Billable Indicator; Expense Status; Expense Description.
 
 ## Source terminology
 

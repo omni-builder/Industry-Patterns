@@ -7,16 +7,17 @@ title: "Commission"
 
 Subject: [Billing and Payments](../README.md). ABE: [Invoice](README.md).
 
-Also known as: Commission or Markup (Travel).
+Also known as: Commission (Insurance), Commission or Markup (Travel).
 
 ## Definition and detail
 
-Compensation payable to a Producer or distribution Party.
+Compensation payable to an intermediary (an agent, broker, producer, or distributor) for business it sold or placed, usually a rate applied to a basis amount.
 
 Logical attributes: Commission Identifier; Commission Type; Basis Amount; Rate; Commission Amount; Status; Earned Date; Payable Date.
 
 ### In industries
 
+- **Commission** (Insurance): Compensation payable to a Producer for placing or servicing a Policy. Attributes: Commission Identifier; Commission Type; Basis Amount; Rate; Commission Amount; Status; Earned Date; Payable Date.
 - **Commission or Markup** (Travel): Distributor compensation or price adjustment. Attributes: Compensation Identifier; Type; Basis Amount; Rate; Amount; Currency; Status; Recipient.
 
 ## Source terminology

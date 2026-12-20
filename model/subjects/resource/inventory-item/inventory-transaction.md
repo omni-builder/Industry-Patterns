@@ -13,7 +13,7 @@ Also known as: Material Issue (Manufacturing).
 
 A movement, receipt, issue, return, adjustment, transfer, quarantine, or disposition of inventory.
 
-Logical attributes: Transaction Identifier; Transaction Type; Status; Transaction Time; Part; Quantity; Unit; From Location; To Location; Lot or Serial; Source Reference.
+Logical attributes: Transaction Identifier; Transaction Type; Status; Transaction Time; Product or Part; Quantity; Unit; From Location; To Location; Lot or Serial; Source Reference.
 
 ### In industries
 

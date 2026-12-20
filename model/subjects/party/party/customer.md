@@ -7,14 +7,15 @@ title: "Customer"
 
 Subject: [Parties and Roles](../README.md). ABE: [Party](README.md).
 
-Also known as: Client (Professional Services).
+Also known as: Customer (Equipment Service), Client (Professional Services).
 
 ## Definition and detail
 
-Party whose equipment is serviced or supplied. Specializes cross-industry Party in a customer role.
+A Party, in the customer role, that buys, receives, or is entitled to the provider's Products or Services.
 
 ### In industries
 
+- **Customer** (Equipment Service): Party whose equipment is serviced or supplied.
 - **Client** (Professional Services): Person or organization receiving professional services. Attributes: Client Identifier; Client Name; Client Type; Client Status; Primary Contact Name; Primary Email Address; Primary Phone Number; Billing Address.
 
 ## Source terminology

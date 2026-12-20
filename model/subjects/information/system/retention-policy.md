@@ -17,4 +17,4 @@ Logical attributes: Retention Policy Identifier; Record Class; Retention Period;
 
 | Source | Term |
 |---|---|
-| [industry-patterns/legacy-conversion.md](../../../../modeling-patterns/data-migration.md#retention-policy) | Retention Policy |
+| [modeling-patterns/data-migration.md](../../../../modeling-patterns/data-migration.md#retention-policy) | Retention Policy |

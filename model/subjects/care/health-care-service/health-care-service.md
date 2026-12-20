@@ -25,4 +25,4 @@ Logical attributes: Service Identifier; Service Code; Service Name; Service Type
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| [Service Request](../../request/request/service-request.md) | requests | Health Care Service | M:1 | [health-care](../../../../industry-patterns/health-care.md) |
+| [Service Request](../../request/request/health-care-service-request.md) | requests | Health Care Service | M:1 | [health-care](../../../../industry-patterns/health-care.md) |

@@ -7,16 +7,17 @@ title: "Delivery"
 
 Subject: [Fulfillment and Logistics](../README.md). ABE: [Fulfillment](README.md).
 
-Also known as: Delivery (E-Commerce).
+Also known as: Delivery (Crane Rental), Delivery (E-Commerce).
 
 ## Definition and detail
 
-The arrival and transfer of Equipment, Components, or custody at a Job Site.
+The arrival of goods or equipment at a destination and their handover to a recipient, with evidence of what was received, by whom, when, and in what condition.
 
-Logical attributes: Delivery Identifier; Delivery Status; Job Order; Movement; Delivered At; Received By; Asset List; Condition; Document Reference.
+Logical attributes: Delivery Identifier; Delivery Status; Shipment; Delivered At; Recipient; Received By; Condition; Evidence Reference; Exception Reason.
 
 ### In industries
 
+- **Delivery** (Crane Rental): The arrival of Equipment or Components at a Job Site and the transfer of custody to the customer or crew, completing a Transport Movement. Attributes: Delivery Identifier; Delivery Status; Job Order; Movement; Delivered At; Received By; Asset List; Condition; Document Reference.
 - **Delivery** (E-Commerce): Evidence that fulfillment reached its destination or recipient. Attributes: Delivery Identifier; Delivery Status; Delivered At; Recipient Name; Evidence Reference; Exception Reason.
 
 ## Source terminology

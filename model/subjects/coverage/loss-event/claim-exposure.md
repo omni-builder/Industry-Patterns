@@ -25,7 +25,7 @@ Examples: property damage, bodily injury, defense expense, medical benefit, inco
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| [Claim](../coverage/claim.md) | contains | Claim Exposure | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
+| [Claim](../coverage/insurance-claim.md) | contains | Claim Exposure | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
 | Claim Exposure | evaluates | [Coverage](../coverage/coverage.md) | M:1 | [insurance](../../../../industry-patterns/insurance.md) |
 | Claim Exposure | receives | [Claim Assessment](../coverage/claim-assessment.md) | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
 | Claim Exposure | has | [Reserve](reserve.md) | 1:M over time | [insurance](../../../../industry-patterns/insurance.md) |

@@ -15,13 +15,9 @@ A Provider's request that another Provider or Organization evaluate, advise, or 
 
 Logical attributes: Referral Identifier; Referral Type; Referral Status; Requested Date; Priority; Reason; Referred From; Referred To; Expiration Date.
 
-## Physical Therapy context
+### In industries
 
-A request or recommendation for physical therapy evaluation or treatment.
-
-Logical attributes: Referral Identifier; Referral Type; Referral Status; Referral Date; Referring Provider; Reason; Diagnosis or Concern; Requested Service; Priority; Expiration Date; Visit Limit.
-
-Referral types may include physician referral, internal referral, self-referral, employer referral, insurer referral, or post-operative protocol.
+- **Referral** (Physical Therapy): A request or recommendation for physical therapy evaluation or treatment; its type may be a physician, internal, self, employer, or insurer referral, or a post-operative protocol, and it may limit the number of visits. Attributes: Referral Identifier; Referral Type; Referral Status; Referral Date; Referring Provider; Reason; Diagnosis or Concern; Requested Service; Priority; Expiration Date; Visit Limit.
 
 ## Source terminology
 

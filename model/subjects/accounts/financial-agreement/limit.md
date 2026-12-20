@@ -18,3 +18,9 @@ Logical attributes: Limit Identifier; Limit Type; Limit Amount; Currency; Period
 | Source | Term |
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#limit) | Limit |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Account](account.md) | has | Limit | 1:M | [financial-services](../../../../industry-patterns/financial-services.md) |

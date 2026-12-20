@@ -12,6 +12,7 @@ Subject: [Products, Offerings, and Prices](../README.md). Primary entity: [Offer
 - [Offering](offering.md) (primary)
 - [Catalog](catalog.md)
 - [Channel](channel.md)
+- [Offering Condition](offering-condition.md)
 - [Price](price.md)
 - [Price Component](price-component.md)
 - [Price List](price-list.md)

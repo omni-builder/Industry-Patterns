@@ -21,10 +21,7 @@ Examples: buyer, seller, policyholder, insurer, client, provider, guarantor, or 
 
 - **Policy Party** (Insurance): A Party participating in a Policy in a stated role. Attributes: Policy Party Identifier; Role Type; Role Status; Effective From; Effective Through; Interest Percentage.
 - **Subscription Party** (Telecommunications): A Party participating in a Subscription in a defined role. Attributes: Subscription Party Identifier; Party; Role Type; Status; Effective From; Effective Through; Authority.
-
-## Equipment Service context
-
-Capacity in which a party participates in an agreement (buyer, seller, lessee, lessor, guarantor).
+- **Agreement Role** (Equipment Service): Capacity in which a party participates in an agreement (buyer, seller, lessee, lessor, guarantor).
 
 ## Source terminology
 

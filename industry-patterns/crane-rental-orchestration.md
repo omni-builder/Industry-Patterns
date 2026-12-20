@@ -162,7 +162,7 @@ Application detail: not in the canonical model; an application adds it ([concept
 
 ### Permit
 
-Canonical concept: [Authorization](../model/subjects/case/decision/authorization.md) (as Permit).
+Canonical concept: [Permit](../model/subjects/case/decision/permit.md).
 
 ### Qualification
 
@@ -218,7 +218,7 @@ Canonical concept: [Inspection](../model/subjects/quality/quality-plan/inspectio
 
 ### Inspection Finding
 
-Canonical concept: [Inspection Result](../model/subjects/quality/quality-plan/inspection-result.md) (as Inspection Finding).
+Canonical concept: [Inspection Finding](../model/subjects/quality/quality-plan/inspection-finding.md).
 
 ### Release for Service
 
@@ -292,7 +292,7 @@ Canonical concept: [Charge](../model/subjects/finance/invoice/charge.md) (as Cha
 
 ### Timesheet
 
-Canonical concept: [Time Entry](../model/subjects/workforce/time-entry/time-entry.md) (as Timesheet).
+Canonical concept: [Timesheet](../model/subjects/workforce/time-entry/timesheet.md).
 
 ### Invoice
 
@@ -486,7 +486,7 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Lift Plan | [Lift Plan](#concepts-applications-typically-add) | Application |
 | Lift Plan Item | [Lift Plan Item](#concepts-applications-typically-add) | Application |
 | Rigging Plan | [Rigging Plan](#concepts-applications-typically-add) | Application |
-| Permit | [Permit](../model/subjects/case/decision/authorization.md) | [Decision](../model/subjects/case/decision/README.md) |
+| Permit | [Permit](../model/subjects/case/decision/permit.md) | [Decision](../model/subjects/case/decision/README.md) |
 | Qualification | [Qualification](../model/subjects/workforce/worker/qualification.md) | [Worker](../model/subjects/workforce/worker/README.md) |
 | Planning Requirement | [Planning Requirement](#concepts-applications-typically-add) | Application |
 | Readiness Review | [Readiness Review](../model/subjects/case/decision/decision.md) | [Decision](../model/subjects/case/decision/README.md) |
@@ -499,7 +499,7 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Delivery | [Delivery](../model/subjects/fulfillment/fulfillment/delivery.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
 | Setup Activity | [Setup Activity](#concepts-applications-typically-add) | Application |
 | Inspection | [Inspection](../model/subjects/quality/quality-plan/inspection.md) | [Quality Plan](../model/subjects/quality/quality-plan/README.md) |
-| Inspection Finding | [Inspection Finding](../model/subjects/quality/quality-plan/inspection-result.md) | [Quality Plan](../model/subjects/quality/quality-plan/README.md) |
+| Inspection Finding | [Inspection Finding](../model/subjects/quality/quality-plan/inspection-finding.md) | [Quality Plan](../model/subjects/quality/quality-plan/README.md) |
 | Release for Service | [Release for Service](../model/subjects/case/decision/decision.md) | [Decision](../model/subjects/case/decision/README.md) |
 | Pre-Lift Meeting | [Pre-Lift Meeting](#concepts-applications-typically-add) | Application |
 | Lift Activity | [Lift Activity](#concepts-applications-typically-add) | Application |
@@ -516,7 +516,7 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Maintenance Work Order | [Maintenance Work Order](../model/subjects/work/work-effort/work-order.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
 | Asset Availability | [Asset Availability](../model/subjects/resource/resource/availability.md) | [Resource](../model/subjects/resource/resource/README.md) |
 | Charge Event | [Charge Event](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Timesheet | [Timesheet](../model/subjects/workforce/time-entry/time-entry.md) | [Time Entry](../model/subjects/workforce/time-entry/README.md) |
+| Timesheet | [Timesheet](../model/subjects/workforce/time-entry/timesheet.md) | [Time Entry](../model/subjects/workforce/time-entry/README.md) |
 | Invoice | [Invoice](../model/subjects/finance/invoice/invoice.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
 | Invoice Line | [Invoice Line](../model/subjects/finance/invoice/invoice-line.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
 | Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |

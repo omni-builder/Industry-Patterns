@@ -11,14 +11,15 @@ Also known as: Order Adjustment (E-Commerce), Adjustment (Financial Services), P
 
 ## Definition and detail
 
-A discount, surcharge, credit, fee, tax, or manual correction applied to an Order or Order Line.
+A change to an amount owed or due (a discount, surcharge, credit, fee, tax, or correction) recorded with its reason and approval, leaving the original amount on record.
 
-Logical attributes: Adjustment Identifier; Adjustment Type; Description; Amount; Tax Included Indicator; Source reference.
+Logical attributes: Adjustment Identifier; Adjustment Type; Adjustment Status; Description; Amount; Currency; Reason; Approved By; Approved Date; Source reference.
 
 ### In industries
 
+- **Order Adjustment** (E-Commerce): A discount, surcharge, credit, fee, tax, or manual correction applied to an Order or Order Line. Attributes: Adjustment Identifier; Adjustment Type; Description; Amount; Tax Included Indicator; Source reference.
 - **Adjustment** (Financial Services): An authorized correction or compensating Transaction that preserves the original record. Attributes: Adjustment Identifier; Adjustment Type; Status; Requested Date; Approved Date; Amount; Currency; Reason; Original Transaction; Resulting Transaction.
-- **Payment and Adjustment** (Telecommunications): A financial settlement or correction applied to a Billing Account or Invoice. Attributes: Transaction Identifier; Transaction Type; Status; Effective Date; Amount; Currency; Reason; Source Invoice; Allocation.
+- **Payment and Adjustment** (Telecommunications): A bill adjustment, financial settlement, or correction applied to a Billing Account or Invoice. Attributes: Transaction Identifier; Transaction Type; Status; Effective Date; Amount; Currency; Reason; Source Invoice; Allocation.
 
 ## Source terminology
 

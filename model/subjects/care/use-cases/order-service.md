@@ -62,7 +62,7 @@ See the capability and workflow files that sequence this use case.
 
 ## Invoked Entity Operations
 
-[ServiceRequest.draft](../../request/request/service-request.md#operations); [ServiceRequest.submit](../../request/request/service-request.md#operations)
+[ServiceRequest.draft](../../request/request/health-care-service-request.md#operations); [ServiceRequest.submit](../../request/request/health-care-service-request.md#operations)
 
 
 ## Role definitions

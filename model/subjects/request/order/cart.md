@@ -11,7 +11,7 @@ Specializes: [Request](../request/request.md). Inherit its meaning; apply the re
 
 ## Definition and detail
 
-A mutable collection of intended purchases before
+A mutable collection of intended purchases that a Customer assembles before checkout. Prices, availability, taxes, and delivery options on a Cart are estimates; checkout validates them and converts the Cart into an Order.
 
 Logical attributes: Cart Identifier; Cart Status; Created At; Updated At; Currency; Customer reference; Expiration Date.
 

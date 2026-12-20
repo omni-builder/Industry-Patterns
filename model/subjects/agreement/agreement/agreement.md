@@ -17,7 +17,7 @@ Logical attributes: Agreement Identifier; Agreement Number; Agreement Type; Agre
 
 ### In industries
 
-- **Equipment Agreement** (Equipment Service): Sale or Lease of an Equipment item to a Customer, with effective and expiration dates and lifecycle. Specializes cross-industry Agreement.
+- **Equipment Agreement** (Equipment Service): Sale or Lease of an Equipment item to a Customer, with effective and expiration dates and lifecycle.
 - **Service Agreement** (Professional Services): Contractual terms governing the professional service. Attributes: Service Agreement Identifier; Agreement Number; Agreement Type; Agreement Status; Effective Date; Expiration Date; Payment Terms; Billing Frequency; Retainer Amount; Fixed Fee Amount.
 - **Customer Agreement** (Telecommunications): An Agreement defining products, terms, commitments, pricing, service levels, responsibilities, and effective periods. Attributes: Agreement Identifier; Agreement Number; Agreement Type; Agreement Status; Provider; Customer; Effective Date; Expiration Date; Currency; Renewal Policy.
 

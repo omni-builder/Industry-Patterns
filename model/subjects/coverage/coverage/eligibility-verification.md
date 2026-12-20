@@ -23,4 +23,4 @@ Logical attributes: Verification Identifier; Coverage; Verification Status; Veri
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| Eligibility Verification | evaluates | [Coverage](coverage.md) | M:1 | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
+| Eligibility Verification | evaluates | [Coverage](health-coverage.md) | M:1 | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |

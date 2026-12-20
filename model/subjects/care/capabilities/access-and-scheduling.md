@@ -28,7 +28,7 @@ Appointment requests, booking, rescheduling, cancellation, arrival, and referral
 - [provider](../health-care-organization/provider.md)
 - [facility](../../location/facility/facility.md)
 - [appointment](../../scheduling/appointment/appointment.md)
-- [service-request](../../request/request/service-request.md)
+- [health-care-service-request](../../request/request/health-care-service-request.md)
 
 ## Use Cases
 

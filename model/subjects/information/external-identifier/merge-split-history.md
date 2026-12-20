@@ -17,4 +17,4 @@ Logical attributes: Identity Change Identifier; Change Type; Effective At; Chang
 
 | Source | Term |
 |---|---|
-| [industry-patterns/legacy-conversion.md](../../../../modeling-patterns/data-migration.md#mergesplit-history) | Merge/Split History |
+| [modeling-patterns/data-migration.md](../../../../modeling-patterns/data-migration.md#mergesplit-history) | Merge/Split History |

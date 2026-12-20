@@ -7,5 +7,5 @@ Index: [all subjects](../index.md).
 ## ABEs
 
 - [Position](position/README.md): 3 concepts
-- [Time Entry](time-entry/README.md): 1 concepts
+- [Time Entry](time-entry/README.md): 2 concepts
 - [Worker](worker/README.md): 5 concepts

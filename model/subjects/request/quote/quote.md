@@ -11,9 +11,13 @@ Also known as: Service Estimate (Service Management), Quote (Crane Rental), Quot
 
 ## Definition and detail
 
-A versioned pre-work proposal describing service scope, price, assumptions, validity and customer acceptance. Distinct from Invoice, Work Order, and regulated insurance Quote.
+A time-bounded, versioned proposal of what would be supplied, at what price, and on what terms and assumptions, which the customer may accept to create an Order or Agreement. A Quote is not an Invoice and not a Work Order: it commits nothing until accepted.
+
+Logical attributes: Quote Identifier; Quote Number; Quote Status; Version; Issued Date; Expiration Date; Customer; Currency; Total Amount; Assumptions; Accepted Date.
 
 ### In industries
+
+- **Service Estimate** (Service Management): A versioned pre-work proposal describing service scope, labor, material, price, assumptions, validity, and customer acceptance.
 
 - **Quote** (Crane Rental): A time-bounded commercial proposal responding to a Lift Request. Attributes: Quote Identifier; Quote Number; Quote Status; Issued Date; Expiration Date; Customer; Request; Currency; Estimated Total; Prepared By; Assumptions; Exclusions.
 - **Quote** (Insurance): A time-bounded proposed combination of Coverages, terms, premium, conditions, and assumptions. Attributes: Quote Identifier; Quote Number; Quote Status; Requested Date; Quoted Date; Expiration Date; Currency; Total Premium; Producer; Product Version.
@@ -29,9 +33,12 @@ A versioned pre-work proposal describing service scope, price, assumptions, vali
 
 ## Relationships
 
-- Reuses canonical Party, Agreement, Service Request, Work Effort, Scheduling, and Finance concepts where applicable.
-- Has zero or more associated records or references; the application must confirm cardinalities and ownership.
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Lift Request (review) | produces | Quote | 1:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
+| Quote | contains | [Quote Line](quote-line.md) | 1:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
+| Quote | contains | [Quote Option](../../coverage/underwriting-case/quote-option.md) | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
 
-## Rules
+## Integrity rules
 
-Maintain immutable history when an accepted commercial offer, site assessment or service definition is revised. Do not equate planned work with executed work.
+1. An accepted Quote is not changed: a revision creates a new version, and the accepted version remains the record of what the customer accepted.

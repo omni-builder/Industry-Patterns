@@ -286,7 +286,8 @@
         "model/subjects/accounts/financial-agreement/financial-agreement.md",
         "model/subjects/accounts/financial-agreement/hold.md",
         "model/subjects/accounts/financial-agreement/limit.md",
-        "model/subjects/accounts/financial-agreement/statement.md"
+        "model/subjects/accounts/financial-agreement/statement.md",
+        "model/subjects/accounts/financial-agreement/mandate.md"
       ]
     },
     {
@@ -440,7 +441,9 @@
       "entities": [
         "model/subjects/case/decision/approval.md",
         "model/subjects/case/decision/authorization.md",
-        "model/subjects/case/decision/decision.md"
+        "model/subjects/case/decision/decision.md",
+        "model/subjects/case/decision/permit.md",
+        "model/subjects/case/decision/prior-authorization.md"
       ]
     },
     {
@@ -464,7 +467,10 @@
         "model/subjects/coverage/coverage/claim-line.md",
         "model/subjects/coverage/coverage/claim.md",
         "model/subjects/coverage/coverage/coverage.md",
-        "model/subjects/coverage/coverage/eligibility-verification.md"
+        "model/subjects/coverage/coverage/eligibility-verification.md",
+        "model/subjects/coverage/coverage/health-coverage.md",
+        "model/subjects/coverage/coverage/insurance-claim.md",
+        "model/subjects/coverage/coverage/health-care-claim.md"
       ]
     },
     {
@@ -489,7 +495,8 @@
         "model/subjects/coverage/loss-event/claim-exposure.md",
         "model/subjects/coverage/loss-event/loss-event.md",
         "model/subjects/coverage/loss-event/recovery.md",
-        "model/subjects/coverage/loss-event/reserve.md"
+        "model/subjects/coverage/loss-event/reserve.md",
+        "model/subjects/coverage/loss-event/claim-settlement.md"
       ]
     },
     {
@@ -579,7 +586,9 @@
         "model/subjects/finance/payment/payment.md",
         "model/subjects/finance/payment/reconciliation.md",
         "model/subjects/finance/payment/refund.md",
-        "model/subjects/finance/payment/settlement.md"
+        "model/subjects/finance/payment/settlement.md",
+        "model/subjects/finance/payment/transaction-authorization.md",
+        "model/subjects/finance/payment/disbursement.md"
       ]
     },
     {
@@ -849,7 +858,8 @@
         "model/subjects/product/offering/price.md",
         "model/subjects/product/offering/promotion.md",
         "model/subjects/product/offering/service-offering.md",
-        "model/subjects/product/offering/service-package.md"
+        "model/subjects/product/offering/service-package.md",
+        "model/subjects/product/offering/offering-condition.md"
       ]
     },
     {
@@ -933,7 +943,8 @@
         "model/subjects/quality/quality-plan/inspection-result.md",
         "model/subjects/quality/quality-plan/inspection.md",
         "model/subjects/quality/quality-plan/nonconformance.md",
-        "model/subjects/quality/quality-plan/quality-plan.md"
+        "model/subjects/quality/quality-plan/quality-plan.md",
+        "model/subjects/quality/quality-plan/inspection-finding.md"
       ]
     },
     {
@@ -970,7 +981,8 @@
         "model/subjects/request/request/application.md",
         "model/subjects/request/request/request.md",
         "model/subjects/request/request/service-plan.md",
-        "model/subjects/request/request/service-request.md"
+        "model/subjects/request/request/service-request.md",
+        "model/subjects/request/request/health-care-service-request.md"
       ]
     },
     {
@@ -1158,7 +1170,8 @@
       "subject": "Workforce",
       "primaryEntity": "model/subjects/workforce/time-entry/time-entry.md",
       "entities": [
-        "model/subjects/workforce/time-entry/time-entry.md"
+        "model/subjects/workforce/time-entry/time-entry.md",
+        "model/subjects/workforce/time-entry/timesheet.md"
       ]
     },
     {
@@ -1405,7 +1418,7 @@
       "name": "Payment Order",
       "subject": "Financial Accounts",
       "abe": "model/subjects/accounts/payment-order/README.md",
-      "specializes": null
+      "specializes": "model/subjects/accounts/financial-instruction/financial-instruction.md"
     },
     {
       "path": "model/subjects/agreement/agreement/agreement-role.md",
@@ -1489,7 +1502,7 @@
       "name": "Warranty or Service Entitlement",
       "subject": "Agreements and Entitlements",
       "abe": "model/subjects/agreement/agreement/README.md",
-      "specializes": null
+      "specializes": "model/subjects/agreement/agreement/entitlement.md"
     },
     {
       "path": "model/subjects/care/care-plan/care-goal.md",
@@ -2000,7 +2013,7 @@
       "name": "Payment Authorization",
       "subject": "Billing and Payments",
       "abe": "model/subjects/finance/payment/README.md",
-      "specializes": null
+      "specializes": "model/subjects/finance/payment/transaction-authorization.md"
     },
     {
       "path": "model/subjects/finance/payment/payment-method.md",
@@ -2028,7 +2041,7 @@
       "name": "Refund",
       "subject": "Billing and Payments",
       "abe": "model/subjects/finance/payment/README.md",
-      "specializes": null
+      "specializes": "model/subjects/finance/payment/disbursement.md"
     },
     {
       "path": "model/subjects/finance/payment/settlement.md",
@@ -3324,6 +3337,97 @@
       "subject": "Workforce",
       "abe": "model/subjects/workforce/worker/README.md",
       "specializes": null
+    },
+    {
+      "path": "model/subjects/product/offering/offering-condition.md",
+      "name": "Offering Condition",
+      "subject": "Products, Offerings, and Prices",
+      "abe": "model/subjects/product/offering/README.md",
+      "specializes": null
+    },
+    {
+      "path": "model/subjects/request/request/health-care-service-request.md",
+      "name": "Health Care Service Request",
+      "subject": "Requests, Quotes, and Orders",
+      "abe": "model/subjects/request/request/README.md",
+      "specializes": "model/subjects/request/request/service-request.md"
+    },
+    {
+      "path": "model/subjects/quality/quality-plan/inspection-finding.md",
+      "name": "Inspection Finding",
+      "subject": "Quality and Inspection",
+      "abe": "model/subjects/quality/quality-plan/README.md",
+      "specializes": null
+    },
+    {
+      "path": "model/subjects/workforce/time-entry/timesheet.md",
+      "name": "Timesheet",
+      "subject": "Workforce",
+      "abe": "model/subjects/workforce/time-entry/README.md",
+      "specializes": null
+    },
+    {
+      "path": "model/subjects/coverage/coverage/health-coverage.md",
+      "name": "Health Coverage",
+      "subject": "Insurance Coverage and Claims",
+      "abe": "model/subjects/coverage/coverage/README.md",
+      "specializes": "model/subjects/coverage/coverage/coverage.md"
+    },
+    {
+      "path": "model/subjects/coverage/coverage/insurance-claim.md",
+      "name": "Insurance Claim",
+      "subject": "Insurance Coverage and Claims",
+      "abe": "model/subjects/coverage/coverage/README.md",
+      "specializes": "model/subjects/coverage/coverage/claim.md"
+    },
+    {
+      "path": "model/subjects/coverage/coverage/health-care-claim.md",
+      "name": "Health Care Claim",
+      "subject": "Insurance Coverage and Claims",
+      "abe": "model/subjects/coverage/coverage/README.md",
+      "specializes": "model/subjects/coverage/coverage/claim.md"
+    },
+    {
+      "path": "model/subjects/coverage/loss-event/claim-settlement.md",
+      "name": "Claim Settlement",
+      "subject": "Insurance Coverage and Claims",
+      "abe": "model/subjects/coverage/loss-event/README.md",
+      "specializes": null
+    },
+    {
+      "path": "model/subjects/case/decision/permit.md",
+      "name": "Permit",
+      "subject": "Cases and Decisions",
+      "abe": "model/subjects/case/decision/README.md",
+      "specializes": "model/subjects/case/decision/authorization.md"
+    },
+    {
+      "path": "model/subjects/case/decision/prior-authorization.md",
+      "name": "Prior Authorization",
+      "subject": "Cases and Decisions",
+      "abe": "model/subjects/case/decision/README.md",
+      "specializes": "model/subjects/case/decision/authorization.md"
+    },
+    {
+      "path": "model/subjects/accounts/financial-agreement/mandate.md",
+      "name": "Mandate",
+      "subject": "Financial Accounts",
+      "abe": "model/subjects/accounts/financial-agreement/README.md",
+      "specializes": "model/subjects/case/decision/authorization.md"
+    },
+    {
+      "path": "model/subjects/finance/payment/transaction-authorization.md",
+      "name": "Transaction Authorization",
+      "subject": "Billing and Payments",
+      "abe": "model/subjects/finance/payment/README.md",
+      "specializes": "model/subjects/case/decision/authorization.md"
+    },
+    {
+      "path": "model/subjects/finance/payment/disbursement.md",
+      "name": "Disbursement",
+      "subject": "Billing and Payments",
+      "abe": "model/subjects/finance/payment/README.md",
+      "specializes": "model/subjects/finance/payment/payment.md"
     }
   ],
   "patterns": [
@@ -3422,7 +3526,6 @@
         "model/subjects/accounts/financial-instrument/README.md",
         "model/subjects/accounts/payment-order/README.md",
         "model/subjects/case/case/README.md",
-        "model/subjects/case/decision/README.md",
         "model/subjects/document/evidence/README.md",
         "model/subjects/finance/invoice/README.md",
         "model/subjects/finance/payment/README.md",
@@ -3532,7 +3635,6 @@
       "source": "industry-patterns/professional-services.md",
       "abes": [
         "model/subjects/agreement/agreement/README.md",
-        "model/subjects/case/case/README.md",
         "model/subjects/case/decision/README.md",
         "model/subjects/finance/invoice/README.md",
         "model/subjects/finance/payment/README.md",
@@ -3715,7 +3817,7 @@
       "source": "industry-patterns/crane-rental-orchestration.md",
       "section": "Planning and compliance concepts",
       "term": "Permit",
-      "concept": "model/subjects/case/decision/authorization.md",
+      "concept": "model/subjects/case/decision/permit.md",
       "kind": "canonical"
     },
     {
@@ -3778,7 +3880,7 @@
       "source": "industry-patterns/crane-rental-orchestration.md",
       "section": "Delivery, setup, and inspection",
       "term": "Inspection Finding",
-      "concept": "model/subjects/quality/quality-plan/inspection-result.md",
+      "concept": "model/subjects/quality/quality-plan/inspection-finding.md",
       "kind": "canonical"
     },
     {
@@ -3841,7 +3943,7 @@
       "source": "industry-patterns/crane-rental-orchestration.md",
       "section": "Charges, invoicing, and settlement",
       "term": "Timesheet",
-      "concept": "model/subjects/workforce/time-entry/time-entry.md",
+      "concept": "model/subjects/workforce/time-entry/timesheet.md",
       "kind": "canonical"
     },
     {
@@ -4646,7 +4748,7 @@
       "source": "industry-patterns/financial-services.md",
       "section": "Agreement and account concepts",
       "term": "Mandate",
-      "concept": "model/subjects/case/decision/authorization.md",
+      "concept": "model/subjects/accounts/financial-agreement/mandate.md",
       "kind": "canonical"
     },
     {
@@ -4681,7 +4783,7 @@
       "source": "industry-patterns/financial-services.md",
       "section": "Instruction, transaction, and ledger concepts",
       "term": "Authorization",
-      "concept": "model/subjects/case/decision/authorization.md",
+      "concept": "model/subjects/finance/payment/transaction-authorization.md",
       "kind": "canonical"
     },
     {
@@ -5038,7 +5140,7 @@
       "source": "industry-patterns/health-care.md",
       "section": "Requests, orders, and care planning",
       "term": "Service Request",
-      "concept": "model/subjects/request/request/service-request.md",
+      "concept": "model/subjects/request/request/health-care-service-request.md",
       "kind": "canonical"
     },
     {
@@ -5087,7 +5189,7 @@
       "source": "industry-patterns/health-care.md",
       "section": "Service delivery",
       "term": "Authorization",
-      "concept": "model/subjects/case/decision/authorization.md",
+      "concept": "model/subjects/case/decision/prior-authorization.md",
       "kind": "canonical"
     },
     {
@@ -5122,7 +5224,7 @@
       "source": "industry-patterns/health-care.md",
       "section": "Coverage, claim, and payment",
       "term": "Coverage",
-      "concept": "model/subjects/coverage/coverage/coverage.md",
+      "concept": "model/subjects/coverage/coverage/health-coverage.md",
       "kind": "canonical"
     },
     {
@@ -5143,7 +5245,7 @@
       "source": "industry-patterns/health-care.md",
       "section": "Coverage, claim, and payment",
       "term": "Claim",
-      "concept": "model/subjects/coverage/coverage/claim.md",
+      "concept": "model/subjects/coverage/coverage/health-care-claim.md",
       "kind": "canonical"
     },
     {
@@ -5388,7 +5490,7 @@
       "source": "industry-patterns/insurance.md",
       "section": "Loss and claim concepts",
       "term": "Claim",
-      "concept": "model/subjects/coverage/coverage/claim.md",
+      "concept": "model/subjects/coverage/coverage/insurance-claim.md",
       "kind": "canonical"
     },
     {
@@ -5444,14 +5546,14 @@
       "source": "industry-patterns/insurance.md",
       "section": "Loss and claim concepts",
       "term": "Settlement",
-      "concept": "model/subjects/finance/payment/settlement.md",
+      "concept": "model/subjects/coverage/loss-event/claim-settlement.md",
       "kind": "canonical"
     },
     {
       "source": "industry-patterns/insurance.md",
       "section": "Loss and claim concepts",
       "term": "Claim Payment",
-      "concept": "model/subjects/finance/payment/payment.md",
+      "concept": "model/subjects/finance/payment/disbursement.md",
       "kind": "canonical"
     },
     {
@@ -5920,7 +6022,7 @@
       "source": "industry-patterns/physical-therapy-clinic.md",
       "section": "Access, referral, and intake",
       "term": "Therapy Authorization",
-      "concept": "model/subjects/case/decision/authorization.md",
+      "concept": "model/subjects/case/decision/prior-authorization.md",
       "kind": "canonical"
     },
     {
@@ -5969,7 +6071,7 @@
       "source": "industry-patterns/physical-therapy-clinic.md",
       "section": "Billing and payment",
       "term": "Coverage",
-      "concept": "model/subjects/coverage/coverage/coverage.md",
+      "concept": "model/subjects/coverage/coverage/health-coverage.md",
       "kind": "reuse"
     },
     {
@@ -5983,7 +6085,7 @@
       "source": "industry-patterns/physical-therapy-clinic.md",
       "section": "Billing and payment",
       "term": "Claim",
-      "concept": "model/subjects/coverage/coverage/claim.md",
+      "concept": "model/subjects/coverage/coverage/health-care-claim.md",
       "kind": "reuse"
     },
     {
@@ -6144,7 +6246,7 @@
       "source": "industry-patterns/professional-services.md",
       "section": "Professional Work",
       "term": "Matter",
-      "concept": "model/subjects/case/case/case.md",
+      "concept": "model/subjects/work/project/project.md",
       "kind": "canonical"
     },
     {
@@ -6613,7 +6715,7 @@
       "source": "industry-patterns/travel.md",
       "section": "Offering and pricing",
       "term": "Fare Rule or Rate Rule",
-      "concept": "model/subjects/product/offering/price-rule.md",
+      "concept": "model/subjects/product/offering/offering-condition.md",
       "kind": "canonical"
     },
     {
@@ -7134,7 +7236,7 @@
       "targetTerm": "Inspection Finding",
       "cardinality": "1:M",
       "sourceConcept": "model/subjects/quality/quality-plan/inspection.md",
-      "targetConcept": "model/subjects/quality/quality-plan/inspection-result.md",
+      "targetConcept": "model/subjects/quality/quality-plan/inspection-finding.md",
       "status": "resolved"
     },
     {
@@ -7629,16 +7731,6 @@
     },
     {
       "source": "industry-patterns/e-commerce.md",
-      "sourceTerm": "Offering",
-      "role": "has",
-      "targetTerm": "Price",
-      "cardinality": "1:M",
-      "sourceConcept": "model/subjects/product/offering/offering.md",
-      "targetConcept": "model/subjects/product/offering/price.md",
-      "status": "resolved"
-    },
-    {
-      "source": "industry-patterns/e-commerce.md",
       "sourceTerm": "Promotion",
       "role": "applies to",
       "targetTerm": "Offering, Cart, Order, or Order Line",
@@ -7696,16 +7788,6 @@
       "sourceConcept": null,
       "targetConcept": "model/subjects/request/order/order.md",
       "status": "review"
-    },
-    {
-      "source": "industry-patterns/e-commerce.md",
-      "sourceTerm": "Order",
-      "role": "contains",
-      "targetTerm": "Order Line",
-      "cardinality": "1:M",
-      "sourceConcept": "model/subjects/request/order/order.md",
-      "targetConcept": "model/subjects/request/order/order-line.md",
-      "status": "resolved"
     },
     {
       "source": "industry-patterns/e-commerce.md",
@@ -8034,7 +8116,7 @@
       "targetTerm": "Mandate",
       "cardinality": "1:M",
       "sourceConcept": "model/subjects/party/party/party.md",
-      "targetConcept": "model/subjects/case/decision/authorization.md",
+      "targetConcept": "model/subjects/accounts/financial-agreement/mandate.md",
       "status": "resolved"
     },
     {
@@ -8043,17 +8125,7 @@
       "role": "authorizes",
       "targetTerm": "Party on Account",
       "cardinality": "M:M",
-      "sourceConcept": "model/subjects/case/decision/authorization.md",
-      "targetConcept": null,
-      "status": "review"
-    },
-    {
-      "source": "industry-patterns/financial-services.md",
-      "sourceTerm": "Account",
-      "role": "has",
-      "targetTerm": "Balance, Limit, and Hold",
-      "cardinality": "1:M each",
-      "sourceConcept": "model/subjects/accounts/financial-agreement/account.md",
+      "sourceConcept": "model/subjects/accounts/financial-agreement/mandate.md",
       "targetConcept": null,
       "status": "review"
     },
@@ -8073,9 +8145,9 @@
       "role": "receives",
       "targetTerm": "Authorization",
       "cardinality": "1:M",
-      "sourceConcept": null,
-      "targetConcept": "model/subjects/case/decision/authorization.md",
-      "status": "review"
+      "sourceConcept": "model/subjects/accounts/financial-instruction/financial-instruction.md",
+      "targetConcept": "model/subjects/finance/payment/transaction-authorization.md",
+      "status": "resolved"
     },
     {
       "source": "industry-patterns/financial-services.md",
@@ -8083,9 +8155,9 @@
       "role": "produces",
       "targetTerm": "Financial Transaction",
       "cardinality": "1:0..M",
-      "sourceConcept": null,
+      "sourceConcept": "model/subjects/accounts/financial-instruction/financial-instruction.md",
       "targetConcept": "model/subjects/accounts/financial-instruction/financial-transaction.md",
-      "status": "review"
+      "status": "resolved"
     },
     {
       "source": "industry-patterns/financial-services.md",
@@ -8463,7 +8535,7 @@
       "role": "requests",
       "targetTerm": "Health Care Service",
       "cardinality": "M:1",
-      "sourceConcept": "model/subjects/request/request/service-request.md",
+      "sourceConcept": "model/subjects/request/request/health-care-service-request.md",
       "targetConcept": "model/subjects/care/health-care-service/health-care-service.md",
       "status": "resolved"
     },
@@ -8473,7 +8545,7 @@
       "role": "may produce",
       "targetTerm": "Service Delivery or Procedure",
       "cardinality": "1:M",
-      "sourceConcept": "model/subjects/request/request/service-request.md",
+      "sourceConcept": "model/subjects/request/request/health-care-service-request.md",
       "targetConcept": null,
       "status": "review"
     },
@@ -8513,7 +8585,7 @@
       "role": "covers",
       "targetTerm": "Patient",
       "cardinality": "M:1",
-      "sourceConcept": "model/subjects/coverage/coverage/coverage.md",
+      "sourceConcept": "model/subjects/coverage/coverage/health-coverage.md",
       "targetConcept": "model/subjects/care/patient/patient.md",
       "status": "resolved"
     },
@@ -8523,7 +8595,7 @@
       "role": "authorizes",
       "targetTerm": "Service Request or Service Delivery",
       "cardinality": "M:M",
-      "sourceConcept": "model/subjects/case/decision/authorization.md",
+      "sourceConcept": "model/subjects/case/decision/prior-authorization.md",
       "targetConcept": null,
       "status": "review"
     },
@@ -8543,7 +8615,7 @@
       "role": "contains",
       "targetTerm": "Claim Line",
       "cardinality": "1:M",
-      "sourceConcept": "model/subjects/coverage/coverage/claim.md",
+      "sourceConcept": "model/subjects/coverage/coverage/health-care-claim.md",
       "targetConcept": "model/subjects/coverage/coverage/claim-line.md",
       "status": "resolved"
     },
@@ -8563,7 +8635,7 @@
       "role": "receives",
       "targetTerm": "Adjudication",
       "cardinality": "1:M",
-      "sourceConcept": "model/subjects/coverage/coverage/claim.md",
+      "sourceConcept": "model/subjects/coverage/coverage/health-care-claim.md",
       "targetConcept": "model/subjects/coverage/coverage/claim-assessment.md",
       "status": "resolved"
     },
@@ -8844,7 +8916,7 @@
       "targetTerm": "Claim",
       "cardinality": "1:M",
       "sourceConcept": "model/subjects/coverage/loss-event/loss-event.md",
-      "targetConcept": "model/subjects/coverage/coverage/claim.md",
+      "targetConcept": "model/subjects/coverage/coverage/insurance-claim.md",
       "status": "resolved"
     },
     {
@@ -8854,7 +8926,7 @@
       "targetTerm": "Claim",
       "cardinality": "1:M",
       "sourceConcept": "model/subjects/coverage/policy/policy.md",
-      "targetConcept": "model/subjects/coverage/coverage/claim.md",
+      "targetConcept": "model/subjects/coverage/coverage/insurance-claim.md",
       "status": "resolved"
     },
     {
@@ -8863,7 +8935,7 @@
       "role": "has",
       "targetTerm": "Claim Party",
       "cardinality": "1:M",
-      "sourceConcept": "model/subjects/coverage/coverage/claim.md",
+      "sourceConcept": "model/subjects/coverage/coverage/insurance-claim.md",
       "targetConcept": "model/subjects/party/party/party-role.md",
       "status": "resolved"
     },
@@ -8873,7 +8945,7 @@
       "role": "contains",
       "targetTerm": "Claim Exposure",
       "cardinality": "1:M",
-      "sourceConcept": "model/subjects/coverage/coverage/claim.md",
+      "sourceConcept": "model/subjects/coverage/coverage/insurance-claim.md",
       "targetConcept": "model/subjects/coverage/loss-event/claim-exposure.md",
       "status": "resolved"
     },
@@ -8913,7 +8985,7 @@
       "role": "contains",
       "targetTerm": "Evidence Item and Claim Note",
       "cardinality": "1:M each",
-      "sourceConcept": "model/subjects/coverage/coverage/claim.md",
+      "sourceConcept": "model/subjects/coverage/coverage/insurance-claim.md",
       "targetConcept": null,
       "status": "review"
     },
@@ -8934,7 +9006,7 @@
       "targetTerm": "Settlement",
       "cardinality": "1:M",
       "sourceConcept": null,
-      "targetConcept": "model/subjects/finance/payment/settlement.md",
+      "targetConcept": "model/subjects/coverage/loss-event/claim-settlement.md",
       "status": "review"
     },
     {
@@ -8944,7 +9016,7 @@
       "targetTerm": "Claim Payment",
       "cardinality": "1:M",
       "sourceConcept": null,
-      "targetConcept": "model/subjects/finance/payment/payment.md",
+      "targetConcept": "model/subjects/finance/payment/disbursement.md",
       "status": "review"
     },
     {
@@ -8953,7 +9025,7 @@
       "role": "may produce",
       "targetTerm": "Recovery",
       "cardinality": "1:M",
-      "sourceConcept": "model/subjects/coverage/coverage/claim.md",
+      "sourceConcept": "model/subjects/coverage/coverage/insurance-claim.md",
       "targetConcept": "model/subjects/coverage/loss-event/recovery.md",
       "status": "resolved"
     },
@@ -8983,7 +9055,7 @@
       "role": "may produce",
       "targetTerm": "Reinsurance Claim",
       "cardinality": "1:M",
-      "sourceConcept": "model/subjects/coverage/coverage/claim.md",
+      "sourceConcept": "model/subjects/coverage/coverage/insurance-claim.md",
       "targetConcept": "model/subjects/coverage/reinsurance-contract/reinsurance-claim.md",
       "status": "resolved"
     },
@@ -9814,7 +9886,7 @@
       "targetTerm": "Coverage",
       "cardinality": "M:1",
       "sourceConcept": "model/subjects/coverage/coverage/eligibility-verification.md",
-      "targetConcept": "model/subjects/coverage/coverage/coverage.md",
+      "targetConcept": "model/subjects/coverage/coverage/health-coverage.md",
       "status": "resolved"
     },
     {
@@ -9823,7 +9895,7 @@
       "role": "authorizes",
       "targetTerm": "Episode, Visit, or Service",
       "cardinality": "1:M",
-      "sourceConcept": "model/subjects/case/decision/authorization.md",
+      "sourceConcept": "model/subjects/case/decision/prior-authorization.md",
       "targetConcept": null,
       "status": "review"
     },
@@ -9843,7 +9915,7 @@
       "role": "contains",
       "targetTerm": "Claim Line",
       "cardinality": "1:M",
-      "sourceConcept": "model/subjects/coverage/coverage/claim.md",
+      "sourceConcept": "model/subjects/coverage/coverage/health-care-claim.md",
       "targetConcept": "model/subjects/coverage/coverage/claim-line.md",
       "status": "resolved"
     },
@@ -9863,7 +9935,7 @@
       "role": "receives",
       "targetTerm": "Adjudication",
       "cardinality": "1:M",
-      "sourceConcept": "model/subjects/coverage/coverage/claim.md",
+      "sourceConcept": "model/subjects/coverage/coverage/health-care-claim.md",
       "targetConcept": "model/subjects/coverage/coverage/claim-assessment.md",
       "status": "resolved"
     },
@@ -10245,16 +10317,6 @@
       "cardinality": "M:M through assignment",
       "sourceConcept": "model/subjects/network/service-instance/service-instance.md",
       "targetConcept": "model/subjects/network/service-instance/network-resource.md",
-      "status": "resolved"
-    },
-    {
-      "source": "industry-patterns/telecommunications.md",
-      "sourceTerm": "Circuit",
-      "role": "connects",
-      "targetTerm": "Network Endpoint",
-      "cardinality": "M:M",
-      "sourceConcept": "model/subjects/network/service-instance/circuit.md",
-      "targetConcept": "model/subjects/network/service-instance/network-endpoint.md",
       "status": "resolved"
     },
     {
@@ -10676,6 +10738,56 @@
       "sourceConcept": "model/subjects/travel/disruption/disruption.md",
       "targetConcept": null,
       "status": "review"
+    },
+    {
+      "source": "industry-patterns/telecommunications.md",
+      "sourceTerm": "Circuit",
+      "role": "terminates at A end",
+      "targetTerm": "Network Endpoint",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/network/service-instance/circuit.md",
+      "targetConcept": "model/subjects/network/service-instance/network-endpoint.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/telecommunications.md",
+      "sourceTerm": "Circuit",
+      "role": "terminates at Z end",
+      "targetTerm": "Network Endpoint",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/network/service-instance/circuit.md",
+      "targetConcept": "model/subjects/network/service-instance/network-endpoint.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/financial-services.md",
+      "sourceTerm": "Account",
+      "role": "has",
+      "targetTerm": "Balance",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/accounts/financial-agreement/account.md",
+      "targetConcept": "model/subjects/accounts/financial-agreement/balance.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/financial-services.md",
+      "sourceTerm": "Account",
+      "role": "has",
+      "targetTerm": "Limit",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/accounts/financial-agreement/account.md",
+      "targetConcept": "model/subjects/accounts/financial-agreement/limit.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/financial-services.md",
+      "sourceTerm": "Account",
+      "role": "has",
+      "targetTerm": "Hold",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/accounts/financial-agreement/account.md",
+      "targetConcept": "model/subjects/accounts/financial-agreement/hold.md",
+      "status": "resolved"
     }
   ],
   "requirements": "model/requirements.json"

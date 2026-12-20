@@ -11,11 +11,13 @@ Also known as: Intake Response (Physical Therapy).
 
 ## Definition and detail
 
-A recorded response to an underwriting question or required declaration.
+A recorded response to a question or required declaration on an Application.
 
 Logical attributes: Answer Identifier; Question Code; Answer Value; Answer Date; Answered By; Source; Verification Status.
 
 ### In industries
+
+- **Application Answer** (Insurance): A response to an underwriting question or required declaration on an Insurance Application.
 
 - **Intake Response** (Physical Therapy): A Patient- or representative-supplied response to a clinic question. Attributes: Response Identifier; Question Code; Response Value; Recorded Date; Respondent; Source; Verification Status.
 

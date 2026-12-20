@@ -11,7 +11,7 @@ Also known as: Cancellation (Travel).
 
 ## Definition and detail
 
-An accepted request to stop an unfulfilled or partially fulfilled Order or Order Line.
+The stopping of all or part of an Order, or of a specialization such as a Booking, before it is fulfilled, at the customer's accepted request or by the supplier's action.
 
 Logical attributes: Cancellation Identifier; Cancellation Reason; Cancellation Status; Requested At; Accepted At; Cancelled Quantity.
 

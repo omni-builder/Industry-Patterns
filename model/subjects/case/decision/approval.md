@@ -11,12 +11,13 @@ Also known as: Plan Approval or Certification (Physical Therapy).
 
 ## Definition and detail
 
-Formal approval of time, expense, deliverable, invoice, or project change.
+A recorded acceptance, by an authorized Party, of an item submitted for approval so that it can proceed, or its rejection with a reason. Unlike an [Authorization](authorization.md), which permits future action within limits, an Approval accepts something already prepared.
 
-Logical attributes: Approval Identifier; Approval Subject Type; Approval Status; Requested Date; Approved Date; Rejection Reason; Approval Notes.
+Logical attributes: Approval Identifier; Approval Subject Type; Approval Status; Requested Date; Decision Date; Approving Party; Rejection Reason; Approval Notes.
 
 ### In industries
 
+- **Approval** (Professional Services): Formal approval of time, expense, deliverable, invoice, or project change. Attributes: Approval Identifier; Approval Subject Type; Approval Status; Requested Date; Approved Date; Rejection Reason; Approval Notes.
 - **Plan Approval or Certification** (Physical Therapy): An attestation, approval, or certification of a Plan of Care when required. Attributes: Approval Identifier; Approval Type; Approval Status; Requested Date; Decision Date; Approving Party; Effective From; Effective Through; Conditions; Signature Reference.
 
 ## Source terminology

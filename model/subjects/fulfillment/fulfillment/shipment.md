@@ -11,12 +11,13 @@ Also known as: Transport Movement (Crane Rental), Shipment (E-Commerce).
 
 ## Definition and detail
 
-A movement of Equipment or Components between locations.
+A consignment of goods or equipment moved from an origin to a destination to satisfy a demand, under a carrier, tracked from dispatch until delivery.
 
-Logical attributes: Movement Identifier; Movement Type; Movement Status; Origin; Destination; Planned Departure; Actual Departure; Planned Arrival; Actual Arrival; Carrier; Vehicle; Route Reference.
+Logical attributes: Shipment Identifier; Shipment Number; Shipment Type; Shipment Status; Origin; Destination; Carrier; Service Level; Tracking Reference; Planned Departure; Actual Departure; Planned Arrival; Actual Arrival.
 
 ### In industries
 
+- **Transport Movement** (Crane Rental): A movement of a crane, its components, or support equipment between a yard, a Job Site, and other locations, planned in a Dispatch Plan, often under permits and escorts. Attributes: Movement Identifier; Movement Type; Movement Status; Origin; Destination; Planned Departure; Actual Departure; Planned Arrival; Actual Arrival; Carrier; Vehicle; Route Reference.
 - **Shipment** (E-Commerce): A physical dispatch from a fulfillment location to a destination. Attributes: Shipment Identifier; Shipment Number; Shipment Status; Ship Date; Carrier; Service Level; Tracking Number; Estimated Delivery Date; Actual Delivery Date.
 
 ## Source terminology

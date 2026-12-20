@@ -15,10 +15,14 @@ Logical attributes: Balance Identifier; Balance Type; Amount; Currency; As Of Ti
 
 Balance types may include ledger, available, collected, pending, reserved, principal, accrued interest, and credit available.
 
-Rule: Account is not the accounting ledger. An Account is a customer or operational arrangement; Ledger Accounts and Ledger Entries provide the controlled accounting representation.
-
 ## Source terminology
 
 | Source | Term |
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#balance) | Balance |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Account](account.md) | has | Balance | 1:M | [financial-services](../../../../industry-patterns/financial-services.md) |

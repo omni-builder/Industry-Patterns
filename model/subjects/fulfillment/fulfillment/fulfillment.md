@@ -17,7 +17,7 @@ Logical attributes: Fulfillment Identifier; Fulfillment Type; Fulfillment Status
 
 ### In industries
 
-- **Service Delivery** (Health Care): Evidence that a requested or planned Health Care Service was performed or supplied. Attributes: Delivery Identifier; Service Code; Delivery Status; Delivered Start; Delivered End; Quantity; Unit; Delivering Provider; Location; Result reference.
+- **Service Delivery** (Health Care): Evidence that a requested or planned Health Care Service was performed or supplied. It fulfills a Service Request, occurs in an Encounter, Episode, or Case, and may produce Observations, Procedures, outcomes, and Charges. Attributes: Delivery Identifier; Service Code; Delivery Status; Delivered Start; Delivered End; Quantity; Unit; Delivering Provider; Location; Result reference.
 - **Fulfillment** (Travel): Evidence that a booked travel service or ancillary was delivered, used, boarded, checked in, stayed, rented, attended, or otherwise consumed. Attributes: Fulfillment Identifier; Fulfillment Type; Fulfillment Status; Started At; Completed At; Quantity; Evidence Reference.
 
 ## Source terminology
@@ -41,9 +41,12 @@ Logical attributes: Fulfillment Identifier; Fulfillment Type; Fulfillment Status
 
 - Fulfilled quantity cannot exceed ordered quantity unless an explicit tolerance or change authorization permits it.
 
-## Business participation
+## Lifecycle
 
-Fulfills a Service Request; occurs in an Encounter, Episode, or Case; may produce Observations, Procedures, outcomes, and Charges.
+- **Planned → In progress**: performance or delivery starts.
+- **In progress → Completed** or **Partially completed**: all, or part, of the ordered quantity is fulfilled; completed is terminal.
+- **Planned or In progress → Cancelled**: the fulfillment will not happen; terminal.
+- **Any → Entered in error**: the record was made in error; terminal (Health Care).
 
 ## Operations
 
@@ -53,11 +56,9 @@ Fulfills a Service Request; occurs in an Encounter, Episode, or Case; may produc
 - correct
 - cancel
 
-## States
-
-planned; in-progress; completed; partially-completed; cancelled; entered-in-error
-
 ## Rules
+
+Health Care rule pages:
 
 - [service-delivery-requires-traceability](../../care/rules/service-delivery-requires-traceability.md)
 - [provider-must-act-within-active-scope](../../care/rules/provider-must-act-within-active-scope.md)
