@@ -35,7 +35,7 @@ Open this folder as a workspace in the MDE Workbench. Its navigator has three ta
 
 - [navigation.yaml](navigation.yaml): the navigator.
 - [workbench.json](workbench.json): which folder opens which custom view, and the home page.
-- [workbench.config.json](workbench.config.json): the workspace's settings: front matter hidden, review scopes for the catalog's folders, no application to run, types described by [workbench/types](workbench/types/).
+- [workbench.config.json](workbench.config.json): the workspace's settings: front matter hidden, the review plugin off (so no Project view and no Review panel; its scopes for the catalog's folders stay, for when it is turned on), no application to run, types described by [workbench/types](workbench/types/).
 - [workbench/views](workbench/views/): the custom views, Markdown with `{{list:<type>}}` directives.
 
 The type descriptions are read from the workspace named `industry-patterns`; under another name, change the `metamodel` setting to `<name>/workbench/types`.

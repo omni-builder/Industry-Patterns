@@ -14,7 +14,7 @@
       }
     },
     "review": {
-      "on": true,
+      "on": false,
       "settings": {
         "scopes": "model=model, industry-patterns=industry-patterns, modeling-patterns=modeling-patterns, docs=docs"
       }
