@@ -42,25 +42,17 @@ See [canonical actors and roles](behavior/health-care.md#actors-and-roles).
 
 Canonical concept: [Patient](../model/subjects/care/patient/patient.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Patient Identifier
 
 Canonical concept: [External Identifier](../model/subjects/information/external-identifier/external-identifier.md) (as Patient Identifier).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Related Person
 
 Canonical concept: [Related Person](../model/subjects/care/patient/related-person.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Patient Contact
 
 Canonical concept: [Party Contact](../model/subjects/party/contact-mechanism/party-contact.md) (as Patient Contact).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## organization, provider, facility, and location
 
@@ -68,31 +60,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Health Care Organization](../model/subjects/care/health-care-organization/health-care-organization.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Provider
 
 Canonical concept: [Provider](../model/subjects/care/health-care-organization/provider.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Practitioner Role
 
 Canonical concept: [Practitioner Role](../model/subjects/care/health-care-organization/practitioner-role.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Facility
 
 Canonical concept: [Facility](../model/subjects/location/facility/facility.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Location
 
 Canonical concept: [Geographic Location](../model/subjects/location/geographic-location/geographic-location.md) (as Location).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Access and scheduling concepts
 
@@ -100,25 +82,17 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Schedule](../model/subjects/scheduling/appointment/schedule.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Appointment
 
 Canonical concept: [Appointment](../model/subjects/scheduling/appointment/appointment.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Appointment Participant
 
 Canonical concept: [Party Role](../model/subjects/party/party/party-role.md) (as Appointment Participant).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Referral
 
 Canonical concept: [Referral](../model/subjects/care/care-plan/referral.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Care context
 
@@ -126,31 +100,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Encounter](../model/subjects/care/encounter/encounter.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Episode of Care
 
 Canonical concept: [Episode of Care](../model/subjects/care/encounter/episode-of-care.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Medical Case
 
 Canonical concept: [Medical Case](../model/subjects/care/encounter/medical-case.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Care Team
 
 Canonical concept: [Care Team](../model/subjects/care/encounter/care-team.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Care Team Member
 
 Canonical concept: [Party Role](../model/subjects/party/party/party-role.md) (as Care Team Member).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Clinical evidence and assessment
 
@@ -158,37 +122,25 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Note](../model/subjects/document/evidence/note.md) (as Clinical Note).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Observation
 
 Canonical concept: [Observation](../model/subjects/care/observation/observation.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Condition
 
 Canonical concept: [Condition](../model/subjects/care/observation/condition.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Diagnosis
 
 Canonical concept: [Diagnosis](../model/subjects/care/observation/diagnosis.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Procedure
 
 Canonical concept: [Procedure](../model/subjects/care/observation/procedure.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Specimen
 
 Canonical concept: [Specimen](../model/subjects/care/observation/specimen.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Requests, orders, and care planning
 
@@ -196,31 +148,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Service Request](../model/subjects/request/request/service-request.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Medication Order
 
 Canonical concept: [Medication Order](../model/subjects/care/care-plan/medication-order.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Care Plan
 
 Canonical concept: [Care Plan](../model/subjects/care/care-plan/care-plan.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Care Goal
 
 Canonical concept: [Care Goal](../model/subjects/care/care-plan/care-goal.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Planned Activity
 
 Canonical concept: [Planned Activity](../model/subjects/care/care-plan/planned-activity.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Service delivery
 
@@ -228,19 +170,13 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Health Care Service](../model/subjects/care/health-care-service/health-care-service.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Service Delivery
 
 Canonical concept: [Fulfillment](../model/subjects/fulfillment/fulfillment/fulfillment.md) (as Service Delivery).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Authorization
 
 Canonical concept: [Authorization](../model/subjects/case/decision/authorization.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Consent, privacy, and provenance
 
@@ -248,25 +184,17 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Consent](../model/subjects/information/consent/consent.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Access Restriction
 
 Canonical concept: [Access Restriction](../model/subjects/information/consent/access-restriction.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Provenance
 
 Canonical concept: [Provenance](../model/subjects/information/consent/provenance.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Audit Event
 
 Canonical concept: [Audit Event](../model/subjects/information/consent/audit-event.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Coverage, claim, and payment
 
@@ -274,43 +202,29 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Coverage](../model/subjects/coverage/coverage/coverage.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Guarantor
 
 Canonical concept: [Guarantor](../model/subjects/party/party/guarantor.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Charge
 
 Canonical concept: [Charge](../model/subjects/finance/invoice/charge.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Claim
 
 Canonical concept: [Claim](../model/subjects/coverage/coverage/claim.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Claim Line
 
 Canonical concept: [Claim Line](../model/subjects/coverage/coverage/claim-line.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Adjudication
 
 Canonical concept: [Claim Assessment](../model/subjects/coverage/coverage/claim-assessment.md) (as Adjudication).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Payment
 
 Canonical concept: [Payment](../model/subjects/finance/payment/payment.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Relationship model
 
@@ -409,7 +323,7 @@ Logical names remain authoritative. Stack and jurisdiction rules generate physic
 
 ## Behavioral coverage
 
-The [Health Care domain](#) owns the detailed [capabilities](../model/subjects/care/capabilities/README.md), [use cases](../model/subjects/care/use-cases/README.md), [workflows](../model/subjects/care/workflows/README.md), [roles](../model/subjects/care/roles/README.md), and [rules](../model/subjects/care/rules/README.md). Select the relevant behavior for the application's scope; do not copy entity definitions into another reusable layer.
+The [Health Care subject](../model/subjects/care/README.md) owns the detailed [capabilities](../model/subjects/care/capabilities/README.md), [use cases](../model/subjects/care/use-cases/README.md), [workflows](../model/subjects/care/workflows/README.md), [roles](../model/subjects/care/roles/README.md), and [rules](../model/subjects/care/rules/README.md). Select the relevant behavior for the application's scope; do not copy entity definitions into another reusable layer.
 
 Detailed medication administration, laboratory/imaging, pharmacy, inpatient operations, and jurisdiction-specific profiles remain outside current coverage. Application UI, architecture, and executable scenarios belong to the consuming application.
 
@@ -420,45 +334,45 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Source term | Canonical concept | ABE |
 |---|---|---|
 | Patient | [Patient](../model/subjects/care/patient/patient.md) | [Patient](../model/subjects/care/patient/README.md) |
-| Patient Identifier | [Patient Identifier](../model/subjects/information/external-identifier/external-identifier.md) | [Patient](../model/subjects/care/patient/README.md) |
+| Patient Identifier | [Patient Identifier](../model/subjects/information/external-identifier/external-identifier.md) | [External Identifier](../model/subjects/information/external-identifier/README.md) |
 | Related Person | [Related Person](../model/subjects/care/patient/related-person.md) | [Patient](../model/subjects/care/patient/README.md) |
-| Patient Contact | [Patient Contact](../model/subjects/party/contact-mechanism/party-contact.md) | [Patient](../model/subjects/care/patient/README.md) |
+| Patient Contact | [Patient Contact](../model/subjects/party/contact-mechanism/party-contact.md) | [Contact Mechanism](../model/subjects/party/contact-mechanism/README.md) |
 | Health Care Organization | [Health Care Organization](../model/subjects/care/health-care-organization/health-care-organization.md) | [Health Care Organization](../model/subjects/care/health-care-organization/README.md) |
 | Provider | [Provider](../model/subjects/care/health-care-organization/provider.md) | [Health Care Organization](../model/subjects/care/health-care-organization/README.md) |
 | Practitioner Role | [Practitioner Role](../model/subjects/care/health-care-organization/practitioner-role.md) | [Health Care Organization](../model/subjects/care/health-care-organization/README.md) |
-| Facility | [Facility](../model/subjects/location/facility/facility.md) | [Health Care Organization](../model/subjects/care/health-care-organization/README.md) |
-| Location | [Location](../model/subjects/location/geographic-location/geographic-location.md) | [Health Care Organization](../model/subjects/care/health-care-organization/README.md) |
-| Schedule | [Schedule](../model/subjects/scheduling/appointment/schedule.md) | [Schedule](../model/subjects/scheduling/appointment/README.md) |
-| Appointment | [Appointment](../model/subjects/scheduling/appointment/appointment.md) | [Schedule](../model/subjects/scheduling/appointment/README.md) |
-| Appointment Participant | [Appointment Participant](../model/subjects/party/party/party-role.md) | [Schedule](../model/subjects/scheduling/appointment/README.md) |
-| Referral | [Referral](../model/subjects/care/care-plan/referral.md) | [Schedule](../model/subjects/scheduling/appointment/README.md) |
+| Facility | [Facility](../model/subjects/location/facility/facility.md) | [Facility](../model/subjects/location/facility/README.md) |
+| Location | [Location](../model/subjects/location/geographic-location/geographic-location.md) | [Geographic Location](../model/subjects/location/geographic-location/README.md) |
+| Schedule | [Schedule](../model/subjects/scheduling/appointment/schedule.md) | [Appointment](../model/subjects/scheduling/appointment/README.md) |
+| Appointment | [Appointment](../model/subjects/scheduling/appointment/appointment.md) | [Appointment](../model/subjects/scheduling/appointment/README.md) |
+| Appointment Participant | [Appointment Participant](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
+| Referral | [Referral](../model/subjects/care/care-plan/referral.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
 | Encounter | [Encounter](../model/subjects/care/encounter/encounter.md) | [Encounter](../model/subjects/care/encounter/README.md) |
 | Episode of Care | [Episode of Care](../model/subjects/care/encounter/episode-of-care.md) | [Encounter](../model/subjects/care/encounter/README.md) |
 | Medical Case | [Medical Case](../model/subjects/care/encounter/medical-case.md) | [Encounter](../model/subjects/care/encounter/README.md) |
 | Care Team | [Care Team](../model/subjects/care/encounter/care-team.md) | [Encounter](../model/subjects/care/encounter/README.md) |
-| Care Team Member | [Care Team Member](../model/subjects/party/party/party-role.md) | [Encounter](../model/subjects/care/encounter/README.md) |
-| Clinical Note | [Clinical Note](../model/subjects/document/evidence/note.md) | [Clinical Note](../model/subjects/document/evidence/README.md) |
-| Observation | [Observation](../model/subjects/care/observation/observation.md) | [Clinical Note](../model/subjects/document/evidence/README.md) |
-| Condition | [Condition](../model/subjects/care/observation/condition.md) | [Clinical Note](../model/subjects/document/evidence/README.md) |
-| Diagnosis | [Diagnosis](../model/subjects/care/observation/diagnosis.md) | [Clinical Note](../model/subjects/document/evidence/README.md) |
-| Procedure | [Procedure](../model/subjects/care/observation/procedure.md) | [Clinical Note](../model/subjects/document/evidence/README.md) |
-| Specimen | [Specimen](../model/subjects/care/observation/specimen.md) | [Clinical Note](../model/subjects/document/evidence/README.md) |
-| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Service Request](../model/subjects/request/request/README.md) |
-| Medication Order | [Medication Order](../model/subjects/care/care-plan/medication-order.md) | [Service Request](../model/subjects/request/request/README.md) |
-| Care Plan | [Care Plan](../model/subjects/care/care-plan/care-plan.md) | [Service Request](../model/subjects/request/request/README.md) |
-| Care Goal | [Care Goal](../model/subjects/care/care-plan/care-goal.md) | [Service Request](../model/subjects/request/request/README.md) |
-| Planned Activity | [Planned Activity](../model/subjects/care/care-plan/planned-activity.md) | [Service Request](../model/subjects/request/request/README.md) |
+| Care Team Member | [Care Team Member](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
+| Clinical Note | [Clinical Note](../model/subjects/document/evidence/note.md) | [Evidence](../model/subjects/document/evidence/README.md) |
+| Observation | [Observation](../model/subjects/care/observation/observation.md) | [Observation](../model/subjects/care/observation/README.md) |
+| Condition | [Condition](../model/subjects/care/observation/condition.md) | [Observation](../model/subjects/care/observation/README.md) |
+| Diagnosis | [Diagnosis](../model/subjects/care/observation/diagnosis.md) | [Observation](../model/subjects/care/observation/README.md) |
+| Procedure | [Procedure](../model/subjects/care/observation/procedure.md) | [Observation](../model/subjects/care/observation/README.md) |
+| Specimen | [Specimen](../model/subjects/care/observation/specimen.md) | [Observation](../model/subjects/care/observation/README.md) |
+| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Request](../model/subjects/request/request/README.md) |
+| Medication Order | [Medication Order](../model/subjects/care/care-plan/medication-order.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
+| Care Plan | [Care Plan](../model/subjects/care/care-plan/care-plan.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
+| Care Goal | [Care Goal](../model/subjects/care/care-plan/care-goal.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
+| Planned Activity | [Planned Activity](../model/subjects/care/care-plan/planned-activity.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
 | Health Care Service | [Health Care Service](../model/subjects/care/health-care-service/health-care-service.md) | [Health Care Service](../model/subjects/care/health-care-service/README.md) |
-| Service Delivery | [Service Delivery](../model/subjects/fulfillment/fulfillment/fulfillment.md) | [Health Care Service](../model/subjects/care/health-care-service/README.md) |
-| Authorization | [Authorization](../model/subjects/case/decision/authorization.md) | [Health Care Service](../model/subjects/care/health-care-service/README.md) |
+| Service Delivery | [Service Delivery](../model/subjects/fulfillment/fulfillment/fulfillment.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
+| Authorization | [Authorization](../model/subjects/case/decision/authorization.md) | [Decision](../model/subjects/case/decision/README.md) |
 | Consent | [Consent](../model/subjects/information/consent/consent.md) | [Consent](../model/subjects/information/consent/README.md) |
 | Access Restriction | [Access Restriction](../model/subjects/information/consent/access-restriction.md) | [Consent](../model/subjects/information/consent/README.md) |
 | Provenance | [Provenance](../model/subjects/information/consent/provenance.md) | [Consent](../model/subjects/information/consent/README.md) |
 | Audit Event | [Audit Event](../model/subjects/information/consent/audit-event.md) | [Consent](../model/subjects/information/consent/README.md) |
 | Coverage | [Coverage](../model/subjects/coverage/coverage/coverage.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
-| Guarantor | [Guarantor](../model/subjects/party/party/guarantor.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
-| Charge | [Charge](../model/subjects/finance/invoice/charge.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
+| Guarantor | [Guarantor](../model/subjects/party/party/guarantor.md) | [Party](../model/subjects/party/party/README.md) |
+| Charge | [Charge](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
 | Claim | [Claim](../model/subjects/coverage/coverage/claim.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
 | Claim Line | [Claim Line](../model/subjects/coverage/coverage/claim-line.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
 | Adjudication | [Adjudication](../model/subjects/coverage/coverage/claim-assessment.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
-| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
+| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |

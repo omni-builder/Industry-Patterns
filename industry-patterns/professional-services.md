@@ -128,29 +128,29 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 
 | Source term | Canonical concept | ABE |
 |---|---|---|
-| Client | [Client](../model/subjects/party/party/customer.md) | [Project](../model/subjects/work/project/README.md) |
-| Professional | [Professional](../model/subjects/workforce/worker/worker.md) | [Project](../model/subjects/work/project/README.md) |
+| Client | [Client](../model/subjects/party/party/customer.md) | [Party](../model/subjects/party/party/README.md) |
+| Professional | [Professional](../model/subjects/workforce/worker/worker.md) | [Worker](../model/subjects/workforce/worker/README.md) |
 | Project | [Project](../model/subjects/work/project/project.md) | [Project](../model/subjects/work/project/README.md) |
-| Task | [Task](../model/subjects/work/work-effort/work-effort.md) | [Project](../model/subjects/work/project/README.md) |
-| Time Entry | [Time Entry](../model/subjects/workforce/time-entry/time-entry.md) | [Project](../model/subjects/work/project/README.md) |
-| Expense | [Expense](../model/subjects/finance/invoice/expense.md) | [Project](../model/subjects/work/project/README.md) |
+| Task | [Task](../model/subjects/work/work-effort/work-effort.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
+| Time Entry | [Time Entry](../model/subjects/workforce/time-entry/time-entry.md) | [Time Entry](../model/subjects/workforce/time-entry/README.md) |
+| Expense | [Expense](../model/subjects/finance/invoice/expense.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
 | Invoice | [Invoice](../model/subjects/finance/invoice/invoice.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Engagement | [Engagement](../model/subjects/agreement/agreement/engagement.md) | [Project](../model/subjects/work/project/README.md) |
-| Service Agreement | [Service Agreement](../model/subjects/agreement/agreement/agreement.md) | [Project](../model/subjects/work/project/README.md) |
-| Project Assignment | [Project Assignment](../model/subjects/work/work-effort/assignment.md) | [Project](../model/subjects/work/project/README.md) |
-| Billing Rate | [Billing Rate](../model/subjects/product/offering/price.md) | [Project](../model/subjects/work/project/README.md) |
+| Engagement | [Engagement](../model/subjects/agreement/agreement/engagement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
+| Service Agreement | [Service Agreement](../model/subjects/agreement/agreement/agreement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
+| Project Assignment | [Project Assignment](../model/subjects/work/work-effort/assignment.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
+| Billing Rate | [Billing Rate](../model/subjects/product/offering/price.md) | [Offering](../model/subjects/product/offering/README.md) |
 | Deliverable | [Deliverable](../model/subjects/work/project/deliverable.md) | [Project](../model/subjects/work/project/README.md) |
-| Approval | [Approval](../model/subjects/case/decision/approval.md) | [Project](../model/subjects/work/project/README.md) |
+| Approval | [Approval](../model/subjects/case/decision/approval.md) | [Decision](../model/subjects/case/decision/README.md) |
 | Invoice Line | [Invoice Line](../model/subjects/finance/invoice/invoice-line.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Practice Area | [Practice Area](#concepts-applications-typically-add) | [Project](../model/subjects/work/project/README.md) |
-| Service Offering | [Service Offering](../model/subjects/product/offering/offering.md) | [Project](../model/subjects/work/project/README.md) |
-| Skill | [Skill](../model/subjects/workforce/worker/skill.md) | [Project](../model/subjects/work/project/README.md) |
-| Resource Plan | [Resource Plan](#concepts-applications-typically-add) | [Project](../model/subjects/work/project/README.md) |
-| Client Account | [Client Account](../model/subjects/party/customer-account/customer-account.md) | [Project](../model/subjects/work/project/README.md) |
-| Matter | [Matter](../model/subjects/case/case/case.md) | [Project](../model/subjects/work/project/README.md) |
-| Work Effort | [Work Effort](../model/subjects/work/work-effort/work-effort.md) | [Project](../model/subjects/work/project/README.md) |
-| Billing Event | [Billing Event](../model/subjects/finance/invoice/charge.md) | [Project](../model/subjects/work/project/README.md) |
+| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |
+| Practice Area | [Practice Area](#concepts-applications-typically-add) | Application |
+| Service Offering | [Service Offering](../model/subjects/product/offering/offering.md) | [Offering](../model/subjects/product/offering/README.md) |
+| Skill | [Skill](../model/subjects/workforce/worker/skill.md) | [Worker](../model/subjects/workforce/worker/README.md) |
+| Resource Plan | [Resource Plan](#concepts-applications-typically-add) | Application |
+| Client Account | [Client Account](../model/subjects/party/customer-account/customer-account.md) | [Customer Account](../model/subjects/party/customer-account/README.md) |
+| Matter | [Matter](../model/subjects/case/case/case.md) | [Case](../model/subjects/case/case/README.md) |
+| Work Effort | [Work Effort](../model/subjects/work/work-effort/work-effort.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
+| Billing Event | [Billing Event](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
 
 ## Concepts applications typically add
 

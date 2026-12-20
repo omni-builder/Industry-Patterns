@@ -56,37 +56,25 @@ See [canonical actors and roles](behavior/equipment-service.md#actors-and-roles)
 
 Canonical concept: [Customer](../model/subjects/party/party/customer.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Contact
 
 Canonical concept: [Party Contact](../model/subjects/party/contact-mechanism/party-contact.md) (as Contact).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Equipment Category
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Equipment Model
 
 Canonical concept: [Equipment Model](../model/subjects/resource/equipment-model/equipment-model.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Equipment
 
 Canonical concept: [Equipment](../model/subjects/resource/equipment-model/equipment.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Meter Reading (Standard)
 
 Canonical concept: [Usage Record](../model/subjects/measurement/usage-record/usage-record.md) (as Meter Reading).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Service demand concepts
 
@@ -94,25 +82,17 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Service](../model/subjects/product/product/service.md) (as Service Type).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Service Request
 
 Canonical concept: [Service Request](../model/subjects/request/request/service-request.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Maintenance Requirement (Standard)
 
 Canonical concept: [Maintenance Requirement](../model/subjects/resource/equipment-model/maintenance-requirement.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Service Plan (Standard)
 
 Canonical concept: [Service Plan](../model/subjects/request/request/service-plan.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Resource and qualification concepts
 
@@ -120,31 +100,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Worker](../model/subjects/workforce/worker/worker.md) (as Technician).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Skill
 
 Canonical concept: [Skill](../model/subjects/workforce/worker/skill.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Technician Skill
 
 Canonical concept: [Worker Skill](../model/subjects/workforce/worker/worker-skill.md) (as Technician Skill).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Skill Requirement
 
 Canonical concept: [Requirement](../model/subjects/scheduling/demand/requirement.md) (as Skill Requirement).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Technician Availability (Standard)
 
 Canonical concept: [Availability](../model/subjects/resource/resource/availability.md) (as Technician Availability).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Execution concepts
 
@@ -152,37 +122,25 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Assignment](../model/subjects/work/work-effort/assignment.md) (as Service Request Assignment).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Work Effort
 
 Canonical concept: [Work Effort](../model/subjects/work/work-effort/work-effort.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Service Visit (Standard)
 
 Canonical concept: [Service Event](../model/subjects/work/service-event/service-event.md) (as Service Visit).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Time Entry
 
 Canonical concept: [Time Entry](../model/subjects/workforce/time-entry/time-entry.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Service Outcome and Finding (Standard)
 
 Canonical concept: [Outcome](../model/subjects/work/work-effort/outcome.md) (as Service Outcome and Finding).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Status History
 
 Canonical concept: [Status History](../model/subjects/work/status-type/status-history.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Agreement concepts
 
@@ -190,25 +148,17 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Agreement](../model/subjects/agreement/agreement/agreement.md) (as Equipment Agreement).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Agreement Role
 
 Canonical concept: [Agreement Role](../model/subjects/agreement/agreement/agreement-role.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Agreement Term
 
 Canonical concept: [Agreement Term](../model/subjects/agreement/agreement/agreement-term.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Warranty or Service Entitlement (Standard)
 
 Canonical concept: [Warranty or Service Entitlement](../model/subjects/agreement/agreement/warranty-or-service-entitlement.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Relationship model
 
@@ -340,31 +290,31 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 
 | Source term | Canonical concept | ABE |
 |---|---|---|
-| Customer | [Customer](../model/subjects/party/party/customer.md) | [Customer](../model/subjects/party/party/README.md) |
-| Contact | [Contact](../model/subjects/party/contact-mechanism/party-contact.md) | [Customer](../model/subjects/party/party/README.md) |
-| Equipment Category | [Equipment Category](#concepts-applications-typically-add) | [Customer](../model/subjects/party/party/README.md) |
-| Equipment Model | [Equipment Model](../model/subjects/resource/equipment-model/equipment-model.md) | [Customer](../model/subjects/party/party/README.md) |
-| Equipment | [Equipment](../model/subjects/resource/equipment-model/equipment.md) | [Customer](../model/subjects/party/party/README.md) |
-| Meter Reading (Standard) | [Meter Reading](../model/subjects/measurement/usage-record/usage-record.md) | [Customer](../model/subjects/party/party/README.md) |
-| Service Type | [Service Type](../model/subjects/product/product/service.md) | [Service Type](../model/subjects/product/product/README.md) |
-| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Service Type](../model/subjects/product/product/README.md) |
-| Maintenance Requirement (Standard) | [Maintenance Requirement](../model/subjects/resource/equipment-model/maintenance-requirement.md) | [Service Type](../model/subjects/product/product/README.md) |
-| Service Plan (Standard) | [Service Plan](../model/subjects/request/request/service-plan.md) | [Service Type](../model/subjects/product/product/README.md) |
-| Technician | [Technician](../model/subjects/workforce/worker/worker.md) | [Technician](../model/subjects/workforce/worker/README.md) |
-| Skill | [Skill](../model/subjects/workforce/worker/skill.md) | [Technician](../model/subjects/workforce/worker/README.md) |
-| Technician Skill | [Technician Skill](../model/subjects/workforce/worker/worker-skill.md) | [Technician](../model/subjects/workforce/worker/README.md) |
-| Skill Requirement | [Skill Requirement](../model/subjects/scheduling/demand/requirement.md) | [Technician](../model/subjects/workforce/worker/README.md) |
-| Technician Availability (Standard) | [Technician Availability](../model/subjects/resource/resource/availability.md) | [Technician](../model/subjects/workforce/worker/README.md) |
-| Service Request Assignment | [Service Request Assignment](../model/subjects/work/work-effort/assignment.md) | [Service Request Assignment](../model/subjects/work/work-effort/README.md) |
-| Work Effort | [Work Effort](../model/subjects/work/work-effort/work-effort.md) | [Service Request Assignment](../model/subjects/work/work-effort/README.md) |
-| Service Visit (Standard) | [Service Visit](../model/subjects/work/service-event/service-event.md) | [Service Request Assignment](../model/subjects/work/work-effort/README.md) |
-| Time Entry | [Time Entry](../model/subjects/workforce/time-entry/time-entry.md) | [Service Request Assignment](../model/subjects/work/work-effort/README.md) |
-| Service Outcome and Finding (Standard) | [Service Outcome and Finding](../model/subjects/work/work-effort/outcome.md) | [Service Request Assignment](../model/subjects/work/work-effort/README.md) |
+| Customer | [Customer](../model/subjects/party/party/customer.md) | [Party](../model/subjects/party/party/README.md) |
+| Contact | [Contact](../model/subjects/party/contact-mechanism/party-contact.md) | [Contact Mechanism](../model/subjects/party/contact-mechanism/README.md) |
+| Equipment Category | [Equipment Category](#concepts-applications-typically-add) | Application |
+| Equipment Model | [Equipment Model](../model/subjects/resource/equipment-model/equipment-model.md) | [Equipment Model](../model/subjects/resource/equipment-model/README.md) |
+| Equipment | [Equipment](../model/subjects/resource/equipment-model/equipment.md) | [Equipment Model](../model/subjects/resource/equipment-model/README.md) |
+| Meter Reading (Standard) | [Meter Reading](../model/subjects/measurement/usage-record/usage-record.md) | [Usage Record](../model/subjects/measurement/usage-record/README.md) |
+| Service Type | [Service Type](../model/subjects/product/product/service.md) | [Product](../model/subjects/product/product/README.md) |
+| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Request](../model/subjects/request/request/README.md) |
+| Maintenance Requirement (Standard) | [Maintenance Requirement](../model/subjects/resource/equipment-model/maintenance-requirement.md) | [Equipment Model](../model/subjects/resource/equipment-model/README.md) |
+| Service Plan (Standard) | [Service Plan](../model/subjects/request/request/service-plan.md) | [Request](../model/subjects/request/request/README.md) |
+| Technician | [Technician](../model/subjects/workforce/worker/worker.md) | [Worker](../model/subjects/workforce/worker/README.md) |
+| Skill | [Skill](../model/subjects/workforce/worker/skill.md) | [Worker](../model/subjects/workforce/worker/README.md) |
+| Technician Skill | [Technician Skill](../model/subjects/workforce/worker/worker-skill.md) | [Worker](../model/subjects/workforce/worker/README.md) |
+| Skill Requirement | [Skill Requirement](../model/subjects/scheduling/demand/requirement.md) | [Demand](../model/subjects/scheduling/demand/README.md) |
+| Technician Availability (Standard) | [Technician Availability](../model/subjects/resource/resource/availability.md) | [Resource](../model/subjects/resource/resource/README.md) |
+| Service Request Assignment | [Service Request Assignment](../model/subjects/work/work-effort/assignment.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
+| Work Effort | [Work Effort](../model/subjects/work/work-effort/work-effort.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
+| Service Visit (Standard) | [Service Visit](../model/subjects/work/service-event/service-event.md) | [Service Event](../model/subjects/work/service-event/README.md) |
+| Time Entry | [Time Entry](../model/subjects/workforce/time-entry/time-entry.md) | [Time Entry](../model/subjects/workforce/time-entry/README.md) |
+| Service Outcome and Finding (Standard) | [Service Outcome and Finding](../model/subjects/work/work-effort/outcome.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
 | Status History | [Status History](../model/subjects/work/status-type/status-history.md) | [Status Type](../model/subjects/work/status-type/README.md) |
-| Equipment Agreement | [Equipment Agreement](../model/subjects/agreement/agreement/agreement.md) | [Equipment Agreement](../model/subjects/agreement/agreement/README.md) |
+| Equipment Agreement | [Equipment Agreement](../model/subjects/agreement/agreement/agreement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
 | Agreement Role | [Agreement Role](../model/subjects/agreement/agreement/agreement-role.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
 | Agreement Term | [Agreement Term](../model/subjects/agreement/agreement/agreement-term.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
-| Warranty or Service Entitlement (Standard) | [Warranty or Service Entitlement](../model/subjects/agreement/agreement/warranty-or-service-entitlement.md) | [Equipment Agreement](../model/subjects/agreement/agreement/README.md) |
+| Warranty or Service Entitlement (Standard) | [Warranty or Service Entitlement](../model/subjects/agreement/agreement/warranty-or-service-entitlement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
 
 ## Concepts applications typically add
 

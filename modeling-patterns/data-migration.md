@@ -42,31 +42,21 @@ See [canonical core roles](../industry-patterns/behavior/legacy-conversion.md#co
 
 Canonical concept: [System](../model/subjects/information/system/system.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Source Dataset
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Source Entity
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Source Field
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Source Record
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Canonical and target concepts
 
@@ -74,25 +64,17 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Canonical Attribute
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Target Store
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Target Record
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Identity and correspondence
 
@@ -100,37 +82,25 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [External Identifier](../model/subjects/information/external-identifier/external-identifier.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Record Link
 
 Canonical concept: [Record Link](../model/subjects/information/external-identifier/record-link.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Match Candidate
 
 Canonical concept: [Match Candidate](../model/subjects/information/external-identifier/match-candidate.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Match Decision
 
 Canonical concept: [Match Decision](../model/subjects/information/external-identifier/match-decision.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Golden Record
 
 Canonical concept: [Golden Record](../model/subjects/information/external-identifier/golden-record.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Merge/Split History
 
 Canonical concept: [Merge/Split History](../model/subjects/information/external-identifier/merge-split-history.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Mapping and transformation
 
@@ -138,31 +108,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Field Mapping
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Value Mapping
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Transformation Rule
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Default Rule
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Discovery and data quality
 
@@ -170,25 +130,17 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Data Quality Rule
 
 Canonical concept: [Data Quality Rule](../model/subjects/information/data-quality-rule/data-quality-rule.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Data Quality Finding
 
 Canonical concept: [Data Quality Finding](../model/subjects/information/data-quality-rule/data-quality-finding.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Semantic Issue
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Migration planning and execution
 
@@ -196,49 +148,33 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Migration Wave
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Migration Batch
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Migration Item
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Validation Result
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Conversion Error
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Exception
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Resolution
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Lineage, reconciliation, and evidence
 
@@ -246,19 +182,13 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Reconciliation
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Control Evidence
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Coexistence and synchronization
 
@@ -266,31 +196,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [System of Record Assignment](../model/subjects/information/system/system-of-record-assignment.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Data Ownership Rule
 
 Canonical concept: [Data Ownership Rule](../model/subjects/information/system/data-ownership-rule.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Synchronization Contract
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Change Capture
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Conflict
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Cutover, archive, and retirement
 
@@ -298,31 +218,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Rollback Point
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Archive Package
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Retention Policy
 
 Canonical concept: [Retention Policy](../model/subjects/information/system/retention-policy.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Decommission Plan
 
 Data migration concept: see the [Data Migration](#concepts) modeling pattern.
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Relationship model
 
@@ -436,50 +346,50 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Source term | Canonical concept | ABE |
 |---|---|---|
 | System | [System](../model/subjects/information/system/system.md) | [System](../model/subjects/information/system/README.md) |
-| Source Dataset | [Source Dataset](#) | [System](../model/subjects/information/system/README.md) |
-| Source Entity | [Source Entity](#) | [System](../model/subjects/information/system/README.md) |
-| Source Field | [Source Field](#) | [System](../model/subjects/information/system/README.md) |
-| Source Record | [Source Record](#) | [System](../model/subjects/information/system/README.md) |
-| Canonical Concept | [Canonical Concept](#) | [Canonical Concept](#) |
-| Canonical Attribute | [Canonical Attribute](#) | [Canonical Concept](#) |
-| Target Store | [Target Store](#) | [Canonical Concept](#) |
-| Target Record | [Target Record](#) | [Canonical Concept](#) |
+| Source Dataset | [Source Dataset](#) | Application |
+| Source Entity | [Source Entity](#) | Application |
+| Source Field | [Source Field](#) | Application |
+| Source Record | [Source Record](#) | Application |
+| Canonical Concept | [Canonical Concept](#) | Application |
+| Canonical Attribute | [Canonical Attribute](#) | Application |
+| Target Store | [Target Store](#) | Application |
+| Target Record | [Target Record](#) | Application |
 | External Identifier | [External Identifier](../model/subjects/information/external-identifier/external-identifier.md) | [External Identifier](../model/subjects/information/external-identifier/README.md) |
 | Record Link | [Record Link](../model/subjects/information/external-identifier/record-link.md) | [External Identifier](../model/subjects/information/external-identifier/README.md) |
 | Match Candidate | [Match Candidate](../model/subjects/information/external-identifier/match-candidate.md) | [External Identifier](../model/subjects/information/external-identifier/README.md) |
 | Match Decision | [Match Decision](../model/subjects/information/external-identifier/match-decision.md) | [External Identifier](../model/subjects/information/external-identifier/README.md) |
 | Golden Record | [Golden Record](../model/subjects/information/external-identifier/golden-record.md) | [External Identifier](../model/subjects/information/external-identifier/README.md) |
 | Merge/Split History | [Merge/Split History](../model/subjects/information/external-identifier/merge-split-history.md) | [External Identifier](../model/subjects/information/external-identifier/README.md) |
-| Mapping Specification | [Mapping Specification](#) | [Mapping Specification](#) |
-| Field Mapping | [Field Mapping](#) | [Mapping Specification](#) |
-| Value Mapping | [Value Mapping](#) | [Mapping Specification](#) |
-| Transformation Rule | [Transformation Rule](#) | [Mapping Specification](#) |
-| Default Rule | [Default Rule](#) | [Mapping Specification](#) |
-| Data Profile | [Data Profile](#) | [Data Profile](#) |
-| Data Quality Rule | [Data Quality Rule](../model/subjects/information/data-quality-rule/data-quality-rule.md) | [Data Profile](#) |
-| Data Quality Finding | [Data Quality Finding](../model/subjects/information/data-quality-rule/data-quality-finding.md) | [Data Profile](#) |
-| Semantic Issue | [Semantic Issue](#) | [Data Profile](#) |
-| Migration Plan | [Migration Plan](#) | [Migration Plan](#) |
-| Migration Wave | [Migration Wave](#) | [Migration Plan](#) |
-| Migration Batch | [Migration Batch](#) | [Migration Plan](#) |
-| Migration Item | [Migration Item](#) | [Migration Plan](#) |
-| Validation Result | [Validation Result](#) | [Migration Plan](#) |
-| Conversion Error | [Conversion Error](#) | [Migration Plan](#) |
-| Exception | [Exception](#) | [Migration Plan](#) |
-| Resolution | [Resolution](#) | [Migration Plan](#) |
-| Lineage Record | [Lineage Record](#) | [Lineage Record](#) |
-| Reconciliation | [Reconciliation](#) | [Lineage Record](#) |
-| Control Evidence | [Control Evidence](#) | [Lineage Record](#) |
-| System of Record Assignment | [System of Record Assignment](../model/subjects/information/system/system-of-record-assignment.md) | [System of Record Assignment](../model/subjects/information/system/README.md) |
-| Data Ownership Rule | [Data Ownership Rule](../model/subjects/information/system/data-ownership-rule.md) | [System of Record Assignment](../model/subjects/information/system/README.md) |
-| Synchronization Contract | [Synchronization Contract](#) | [System of Record Assignment](../model/subjects/information/system/README.md) |
-| Change Capture | [Change Capture](#) | [System of Record Assignment](../model/subjects/information/system/README.md) |
-| Conflict | [Conflict](#) | [System of Record Assignment](../model/subjects/information/system/README.md) |
-| Cutover Event | [Cutover Event](#) | [Cutover Event](#) |
-| Rollback Point | [Rollback Point](#) | [Cutover Event](#) |
-| Archive Package | [Archive Package](#) | [Cutover Event](#) |
-| Retention Policy | [Retention Policy](../model/subjects/information/system/retention-policy.md) | [Cutover Event](#) |
-| Decommission Plan | [Decommission Plan](#) | [Cutover Event](#) |
+| Mapping Specification | [Mapping Specification](#) | Application |
+| Field Mapping | [Field Mapping](#) | Application |
+| Value Mapping | [Value Mapping](#) | Application |
+| Transformation Rule | [Transformation Rule](#) | Application |
+| Default Rule | [Default Rule](#) | Application |
+| Data Profile | [Data Profile](#) | Application |
+| Data Quality Rule | [Data Quality Rule](../model/subjects/information/data-quality-rule/data-quality-rule.md) | [Data Quality Rule](../model/subjects/information/data-quality-rule/README.md) |
+| Data Quality Finding | [Data Quality Finding](../model/subjects/information/data-quality-rule/data-quality-finding.md) | [Data Quality Rule](../model/subjects/information/data-quality-rule/README.md) |
+| Semantic Issue | [Semantic Issue](#) | Application |
+| Migration Plan | [Migration Plan](#) | Application |
+| Migration Wave | [Migration Wave](#) | Application |
+| Migration Batch | [Migration Batch](#) | Application |
+| Migration Item | [Migration Item](#) | Application |
+| Validation Result | [Validation Result](#) | Application |
+| Conversion Error | [Conversion Error](#) | Application |
+| Exception | [Exception](#) | Application |
+| Resolution | [Resolution](#) | Application |
+| Lineage Record | [Lineage Record](#) | Application |
+| Reconciliation | [Reconciliation](#) | Application |
+| Control Evidence | [Control Evidence](#) | Application |
+| System of Record Assignment | [System of Record Assignment](../model/subjects/information/system/system-of-record-assignment.md) | [System](../model/subjects/information/system/README.md) |
+| Data Ownership Rule | [Data Ownership Rule](../model/subjects/information/system/data-ownership-rule.md) | [System](../model/subjects/information/system/README.md) |
+| Synchronization Contract | [Synchronization Contract](#) | Application |
+| Change Capture | [Change Capture](#) | Application |
+| Conflict | [Conflict](#) | Application |
+| Cutover Event | [Cutover Event](#) | Application |
+| Rollback Point | [Rollback Point](#) | Application |
+| Archive Package | [Archive Package](#) | Application |
+| Retention Policy | [Retention Policy](../model/subjects/information/system/retention-policy.md) | [System](../model/subjects/information/system/README.md) |
+| Decommission Plan | [Decommission Plan](#) | Application |
 
 ## Concepts
 

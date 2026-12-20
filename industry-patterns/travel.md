@@ -42,37 +42,25 @@ See [canonical travel roles](behavior/travel.md#travel-roles).
 
 Canonical concept: [Product](../model/subjects/product/product/product.md) (as Travel Product).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Travel Service
 
 Canonical concept: [Service](../model/subjects/product/product/service.md) (as Travel Service).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Service Instance
 
 Canonical concept: [Scheduled Service](../model/subjects/travel/scheduled-service/scheduled-service.md) (as Service Instance).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Schedule
 
 Canonical concept: [Schedule](../model/subjects/scheduling/appointment/schedule.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Location
 
 Canonical concept: [Geographic Location](../model/subjects/location/geographic-location/geographic-location.md) (as Location).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Availability
 
 Canonical concept: [Availability](../model/subjects/resource/resource/availability.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Offering and pricing
 
@@ -80,37 +68,25 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Offering](../model/subjects/product/offering/offering.md) (as Travel Offer).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Offer Item
 
 Canonical concept: [Offer Item](../model/subjects/travel/booking/offer-item.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Fare or Rate
 
 Canonical concept: [Price](../model/subjects/product/offering/price.md) (as Fare or Rate).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Price Component
 
 Canonical concept: [Price Component](../model/subjects/product/offering/price-component.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Fare Rule or Rate Rule
 
 Canonical concept: [Price Rule](../model/subjects/product/offering/price-rule.md) (as Fare Rule or Rate Rule).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Ancillary Service
 
 Canonical concept: [Ancillary Service](../model/subjects/travel/scheduled-service/ancillary-service.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Traveler and itinerary concepts
 
@@ -118,31 +94,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Traveler](../model/subjects/travel/traveler/traveler.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Traveler Document
 
 Canonical concept: [Traveler Document](../model/subjects/travel/traveler/traveler-document.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Itinerary
 
 Canonical concept: [Itinerary](../model/subjects/travel/traveler/itinerary.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Segment
 
 Canonical concept: [Segment](../model/subjects/travel/traveler/segment.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Connection
 
 Canonical concept: [Connection](../model/subjects/travel/traveler/connection.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Reservation and booking concepts
 
@@ -150,43 +116,29 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Reservation](../model/subjects/scheduling/reservation/reservation.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Reservation Item
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Booking
 
 Canonical concept: [Booking](../model/subjects/travel/booking/booking.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Booking Item
 
 Canonical concept: [Booking Item](../model/subjects/travel/booking/booking-item.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Booking Party
 
 Canonical concept: [Party Role](../model/subjects/party/party/party-role.md) (as Booking Party).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Traveler Assignment
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Supplier Confirmation
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Payment and settlement
 
@@ -194,31 +146,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Payment Authorization](../model/subjects/finance/payment/payment-authorization.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Payment
 
 Canonical concept: [Payment](../model/subjects/finance/payment/payment.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Payment Allocation
 
 Canonical concept: [Payment Allocation](../model/subjects/finance/payment/payment-allocation.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Commission or Markup
 
 Canonical concept: [Commission](../model/subjects/finance/invoice/commission.md) (as Commission or Markup).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Supplier Settlement
 
 Canonical concept: [Settlement](../model/subjects/finance/payment/settlement.md) (as Supplier Settlement).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Ticketing and fulfillment
 
@@ -226,25 +168,17 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Travel Document](../model/subjects/travel/travel-document/travel-document.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Ticket Coupon
 
 Canonical concept: [Ticket Coupon](../model/subjects/travel/travel-document/ticket-coupon.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Voucher
 
 Canonical concept: [Voucher](../model/subjects/travel/travel-document/voucher.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Fulfillment
 
 Canonical concept: [Fulfillment](../model/subjects/fulfillment/fulfillment/fulfillment.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Change, cancellation, and disruption
 
@@ -252,43 +186,29 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Change Request](../model/subjects/request/order/change-request.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Booking Change
 
 Canonical concept: [Change Request](../model/subjects/request/order/change-request.md) (as Booking Change).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Cancellation
 
 Canonical concept: [Cancellation](../model/subjects/request/order/cancellation.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Refund
 
 Canonical concept: [Refund](../model/subjects/finance/payment/refund.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Disruption
 
 Canonical concept: [Disruption](../model/subjects/travel/disruption/disruption.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Reaccommodation
 
 Canonical concept: [Reaccommodation](../model/subjects/travel/disruption/reaccommodation.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Duty of Care Case
 
 Canonical concept: [Duty of Care Case](../model/subjects/travel/disruption/duty-of-care-case.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Relationship model
 
@@ -397,46 +317,46 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 
 | Source term | Canonical concept | ABE |
 |---|---|---|
-| Travel Product | [Travel Product](../model/subjects/product/product/product.md) | [Travel Product](../model/subjects/product/product/README.md) |
-| Travel Service | [Travel Service](../model/subjects/product/product/service.md) | [Travel Product](../model/subjects/product/product/README.md) |
-| Service Instance | [Service Instance](../model/subjects/travel/scheduled-service/scheduled-service.md) | [Travel Product](../model/subjects/product/product/README.md) |
-| Schedule | [Schedule](../model/subjects/scheduling/appointment/schedule.md) | [Travel Product](../model/subjects/product/product/README.md) |
-| Location | [Location](../model/subjects/location/geographic-location/geographic-location.md) | [Travel Product](../model/subjects/product/product/README.md) |
-| Availability | [Availability](../model/subjects/resource/resource/availability.md) | [Travel Product](../model/subjects/product/product/README.md) |
-| Travel Offer | [Travel Offer](../model/subjects/product/offering/offering.md) | [Travel Offer](../model/subjects/product/offering/README.md) |
-| Offer Item | [Offer Item](../model/subjects/travel/booking/offer-item.md) | [Travel Offer](../model/subjects/product/offering/README.md) |
-| Fare or Rate | [Fare or Rate](../model/subjects/product/offering/price.md) | [Travel Offer](../model/subjects/product/offering/README.md) |
-| Price Component | [Price Component](../model/subjects/product/offering/price-component.md) | [Travel Offer](../model/subjects/product/offering/README.md) |
-| Fare Rule or Rate Rule | [Fare Rule or Rate Rule](../model/subjects/product/offering/price-rule.md) | [Travel Offer](../model/subjects/product/offering/README.md) |
-| Ancillary Service | [Ancillary Service](../model/subjects/travel/scheduled-service/ancillary-service.md) | [Travel Offer](../model/subjects/product/offering/README.md) |
+| Travel Product | [Travel Product](../model/subjects/product/product/product.md) | [Product](../model/subjects/product/product/README.md) |
+| Travel Service | [Travel Service](../model/subjects/product/product/service.md) | [Product](../model/subjects/product/product/README.md) |
+| Service Instance | [Service Instance](../model/subjects/travel/scheduled-service/scheduled-service.md) | [Scheduled Service](../model/subjects/travel/scheduled-service/README.md) |
+| Schedule | [Schedule](../model/subjects/scheduling/appointment/schedule.md) | [Appointment](../model/subjects/scheduling/appointment/README.md) |
+| Location | [Location](../model/subjects/location/geographic-location/geographic-location.md) | [Geographic Location](../model/subjects/location/geographic-location/README.md) |
+| Availability | [Availability](../model/subjects/resource/resource/availability.md) | [Resource](../model/subjects/resource/resource/README.md) |
+| Travel Offer | [Travel Offer](../model/subjects/product/offering/offering.md) | [Offering](../model/subjects/product/offering/README.md) |
+| Offer Item | [Offer Item](../model/subjects/travel/booking/offer-item.md) | [Booking](../model/subjects/travel/booking/README.md) |
+| Fare or Rate | [Fare or Rate](../model/subjects/product/offering/price.md) | [Offering](../model/subjects/product/offering/README.md) |
+| Price Component | [Price Component](../model/subjects/product/offering/price-component.md) | [Offering](../model/subjects/product/offering/README.md) |
+| Fare Rule or Rate Rule | [Fare Rule or Rate Rule](../model/subjects/product/offering/price-rule.md) | [Offering](../model/subjects/product/offering/README.md) |
+| Ancillary Service | [Ancillary Service](../model/subjects/travel/scheduled-service/ancillary-service.md) | [Scheduled Service](../model/subjects/travel/scheduled-service/README.md) |
 | Traveler | [Traveler](../model/subjects/travel/traveler/traveler.md) | [Traveler](../model/subjects/travel/traveler/README.md) |
 | Traveler Document | [Traveler Document](../model/subjects/travel/traveler/traveler-document.md) | [Traveler](../model/subjects/travel/traveler/README.md) |
 | Itinerary | [Itinerary](../model/subjects/travel/traveler/itinerary.md) | [Traveler](../model/subjects/travel/traveler/README.md) |
 | Segment | [Segment](../model/subjects/travel/traveler/segment.md) | [Traveler](../model/subjects/travel/traveler/README.md) |
 | Connection | [Connection](../model/subjects/travel/traveler/connection.md) | [Traveler](../model/subjects/travel/traveler/README.md) |
 | Reservation | [Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Reservation](../model/subjects/scheduling/reservation/README.md) |
-| Reservation Item | [Reservation Item](#concepts-applications-typically-add) | [Reservation](../model/subjects/scheduling/reservation/README.md) |
-| Booking | [Booking](../model/subjects/travel/booking/booking.md) | [Reservation](../model/subjects/scheduling/reservation/README.md) |
-| Booking Item | [Booking Item](../model/subjects/travel/booking/booking-item.md) | [Reservation](../model/subjects/scheduling/reservation/README.md) |
-| Booking Party | [Booking Party](../model/subjects/party/party/party-role.md) | [Reservation](../model/subjects/scheduling/reservation/README.md) |
-| Traveler Assignment | [Traveler Assignment](#concepts-applications-typically-add) | [Reservation](../model/subjects/scheduling/reservation/README.md) |
-| Supplier Confirmation | [Supplier Confirmation](#concepts-applications-typically-add) | [Reservation](../model/subjects/scheduling/reservation/README.md) |
-| Payment Authorization | [Payment Authorization](../model/subjects/finance/payment/payment-authorization.md) | [Payment Authorization](../model/subjects/finance/payment/README.md) |
-| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Payment Allocation | [Payment Allocation](../model/subjects/finance/payment/payment-allocation.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Commission or Markup | [Commission or Markup](../model/subjects/finance/invoice/commission.md) | [Payment Authorization](../model/subjects/finance/payment/README.md) |
-| Supplier Settlement | [Supplier Settlement](../model/subjects/finance/payment/settlement.md) | [Payment Authorization](../model/subjects/finance/payment/README.md) |
+| Reservation Item | [Reservation Item](#concepts-applications-typically-add) | Application |
+| Booking | [Booking](../model/subjects/travel/booking/booking.md) | [Booking](../model/subjects/travel/booking/README.md) |
+| Booking Item | [Booking Item](../model/subjects/travel/booking/booking-item.md) | [Booking](../model/subjects/travel/booking/README.md) |
+| Booking Party | [Booking Party](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
+| Traveler Assignment | [Traveler Assignment](#concepts-applications-typically-add) | Application |
+| Supplier Confirmation | [Supplier Confirmation](#concepts-applications-typically-add) | Application |
+| Payment Authorization | [Payment Authorization](../model/subjects/finance/payment/payment-authorization.md) | [Payment](../model/subjects/finance/payment/README.md) |
+| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |
+| Payment Allocation | [Payment Allocation](../model/subjects/finance/payment/payment-allocation.md) | [Payment](../model/subjects/finance/payment/README.md) |
+| Commission or Markup | [Commission or Markup](../model/subjects/finance/invoice/commission.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
+| Supplier Settlement | [Supplier Settlement](../model/subjects/finance/payment/settlement.md) | [Payment](../model/subjects/finance/payment/README.md) |
 | Travel Document | [Travel Document](../model/subjects/travel/travel-document/travel-document.md) | [Travel Document](../model/subjects/travel/travel-document/README.md) |
 | Ticket Coupon | [Ticket Coupon](../model/subjects/travel/travel-document/ticket-coupon.md) | [Travel Document](../model/subjects/travel/travel-document/README.md) |
 | Voucher | [Voucher](../model/subjects/travel/travel-document/voucher.md) | [Travel Document](../model/subjects/travel/travel-document/README.md) |
-| Fulfillment | [Fulfillment](../model/subjects/fulfillment/fulfillment/fulfillment.md) | [Travel Document](../model/subjects/travel/travel-document/README.md) |
-| Change Request | [Change Request](../model/subjects/request/order/change-request.md) | [Change Request](../model/subjects/request/order/README.md) |
-| Booking Change | [Booking Change](../model/subjects/request/order/change-request.md) | [Change Request](../model/subjects/request/order/README.md) |
-| Cancellation | [Cancellation](../model/subjects/request/order/cancellation.md) | [Change Request](../model/subjects/request/order/README.md) |
-| Refund | [Refund](../model/subjects/finance/payment/refund.md) | [Change Request](../model/subjects/request/order/README.md) |
-| Disruption | [Disruption](../model/subjects/travel/disruption/disruption.md) | [Change Request](../model/subjects/request/order/README.md) |
-| Reaccommodation | [Reaccommodation](../model/subjects/travel/disruption/reaccommodation.md) | [Change Request](../model/subjects/request/order/README.md) |
-| Duty of Care Case | [Duty of Care Case](../model/subjects/travel/disruption/duty-of-care-case.md) | [Change Request](../model/subjects/request/order/README.md) |
+| Fulfillment | [Fulfillment](../model/subjects/fulfillment/fulfillment/fulfillment.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
+| Change Request | [Change Request](../model/subjects/request/order/change-request.md) | [Order](../model/subjects/request/order/README.md) |
+| Booking Change | [Booking Change](../model/subjects/request/order/change-request.md) | [Order](../model/subjects/request/order/README.md) |
+| Cancellation | [Cancellation](../model/subjects/request/order/cancellation.md) | [Order](../model/subjects/request/order/README.md) |
+| Refund | [Refund](../model/subjects/finance/payment/refund.md) | [Payment](../model/subjects/finance/payment/README.md) |
+| Disruption | [Disruption](../model/subjects/travel/disruption/disruption.md) | [Disruption](../model/subjects/travel/disruption/README.md) |
+| Reaccommodation | [Reaccommodation](../model/subjects/travel/disruption/reaccommodation.md) | [Disruption](../model/subjects/travel/disruption/README.md) |
+| Duty of Care Case | [Duty of Care Case](../model/subjects/travel/disruption/duty-of-care-case.md) | [Disruption](../model/subjects/travel/disruption/README.md) |
 
 ## Concepts applications typically add
 

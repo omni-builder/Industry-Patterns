@@ -42,37 +42,25 @@ See [canonical financial-services roles](behavior/financial-services.md#financia
 
 Canonical concept: [Financial Institution](../model/subjects/accounts/financial-institution/financial-institution.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Institution Unit
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Financial Product
 
 Canonical concept: [Financial Product](../model/subjects/product/product/financial-product.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Product Version
 
 Canonical concept: [Product Version](../model/subjects/product/product/product-version.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Financial Offering
 
 Canonical concept: [Offering](../model/subjects/product/offering/offering.md) (as Financial Offering).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Pricing Plan
 
 Canonical concept: [Price List](../model/subjects/product/offering/price-list.md) (as Pricing Plan).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Customer onboarding and due diligence
 
@@ -80,37 +68,25 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Customer Account](../model/subjects/party/customer-account/customer-account.md) (as Customer Profile).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Product Application
 
 Canonical concept: [Application](../model/subjects/request/request/application.md) (as Product Application).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Identity Evidence
 
 Canonical concept: [Evidence](../model/subjects/document/evidence/evidence.md) (as Identity Evidence).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Due Diligence Case
 
 Canonical concept: [Due Diligence Case](../model/subjects/accounts/due-diligence-case/due-diligence-case.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Beneficial Ownership
 
 Canonical concept: [Beneficial Ownership](../model/subjects/accounts/due-diligence-case/beneficial-ownership.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Screening Result
 
 Canonical concept: [Screening Result](../model/subjects/accounts/due-diligence-case/screening-result.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Agreement and account concepts
 
@@ -118,49 +94,33 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Financial Agreement](../model/subjects/accounts/financial-agreement/financial-agreement.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Account
 
 Canonical concept: [Account](../model/subjects/accounts/financial-agreement/account.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Account Party
 
 Canonical concept: [Party Role](../model/subjects/party/party/party-role.md) (as Account Party).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Account Relationship
 
 Canonical concept: [Account Relationship](../model/subjects/accounts/financial-agreement/account-relationship.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Mandate
 
 Canonical concept: [Authorization](../model/subjects/case/decision/authorization.md) (as Mandate).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Limit
 
 Canonical concept: [Limit](../model/subjects/accounts/financial-agreement/limit.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Hold
 
 Canonical concept: [Hold](../model/subjects/accounts/financial-agreement/hold.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Balance
 
 Canonical concept: [Balance](../model/subjects/accounts/financial-agreement/balance.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Instruction, transaction, and ledger concepts
 
@@ -168,55 +128,37 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Financial Instruction](../model/subjects/accounts/financial-instruction/financial-instruction.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Authorization
 
 Canonical concept: [Authorization](../model/subjects/case/decision/authorization.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Financial Transaction
 
 Canonical concept: [Financial Transaction](../model/subjects/accounts/financial-instruction/financial-transaction.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Transaction Relationship
 
 Canonical concept: [Transaction Relationship](../model/subjects/accounts/financial-instruction/transaction-relationship.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Ledger Account
 
 Canonical concept: [Ledger Account](../model/subjects/accounting/ledger-account/ledger-account.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Ledger Entry
 
 Canonical concept: [Journal Entry](../model/subjects/accounting/journal-entry/journal-entry.md) (as Ledger Entry).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Posting Batch
 
 Canonical concept: [Posting Batch](../model/subjects/accounting/journal-entry/posting-batch.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Fee
 
 Canonical concept: [Charge](../model/subjects/finance/invoice/charge.md) (as Fee).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Interest Accrual
 
 Canonical concept: [Interest Accrual](../model/subjects/accounts/financial-instruction/interest-accrual.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Payment, clearing, and settlement
 
@@ -224,37 +166,25 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Payment Order](../model/subjects/accounts/payment-order/payment-order.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Payment Party
 
 Canonical concept: [Party Role](../model/subjects/party/party/party-role.md) (as Payment Party).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Clearing Item
 
 Canonical concept: [Clearing Item](../model/subjects/accounts/payment-order/clearing-item.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Settlement
 
 Canonical concept: [Settlement](../model/subjects/finance/payment/settlement.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Reconciliation
 
 Canonical concept: [Reconciliation](../model/subjects/finance/payment/reconciliation.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Reconciliation Exception
 
 Canonical concept: [Exception](../model/subjects/case/case/exception.md) (as Reconciliation Exception).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Credit and lending extensions
 
@@ -262,31 +192,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Credit Facility](../model/subjects/accounts/credit-facility/credit-facility.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Loan
 
 Canonical concept: [Loan](../model/subjects/accounts/credit-facility/loan.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Repayment Schedule
 
 Canonical concept: [Repayment Schedule](../model/subjects/accounts/credit-facility/repayment-schedule.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Scheduled Payment
 
 Canonical concept: [Scheduled Payment](../model/subjects/accounts/credit-facility/scheduled-payment.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Collateral
 
 Canonical concept: [Collateral](../model/subjects/accounts/credit-facility/collateral.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Investment and custody extensions
 
@@ -294,25 +214,17 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Financial Instrument](../model/subjects/accounts/financial-instrument/financial-instrument.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Order
 
 Canonical concept: [Trade Order](../model/subjects/accounts/financial-instrument/trade-order.md) (as Order).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Trade
 
 Canonical concept: [Trade](../model/subjects/accounts/financial-instrument/trade.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Position
 
 Canonical concept: [Investment Position](../model/subjects/accounts/financial-instrument/investment-position.md) (as Position).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Statements, servicing, and disputes
 
@@ -320,25 +232,17 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Statement](../model/subjects/accounts/financial-agreement/statement.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Service Request
 
 Canonical concept: [Service Request](../model/subjects/request/request/service-request.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Dispute
 
 Canonical concept: [Dispute](../model/subjects/case/case/dispute.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Adjustment
 
 Canonical concept: [Adjustment](../model/subjects/finance/invoice/adjustment.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Relationship model
 
@@ -465,40 +369,40 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Source term | Canonical concept | ABE |
 |---|---|---|
 | Financial Institution | [Financial Institution](../model/subjects/accounts/financial-institution/financial-institution.md) | [Financial Institution](../model/subjects/accounts/financial-institution/README.md) |
-| Institution Unit | [Institution Unit](#concepts-applications-typically-add) | [Financial Institution](../model/subjects/accounts/financial-institution/README.md) |
-| Financial Product | [Financial Product](../model/subjects/product/product/financial-product.md) | [Financial Institution](../model/subjects/accounts/financial-institution/README.md) |
-| Product Version | [Product Version](../model/subjects/product/product/product-version.md) | [Financial Institution](../model/subjects/accounts/financial-institution/README.md) |
-| Financial Offering | [Financial Offering](../model/subjects/product/offering/offering.md) | [Financial Institution](../model/subjects/accounts/financial-institution/README.md) |
-| Pricing Plan | [Pricing Plan](../model/subjects/product/offering/price-list.md) | [Financial Institution](../model/subjects/accounts/financial-institution/README.md) |
-| Customer Profile | [Customer Profile](../model/subjects/party/customer-account/customer-account.md) | [Customer Profile](../model/subjects/party/customer-account/README.md) |
-| Product Application | [Product Application](../model/subjects/request/request/application.md) | [Customer Profile](../model/subjects/party/customer-account/README.md) |
-| Identity Evidence | [Identity Evidence](../model/subjects/document/evidence/evidence.md) | [Customer Profile](../model/subjects/party/customer-account/README.md) |
-| Due Diligence Case | [Due Diligence Case](../model/subjects/accounts/due-diligence-case/due-diligence-case.md) | [Customer Profile](../model/subjects/party/customer-account/README.md) |
-| Beneficial Ownership | [Beneficial Ownership](../model/subjects/accounts/due-diligence-case/beneficial-ownership.md) | [Customer Profile](../model/subjects/party/customer-account/README.md) |
-| Screening Result | [Screening Result](../model/subjects/accounts/due-diligence-case/screening-result.md) | [Customer Profile](../model/subjects/party/customer-account/README.md) |
+| Institution Unit | [Institution Unit](#concepts-applications-typically-add) | Application |
+| Financial Product | [Financial Product](../model/subjects/product/product/financial-product.md) | [Product](../model/subjects/product/product/README.md) |
+| Product Version | [Product Version](../model/subjects/product/product/product-version.md) | [Product](../model/subjects/product/product/README.md) |
+| Financial Offering | [Financial Offering](../model/subjects/product/offering/offering.md) | [Offering](../model/subjects/product/offering/README.md) |
+| Pricing Plan | [Pricing Plan](../model/subjects/product/offering/price-list.md) | [Offering](../model/subjects/product/offering/README.md) |
+| Customer Profile | [Customer Profile](../model/subjects/party/customer-account/customer-account.md) | [Customer Account](../model/subjects/party/customer-account/README.md) |
+| Product Application | [Product Application](../model/subjects/request/request/application.md) | [Request](../model/subjects/request/request/README.md) |
+| Identity Evidence | [Identity Evidence](../model/subjects/document/evidence/evidence.md) | [Evidence](../model/subjects/document/evidence/README.md) |
+| Due Diligence Case | [Due Diligence Case](../model/subjects/accounts/due-diligence-case/due-diligence-case.md) | [Due Diligence Case](../model/subjects/accounts/due-diligence-case/README.md) |
+| Beneficial Ownership | [Beneficial Ownership](../model/subjects/accounts/due-diligence-case/beneficial-ownership.md) | [Due Diligence Case](../model/subjects/accounts/due-diligence-case/README.md) |
+| Screening Result | [Screening Result](../model/subjects/accounts/due-diligence-case/screening-result.md) | [Due Diligence Case](../model/subjects/accounts/due-diligence-case/README.md) |
 | Financial Agreement | [Financial Agreement](../model/subjects/accounts/financial-agreement/financial-agreement.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
 | Account | [Account](../model/subjects/accounts/financial-agreement/account.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
-| Account Party | [Account Party](../model/subjects/party/party/party-role.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
+| Account Party | [Account Party](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
 | Account Relationship | [Account Relationship](../model/subjects/accounts/financial-agreement/account-relationship.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
-| Mandate | [Mandate](../model/subjects/case/decision/authorization.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
+| Mandate | [Mandate](../model/subjects/case/decision/authorization.md) | [Decision](../model/subjects/case/decision/README.md) |
 | Limit | [Limit](../model/subjects/accounts/financial-agreement/limit.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
 | Hold | [Hold](../model/subjects/accounts/financial-agreement/hold.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
 | Balance | [Balance](../model/subjects/accounts/financial-agreement/balance.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
 | Financial Instruction | [Financial Instruction](../model/subjects/accounts/financial-instruction/financial-instruction.md) | [Financial Instruction](../model/subjects/accounts/financial-instruction/README.md) |
-| Authorization | [Authorization](../model/subjects/case/decision/authorization.md) | [Financial Instruction](../model/subjects/accounts/financial-instruction/README.md) |
+| Authorization | [Authorization](../model/subjects/case/decision/authorization.md) | [Decision](../model/subjects/case/decision/README.md) |
 | Financial Transaction | [Financial Transaction](../model/subjects/accounts/financial-instruction/financial-transaction.md) | [Financial Instruction](../model/subjects/accounts/financial-instruction/README.md) |
 | Transaction Relationship | [Transaction Relationship](../model/subjects/accounts/financial-instruction/transaction-relationship.md) | [Financial Instruction](../model/subjects/accounts/financial-instruction/README.md) |
-| Ledger Account | [Ledger Account](../model/subjects/accounting/ledger-account/ledger-account.md) | [Financial Instruction](../model/subjects/accounts/financial-instruction/README.md) |
-| Ledger Entry | [Ledger Entry](../model/subjects/accounting/journal-entry/journal-entry.md) | [Financial Instruction](../model/subjects/accounts/financial-instruction/README.md) |
-| Posting Batch | [Posting Batch](../model/subjects/accounting/journal-entry/posting-batch.md) | [Financial Instruction](../model/subjects/accounts/financial-instruction/README.md) |
-| Fee | [Fee](../model/subjects/finance/invoice/charge.md) | [Financial Instruction](../model/subjects/accounts/financial-instruction/README.md) |
+| Ledger Account | [Ledger Account](../model/subjects/accounting/ledger-account/ledger-account.md) | [Ledger Account](../model/subjects/accounting/ledger-account/README.md) |
+| Ledger Entry | [Ledger Entry](../model/subjects/accounting/journal-entry/journal-entry.md) | [Journal Entry](../model/subjects/accounting/journal-entry/README.md) |
+| Posting Batch | [Posting Batch](../model/subjects/accounting/journal-entry/posting-batch.md) | [Journal Entry](../model/subjects/accounting/journal-entry/README.md) |
+| Fee | [Fee](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
 | Interest Accrual | [Interest Accrual](../model/subjects/accounts/financial-instruction/interest-accrual.md) | [Financial Instruction](../model/subjects/accounts/financial-instruction/README.md) |
 | Payment Order | [Payment Order](../model/subjects/accounts/payment-order/payment-order.md) | [Payment Order](../model/subjects/accounts/payment-order/README.md) |
-| Payment Party | [Payment Party](../model/subjects/party/party/party-role.md) | [Payment Order](../model/subjects/accounts/payment-order/README.md) |
+| Payment Party | [Payment Party](../model/subjects/party/party/party-role.md) | [Party](../model/subjects/party/party/README.md) |
 | Clearing Item | [Clearing Item](../model/subjects/accounts/payment-order/clearing-item.md) | [Payment Order](../model/subjects/accounts/payment-order/README.md) |
-| Settlement | [Settlement](../model/subjects/finance/payment/settlement.md) | [Payment Order](../model/subjects/accounts/payment-order/README.md) |
-| Reconciliation | [Reconciliation](../model/subjects/finance/payment/reconciliation.md) | [Payment Order](../model/subjects/accounts/payment-order/README.md) |
-| Reconciliation Exception | [Reconciliation Exception](../model/subjects/case/case/exception.md) | [Payment Order](../model/subjects/accounts/payment-order/README.md) |
+| Settlement | [Settlement](../model/subjects/finance/payment/settlement.md) | [Payment](../model/subjects/finance/payment/README.md) |
+| Reconciliation | [Reconciliation](../model/subjects/finance/payment/reconciliation.md) | [Payment](../model/subjects/finance/payment/README.md) |
+| Reconciliation Exception | [Reconciliation Exception](../model/subjects/case/case/exception.md) | [Case](../model/subjects/case/case/README.md) |
 | Credit Facility | [Credit Facility](../model/subjects/accounts/credit-facility/credit-facility.md) | [Credit Facility](../model/subjects/accounts/credit-facility/README.md) |
 | Loan | [Loan](../model/subjects/accounts/credit-facility/loan.md) | [Credit Facility](../model/subjects/accounts/credit-facility/README.md) |
 | Repayment Schedule | [Repayment Schedule](../model/subjects/accounts/credit-facility/repayment-schedule.md) | [Credit Facility](../model/subjects/accounts/credit-facility/README.md) |
@@ -508,10 +412,10 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Order | [Order](../model/subjects/accounts/financial-instrument/trade-order.md) | [Financial Instrument](../model/subjects/accounts/financial-instrument/README.md) |
 | Trade | [Trade](../model/subjects/accounts/financial-instrument/trade.md) | [Financial Instrument](../model/subjects/accounts/financial-instrument/README.md) |
 | Position | [Position](../model/subjects/accounts/financial-instrument/investment-position.md) | [Financial Instrument](../model/subjects/accounts/financial-instrument/README.md) |
-| Statement | [Statement](../model/subjects/accounts/financial-agreement/statement.md) | [Statement](../model/subjects/accounts/financial-agreement/README.md) |
-| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Statement](../model/subjects/accounts/financial-agreement/README.md) |
-| Dispute | [Dispute](../model/subjects/case/case/dispute.md) | [Statement](../model/subjects/accounts/financial-agreement/README.md) |
-| Adjustment | [Adjustment](../model/subjects/finance/invoice/adjustment.md) | [Statement](../model/subjects/accounts/financial-agreement/README.md) |
+| Statement | [Statement](../model/subjects/accounts/financial-agreement/statement.md) | [Financial Agreement](../model/subjects/accounts/financial-agreement/README.md) |
+| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Request](../model/subjects/request/request/README.md) |
+| Dispute | [Dispute](../model/subjects/case/case/dispute.md) | [Case](../model/subjects/case/case/README.md) |
+| Adjustment | [Adjustment](../model/subjects/finance/invoice/adjustment.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
 
 ## Concepts applications typically add
 

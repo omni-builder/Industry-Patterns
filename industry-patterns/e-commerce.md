@@ -42,49 +42,33 @@ See [canonical actors and roles](behavior/e-commerce.md#actors-and-roles).
 
 Canonical concept: [Channel](../model/subjects/product/offering/channel.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Catalog
 
 Canonical concept: [Catalog](../model/subjects/product/offering/catalog.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Category
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Product
 
 Canonical concept: [Product](../model/subjects/product/product/product.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Product Variant
 
 Canonical concept: [Product Variant](../model/subjects/product/product/product-variant.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Offering
 
 Canonical concept: [Offering](../model/subjects/product/offering/offering.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Price
 
 Canonical concept: [Price](../model/subjects/product/offering/price.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Promotion
 
 Canonical concept: [Promotion](../model/subjects/product/offering/promotion.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Shopping concepts
 
@@ -92,25 +76,17 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Cart
 
 Canonical concept: [Cart](../model/subjects/request/order/cart.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Cart Line
 
 Canonical concept: [Cart Line](../model/subjects/request/order/cart-line.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Saved List
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Order concepts
 
@@ -118,25 +94,17 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Order](../model/subjects/request/order/order.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Order Line
 
 Canonical concept: [Order Line](../model/subjects/request/order/order-line.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Order Adjustment
 
 Canonical concept: [Adjustment](../model/subjects/finance/invoice/adjustment.md) (as Order Adjustment).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Order Address
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Inventory and availability
 
@@ -144,19 +112,13 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Inventory Item](../model/subjects/resource/inventory-item/inventory-item.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Inventory Reservation
 
 Canonical concept: [Reservation](../model/subjects/scheduling/reservation/reservation.md) (as Inventory Reservation).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Availability Promise
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Payment concepts
 
@@ -164,31 +126,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Payment Method](../model/subjects/finance/payment/payment-method.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Payment Authorization
 
 Canonical concept: [Payment Authorization](../model/subjects/finance/payment/payment-authorization.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Payment
 
 Canonical concept: [Payment](../model/subjects/finance/payment/payment.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Payment Allocation
 
 Canonical concept: [Payment Allocation](../model/subjects/finance/payment/payment-allocation.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Refund
 
 Canonical concept: [Refund](../model/subjects/finance/payment/refund.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Fulfillment concepts
 
@@ -196,43 +148,29 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Fulfillment Order](../model/subjects/fulfillment/fulfillment/fulfillment-order.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Fulfillment Line
 
 Canonical concept: [Fulfillment Line](../model/subjects/fulfillment/fulfillment/fulfillment-line.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Shipment
 
 Canonical concept: [Shipment](../model/subjects/fulfillment/fulfillment/shipment.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Shipment Item
 
 Canonical concept: [Shipment Item](../model/subjects/fulfillment/fulfillment/shipment-item.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Package
 
 Canonical concept: [Package](../model/subjects/fulfillment/fulfillment/package.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Delivery
 
 Canonical concept: [Delivery](../model/subjects/fulfillment/fulfillment/delivery.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Digital Entitlement
 
 Canonical concept: [Digital Entitlement](../model/subjects/agreement/agreement/digital-entitlement.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Cancellation, return, and after-sale concepts
 
@@ -240,31 +178,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Cancellation](../model/subjects/request/order/cancellation.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Return
 
 Canonical concept: [Return](../model/subjects/fulfillment/return/return.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Return Line
 
 Canonical concept: [Return Line](../model/subjects/fulfillment/return/return-line.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Disposition
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Customer Case
 
 Canonical concept: [Case](../model/subjects/case/case/case.md) (as Customer Case).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Standard relationship model
 
@@ -362,42 +290,42 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 
 | Source term | Canonical concept | ABE |
 |---|---|---|
-| Channel | [Channel](../model/subjects/product/offering/channel.md) | [Channel](../model/subjects/product/offering/README.md) |
-| Catalog | [Catalog](../model/subjects/product/offering/catalog.md) | [Channel](../model/subjects/product/offering/README.md) |
-| Category | [Category](#concepts-applications-typically-add) | [Channel](../model/subjects/product/offering/README.md) |
-| Product | [Product](../model/subjects/product/product/product.md) | [Channel](../model/subjects/product/offering/README.md) |
-| Product Variant | [Product Variant](../model/subjects/product/product/product-variant.md) | [Channel](../model/subjects/product/offering/README.md) |
-| Offering | [Offering](../model/subjects/product/offering/offering.md) | [Channel](../model/subjects/product/offering/README.md) |
-| Price | [Price](../model/subjects/product/offering/price.md) | [Product](../model/subjects/product/product/README.md) |
-| Promotion | [Promotion](../model/subjects/product/offering/promotion.md) | [Channel](../model/subjects/product/offering/README.md) |
-| Shopping Session | [Shopping Session](#concepts-applications-typically-add) | [Shopping Session](#) |
-| Cart | [Cart](../model/subjects/request/order/cart.md) | [Shopping Session](#) |
-| Cart Line | [Cart Line](../model/subjects/request/order/cart-line.md) | [Shopping Session](#) |
-| Saved List | [Saved List](#concepts-applications-typically-add) | [Shopping Session](#) |
+| Channel | [Channel](../model/subjects/product/offering/channel.md) | [Offering](../model/subjects/product/offering/README.md) |
+| Catalog | [Catalog](../model/subjects/product/offering/catalog.md) | [Offering](../model/subjects/product/offering/README.md) |
+| Category | [Category](#concepts-applications-typically-add) | Application |
+| Product | [Product](../model/subjects/product/product/product.md) | [Product](../model/subjects/product/product/README.md) |
+| Product Variant | [Product Variant](../model/subjects/product/product/product-variant.md) | [Product](../model/subjects/product/product/README.md) |
+| Offering | [Offering](../model/subjects/product/offering/offering.md) | [Offering](../model/subjects/product/offering/README.md) |
+| Price | [Price](../model/subjects/product/offering/price.md) | [Offering](../model/subjects/product/offering/README.md) |
+| Promotion | [Promotion](../model/subjects/product/offering/promotion.md) | [Offering](../model/subjects/product/offering/README.md) |
+| Shopping Session | [Shopping Session](#concepts-applications-typically-add) | Application |
+| Cart | [Cart](../model/subjects/request/order/cart.md) | [Order](../model/subjects/request/order/README.md) |
+| Cart Line | [Cart Line](../model/subjects/request/order/cart-line.md) | [Order](../model/subjects/request/order/README.md) |
+| Saved List | [Saved List](#concepts-applications-typically-add) | Application |
 | Order | [Order](../model/subjects/request/order/order.md) | [Order](../model/subjects/request/order/README.md) |
 | Order Line | [Order Line](../model/subjects/request/order/order-line.md) | [Order](../model/subjects/request/order/README.md) |
-| Order Adjustment | [Order Adjustment](../model/subjects/finance/invoice/adjustment.md) | [Order](../model/subjects/request/order/README.md) |
-| Order Address | [Order Address](#concepts-applications-typically-add) | [Order](../model/subjects/request/order/README.md) |
+| Order Adjustment | [Order Adjustment](../model/subjects/finance/invoice/adjustment.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
+| Order Address | [Order Address](#concepts-applications-typically-add) | Application |
 | Inventory Item | [Inventory Item](../model/subjects/resource/inventory-item/inventory-item.md) | [Inventory Item](../model/subjects/resource/inventory-item/README.md) |
-| Inventory Reservation | [Inventory Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Inventory Item](../model/subjects/resource/inventory-item/README.md) |
-| Availability Promise | [Availability Promise](#concepts-applications-typically-add) | [Inventory Item](../model/subjects/resource/inventory-item/README.md) |
-| Payment Method | [Payment Method](../model/subjects/finance/payment/payment-method.md) | [Payment Method](../model/subjects/finance/payment/README.md) |
-| Payment Authorization | [Payment Authorization](../model/subjects/finance/payment/payment-authorization.md) | [Payment Method](../model/subjects/finance/payment/README.md) |
-| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Payment Allocation | [Payment Allocation](../model/subjects/finance/payment/payment-allocation.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Refund | [Refund](../model/subjects/finance/payment/refund.md) | [Payment Method](../model/subjects/finance/payment/README.md) |
-| Fulfillment Order | [Fulfillment Order](../model/subjects/fulfillment/fulfillment/fulfillment-order.md) | [Fulfillment Order](../model/subjects/fulfillment/fulfillment/README.md) |
-| Fulfillment Line | [Fulfillment Line](../model/subjects/fulfillment/fulfillment/fulfillment-line.md) | [Fulfillment Order](../model/subjects/fulfillment/fulfillment/README.md) |
-| Shipment | [Shipment](../model/subjects/fulfillment/fulfillment/shipment.md) | [Fulfillment Order](../model/subjects/fulfillment/fulfillment/README.md) |
-| Shipment Item | [Shipment Item](../model/subjects/fulfillment/fulfillment/shipment-item.md) | [Fulfillment Order](../model/subjects/fulfillment/fulfillment/README.md) |
-| Package | [Package](../model/subjects/fulfillment/fulfillment/package.md) | [Fulfillment Order](../model/subjects/fulfillment/fulfillment/README.md) |
-| Delivery | [Delivery](../model/subjects/fulfillment/fulfillment/delivery.md) | [Fulfillment Order](../model/subjects/fulfillment/fulfillment/README.md) |
-| Digital Entitlement | [Digital Entitlement](../model/subjects/agreement/agreement/digital-entitlement.md) | [Fulfillment Order](../model/subjects/fulfillment/fulfillment/README.md) |
-| Cancellation | [Cancellation](../model/subjects/request/order/cancellation.md) | [Cancellation](../model/subjects/request/order/README.md) |
-| Return | [Return](../model/subjects/fulfillment/return/return.md) | [Cancellation](../model/subjects/request/order/README.md) |
-| Return Line | [Return Line](../model/subjects/fulfillment/return/return-line.md) | [Cancellation](../model/subjects/request/order/README.md) |
-| Disposition | [Disposition](#concepts-applications-typically-add) | [Cancellation](../model/subjects/request/order/README.md) |
-| Customer Case | [Customer Case](../model/subjects/case/case/case.md) | [Cancellation](../model/subjects/request/order/README.md) |
+| Inventory Reservation | [Inventory Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Reservation](../model/subjects/scheduling/reservation/README.md) |
+| Availability Promise | [Availability Promise](#concepts-applications-typically-add) | Application |
+| Payment Method | [Payment Method](../model/subjects/finance/payment/payment-method.md) | [Payment](../model/subjects/finance/payment/README.md) |
+| Payment Authorization | [Payment Authorization](../model/subjects/finance/payment/payment-authorization.md) | [Payment](../model/subjects/finance/payment/README.md) |
+| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |
+| Payment Allocation | [Payment Allocation](../model/subjects/finance/payment/payment-allocation.md) | [Payment](../model/subjects/finance/payment/README.md) |
+| Refund | [Refund](../model/subjects/finance/payment/refund.md) | [Payment](../model/subjects/finance/payment/README.md) |
+| Fulfillment Order | [Fulfillment Order](../model/subjects/fulfillment/fulfillment/fulfillment-order.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
+| Fulfillment Line | [Fulfillment Line](../model/subjects/fulfillment/fulfillment/fulfillment-line.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
+| Shipment | [Shipment](../model/subjects/fulfillment/fulfillment/shipment.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
+| Shipment Item | [Shipment Item](../model/subjects/fulfillment/fulfillment/shipment-item.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
+| Package | [Package](../model/subjects/fulfillment/fulfillment/package.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
+| Delivery | [Delivery](../model/subjects/fulfillment/fulfillment/delivery.md) | [Fulfillment](../model/subjects/fulfillment/fulfillment/README.md) |
+| Digital Entitlement | [Digital Entitlement](../model/subjects/agreement/agreement/digital-entitlement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
+| Cancellation | [Cancellation](../model/subjects/request/order/cancellation.md) | [Order](../model/subjects/request/order/README.md) |
+| Return | [Return](../model/subjects/fulfillment/return/return.md) | [Return](../model/subjects/fulfillment/return/README.md) |
+| Return Line | [Return Line](../model/subjects/fulfillment/return/return-line.md) | [Return](../model/subjects/fulfillment/return/README.md) |
+| Disposition | [Disposition](#concepts-applications-typically-add) | Application |
+| Customer Case | [Customer Case](../model/subjects/case/case/case.md) | [Case](../model/subjects/case/case/README.md) |
 
 ## Concepts applications typically add
 

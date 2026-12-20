@@ -50,31 +50,21 @@ See [canonical actors and roles](behavior/physical-therapy.md#actors-and-roles).
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Clinic Location
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Therapy Provider
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Provider Assignment
 
 Canonical concept: [Assignment](../model/subjects/work/work-effort/assignment.md) (as Provider Assignment).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Therapy Resource
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Access, referral, and intake
 
@@ -82,37 +72,25 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Referral](../model/subjects/care/care-plan/referral.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Patient Intake
 
 Canonical concept: [Application](../model/subjects/request/request/application.md) (as Patient Intake).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Intake Response
 
 Canonical concept: [Application Answer](../model/subjects/request/request/application-answer.md) (as Intake Response).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Eligibility Verification
 
 Canonical concept: [Eligibility Verification](../model/subjects/coverage/coverage/eligibility-verification.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Therapy Authorization
 
 Canonical concept: [Authorization](../model/subjects/case/decision/authorization.md) (as Therapy Authorization).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Attendance Event
 
 Canonical concept: [Attendance Event](../model/subjects/scheduling/appointment/attendance-event.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Episode and care context
 
@@ -120,25 +98,17 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Presenting Concern
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Precaution or Contraindication
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Functional Limitation
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Evaluation and clinical evidence
 
@@ -146,37 +116,25 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Subjective History
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Clinical Finding
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Outcome Measure Definition
 
 Canonical concept: [Measure](../model/subjects/measurement/measure/measure.md) (as Outcome Measure Definition).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Outcome Measure Result
 
 Canonical concept: [Measurement](../model/subjects/measurement/measure/measurement.md) (as Outcome Measure Result).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Therapy Assessment
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Plan of care and goals
 
@@ -184,31 +142,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Therapy Goal
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Goal Progress
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Treatment Plan Item
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Plan Approval or Certification
 
 Canonical concept: [Approval](../model/subjects/case/decision/approval.md) (as Plan Approval or Certification).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Scheduling and visit concepts
 
@@ -216,25 +164,17 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Therapy Appointment
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Therapy Visit
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Visit Note
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Intervention and exercise concepts
 
@@ -242,43 +182,29 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Intervention Delivery
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Exercise Definition
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Exercise Prescription
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Home Exercise Program
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Home Program Activity
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Patient Education
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Progress, safety, and discharge
 
@@ -286,31 +212,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Adverse Event
 
 Canonical concept: [Incident](../model/subjects/case/case/incident.md) (as Adverse Event).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Clinical Communication
 
 Canonical concept: [Communication](../model/subjects/document/evidence/communication.md) (as Clinical Communication).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Discharge
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Discharge Summary
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Billing and payment
 
@@ -318,43 +234,29 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Coverage](../model/subjects/coverage/coverage/coverage.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Therapy Charge
 
 Canonical concept: [Charge](../model/subjects/finance/invoice/charge.md) (as Therapy Charge).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Claim
 
 Canonical concept: [Claim](../model/subjects/coverage/coverage/claim.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Claim Line
 
 Canonical concept: [Claim Line](../model/subjects/coverage/coverage/claim-line.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Adjudication
 
 Canonical concept: [Claim Assessment](../model/subjects/coverage/coverage/claim-assessment.md) (as Adjudication).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Patient Invoice
 
 Canonical concept: [Invoice](../model/subjects/finance/invoice/invoice.md) (as Patient Invoice).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Payment
 
 Canonical concept: [Payment](../model/subjects/finance/payment/payment.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Relationship model
 
@@ -505,55 +407,55 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 
 | Source term | Canonical concept | ABE |
 |---|---|---|
-| Physical Therapy Clinic | [Physical Therapy Clinic](#concepts-applications-typically-add) | [Physical Therapy Clinic](#) |
-| Clinic Location | [Clinic Location](#concepts-applications-typically-add) | [Physical Therapy Clinic](#) |
-| Therapy Provider | [Therapy Provider](#concepts-applications-typically-add) | [Physical Therapy Clinic](#) |
-| Provider Assignment | [Provider Assignment](../model/subjects/work/work-effort/assignment.md) | [Physical Therapy Clinic](#) |
-| Therapy Resource | [Therapy Resource](#concepts-applications-typically-add) | [Physical Therapy Clinic](#) |
-| Referral | [Referral](../model/subjects/care/care-plan/referral.md) | [Schedule](../model/subjects/scheduling/appointment/README.md) |
-| Patient Intake | [Patient Intake](../model/subjects/request/request/application.md) | [Patient Intake](../model/subjects/request/request/README.md) |
-| Intake Response | [Intake Response](../model/subjects/request/request/application-answer.md) | [Patient Intake](../model/subjects/request/request/README.md) |
-| Eligibility Verification | [Eligibility Verification](../model/subjects/coverage/coverage/eligibility-verification.md) | [Patient Intake](../model/subjects/request/request/README.md) |
-| Therapy Authorization | [Therapy Authorization](../model/subjects/case/decision/authorization.md) | [Patient Intake](../model/subjects/request/request/README.md) |
-| Attendance Event | [Attendance Event](../model/subjects/scheduling/appointment/attendance-event.md) | [Patient Intake](../model/subjects/request/request/README.md) |
-| Therapy Episode | [Therapy Episode](#concepts-applications-typically-add) | [Therapy Episode](#) |
-| Presenting Concern | [Presenting Concern](#concepts-applications-typically-add) | [Therapy Episode](#) |
-| Precaution or Contraindication | [Precaution or Contraindication](#concepts-applications-typically-add) | [Therapy Episode](#) |
-| Functional Limitation | [Functional Limitation](#concepts-applications-typically-add) | [Therapy Episode](#) |
-| Therapy Evaluation | [Therapy Evaluation](#concepts-applications-typically-add) | [Therapy Evaluation](#) |
-| Subjective History | [Subjective History](#concepts-applications-typically-add) | [Therapy Evaluation](#) |
-| Clinical Finding | [Clinical Finding](#concepts-applications-typically-add) | [Therapy Evaluation](#) |
-| Outcome Measure Definition | [Outcome Measure Definition](../model/subjects/measurement/measure/measure.md) | [Therapy Evaluation](#) |
-| Outcome Measure Result | [Outcome Measure Result](../model/subjects/measurement/measure/measurement.md) | [Therapy Evaluation](#) |
-| Therapy Assessment | [Therapy Assessment](#concepts-applications-typically-add) | [Therapy Evaluation](#) |
-| Plan of Care | [Plan of Care](#concepts-applications-typically-add) | [Plan of Care](#) |
-| Therapy Goal | [Therapy Goal](#concepts-applications-typically-add) | [Plan of Care](#) |
-| Goal Progress | [Goal Progress](#concepts-applications-typically-add) | [Plan of Care](#) |
-| Treatment Plan Item | [Treatment Plan Item](#concepts-applications-typically-add) | [Plan of Care](#) |
-| Plan Approval or Certification | [Plan Approval or Certification](../model/subjects/case/decision/approval.md) | [Plan of Care](#) |
-| Provider Schedule | [Provider Schedule](#concepts-applications-typically-add) | [Provider Schedule](#) |
-| Therapy Appointment | [Therapy Appointment](#concepts-applications-typically-add) | [Provider Schedule](#) |
-| Therapy Visit | [Therapy Visit](#concepts-applications-typically-add) | [Provider Schedule](#) |
-| Visit Note | [Visit Note](#concepts-applications-typically-add) | [Provider Schedule](#) |
-| Intervention Definition | [Intervention Definition](#concepts-applications-typically-add) | [Intervention Definition](#) |
-| Intervention Delivery | [Intervention Delivery](#concepts-applications-typically-add) | [Intervention Definition](#) |
-| Exercise Definition | [Exercise Definition](#concepts-applications-typically-add) | [Intervention Definition](#) |
-| Exercise Prescription | [Exercise Prescription](#concepts-applications-typically-add) | [Intervention Definition](#) |
-| Home Exercise Program | [Home Exercise Program](#concepts-applications-typically-add) | [Intervention Definition](#) |
-| Home Program Activity | [Home Program Activity](#concepts-applications-typically-add) | [Intervention Definition](#) |
-| Patient Education | [Patient Education](#concepts-applications-typically-add) | [Intervention Definition](#) |
-| Progress Evaluation | [Progress Evaluation](#concepts-applications-typically-add) | [Progress Evaluation](#) |
-| Adverse Event | [Adverse Event](../model/subjects/case/case/incident.md) | [Progress Evaluation](#) |
-| Clinical Communication | [Clinical Communication](../model/subjects/document/evidence/communication.md) | [Progress Evaluation](#) |
-| Discharge | [Discharge](#concepts-applications-typically-add) | [Progress Evaluation](#) |
-| Discharge Summary | [Discharge Summary](#concepts-applications-typically-add) | [Progress Evaluation](#) |
+| Physical Therapy Clinic | [Physical Therapy Clinic](#concepts-applications-typically-add) | Application |
+| Clinic Location | [Clinic Location](#concepts-applications-typically-add) | Application |
+| Therapy Provider | [Therapy Provider](#concepts-applications-typically-add) | Application |
+| Provider Assignment | [Provider Assignment](../model/subjects/work/work-effort/assignment.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
+| Therapy Resource | [Therapy Resource](#concepts-applications-typically-add) | Application |
+| Referral | [Referral](../model/subjects/care/care-plan/referral.md) | [Care Plan](../model/subjects/care/care-plan/README.md) |
+| Patient Intake | [Patient Intake](../model/subjects/request/request/application.md) | [Request](../model/subjects/request/request/README.md) |
+| Intake Response | [Intake Response](../model/subjects/request/request/application-answer.md) | [Request](../model/subjects/request/request/README.md) |
+| Eligibility Verification | [Eligibility Verification](../model/subjects/coverage/coverage/eligibility-verification.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
+| Therapy Authorization | [Therapy Authorization](../model/subjects/case/decision/authorization.md) | [Decision](../model/subjects/case/decision/README.md) |
+| Attendance Event | [Attendance Event](../model/subjects/scheduling/appointment/attendance-event.md) | [Appointment](../model/subjects/scheduling/appointment/README.md) |
+| Therapy Episode | [Therapy Episode](#concepts-applications-typically-add) | Application |
+| Presenting Concern | [Presenting Concern](#concepts-applications-typically-add) | Application |
+| Precaution or Contraindication | [Precaution or Contraindication](#concepts-applications-typically-add) | Application |
+| Functional Limitation | [Functional Limitation](#concepts-applications-typically-add) | Application |
+| Therapy Evaluation | [Therapy Evaluation](#concepts-applications-typically-add) | Application |
+| Subjective History | [Subjective History](#concepts-applications-typically-add) | Application |
+| Clinical Finding | [Clinical Finding](#concepts-applications-typically-add) | Application |
+| Outcome Measure Definition | [Outcome Measure Definition](../model/subjects/measurement/measure/measure.md) | [Measure](../model/subjects/measurement/measure/README.md) |
+| Outcome Measure Result | [Outcome Measure Result](../model/subjects/measurement/measure/measurement.md) | [Measure](../model/subjects/measurement/measure/README.md) |
+| Therapy Assessment | [Therapy Assessment](#concepts-applications-typically-add) | Application |
+| Plan of Care | [Plan of Care](#concepts-applications-typically-add) | Application |
+| Therapy Goal | [Therapy Goal](#concepts-applications-typically-add) | Application |
+| Goal Progress | [Goal Progress](#concepts-applications-typically-add) | Application |
+| Treatment Plan Item | [Treatment Plan Item](#concepts-applications-typically-add) | Application |
+| Plan Approval or Certification | [Plan Approval or Certification](../model/subjects/case/decision/approval.md) | [Decision](../model/subjects/case/decision/README.md) |
+| Provider Schedule | [Provider Schedule](#concepts-applications-typically-add) | Application |
+| Therapy Appointment | [Therapy Appointment](#concepts-applications-typically-add) | Application |
+| Therapy Visit | [Therapy Visit](#concepts-applications-typically-add) | Application |
+| Visit Note | [Visit Note](#concepts-applications-typically-add) | Application |
+| Intervention Definition | [Intervention Definition](#concepts-applications-typically-add) | Application |
+| Intervention Delivery | [Intervention Delivery](#concepts-applications-typically-add) | Application |
+| Exercise Definition | [Exercise Definition](#concepts-applications-typically-add) | Application |
+| Exercise Prescription | [Exercise Prescription](#concepts-applications-typically-add) | Application |
+| Home Exercise Program | [Home Exercise Program](#concepts-applications-typically-add) | Application |
+| Home Program Activity | [Home Program Activity](#concepts-applications-typically-add) | Application |
+| Patient Education | [Patient Education](#concepts-applications-typically-add) | Application |
+| Progress Evaluation | [Progress Evaluation](#concepts-applications-typically-add) | Application |
+| Adverse Event | [Adverse Event](../model/subjects/case/case/incident.md) | [Case](../model/subjects/case/case/README.md) |
+| Clinical Communication | [Clinical Communication](../model/subjects/document/evidence/communication.md) | [Evidence](../model/subjects/document/evidence/README.md) |
+| Discharge | [Discharge](#concepts-applications-typically-add) | Application |
+| Discharge Summary | [Discharge Summary](#concepts-applications-typically-add) | Application |
 | Coverage | [Coverage](../model/subjects/coverage/coverage/coverage.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
-| Therapy Charge | [Therapy Charge](../model/subjects/finance/invoice/charge.md) | [Therapy Charge](../model/subjects/finance/invoice/README.md) |
+| Therapy Charge | [Therapy Charge](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
 | Claim | [Claim](../model/subjects/coverage/coverage/claim.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
 | Claim Line | [Claim Line](../model/subjects/coverage/coverage/claim-line.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
 | Adjudication | [Adjudication](../model/subjects/coverage/coverage/claim-assessment.md) | [Coverage](../model/subjects/coverage/coverage/README.md) |
-| Patient Invoice | [Patient Invoice](../model/subjects/finance/invoice/invoice.md) | [Therapy Charge](../model/subjects/finance/invoice/README.md) |
-| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
+| Patient Invoice | [Patient Invoice](../model/subjects/finance/invoice/invoice.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
+| Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |
 
 ## Concepts applications typically add
 

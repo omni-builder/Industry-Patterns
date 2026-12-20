@@ -44,49 +44,33 @@ See [canonical roles](behavior/manufacturing.md#roles).
 
 Canonical concept: [Product](../model/subjects/product/product/product.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Product Version
 
 Canonical concept: [Product Version](../model/subjects/product/product/product-version.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Part
 
 Canonical concept: [Part](../model/subjects/production/bill-of-material/part.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Part Revision
 
 Canonical concept: [Product Version](../model/subjects/product/product/product-version.md) (as Part Revision).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Product Specification
 
 Canonical concept: [Product Specification](../model/subjects/production/bill-of-material/product-specification.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Bill of Material
 
 Canonical concept: [Bill of Material](../model/subjects/production/bill-of-material/bill-of-material.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### BOM Component
 
 Canonical concept: [Product Component](../model/subjects/product/product/product-component.md) (as BOM Component).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Engineering Change
 
 Canonical concept: [Engineering Change](../model/subjects/production/bill-of-material/engineering-change.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Process engineering concepts
 
@@ -94,31 +78,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Routing](../model/subjects/production/routing/routing.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Operation Definition
 
 Canonical concept: [Operation Definition](../model/subjects/production/routing/operation-definition.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Resource Requirement
 
 Canonical concept: [Requirement](../model/subjects/scheduling/demand/requirement.md) (as Resource Requirement).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Work Instruction
 
 Canonical concept: [Work Instruction](../model/subjects/work/work-effort/work-instruction.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Recipe or Process Parameter
 
 Canonical concept: [Recipe or Process Parameter](../model/subjects/production/routing/recipe-or-process-parameter.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Facility, capacity, and resources
 
@@ -126,31 +100,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Facility](../model/subjects/location/facility/facility.md) (as Manufacturing Facility).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Work Center
 
 Canonical concept: [Work Center](../model/subjects/production/work-center/work-center.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Machine Asset
 
 Canonical concept: [Equipment](../model/subjects/resource/equipment-model/equipment.md) (as Machine Asset).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Tool
 
 Canonical concept: [Equipment](../model/subjects/resource/equipment-model/equipment.md) (as Tool).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Capacity Plan
 
 Canonical concept: [Capacity Plan](../model/subjects/production/work-center/capacity-plan.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Demand, planning, and manufacturing orders
 
@@ -158,31 +122,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Demand](../model/subjects/scheduling/demand/demand.md) (as Manufacturing Requirement).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Production Schedule
 
 Canonical concept: [Schedule](../model/subjects/scheduling/appointment/schedule.md) (as Production Schedule).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Manufacturing Order
 
 Canonical concept: [Manufacturing Order](../model/subjects/production/manufacturing-order/manufacturing-order.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Work Order Operation
 
 Canonical concept: [Work Order Operation](../model/subjects/production/manufacturing-order/work-order-operation.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Material Requirement
 
 Canonical concept: [Material Requirement](../model/subjects/production/manufacturing-order/material-requirement.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Inventory and material control
 
@@ -190,31 +144,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Inventory Item](../model/subjects/resource/inventory-item/inventory-item.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Material Lot
 
 Canonical concept: [Material Lot](../model/subjects/resource/inventory-item/material-lot.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Inventory Transaction
 
 Canonical concept: [Inventory Transaction](../model/subjects/resource/inventory-item/inventory-transaction.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Material Reservation
 
 Canonical concept: [Reservation](../model/subjects/scheduling/reservation/reservation.md) (as Material Reservation).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Material Issue
 
 Canonical concept: [Inventory Transaction](../model/subjects/resource/inventory-item/inventory-transaction.md) (as Material Issue).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Production execution
 
@@ -222,43 +166,29 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Production Run](../model/subjects/production/production-run/production-run.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Operation Execution
 
 Canonical concept: [Operation Execution](../model/subjects/production/production-run/operation-execution.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Labor Entry
 
 Canonical concept: [Time Entry](../model/subjects/workforce/time-entry/time-entry.md) (as Labor Entry).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Machine Entry
 
 Canonical concept: [Usage Record](../model/subjects/measurement/usage-record/usage-record.md) (as Machine Entry).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Process Measurement
 
 Canonical concept: [Measurement](../model/subjects/measurement/measure/measurement.md) (as Process Measurement).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Production Output
 
 Canonical concept: [Production Output](../model/subjects/production/production-run/production-output.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Scrap and Rework
 
 Canonical concept: [Scrap and Rework](../model/subjects/production/production-run/scrap-and-rework.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Quality and traceability
 
@@ -266,37 +196,25 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Quality Plan](../model/subjects/quality/quality-plan/quality-plan.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Inspection
 
 Canonical concept: [Inspection](../model/subjects/quality/quality-plan/inspection.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Inspection Result
 
 Canonical concept: [Inspection Result](../model/subjects/quality/quality-plan/inspection-result.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Nonconformance
 
 Canonical concept: [Nonconformance](../model/subjects/quality/quality-plan/nonconformance.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Corrective Action
 
 Canonical concept: [Corrective Action](../model/subjects/quality/quality-plan/corrective-action.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Product Genealogy
 
 Canonical concept: [Product Genealogy](../model/subjects/production/production-run/product-genealogy.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Maintenance, deployment, and usage
 
@@ -304,25 +222,17 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Work Order](../model/subjects/work/work-effort/work-order.md) (as Maintenance Work Order).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Product Deployment
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Product Usage
 
 Canonical concept: [Usage Record](../model/subjects/measurement/usage-record/usage-record.md) (as Product Usage).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Warranty or Field Issue
 
 Canonical concept: [Case](../model/subjects/case/case/case.md) (as Warranty or Field Issue).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Relationship model
 
@@ -447,37 +357,37 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 |---|---|---|
 | Product | [Product](../model/subjects/product/product/product.md) | [Product](../model/subjects/product/product/README.md) |
 | Product Version | [Product Version](../model/subjects/product/product/product-version.md) | [Product](../model/subjects/product/product/README.md) |
-| Part | [Part](../model/subjects/production/bill-of-material/part.md) | [Product](../model/subjects/product/product/README.md) |
+| Part | [Part](../model/subjects/production/bill-of-material/part.md) | [Bill of Material](../model/subjects/production/bill-of-material/README.md) |
 | Part Revision | [Part Revision](../model/subjects/product/product/product-version.md) | [Product](../model/subjects/product/product/README.md) |
-| Product Specification | [Product Specification](../model/subjects/production/bill-of-material/product-specification.md) | [Product](../model/subjects/product/product/README.md) |
-| Bill of Material | [Bill of Material](../model/subjects/production/bill-of-material/bill-of-material.md) | [Product](../model/subjects/product/product/README.md) |
+| Product Specification | [Product Specification](../model/subjects/production/bill-of-material/product-specification.md) | [Bill of Material](../model/subjects/production/bill-of-material/README.md) |
+| Bill of Material | [Bill of Material](../model/subjects/production/bill-of-material/bill-of-material.md) | [Bill of Material](../model/subjects/production/bill-of-material/README.md) |
 | BOM Component | [BOM Component](../model/subjects/product/product/product-component.md) | [Product](../model/subjects/product/product/README.md) |
-| Engineering Change | [Engineering Change](../model/subjects/production/bill-of-material/engineering-change.md) | [Product](../model/subjects/product/product/README.md) |
+| Engineering Change | [Engineering Change](../model/subjects/production/bill-of-material/engineering-change.md) | [Bill of Material](../model/subjects/production/bill-of-material/README.md) |
 | Routing | [Routing](../model/subjects/production/routing/routing.md) | [Routing](../model/subjects/production/routing/README.md) |
 | Operation Definition | [Operation Definition](../model/subjects/production/routing/operation-definition.md) | [Routing](../model/subjects/production/routing/README.md) |
-| Resource Requirement | [Resource Requirement](../model/subjects/scheduling/demand/requirement.md) | [Routing](../model/subjects/production/routing/README.md) |
-| Work Instruction | [Work Instruction](../model/subjects/work/work-effort/work-instruction.md) | [Routing](../model/subjects/production/routing/README.md) |
+| Resource Requirement | [Resource Requirement](../model/subjects/scheduling/demand/requirement.md) | [Demand](../model/subjects/scheduling/demand/README.md) |
+| Work Instruction | [Work Instruction](../model/subjects/work/work-effort/work-instruction.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
 | Recipe or Process Parameter | [Recipe or Process Parameter](../model/subjects/production/routing/recipe-or-process-parameter.md) | [Routing](../model/subjects/production/routing/README.md) |
-| Manufacturing Facility | [Manufacturing Facility](../model/subjects/location/facility/facility.md) | [Manufacturing Facility](../model/subjects/location/facility/README.md) |
-| Work Center | [Work Center](../model/subjects/production/work-center/work-center.md) | [Manufacturing Facility](../model/subjects/location/facility/README.md) |
-| Machine Asset | [Machine Asset](../model/subjects/resource/equipment-model/equipment.md) | [Manufacturing Facility](../model/subjects/location/facility/README.md) |
-| Tool | [Tool](../model/subjects/resource/equipment-model/equipment.md) | [Manufacturing Facility](../model/subjects/location/facility/README.md) |
-| Capacity Plan | [Capacity Plan](../model/subjects/production/work-center/capacity-plan.md) | [Manufacturing Facility](../model/subjects/location/facility/README.md) |
-| Manufacturing Requirement | [Manufacturing Requirement](../model/subjects/scheduling/demand/demand.md) | [Manufacturing Requirement](../model/subjects/scheduling/demand/README.md) |
-| Production Schedule | [Production Schedule](../model/subjects/scheduling/appointment/schedule.md) | [Manufacturing Requirement](../model/subjects/scheduling/demand/README.md) |
-| Manufacturing Order | [Manufacturing Order](../model/subjects/production/manufacturing-order/manufacturing-order.md) | [Manufacturing Requirement](../model/subjects/scheduling/demand/README.md) |
-| Work Order Operation | [Work Order Operation](../model/subjects/production/manufacturing-order/work-order-operation.md) | [Manufacturing Requirement](../model/subjects/scheduling/demand/README.md) |
-| Material Requirement | [Material Requirement](../model/subjects/production/manufacturing-order/material-requirement.md) | [Manufacturing Requirement](../model/subjects/scheduling/demand/README.md) |
+| Manufacturing Facility | [Manufacturing Facility](../model/subjects/location/facility/facility.md) | [Facility](../model/subjects/location/facility/README.md) |
+| Work Center | [Work Center](../model/subjects/production/work-center/work-center.md) | [Work Center](../model/subjects/production/work-center/README.md) |
+| Machine Asset | [Machine Asset](../model/subjects/resource/equipment-model/equipment.md) | [Equipment Model](../model/subjects/resource/equipment-model/README.md) |
+| Tool | [Tool](../model/subjects/resource/equipment-model/equipment.md) | [Equipment Model](../model/subjects/resource/equipment-model/README.md) |
+| Capacity Plan | [Capacity Plan](../model/subjects/production/work-center/capacity-plan.md) | [Work Center](../model/subjects/production/work-center/README.md) |
+| Manufacturing Requirement | [Manufacturing Requirement](../model/subjects/scheduling/demand/demand.md) | [Demand](../model/subjects/scheduling/demand/README.md) |
+| Production Schedule | [Production Schedule](../model/subjects/scheduling/appointment/schedule.md) | [Appointment](../model/subjects/scheduling/appointment/README.md) |
+| Manufacturing Order | [Manufacturing Order](../model/subjects/production/manufacturing-order/manufacturing-order.md) | [Manufacturing Order](../model/subjects/production/manufacturing-order/README.md) |
+| Work Order Operation | [Work Order Operation](../model/subjects/production/manufacturing-order/work-order-operation.md) | [Manufacturing Order](../model/subjects/production/manufacturing-order/README.md) |
+| Material Requirement | [Material Requirement](../model/subjects/production/manufacturing-order/material-requirement.md) | [Manufacturing Order](../model/subjects/production/manufacturing-order/README.md) |
 | Inventory Item | [Inventory Item](../model/subjects/resource/inventory-item/inventory-item.md) | [Inventory Item](../model/subjects/resource/inventory-item/README.md) |
 | Material Lot | [Material Lot](../model/subjects/resource/inventory-item/material-lot.md) | [Inventory Item](../model/subjects/resource/inventory-item/README.md) |
 | Inventory Transaction | [Inventory Transaction](../model/subjects/resource/inventory-item/inventory-transaction.md) | [Inventory Item](../model/subjects/resource/inventory-item/README.md) |
-| Material Reservation | [Material Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Inventory Item](../model/subjects/resource/inventory-item/README.md) |
+| Material Reservation | [Material Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Reservation](../model/subjects/scheduling/reservation/README.md) |
 | Material Issue | [Material Issue](../model/subjects/resource/inventory-item/inventory-transaction.md) | [Inventory Item](../model/subjects/resource/inventory-item/README.md) |
 | Production Run | [Production Run](../model/subjects/production/production-run/production-run.md) | [Production Run](../model/subjects/production/production-run/README.md) |
 | Operation Execution | [Operation Execution](../model/subjects/production/production-run/operation-execution.md) | [Production Run](../model/subjects/production/production-run/README.md) |
-| Labor Entry | [Labor Entry](../model/subjects/workforce/time-entry/time-entry.md) | [Production Run](../model/subjects/production/production-run/README.md) |
-| Machine Entry | [Machine Entry](../model/subjects/measurement/usage-record/usage-record.md) | [Production Run](../model/subjects/production/production-run/README.md) |
-| Process Measurement | [Process Measurement](../model/subjects/measurement/measure/measurement.md) | [Production Run](../model/subjects/production/production-run/README.md) |
+| Labor Entry | [Labor Entry](../model/subjects/workforce/time-entry/time-entry.md) | [Time Entry](../model/subjects/workforce/time-entry/README.md) |
+| Machine Entry | [Machine Entry](../model/subjects/measurement/usage-record/usage-record.md) | [Usage Record](../model/subjects/measurement/usage-record/README.md) |
+| Process Measurement | [Process Measurement](../model/subjects/measurement/measure/measurement.md) | [Measure](../model/subjects/measurement/measure/README.md) |
 | Production Output | [Production Output](../model/subjects/production/production-run/production-output.md) | [Production Run](../model/subjects/production/production-run/README.md) |
 | Scrap and Rework | [Scrap and Rework](../model/subjects/production/production-run/scrap-and-rework.md) | [Production Run](../model/subjects/production/production-run/README.md) |
 | Quality Plan | [Quality Plan](../model/subjects/quality/quality-plan/quality-plan.md) | [Quality Plan](../model/subjects/quality/quality-plan/README.md) |
@@ -485,11 +395,11 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Inspection Result | [Inspection Result](../model/subjects/quality/quality-plan/inspection-result.md) | [Quality Plan](../model/subjects/quality/quality-plan/README.md) |
 | Nonconformance | [Nonconformance](../model/subjects/quality/quality-plan/nonconformance.md) | [Quality Plan](../model/subjects/quality/quality-plan/README.md) |
 | Corrective Action | [Corrective Action](../model/subjects/quality/quality-plan/corrective-action.md) | [Quality Plan](../model/subjects/quality/quality-plan/README.md) |
-| Product Genealogy | [Product Genealogy](../model/subjects/production/production-run/product-genealogy.md) | [Quality Plan](../model/subjects/quality/quality-plan/README.md) |
-| Maintenance Work Order | [Maintenance Work Order](../model/subjects/work/work-effort/work-order.md) | [Maintenance Work Order](../model/subjects/work/work-effort/README.md) |
-| Product Deployment | [Product Deployment](#concepts-applications-typically-add) | [Maintenance Work Order](../model/subjects/work/work-effort/README.md) |
-| Product Usage | [Product Usage](../model/subjects/measurement/usage-record/usage-record.md) | [Maintenance Work Order](../model/subjects/work/work-effort/README.md) |
-| Warranty or Field Issue | [Warranty or Field Issue](../model/subjects/case/case/case.md) | [Maintenance Work Order](../model/subjects/work/work-effort/README.md) |
+| Product Genealogy | [Product Genealogy](../model/subjects/production/production-run/product-genealogy.md) | [Production Run](../model/subjects/production/production-run/README.md) |
+| Maintenance Work Order | [Maintenance Work Order](../model/subjects/work/work-effort/work-order.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
+| Product Deployment | [Product Deployment](#concepts-applications-typically-add) | Application |
+| Product Usage | [Product Usage](../model/subjects/measurement/usage-record/usage-record.md) | [Usage Record](../model/subjects/measurement/usage-record/README.md) |
+| Warranty or Field Issue | [Warranty or Field Issue](../model/subjects/case/case/case.md) | [Case](../model/subjects/case/case/README.md) |
 
 ## Concepts applications typically add
 

@@ -44,37 +44,25 @@ See [canonical actors and roles](behavior/telecommunications.md#actors-and-roles
 
 Canonical concept: [Product](../model/subjects/product/product/product.md) (as Telecommunications Product).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Product Version
 
 Canonical concept: [Product Version](../model/subjects/product/product/product-version.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Product Offering
 
 Canonical concept: [Offering](../model/subjects/product/offering/offering.md) (as Product Offering).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Product Component
 
 Canonical concept: [Product Component](../model/subjects/product/product/product-component.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Service Specification
 
 Canonical concept: [Service Specification](../model/subjects/network/service-specification/service-specification.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Resource Specification
 
 Canonical concept: [Resource Specification](../model/subjects/network/service-specification/resource-specification.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Customer, account, agreement, and subscription
 
@@ -82,31 +70,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Customer Account](../model/subjects/party/customer-account/customer-account.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Billing Account
 
 Canonical concept: [Billing Account](../model/subjects/finance/invoice/billing-account.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Customer Agreement
 
 Canonical concept: [Agreement](../model/subjects/agreement/agreement/agreement.md) (as Customer Agreement).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Subscription
 
 Canonical concept: [Subscription](../model/subjects/agreement/agreement/subscription.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Subscription Party
 
 Canonical concept: [Agreement Role](../model/subjects/agreement/agreement/agreement-role.md) (as Subscription Party).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Qualification and availability
 
@@ -114,31 +92,21 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Service Request](../model/subjects/request/request/service-request.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Service Location
 
 Canonical concept: [Site](../model/subjects/location/site/site.md) (as Service Location).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Service Qualification
 
 Canonical concept: [Service Qualification](../model/subjects/network/service-qualification/service-qualification.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Qualification Result
 
 Canonical concept: [Qualification Result](../model/subjects/network/service-qualification/qualification-result.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Serviceability Rule
 
 Canonical concept: [Serviceability Rule](../model/subjects/network/service-qualification/serviceability-rule.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Quote, order, and decomposition
 
@@ -146,37 +114,25 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Quote](../model/subjects/request/quote/quote.md) (as Telecommunications Quote).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Product Order
 
 Canonical concept: [Order](../model/subjects/request/order/order.md) (as Product Order).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Product Order Item
 
 Canonical concept: [Order Line](../model/subjects/request/order/order-line.md) (as Product Order Item).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Service Order
 
 Canonical concept: [Service Order](../model/subjects/network/service-order/service-order.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Service Order Item
 
 Canonical concept: [Service Order Item](../model/subjects/network/service-order/service-order-item.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Resource Order
 
 Canonical concept: [Resource Order](../model/subjects/network/service-order/resource-order.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Service and network inventory
 
@@ -184,55 +140,37 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Service Instance](../model/subjects/network/service-instance/service-instance.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Service Characteristic
 
 Canonical concept: [Service Characteristic](../model/subjects/network/service-instance/service-characteristic.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Network Resource
 
 Canonical concept: [Network Resource](../model/subjects/network/service-instance/network-resource.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Network Component
 
 Canonical concept: [Network Component](../model/subjects/network/service-instance/network-component.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Network Endpoint
 
 Canonical concept: [Network Endpoint](../model/subjects/network/service-instance/network-endpoint.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Circuit
 
 Canonical concept: [Circuit](../model/subjects/network/service-instance/circuit.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Network Connection
 
 Canonical concept: [Network Connection](../model/subjects/network/service-instance/network-connection.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Service-Resource Assignment
 
 Canonical concept: [Service-Resource Assignment](../model/subjects/network/service-instance/service-resource-assignment.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Communication Identifier
 
 Canonical concept: [Communication Identifier](../model/subjects/network/service-instance/communication-identifier.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Provisioning, activation, and field work
 
@@ -240,37 +178,25 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Reservation](../model/subjects/scheduling/reservation/reservation.md) (as Resource Reservation).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Provisioning Task
 
 Canonical concept: [Work Effort](../model/subjects/work/work-effort/work-effort.md) (as Provisioning Task).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Field Work Order
 
 Canonical concept: [Work Order](../model/subjects/work/work-effort/work-order.md) (as Field Work Order).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Service Configuration
 
 Canonical concept: [Service Configuration](../model/subjects/network/service-activation/service-configuration.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Activation Test
 
 Canonical concept: [Activation Test](../model/subjects/network/service-activation/activation-test.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Service Activation
 
 Canonical concept: [Service Activation](../model/subjects/network/service-activation/service-activation.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Assurance and performance
 
@@ -278,37 +204,25 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Case](../model/subjects/case/case/case.md) (as Trouble Ticket).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Alarm
 
 Canonical concept: [Alarm](../model/subjects/network/outage/alarm.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Service Impact
 
 Canonical concept: [Service Impact](../model/subjects/network/outage/service-impact.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Performance Measurement
 
 Canonical concept: [Measurement](../model/subjects/measurement/measure/measurement.md) (as Performance Measurement).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Service Level Agreement
 
 Canonical concept: [Service Level Agreement](../model/subjects/agreement/agreement/service-level-agreement.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Outage
 
 Canonical concept: [Outage](../model/subjects/network/outage/outage.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Usage, mediation, rating, and billing
 
@@ -316,49 +230,33 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Usage Record](../model/subjects/measurement/usage-record/usage-record.md) (as Usage Event).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Mediation Record
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Rating Rule
 
 Canonical concept: [Price Rule](../model/subjects/product/offering/price-rule.md) (as Rating Rule).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Rated Usage
 
 Canonical concept: [Charge](../model/subjects/finance/invoice/charge.md) (as Rated Usage).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Allowance or Bucket
 
 Canonical concept: [Allowance or Bucket](../model/subjects/agreement/agreement/allowance-or-bucket.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Charge
 
 Canonical concept: [Charge](../model/subjects/finance/invoice/charge.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Invoice
 
 Canonical concept: [Invoice](../model/subjects/finance/invoice/invoice.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Payment and Adjustment
 
 Canonical concept: [Adjustment](../model/subjects/finance/invoice/adjustment.md) (as Payment and Adjustment).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Partners, interconnect, and settlement
 
@@ -366,25 +264,17 @@ The canonical page contains the definition, logical attributes, rules, and sourc
 
 Canonical concept: [Interconnect Agreement](../model/subjects/network/interconnect-agreement/interconnect-agreement.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Partner Service
 
 Canonical concept: [Partner Service](../model/subjects/network/interconnect-agreement/partner-service.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Partner Usage
 
 Canonical concept: [Partner Usage](../model/subjects/network/interconnect-agreement/partner-usage.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Settlement
 
 Canonical concept: [Settlement](../model/subjects/finance/payment/settlement.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Relationship model
 
@@ -517,28 +407,28 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 
 | Source term | Canonical concept | ABE |
 |---|---|---|
-| Telecommunications Product | [Telecommunications Product](../model/subjects/product/product/product.md) | [Telecommunications Product](../model/subjects/product/product/README.md) |
-| Product Version | [Product Version](../model/subjects/product/product/product-version.md) | [Telecommunications Product](../model/subjects/product/product/README.md) |
-| Product Offering | [Product Offering](../model/subjects/product/offering/offering.md) | [Telecommunications Product](../model/subjects/product/product/README.md) |
-| Product Component | [Product Component](../model/subjects/product/product/product-component.md) | [Telecommunications Product](../model/subjects/product/product/README.md) |
-| Service Specification | [Service Specification](../model/subjects/network/service-specification/service-specification.md) | [Telecommunications Product](../model/subjects/product/product/README.md) |
-| Resource Specification | [Resource Specification](../model/subjects/network/service-specification/resource-specification.md) | [Telecommunications Product](../model/subjects/product/product/README.md) |
+| Telecommunications Product | [Telecommunications Product](../model/subjects/product/product/product.md) | [Product](../model/subjects/product/product/README.md) |
+| Product Version | [Product Version](../model/subjects/product/product/product-version.md) | [Product](../model/subjects/product/product/README.md) |
+| Product Offering | [Product Offering](../model/subjects/product/offering/offering.md) | [Offering](../model/subjects/product/offering/README.md) |
+| Product Component | [Product Component](../model/subjects/product/product/product-component.md) | [Product](../model/subjects/product/product/README.md) |
+| Service Specification | [Service Specification](../model/subjects/network/service-specification/service-specification.md) | [Service Specification](../model/subjects/network/service-specification/README.md) |
+| Resource Specification | [Resource Specification](../model/subjects/network/service-specification/resource-specification.md) | [Service Specification](../model/subjects/network/service-specification/README.md) |
 | Customer Account | [Customer Account](../model/subjects/party/customer-account/customer-account.md) | [Customer Account](../model/subjects/party/customer-account/README.md) |
-| Billing Account | [Billing Account](../model/subjects/finance/invoice/billing-account.md) | [Customer Account](../model/subjects/party/customer-account/README.md) |
-| Customer Agreement | [Customer Agreement](../model/subjects/agreement/agreement/agreement.md) | [Customer Account](../model/subjects/party/customer-account/README.md) |
-| Subscription | [Subscription](../model/subjects/agreement/agreement/subscription.md) | [Customer Account](../model/subjects/party/customer-account/README.md) |
-| Subscription Party | [Subscription Party](../model/subjects/agreement/agreement/agreement-role.md) | [Customer Account](../model/subjects/party/customer-account/README.md) |
-| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Service Request](../model/subjects/request/request/README.md) |
-| Service Location | [Service Location](../model/subjects/location/site/site.md) | [Service Request](../model/subjects/request/request/README.md) |
-| Service Qualification | [Service Qualification](../model/subjects/network/service-qualification/service-qualification.md) | [Service Request](../model/subjects/request/request/README.md) |
-| Qualification Result | [Qualification Result](../model/subjects/network/service-qualification/qualification-result.md) | [Service Request](../model/subjects/request/request/README.md) |
-| Serviceability Rule | [Serviceability Rule](../model/subjects/network/service-qualification/serviceability-rule.md) | [Service Request](../model/subjects/request/request/README.md) |
-| Telecommunications Quote | [Telecommunications Quote](../model/subjects/request/quote/quote.md) | [Telecommunications Quote](../model/subjects/request/quote/README.md) |
-| Product Order | [Product Order](../model/subjects/request/order/order.md) | [Telecommunications Quote](../model/subjects/request/quote/README.md) |
-| Product Order Item | [Product Order Item](../model/subjects/request/order/order-line.md) | [Telecommunications Quote](../model/subjects/request/quote/README.md) |
-| Service Order | [Service Order](../model/subjects/network/service-order/service-order.md) | [Telecommunications Quote](../model/subjects/request/quote/README.md) |
-| Service Order Item | [Service Order Item](../model/subjects/network/service-order/service-order-item.md) | [Telecommunications Quote](../model/subjects/request/quote/README.md) |
-| Resource Order | [Resource Order](../model/subjects/network/service-order/resource-order.md) | [Telecommunications Quote](../model/subjects/request/quote/README.md) |
+| Billing Account | [Billing Account](../model/subjects/finance/invoice/billing-account.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
+| Customer Agreement | [Customer Agreement](../model/subjects/agreement/agreement/agreement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
+| Subscription | [Subscription](../model/subjects/agreement/agreement/subscription.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
+| Subscription Party | [Subscription Party](../model/subjects/agreement/agreement/agreement-role.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
+| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Request](../model/subjects/request/request/README.md) |
+| Service Location | [Service Location](../model/subjects/location/site/site.md) | [Site](../model/subjects/location/site/README.md) |
+| Service Qualification | [Service Qualification](../model/subjects/network/service-qualification/service-qualification.md) | [Service Qualification](../model/subjects/network/service-qualification/README.md) |
+| Qualification Result | [Qualification Result](../model/subjects/network/service-qualification/qualification-result.md) | [Service Qualification](../model/subjects/network/service-qualification/README.md) |
+| Serviceability Rule | [Serviceability Rule](../model/subjects/network/service-qualification/serviceability-rule.md) | [Service Qualification](../model/subjects/network/service-qualification/README.md) |
+| Telecommunications Quote | [Telecommunications Quote](../model/subjects/request/quote/quote.md) | [Quote](../model/subjects/request/quote/README.md) |
+| Product Order | [Product Order](../model/subjects/request/order/order.md) | [Order](../model/subjects/request/order/README.md) |
+| Product Order Item | [Product Order Item](../model/subjects/request/order/order-line.md) | [Order](../model/subjects/request/order/README.md) |
+| Service Order | [Service Order](../model/subjects/network/service-order/service-order.md) | [Service Order](../model/subjects/network/service-order/README.md) |
+| Service Order Item | [Service Order Item](../model/subjects/network/service-order/service-order-item.md) | [Service Order](../model/subjects/network/service-order/README.md) |
+| Resource Order | [Resource Order](../model/subjects/network/service-order/resource-order.md) | [Service Order](../model/subjects/network/service-order/README.md) |
 | Service Instance | [Service Instance](../model/subjects/network/service-instance/service-instance.md) | [Service Instance](../model/subjects/network/service-instance/README.md) |
 | Service Characteristic | [Service Characteristic](../model/subjects/network/service-instance/service-characteristic.md) | [Service Instance](../model/subjects/network/service-instance/README.md) |
 | Network Resource | [Network Resource](../model/subjects/network/service-instance/network-resource.md) | [Service Instance](../model/subjects/network/service-instance/README.md) |
@@ -548,30 +438,30 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Network Connection | [Network Connection](../model/subjects/network/service-instance/network-connection.md) | [Service Instance](../model/subjects/network/service-instance/README.md) |
 | Service-Resource Assignment | [Service-Resource Assignment](../model/subjects/network/service-instance/service-resource-assignment.md) | [Service Instance](../model/subjects/network/service-instance/README.md) |
 | Communication Identifier | [Communication Identifier](../model/subjects/network/service-instance/communication-identifier.md) | [Service Instance](../model/subjects/network/service-instance/README.md) |
-| Resource Reservation | [Resource Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Resource Reservation](../model/subjects/scheduling/reservation/README.md) |
-| Provisioning Task | [Provisioning Task](../model/subjects/work/work-effort/work-effort.md) | [Resource Reservation](../model/subjects/scheduling/reservation/README.md) |
-| Field Work Order | [Field Work Order](../model/subjects/work/work-effort/work-order.md) | [Resource Reservation](../model/subjects/scheduling/reservation/README.md) |
-| Service Configuration | [Service Configuration](../model/subjects/network/service-activation/service-configuration.md) | [Resource Reservation](../model/subjects/scheduling/reservation/README.md) |
-| Activation Test | [Activation Test](../model/subjects/network/service-activation/activation-test.md) | [Resource Reservation](../model/subjects/scheduling/reservation/README.md) |
-| Service Activation | [Service Activation](../model/subjects/network/service-activation/service-activation.md) | [Resource Reservation](../model/subjects/scheduling/reservation/README.md) |
-| Trouble Ticket | [Trouble Ticket](../model/subjects/case/case/case.md) | [Trouble Ticket](../model/subjects/case/case/README.md) |
-| Alarm | [Alarm](../model/subjects/network/outage/alarm.md) | [Trouble Ticket](../model/subjects/case/case/README.md) |
-| Service Impact | [Service Impact](../model/subjects/network/outage/service-impact.md) | [Trouble Ticket](../model/subjects/case/case/README.md) |
-| Performance Measurement | [Performance Measurement](../model/subjects/measurement/measure/measurement.md) | [Trouble Ticket](../model/subjects/case/case/README.md) |
-| Service Level Agreement | [Service Level Agreement](../model/subjects/agreement/agreement/service-level-agreement.md) | [Trouble Ticket](../model/subjects/case/case/README.md) |
-| Outage | [Outage](../model/subjects/network/outage/outage.md) | [Trouble Ticket](../model/subjects/case/case/README.md) |
-| Usage Event | [Usage Event](../model/subjects/measurement/usage-record/usage-record.md) | [Usage Event](../model/subjects/measurement/usage-record/README.md) |
-| Mediation Record | [Mediation Record](#concepts-applications-typically-add) | [Usage Event](../model/subjects/measurement/usage-record/README.md) |
-| Rating Rule | [Rating Rule](../model/subjects/product/offering/price-rule.md) | [Usage Event](../model/subjects/measurement/usage-record/README.md) |
-| Rated Usage | [Rated Usage](../model/subjects/finance/invoice/charge.md) | [Usage Event](../model/subjects/measurement/usage-record/README.md) |
-| Allowance or Bucket | [Allowance or Bucket](../model/subjects/agreement/agreement/allowance-or-bucket.md) | [Usage Event](../model/subjects/measurement/usage-record/README.md) |
-| Charge | [Charge](../model/subjects/finance/invoice/charge.md) | [Usage Event](../model/subjects/measurement/usage-record/README.md) |
+| Resource Reservation | [Resource Reservation](../model/subjects/scheduling/reservation/reservation.md) | [Reservation](../model/subjects/scheduling/reservation/README.md) |
+| Provisioning Task | [Provisioning Task](../model/subjects/work/work-effort/work-effort.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
+| Field Work Order | [Field Work Order](../model/subjects/work/work-effort/work-order.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
+| Service Configuration | [Service Configuration](../model/subjects/network/service-activation/service-configuration.md) | [Service Activation](../model/subjects/network/service-activation/README.md) |
+| Activation Test | [Activation Test](../model/subjects/network/service-activation/activation-test.md) | [Service Activation](../model/subjects/network/service-activation/README.md) |
+| Service Activation | [Service Activation](../model/subjects/network/service-activation/service-activation.md) | [Service Activation](../model/subjects/network/service-activation/README.md) |
+| Trouble Ticket | [Trouble Ticket](../model/subjects/case/case/case.md) | [Case](../model/subjects/case/case/README.md) |
+| Alarm | [Alarm](../model/subjects/network/outage/alarm.md) | [Outage](../model/subjects/network/outage/README.md) |
+| Service Impact | [Service Impact](../model/subjects/network/outage/service-impact.md) | [Outage](../model/subjects/network/outage/README.md) |
+| Performance Measurement | [Performance Measurement](../model/subjects/measurement/measure/measurement.md) | [Measure](../model/subjects/measurement/measure/README.md) |
+| Service Level Agreement | [Service Level Agreement](../model/subjects/agreement/agreement/service-level-agreement.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
+| Outage | [Outage](../model/subjects/network/outage/outage.md) | [Outage](../model/subjects/network/outage/README.md) |
+| Usage Event | [Usage Event](../model/subjects/measurement/usage-record/usage-record.md) | [Usage Record](../model/subjects/measurement/usage-record/README.md) |
+| Mediation Record | [Mediation Record](#concepts-applications-typically-add) | Application |
+| Rating Rule | [Rating Rule](../model/subjects/product/offering/price-rule.md) | [Offering](../model/subjects/product/offering/README.md) |
+| Rated Usage | [Rated Usage](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
+| Allowance or Bucket | [Allowance or Bucket](../model/subjects/agreement/agreement/allowance-or-bucket.md) | [Agreement](../model/subjects/agreement/agreement/README.md) |
+| Charge | [Charge](../model/subjects/finance/invoice/charge.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
 | Invoice | [Invoice](../model/subjects/finance/invoice/invoice.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
-| Payment and Adjustment | [Payment and Adjustment](../model/subjects/finance/invoice/adjustment.md) | [Usage Event](../model/subjects/measurement/usage-record/README.md) |
+| Payment and Adjustment | [Payment and Adjustment](../model/subjects/finance/invoice/adjustment.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
 | Interconnect Agreement | [Interconnect Agreement](../model/subjects/network/interconnect-agreement/interconnect-agreement.md) | [Interconnect Agreement](../model/subjects/network/interconnect-agreement/README.md) |
 | Partner Service | [Partner Service](../model/subjects/network/interconnect-agreement/partner-service.md) | [Interconnect Agreement](../model/subjects/network/interconnect-agreement/README.md) |
 | Partner Usage | [Partner Usage](../model/subjects/network/interconnect-agreement/partner-usage.md) | [Interconnect Agreement](../model/subjects/network/interconnect-agreement/README.md) |
-| Settlement | [Settlement](../model/subjects/finance/payment/settlement.md) | [Interconnect Agreement](../model/subjects/network/interconnect-agreement/README.md) |
+| Settlement | [Settlement](../model/subjects/finance/payment/settlement.md) | [Payment](../model/subjects/finance/payment/README.md) |
 
 ## Concepts applications typically add
 

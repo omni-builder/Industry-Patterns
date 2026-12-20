@@ -40,67 +40,45 @@ Examples include physical therapy visits, chiropractic treatment, lawn mowing, s
 
 Canonical concept: [Service](../model/subjects/product/product/service.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Service Request
 
 Canonical concept: [Service Request](../model/subjects/request/request/service-request.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Service Plan
 
 Canonical concept: [Service Plan](../model/subjects/request/request/service-plan.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Demand
 
 Canonical concept: [Demand](../model/subjects/scheduling/demand/demand.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Resource
 
 Canonical concept: [Resource](../model/subjects/resource/resource/resource.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Requirement
 
 Canonical concept: [Requirement](../model/subjects/scheduling/demand/requirement.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Capability
 
 Canonical concept: [Resource Capability](../model/subjects/resource/resource/resource-capability.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Availability
 
 Canonical concept: [Availability](../model/subjects/resource/resource/availability.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ### Constraint
 
 Canonical concept: [Constraint](../model/subjects/scheduling/demand/constraint.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Assignment
 
 Canonical concept: [Assignment](../model/subjects/work/work-effort/assignment.md).
 
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
-
 ### Service Event
 
 Canonical concept: [Service Event](../model/subjects/work/service-event/service-event.md).
-
-The canonical page contains the definition, logical attributes, rules, and source-specific detail.
 
 ## Recurring service
 
@@ -357,13 +335,13 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Source term | Canonical concept | ABE |
 |---|---|---|
 | Service | [Service](../model/subjects/product/product/service.md) | [Product](../model/subjects/product/product/README.md) |
-| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Service Request](../model/subjects/request/request/README.md) |
-| Service Plan | [Service Plan](../model/subjects/request/request/service-plan.md) | [Service Plan](../model/subjects/request/request/README.md) |
+| Service Request | [Service Request](../model/subjects/request/request/service-request.md) | [Request](../model/subjects/request/request/README.md) |
+| Service Plan | [Service Plan](../model/subjects/request/request/service-plan.md) | [Request](../model/subjects/request/request/README.md) |
 | Demand | [Demand](../model/subjects/scheduling/demand/demand.md) | [Demand](../model/subjects/scheduling/demand/README.md) |
 | Resource | [Resource](../model/subjects/resource/resource/resource.md) | [Resource](../model/subjects/resource/resource/README.md) |
 | Requirement | [Requirement](../model/subjects/scheduling/demand/requirement.md) | [Demand](../model/subjects/scheduling/demand/README.md) |
 | Capability | [Resource Capability](../model/subjects/resource/resource/resource-capability.md) | [Resource](../model/subjects/resource/resource/README.md) |
 | Availability | [Availability](../model/subjects/resource/resource/availability.md) | [Resource](../model/subjects/resource/resource/README.md) |
 | Constraint | [Constraint](../model/subjects/scheduling/demand/constraint.md) | [Demand](../model/subjects/scheduling/demand/README.md) |
-| Assignment | [Assignment](../model/subjects/work/work-effort/assignment.md) | [Assignment](../model/subjects/work/work-effort/README.md) |
+| Assignment | [Assignment](../model/subjects/work/work-effort/assignment.md) | [Work Effort](../model/subjects/work/work-effort/README.md) |
 | Service Event | [Service Event](../model/subjects/work/service-event/service-event.md) | [Service Event](../model/subjects/work/service-event/README.md) |
