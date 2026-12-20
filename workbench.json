@@ -8,5 +8,9 @@
   "landing": "workbench/views/home.md",
   "exclude": [
     "node_modules"
-  ]
+  ],
+  "access": {
+    "remoteSignedIn": "viewer",
+    "remoteAnonymous": "viewer"
+  }
 }

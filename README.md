@@ -34,7 +34,7 @@ See [repository responsibilities and migration details](docs/repository-structur
 Open this folder as a workspace in the MDE Workbench. Its navigator has three tabs: **Catalog** (the industry and modeling patterns), **Model** (every subject by name, with its entities and requirements) and **Reference** (docs, reference models, tools). The home page and the Industry patterns, Modeling patterns, The model and Docs folders open custom views that list their pages with a line on each; the Types, Tags and Graph pages group every page by its type.
 
 - [navigation.yaml](navigation.yaml): the navigator.
-- [workbench.json](workbench.json): which folder opens which custom view, and the home page.
+- [workbench.json](workbench.json): which folder opens which custom view, the home page, and who may use it from another machine: anyone may read, signed in or not; changing settings or adding notes needs an admin or someone the Access settings name.
 - [workbench.config.json](workbench.config.json): the workspace's settings: front matter hidden, the review plugin off (so no Project view and no Review panel; its scopes for the catalog's folders stay, for when it is turned on), no application to run, types described by [workbench/types](workbench/types/).
 - [workbench/views](workbench/views/): the custom views, Markdown with `{{list:<type>}}` directives.
 
