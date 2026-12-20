@@ -21,6 +21,13 @@ Examples: Organization employs Person; Organization owns Organization; Agent rep
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#party-relationship) | Party Relationship |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Party Relationship | relates from | [Party Role](party-role.md) | M:1 | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+| Party Relationship | relates to | [Party Role](party-role.md) | M:1 | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+
 ## Operations
 
 - relate

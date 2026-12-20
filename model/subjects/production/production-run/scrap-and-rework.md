@@ -21,6 +21,13 @@ Logical attributes: Scrap or Rework Identifier; Type (Scrap or Rework); Quantity
 |---|---|
 | [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#scrap-and-rework) | Scrap and Rework |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Nonconformance](../../quality/quality-plan/nonconformance.md) | results in | Scrap and Rework | 1:0..M | [manufacturing](../../../../industry-patterns/manufacturing.md) |
+| Scrap and Rework | applies to | [Production Output](production-output.md) | M:1 | [manufacturing](../../../../industry-patterns/manufacturing.md) |
+
 ## Operations
 
 - record-scrap

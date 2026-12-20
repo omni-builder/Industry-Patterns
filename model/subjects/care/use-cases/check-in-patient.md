@@ -37,7 +37,7 @@ Check-in is the last point to catch a wrong Patient, a terminated coverage, an e
 2. Staff confirm coverage is still verified for today and nothing has changed; if the last verification is too old, it is repeated ([Health Coverage.verify](../../coverage/coverage/health-coverage.md#operations)). *Rules:* [Eligibility Verification](../../coverage/coverage/eligibility-verification.md#integrity-rules) rule 1; [coverage-must-be-effective-on-service-date](../rules/coverage-must-be-effective-on-service-date.md).
 3. Staff confirm prerequisites for the visit: referral and authorization for the service and date, and for therapy the remaining authorized visits. *Rules:* [Prior Authorization](../../case/decision/prior-authorization.md#integrity-rules) rule 3; [Referral](../care-plan/referral.md#integrity-rules) rule 2.
 4. Staff obtain the signatures due: consent to treat, notice-of-privacy-practices acknowledgment at the first visit, financial responsibility and assignment of benefits, and an ABN when a Medicare service is expected not to be covered ([Consent.record-decision](../../information/consent/consent.md#operations)).
-5. Staff collect the copayment (and any prior balance under the collection policy) and give a receipt; the [Payment](../../finance/payment/payment.md) is allocated to today's visit.
+5. Staff collect the copayment (and any prior balance under the collection policy) and give a receipt; the payment is recorded and allocated to today's visit — [Payment.receive](../../finance/payment/payment.md#operations); [Payment.allocate](../../finance/payment/payment.md#operations) ([Payment](../../finance/payment/payment.md#integrity-rules) rules 1–2).
 6. Staff record the arrival ([Appointment.check-in](../../scheduling/appointment/appointment.md#operations)) and the Encounter or Therapy Visit starts when the Provider begins ([Encounter.start](../encounter/encounter.md#operations)).
 
 ## Alternatives / Conditions
@@ -68,7 +68,7 @@ The Appointment and the Encounter are linked; the copayment is on the account fo
 
 ## Invoked Entity Operations
 
-[Health Coverage.verify](../../coverage/coverage/health-coverage.md#operations); [Consent.record-decision](../../information/consent/consent.md#operations); [Appointment.check-in](../../scheduling/appointment/appointment.md#operations); [Encounter.start](../encounter/encounter.md#operations)
+[Health Coverage.verify](../../coverage/coverage/health-coverage.md#operations); [Consent.record-decision](../../information/consent/consent.md#operations); [Appointment.check-in](../../scheduling/appointment/appointment.md#operations); [Encounter.start](../encounter/encounter.md#operations); [Payment.receive](../../finance/payment/payment.md#operations); [Payment.allocate](../../finance/payment/payment.md#operations)
 
 ## Role definitions
 

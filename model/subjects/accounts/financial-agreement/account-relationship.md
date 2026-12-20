@@ -19,6 +19,13 @@ Logical attributes: Relationship Identifier; Relationship Type; Status; Effectiv
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#account-relationship) | Account Relationship |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Account Relationship | relates from | [Account](account.md) | M:1 | [financial-services](../../../../industry-patterns/financial-services.md) |
+| Account Relationship | relates to | [Account](account.md) | M:1 | [financial-services](../../../../industry-patterns/financial-services.md) |
+
 ## Integrity rules
 
 1. Relationships are effective-dated; a parent/subaccount hierarchy has no cycles.

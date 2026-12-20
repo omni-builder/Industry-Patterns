@@ -13,4 +13,4 @@ The validator checks the [manifest](../../model/model.json) against canonical fi
 
 It also checks the [requirements registry](../../model/requirements.json): unique paths, domain ownership, requirement type and title, inventory completeness, and use-case operation references. Local inline Markdown links, reference-link destinations, and heading fragments are checked across repository Markdown pages, including discovery indexes, docs, domain requirements, and tools. Fenced code examples, installed dependencies, Git internals, and generated `output/` directories are excluded. External URLs are not fetched. A nonzero exit code indicates a structural or local-link failure.
 
-The 104 relationship expressions marked `review` are preserved semantic questions. Passing validation does not resolve their business meaning or certify cardinalities. See the [integration review](../../model/integration-review.md).
+Relationship expressions marked `review` are preserved semantic questions. Passing validation does not resolve their business meaning or certify cardinalities. See the [integration review](../../model/integration-review.md).

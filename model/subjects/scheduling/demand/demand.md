@@ -41,7 +41,7 @@ The scheduler should not depend on how the Demand was created.
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| Manufacturing Requirement | produces | [Manufacturing Order](../../production/manufacturing-order/manufacturing-order.md) | 1:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |
+| Manufacturing Requirement | produces | [Manufacturing Order](../../production/manufacturing-order/manufacturing-order.md) | M:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |
 | [Supply Pegging](../../production/planned-order/supply-pegging.md) | pegs demand | Manufacturing Requirement | M:1 | [manufacturing](../../../../industry-patterns/manufacturing.md) |
 
 ## Lifecycle

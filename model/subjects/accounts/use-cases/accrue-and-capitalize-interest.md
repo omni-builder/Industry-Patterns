@@ -38,7 +38,7 @@ A savings account paying 3.00% on Actual/365, credited and compounded monthly. A
 3. Post the day's accrual to the accrued interest Ledger Accounts: [Journal Entry.post](../../accounting/journal-entry/journal-entry.md#operations).
 4. On the interest posting date, round the period's accrued total by the rounding rule and pay it: credit a deposit account, or bill it on the loan's next installment: [Interest Accrual.post](../financial-instruction/interest-accrual.md#operations); [Financial Transaction.book](../financial-instruction/financial-transaction.md#operations).
 5. On a capitalization date the agreement allows, add the unpaid accrued interest to principal: [Interest Accrual.capitalize](../financial-instruction/interest-accrual.md#operations). Enforces Interest Accrual rule 4.
-6. Show the interest paid or charged, and the rate, on the next statement ([Statement](../financial-agreement/statement.md)).
+6. Show the interest paid or charged, and the rate, on the next statement ([Statement.generate](../financial-agreement/statement.md#operations)).
 
 ## Alternatives / Conditions
 
@@ -66,4 +66,4 @@ The accrued interest Ledger Account equals the sum of unposted accruals on the A
 
 ## Invoked Entity Operations
 
-[Interest Accrual.accrue](../financial-instruction/interest-accrual.md#operations); [Interest Accrual.post](../financial-instruction/interest-accrual.md#operations); [Interest Accrual.capitalize](../financial-instruction/interest-accrual.md#operations); [Interest Accrual.adjust](../financial-instruction/interest-accrual.md#operations); [Interest Accrual.reverse](../financial-instruction/interest-accrual.md#operations); [Journal Entry.post](../../accounting/journal-entry/journal-entry.md#operations); [Financial Transaction.book](../financial-instruction/financial-transaction.md#operations)
+[Interest Accrual.accrue](../financial-instruction/interest-accrual.md#operations); [Interest Accrual.post](../financial-instruction/interest-accrual.md#operations); [Interest Accrual.capitalize](../financial-instruction/interest-accrual.md#operations); [Interest Accrual.adjust](../financial-instruction/interest-accrual.md#operations); [Interest Accrual.reverse](../financial-instruction/interest-accrual.md#operations); [Journal Entry.post](../../accounting/journal-entry/journal-entry.md#operations); [Financial Transaction.book](../financial-instruction/financial-transaction.md#operations); [Statement.generate](../financial-agreement/statement.md#operations)

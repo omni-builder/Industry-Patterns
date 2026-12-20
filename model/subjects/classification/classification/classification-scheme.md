@@ -7,17 +7,24 @@ title: "Classification Scheme"
 
 Subject: [Classification](../README.md). ABE: [Classification](README.md).
 
+Also known as: Code System (Health Care).
+
 ## Definition and detail
 
 A governed vocabulary or taxonomy.
 
 Logical attributes: Scheme Identifier; Scheme Name; Scheme Version; Scheme Status; Effective From; Effective Through.
 
+### In industries
+
+- **Code System** (Health Care): a versioned code set used to code diagnoses, procedures, services, observations and claim adjustments: CPT and HCPCS for services, ICD-10-CM for diagnoses, LOINC for observations, SNOMED CT for clinical findings, plus place-of-service, modifier and adjustment-reason code lists. Each version has effective dates; each code is valid for a period within it, and a service or diagnosis is coded with the version in effect on its date, never recoded when a later version is published. Attributes: Code System URI or Name; Publisher; Version; Effective From; Effective Through; License Terms.
+
 ## Source terminology
 
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#classification-scheme) | Classification Scheme |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#code-system) | Code System |
 
 ## Relationships
 

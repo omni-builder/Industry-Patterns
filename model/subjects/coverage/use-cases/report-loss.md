@@ -35,7 +35,7 @@ Claims intake. Many losses are reported in the first hours after a storm or acci
 
 1. Record the reporter and their relationship to the loss (insured, claimant, producer, attorney).
 2. Record the loss: date and time, location, cause and description — [Loss Event.record](../loss-event/loss-event.md#operations). Enforces [Loss Event](../loss-event/loss-event.md#integrity-rules) rule 1: the loss date is not after the report date.
-3. Search for the policy by policy number, insured name, vehicle identification number or address, as of the loss date, and record the candidate [Policy](../policy/policy.md).
+3. Search for the policy by policy number, insured name, vehicle identification number or address, as of the loss date, and record the candidate Policy, checking it was in force on that date — [Policy.verify-in-force](../policy/policy.md#operations).
 4. If the loss date and location fall within a declared catastrophe, assign its catastrophe code — [Loss Event.assign-catastrophe](../loss-event/loss-event.md#operations) (Loss Event rule 2).
 5. Check for an existing claim on the same policy with the same loss date and the same insured object or claimant ([Insurance Claim](../coverage/insurance-claim.md#integrity-rules) rule 4).
 6. Record the claim as Reported with the involved parties, objects, injuries and evidence received — [Insurance Claim.report](../coverage/insurance-claim.md#operations). Its acknowledgement and coverage decision due dates are set from the jurisdiction of the loss (Insurance Claim rule 5).
@@ -67,7 +67,7 @@ Followed by [Open Claim](open-claim.md).
 
 ## Invoked Entity Operations
 
-[Loss Event.record](../loss-event/loss-event.md#operations); [Loss Event.assign-catastrophe](../loss-event/loss-event.md#operations); [Insurance Claim.report](../coverage/insurance-claim.md#operations)
+[Loss Event.record](../loss-event/loss-event.md#operations); [Loss Event.assign-catastrophe](../loss-event/loss-event.md#operations); [Insurance Claim.report](../coverage/insurance-claim.md#operations); [Policy.verify-in-force](../policy/policy.md#operations)
 
 ## Role definitions
 

@@ -19,6 +19,13 @@ Logical attributes: Transition Identifier; Transition Name; Trigger Type; Condit
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#status-transition) | Status Transition |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Status Transition | goes from | [Status Type](status-type.md) | M:1 | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+| Status Transition | goes to | [Status Type](status-type.md) | M:1 | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+
 ## Integrity rules
 
 - A Status Transition must be allowed for the subject's current status.

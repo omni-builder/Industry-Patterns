@@ -19,6 +19,12 @@ Logical attributes: Schedule Identifier; Part or Planning Item; Plant; Period; F
 |---|---|
 | [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#master-production-schedule) | Master Production Schedule |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Master Production Schedule | drives | [Planned Order](planned-order.md) | 1:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |
+
 ## Lifecycle
 
 - **Draft → Approved**: the master scheduler approves the version after rough-cut capacity check; planning uses it.

@@ -25,3 +25,11 @@ Logical attributes: Commitment Identifier; Commitment Type; Commitment Status; D
 |---|---|
 | [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#minimum-term-commitment) | Minimum Term Commitment |
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#commitment) | Commitment |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Customer Agreement](agreement.md) | establishes | Minimum Term Commitment | 1:0..M | [telecommunications](../../../../industry-patterns/telecommunications.md) |
+| [Agreement](agreement.md) | establishes | Commitment | 1:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+| [Fulfillment](../../fulfillment/fulfillment/fulfillment.md) | satisfies | Commitment | M:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |

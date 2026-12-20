@@ -32,7 +32,7 @@ Adds: Client Contact; Client Account; Service Agreement; Statement of Work; Rate
 
 Use for multi-practice, multi-entity, or regulated firms: global consultancies, law firms, audit firms.
 
-Adds: Matter; Work Effort; Service Offering; Practice Area; Resource Plan; Performance Obligation; Intercompany Charge; Client Trust Account; Conflict Check; Billing Code Set.
+Adds: Matter; Work Effort; Service Offering; Practice Area; Resource Plan; Performance Obligation; Contract Balance; Intercompany Charge; Client Trust Account; Conflict Check; Billing Code Set.
 
 ## Actors and roles
 
@@ -236,6 +236,18 @@ Canonical concept: [Receivable](../model/subjects/accounting/ledger-account/rece
 
 What the Client owes on issued invoices; the Engagement Partner is usually accountable for collecting it, and an overdue receivable can suspend the Engagement.
 
+### Performance Obligation
+
+Canonical concept: [Performance Obligation](../model/subjects/accounting/performance-obligation/performance-obligation.md).
+
+A distinct promise in an Engagement for revenue recognition under ASC 606 or IFRS 15. Most Engagements have one, earning revenue by the Engagement's method; an Engagement that bundles distinct services (an implementation plus a year of support, say) has one per promise, each with its share of the contract value and its own progress measure.
+
+### Contract Balance
+
+Canonical concept: [Contract Balance](../model/subjects/accounting/performance-obligation/contract-balance.md).
+
+The Engagement's contract asset (revenue earned but not yet billed, typical of fixed-fee work ahead of its milestones) or contract liability (advance retainers and billing ahead of work), stated per Engagement at each period end and approved by the Controller.
+
 ## Relationship model
 
 See [canonical relationship model](behavior/professional-services.md#relationship-model).
@@ -335,6 +347,8 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Invoice Line | [Invoice Line](../model/subjects/finance/invoice/invoice-line.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
 | Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |
 | Receivable | [Receivable](../model/subjects/accounting/ledger-account/receivable.md) | [Ledger Account](../model/subjects/accounting/ledger-account/README.md) |
+| Performance Obligation | [Performance Obligation](../model/subjects/accounting/performance-obligation/performance-obligation.md) | [Performance Obligation](../model/subjects/accounting/performance-obligation/README.md) |
+| Contract Balance | [Contract Balance](../model/subjects/accounting/performance-obligation/contract-balance.md) | [Performance Obligation](../model/subjects/accounting/performance-obligation/README.md) |
 
 ## Concepts applications typically add
 
@@ -343,7 +357,6 @@ Not in the canonical model: specific to this kind of business, or nothing an app
 - **Practice Area**: service line, department, or specialty that owns Engagements, groups Professionals, and provides Service Offerings, specializing [Organization Unit](../model/subjects/party/party/organization-unit.md).
 - **Resource Plan**: a forecast of staffing demand and capacity by role, practice, and month, built from Staffing Requests and bookings, specializing [Demand](../model/subjects/scheduling/demand/demand.md).
 - **Expense Report**: a Professional's claim grouping Expenses for approval and reimbursement, with receipts, specializing [Request](../model/subjects/request/request/request.md).
-- **Performance Obligation**: a distinct promise in an Engagement for revenue recognition under ASC 606 or IFRS 15, with its share of the transaction price and its own method, specializing [Commitment](../model/subjects/agreement/agreement/commitment.md); most engagements have one, and the Engagement's method applies to it.
 - **Intercompany Charge**: the charge from a Professional's employing legal entity to the entity that owns the Project, at the agreed transfer rate, specializing [Charge](../model/subjects/finance/invoice/charge.md).
 - **Client Trust Account**: client money a law firm holds for a matter (advance fees, settlement funds), kept apart from the firm's own and drawn only for that client, specializing [Account](../model/subjects/accounts/financial-agreement/account.md).
 - **Conflict Check**: the search of a prospective client and its related parties against the firm's existing clients and matters before a matter opens, with its clearance, specializing [Decision](../model/subjects/case/decision/decision.md).

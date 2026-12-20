@@ -30,6 +30,8 @@ A Party, in the customer role, that buys, receives, or is entitled to the provid
 | [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#customer) | Customer |
 | [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#customer) | Customer |
 | [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#detailed-logical-model) | Client |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#customer) | Customer |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#customer) | Customer |
 
 ## Relationships
 

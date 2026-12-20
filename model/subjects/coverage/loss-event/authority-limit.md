@@ -21,6 +21,13 @@ Logical attributes: Authority Limit Identifier; Granted To (person or role); Aut
 |---|---|
 | [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#authority-limit) | Authority Limit |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Insurer](../../party/party/party-role.md) | grants | Authority Limit | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
+| [Settlement](claim-settlement.md) | is authorized within | Authority Limit | M:1 | [insurance](../../../../industry-patterns/insurance.md) |
+
 ## Lifecycle
 
 - **Granted → Amended**: the limit or scope changes; the earlier grant is kept with its dates.

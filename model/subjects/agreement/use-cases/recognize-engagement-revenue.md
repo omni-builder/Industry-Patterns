@@ -34,14 +34,14 @@ Billing and Revenue. Revenue follows performance, billing follows the contract; 
 ## Flow
 
 1. Each Project Manager reforecasts the estimate to complete ([Project Budget.reforecast](../../work/project/project-budget.md#operations)).
-2. Revenue to date is calculated by the Engagement's method ([Engagement.recognize-revenue](../agreement/engagement.md#operations)):
+2. Revenue to date is calculated by the Engagement's method ([Engagement.recognize-revenue](../agreement/engagement.md#operations)), for each of its Performance Obligations ([Performance Obligation.measure-progress](../../accounting/performance-obligation/performance-obligation.md#operations), [Performance Obligation.recognize-revenue](../../accounting/performance-obligation/performance-obligation.md#operations); [Performance Obligation](../../accounting/performance-obligation/performance-obligation.md#integrity-rules) rule 3):
    - time and materials: the billable value of the work performed to date, billed or not;
    - fixed fee, input method: contract value × (cost incurred to date ÷ estimated total cost at completion);
    - output method: the value of milestones whose Deliverables are accepted;
    - periodic retainer: the fee spread evenly over the period.
 3. The period's revenue is revenue to date less revenue recognized in earlier periods.
 4. If the estimated total cost at completion of a fixed-fee Engagement exceeds its contract value, the whole expected loss is recognized now.
-5. Revenue to date is compared with billing to date (including retainer received): the excess of revenue is the contract asset, the excess of billing the contract liability.
+5. Revenue to date is compared with billing to date (including retainer received): the excess of revenue is the contract asset, the excess of billing the contract liability, stated as one net [Contract Balance](../../accounting/performance-obligation/contract-balance.md#integrity-rules) per Engagement (rules 1–2).
 6. The Controller reviews the movements, especially large changes in estimates, and approves the period's results for posting.
 
 ## Alternatives / Conditions

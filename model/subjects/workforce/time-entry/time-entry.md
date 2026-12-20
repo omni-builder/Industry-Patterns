@@ -20,7 +20,7 @@ Approval status and, where time is billed, billing status are separate dimension
 ### In industries
 
 - **Time Entry** (Professional Services): Hours a Professional records against a Project and Task, billable or not, as the basis for time-based billing, cost, revenue, and utilization. At approval it takes the bill rate and cost rate that apply (see [Engagement](../../agreement/agreement/engagement.md) rule 2), and from then carries a billing status: Unbilled, Billed, On Hold, Written Off, or Non-billable. Attributes: Time Entry Identifier; Work Date; Hours Worked; Billable Indicator; Activity Code; Time Entry Status; Billing Status; Bill Rate Applied; Rate Source; Cost Rate; Billed Hours; Invoice Reference; Work Description (the narrative the Client sees on the invoice).
-- **Time Entry** (Equipment Service): Labor recorded by a Technician against a request and optionally a Work Effort: date, hours, billable flag, and approval lifecycle.
+- **Time Entry** (Equipment Service): Labor recorded by a Technician against a Service Work Order and optionally a Work Effort: date, hours, rate type (normal, overtime, call-out), billable flag, and approval lifecycle. Travel time may be recorded from dispatch (the technician setting off) to arrival, as its own entry type; approved time is the basis of labor [Service Charges](../../finance/invoice/charge.md).
 - **Labor Entry** (Manufacturing): A Person's recorded production time or activity. Attributes: Labor Entry Identifier; Operator; Role; Operation Execution; Start Time; End Time; Hours; Time Type; Approval Status.
 
 ## Source terminology
@@ -40,6 +40,7 @@ Approval status and, where time is billed, billing status are separate dimension
 | [Professional](../worker/worker.md) | records | Time Entry | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
 | [Timesheet](timesheet.md) | contains | Time Entry | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
 | Time Entry | produces | [Billing Event](../../finance/invoice/charge.md) | 1:0..1 | [professional-services](../../../../industry-patterns/professional-services.md) |
+| Time Entry | is recorded by | [Technician](../worker/worker.md) | M:1 | [equipment-service](../../../../industry-patterns/equipment-service.md) |
 
 ## Lifecycle
 

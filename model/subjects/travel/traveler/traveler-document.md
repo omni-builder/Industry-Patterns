@@ -21,6 +21,12 @@ Sensitive document values require restricted access and appropriate protection.
 |---|---|
 | [industry-patterns/travel.md](../../../../industry-patterns/travel.md#traveler-document) | Traveler Document |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Traveler](traveler.md) | holds | Traveler Document | 1:M | [travel](../../../../industry-patterns/travel.md) |
+
 ## Integrity rules
 
 1. A Traveler Document supplied for an international Segment must be valid on the travel date and for any period beyond it that the destination requires (commonly six months after arrival), and must carry any visa or travel authorization the destination or transit points require for the Traveler's nationality.

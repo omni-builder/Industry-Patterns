@@ -70,6 +70,9 @@ Rule: Customer, Account Holder, Service User, Contact, and authenticated User ar
 | [Billing Account](../../model/subjects/finance/invoice/billing-account.md) | receives | [Charge](../../model/subjects/finance/invoice/charge.md) | 1:M |
 | [Billing Account](../../model/subjects/finance/invoice/billing-account.md) | receives | [Invoice](../../model/subjects/finance/invoice/invoice.md) | 1:M |
 | [Billing Account](../../model/subjects/finance/invoice/billing-account.md) | receives | [Payment](../../model/subjects/finance/payment/payment.md) | 1:M |
+| [Dunning Treatment](../../model/subjects/finance/collection-case/collection-case.md) | pursues | [Billing Account](../../model/subjects/finance/invoice/billing-account.md) | M:1 |
+| [Dunning Treatment](../../model/subjects/finance/collection-case/collection-case.md) | follows | [Dunning Plan](../../model/subjects/finance/collection-case/dunning-plan.md) | M:1 |
+| [Dunning Treatment](../../model/subjects/finance/collection-case/collection-case.md) | may agree | [Payment Arrangement](../../model/subjects/finance/collection-case/payment-arrangement.md) | 1:0..M |
 | [Interconnect Agreement](../../model/subjects/network/interconnect-agreement/interconnect-agreement.md) | governs | [Partner Service](../../model/subjects/network/interconnect-agreement/partner-service.md) | 1:M |
 | [Interconnect Agreement](../../model/subjects/network/interconnect-agreement/interconnect-agreement.md) | governs | [Settlement](../../model/subjects/finance/payment/settlement.md) | 1:M |
 | [Partner Usage](../../model/subjects/network/interconnect-agreement/partner-usage.md) | is settled by | [Settlement](../../model/subjects/finance/payment/settlement.md) | M:1 |
@@ -119,6 +122,7 @@ Orders, order items, product instances, services, resources, identifiers, ports,
 - [Port Request](../../model/subjects/network/service-order/port-request.md#lifecycle): Submitted → Confirmed → Activated → Completed, or Rejected with a reason code.
 - [Service Qualification](../../model/subjects/network/service-qualification/service-qualification.md#lifecycle), [Service Activation](../../model/subjects/network/service-activation/service-activation.md#lifecycle), [Resource Order](../../model/subjects/network/service-order/resource-order.md#lifecycle).
 - Assurance: [Trouble Ticket](../../model/subjects/case/case/case.md#lifecycle), [Alarm](../../model/subjects/network/outage/alarm.md#lifecycle), [Outage](../../model/subjects/network/outage/outage.md#lifecycle).
+- Collections: [Dunning Treatment](../../model/subjects/finance/collection-case/collection-case.md#lifecycle): Open → In Treatment ↔ On Hold → Resolved, or Referred → Closed; [Payment Arrangement](../../model/subjects/finance/collection-case/payment-arrangement.md#lifecycle): Proposed → Active → Completed or Broken.
 - Usage and partners: [Usage Record](../../model/subjects/measurement/usage-record/usage-record.md) (Usage Event → Mediation Record → Rated Usage), [Price Rule](../../model/subjects/product/offering/price-rule.md#lifecycle) versions, [Partner Usage](../../model/subjects/network/interconnect-agreement/partner-usage.md#lifecycle): Received → Validated → Reconciled → Disputed → Settled.
 
 ## Business events

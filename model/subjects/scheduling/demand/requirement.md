@@ -39,6 +39,9 @@ Logical attributes: Requirement Identifier; Requirement Type; Resource Type; Req
 | [Job Order](../../work/work-effort/work-order.md) | has | Resource Requirement | 1:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
 | Resource Requirement | fulfilled by | [Reservation](../reservation/reservation.md) | 1:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
 | [Operation Definition](../../production/routing/operation-definition.md) | has | Resource Requirement | 1:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |
+| Skill Requirement | requires | [Skill](../../workforce/worker/skill.md) | 1:M | [equipment-service](../../../../industry-patterns/equipment-service.md) |
+| [Service Type](../../product/product/service.md) | has | Skill Requirement | 1:M | [equipment-service](../../../../industry-patterns/equipment-service.md) |
+| [Equipment Category](../../classification/classification/classification.md) | has | Skill Requirement | 1:M | [equipment-service](../../../../industry-patterns/equipment-service.md) |
 
 ## Operations
 

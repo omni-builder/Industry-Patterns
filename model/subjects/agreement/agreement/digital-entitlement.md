@@ -20,3 +20,10 @@ Logical attributes: Entitlement Identifier; Entitlement Type; Entitlement Status
 | Source | Term |
 |---|---|
 | [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#digital-entitlement) | Digital Entitlement |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Order Line](../../request/order/order-line.md) | grants | Digital Entitlement | 1:0..M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
+| [Customer](../../party/party/customer.md) | holds | Digital Entitlement | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |

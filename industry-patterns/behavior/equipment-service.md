@@ -55,8 +55,23 @@ Rule: Person, Technician, employee, application user, and Customer Contact are d
 | Service Work Order | may require | Service Quote | 1:M |
 | Service Work Order | produces | Service Charge | 1:M |
 | Service Work Order | is billed to | Customer | M:1 |
+| Customer | has | Contact | 1:M |
+| Equipment Model | is classified by | Equipment Category | M:1 |
+| Service Type | has | Skill Requirement | 1:M |
+| Equipment Category | has | Skill Requirement | 1:M |
+| Skill Requirement | requires | Skill | 1:M |
+| Service Request Assignment | is assigned to | Technician | M:1 |
+| Technician | has | Technician Skill | 1:M |
+| Technician Skill | refers to | Skill | M:1 |
+| Technician | has | Technician Availability | 1:M |
+| Service Work Order | contains | Work Effort | 1:M |
+| Work Effort | contains | Work Effort | 1:M (parent to child) |
+| Time Entry | is recorded by | Technician | M:1 |
+| Equipment Agreement | has | Agreement Role | 1:M |
+| Equipment Agreement | has | Agreement Term | 1:M |
+| Service Work Order | has | Status History | 1:M |
 
-Further structure, kept from the Simple variant and not yet listed in the manifest: Customer 1──* Contact; Equipment Model *──1 Equipment Category; Skill Requirement (Service Type, Equipment Category) ──* Skill; Service Request Assignment *──1 Technician; Technician 1──* Technician Skill *──1 Skill; Technician 1──* Technician Availability; Service Work Order (or, in Simple, Service Request) 1──* Work Effort (recursive parent/child); Time Entry *──1 Technician; Equipment Agreement 1──* Agreement Role, Agreement Term; any stateful entity 1──* Status History.
+In Simple, the Service Request carries the work order's role: its Work Efforts, assignments and time hang off the request. Every stateful entity, not only the Service Work Order, keeps its Status History.
 
 Equipment and agreements are many to many: one fleet contract covers many machines, and one machine may be under a lease and a service contract at the same time.
 

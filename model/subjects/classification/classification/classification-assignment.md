@@ -21,6 +21,12 @@ Rule: use classification when categories vary by organization, jurisdiction, or 
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#classification-assignment) | Classification Assignment |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Classification Assignment | applies | [Classification](classification.md) | M:1 | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+
 ## Operations
 
 - assign

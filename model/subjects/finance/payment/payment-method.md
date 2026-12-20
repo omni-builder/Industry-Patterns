@@ -28,3 +28,10 @@ The business records a reference to the means of payment, never the full card cr
 |---|---|
 | [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#gift-card-or-store-credit) | Gift Card or Store Credit |
 | [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#payment-method) | Payment Method |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Customer](../../party/party/customer.md) | holds | Payment Method | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
+| [Order Payment](../../request/order/order-payment.md) | uses | Payment Method | M:1 | [e-commerce](../../../../industry-patterns/e-commerce.md) |

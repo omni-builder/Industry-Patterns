@@ -19,3 +19,10 @@ Logical attributes: Instrument Identifier; Instrument Type; Instrument Name; Iss
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#financial-instrument) | Financial Instrument |
 | [BIAN 14.0.0](../../../../references/bian-14.0.0/README.md) service domain | Financial Instrument Reference Data Management |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Order](trade-order.md) | is for | Financial Instrument | M:1 | [financial-services](../../../../industry-patterns/financial-services.md) |
+| [Position](investment-position.md) | holds | Financial Instrument | M:1 | [financial-services](../../../../industry-patterns/financial-services.md) |

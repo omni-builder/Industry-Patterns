@@ -44,6 +44,13 @@ Rule: a Party is not permanently equated with one role. The same Party may perfo
 | [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#care-team-member) | Care Team Member |
 | [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#claim-party) | Claim Party |
 | [industry-patterns/travel.md](../../../../industry-patterns/travel.md#booking-party) | Booking Party |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#travel-arranger) | Travel Arranger |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#supplier) | Supplier |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#agency) | Agency |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#insurer) | Insurer |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#producer) | Producer |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#applicant) | Applicant |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#client-contact) | Client Contact |
 
 ## Relationships
 

@@ -18,3 +18,9 @@ Logical attributes: Ownership Rule Identifier; Subject Scope; Attribute Scope; O
 | Source | Term |
 |---|---|
 | [modeling-patterns/data-migration.md](../../../../modeling-patterns/data-migration.md#data-ownership-rule) | Data Ownership Rule |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Data Ownership Rule | grants authority to | [System](system.md) | M:1 | [data-migration](../../../../modeling-patterns/data-migration.md) |

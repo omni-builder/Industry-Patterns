@@ -21,6 +21,12 @@ Logical attributes: Insured Object; Total Loss Date; Title Received Date; Title 
 |---|---|
 | [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#salvage) | Salvage |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Salvage | recovers | [Insured Object](../policy/insured-object.md) | M:1 | [insurance](../../../../industry-patterns/insurance.md) |
+
 ## Lifecycle
 
 - **Identified → Title Obtained**: the owner signs over title (or, for property without title, a bill of sale), and any lienholder releases its interest.

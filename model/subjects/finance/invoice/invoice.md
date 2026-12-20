@@ -7,7 +7,7 @@ title: "Invoice"
 
 Subject: [Billing and Payments](../README.md). ABE: [Invoice](README.md).
 
-Also known as: Patient Invoice (Physical Therapy).
+Also known as: Patient Invoice (Physical Therapy), Patient Statement (Health Care).
 
 ## Definition and detail
 
@@ -35,6 +35,8 @@ Logical attributes: Invoice Identifier; Invoice Number; Invoice Date; Due Date; 
 | [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#detailed-logical-model) | Invoice |
 | [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#invoice) | Invoice |
 | [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#patient-invoice) | Patient Invoice |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#invoice-standard) | Invoice (Standard) |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#patient-statement) | Patient Statement |
 
 ## Relationships
 
@@ -49,7 +51,7 @@ Logical attributes: Invoice Identifier; Invoice Number; Invoice Date; Due Date; 
 | Invoice | contains | [Invoice Line](invoice-line.md) | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
 | Invoice | is settled by | [Payment](../payment/payment.md) | M:M through Payment Allocation | [professional-services](../../../../industry-patterns/professional-services.md) |
 | [Billing Account](billing-account.md) | receives | Invoice | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
-| Invoice (Patient Invoice) | is settled by | [Payment](../payment/payment.md) | 1:0..M | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
+| Patient Invoice | is settled by | [Payment](../payment/payment.md) | 1:0..M | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
 
 ## Lifecycle
 

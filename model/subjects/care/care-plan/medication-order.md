@@ -21,6 +21,13 @@ Logical attributes: Medication Order Identifier; Medication Code; Order Status; 
 |---|---|
 | [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#medication-order) | Medication Order |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Medication Order | is for | [Patient](../patient/patient.md) | M:1 | [health-care](../../../../industry-patterns/health-care.md) |
+| [Provider](../health-care-organization/provider.md) | prescribes | Medication Order | 1:M | [health-care](../../../../industry-patterns/health-care.md) |
+
 ## Lifecycle
 
 - **Draft → Active**: the prescriber signs the order.

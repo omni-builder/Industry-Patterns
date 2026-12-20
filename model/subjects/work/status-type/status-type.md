@@ -19,6 +19,14 @@ Logical attributes: Status Type Identifier; Subject Type; Status Code; Status Na
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#status-type) | Status Type |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Status History](status-history.md) | records | Status Type | M:1 | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+| [Status Transition](status-transition.md) | goes from | Status Type | M:1 | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+| [Status Transition](status-transition.md) | goes to | Status Type | M:1 | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+
 ## Lifecycle
 
 - **Active → Retired**: the status is no longer offered for new transitions; records that held it keep it in their history. Terminal.

@@ -30,6 +30,7 @@ Logical attributes: Customer Account Identifier; Account Number; Account Status;
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#customer-profile) | Customer Profile |
 | [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#detailed-logical-model) | Client Account |
 | [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#customer-account) | Customer Account |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#corporate-account) | Corporate Account |
 
 ## Relationships
 

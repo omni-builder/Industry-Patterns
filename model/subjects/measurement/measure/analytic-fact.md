@@ -21,6 +21,12 @@ Operational concepts remain authoritative; analytic facts and dimensions are der
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#analytic-fact) | Analytic Fact |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Analytic Fact | measures | [Measure](measure.md) | M:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+
 ## Integrity rules
 
 - Derived analytic facts must retain lineage to authoritative operational records.

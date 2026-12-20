@@ -21,6 +21,12 @@ Logical attributes: Document Identifier; Document Number; Title; Document Type; 
 
 No pattern binds the base concept directly; the patterns bind its specializations named above.
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Controlled Document | supersedes | Controlled Document | 1:0..1 | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
+
 ## Lifecycle
 
 - **Draft → In Review**: the preparer submits the version for review.

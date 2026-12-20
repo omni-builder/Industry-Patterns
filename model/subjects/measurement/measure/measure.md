@@ -25,3 +25,10 @@ Logical attributes: Measure Identifier; Measure Name; Measure Type; Unit of Meas
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#measure) | Measure |
 | [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#outcome-measure-definition) | Outcome Measure Definition |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Measurement](measurement.md) | measures | Measure | M:1 | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+| [Outcome Measure Result](../../care/observation/observation.md) | applies | Outcome Measure Definition | M:1 | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |

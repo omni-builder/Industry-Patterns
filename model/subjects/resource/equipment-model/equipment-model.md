@@ -33,3 +33,4 @@ Logical attributes: Model Identifier; Manufacturer; Model Name; Equipment Type; 
 |---|---|---|---|---|
 | [Equipment](equipment.md) | is an instance of | Equipment Model | M:1 | [equipment-service](../../../../industry-patterns/equipment-service.md) |
 | [Maintenance Requirement](maintenance-requirement.md) | applies to | Equipment Model | M:1 | [equipment-service](../../../../industry-patterns/equipment-service.md) |
+| Equipment Model | is classified by | [Equipment Category](../../classification/classification/classification.md) | M:1 | [equipment-service](../../../../industry-patterns/equipment-service.md) |

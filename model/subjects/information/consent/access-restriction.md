@@ -18,3 +18,9 @@ Logical attributes: Restriction Identifier; Restriction Type; Restriction Status
 | Source | Term |
 |---|---|
 | [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#access-restriction) | Access Restriction |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Access Restriction | protects information about | [Patient](../../care/patient/patient.md) | M:1 | [health-care](../../../../industry-patterns/health-care.md) |

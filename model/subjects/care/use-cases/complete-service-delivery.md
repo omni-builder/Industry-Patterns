@@ -35,7 +35,7 @@ Health care delivers most services against an order (laboratory, imaging, therap
 
 1. The performer starts the delivery against the request or plan activity ([Fulfillment.start](../../fulfillment/fulfillment/fulfillment.md#operations)). *Rules:* [service-delivery-must-trace-to-request-or-plan](../rules/service-delivery-must-trace-to-request-or-plan.md); [provider-must-act-within-active-scope](../rules/provider-must-act-within-active-scope.md).
 2. The system checks that the service, date and quantity fall within the authorization. *Rules:* [authorized-service-must-match-conditions](../rules/authorized-service-must-match-conditions.md).
-3. The service is performed and recorded as a procedure with its performer, time and body site ([Procedure](../observation/procedure.md)); results are recorded as observations ([Record Observation](record-observation.md)).
+3. The service is performed and recorded as a procedure with its performer, time and body site ([Procedure.perform](../observation/procedure.md#operations); [Procedure.complete](../observation/procedure.md#operations)); results are recorded as observations ([Record Observation](record-observation.md)).
 4. The result is recorded on the delivery ([Fulfillment.record-result](../../fulfillment/fulfillment/fulfillment.md#operations)).
 5. The delivery is completed; it consumes the authorization and produces the charges ([Fulfillment.complete](../../fulfillment/fulfillment/fulfillment.md#operations); [Prior Authorization.consume](../../case/decision/prior-authorization.md#operations)). *Rules:* [service-delivery-requires-traceability](../rules/service-delivery-requires-traceability.md); [claim-line-must-trace-to-delivered-service](../rules/claim-line-must-trace-to-delivered-service.md).
 6. The result is sent to the ordering Provider, and the request is completed when all its services are delivered.
@@ -65,7 +65,7 @@ The order shows what remains to be delivered; the ordering Provider has the resu
 
 ## Invoked Entity Operations
 
-[Fulfillment.start](../../fulfillment/fulfillment/fulfillment.md#operations); [Fulfillment.record-result](../../fulfillment/fulfillment/fulfillment.md#operations); [Fulfillment.complete](../../fulfillment/fulfillment/fulfillment.md#operations); [Fulfillment.cancel](../../fulfillment/fulfillment/fulfillment.md#operations); [Fulfillment.correct](../../fulfillment/fulfillment/fulfillment.md#operations); [Prior Authorization.consume](../../case/decision/prior-authorization.md#operations); [Prior Authorization.release](../../case/decision/prior-authorization.md#operations)
+[Fulfillment.start](../../fulfillment/fulfillment/fulfillment.md#operations); [Fulfillment.record-result](../../fulfillment/fulfillment/fulfillment.md#operations); [Fulfillment.complete](../../fulfillment/fulfillment/fulfillment.md#operations); [Fulfillment.cancel](../../fulfillment/fulfillment/fulfillment.md#operations); [Fulfillment.correct](../../fulfillment/fulfillment/fulfillment.md#operations); [Prior Authorization.consume](../../case/decision/prior-authorization.md#operations); [Prior Authorization.release](../../case/decision/prior-authorization.md#operations); [Procedure.perform](../observation/procedure.md#operations); [Procedure.complete](../observation/procedure.md#operations)
 
 ## Role definitions
 

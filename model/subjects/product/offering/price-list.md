@@ -7,7 +7,7 @@ title: "Price List"
 
 Subject: [Products, Offerings, and Prices](../README.md). ABE: [Offering](README.md).
 
-Also known as: Rate Card (Crane Rental), Pricing Plan (Financial Services), Rate Card (Professional Services), Rate Plan (Travel).
+Also known as: Rate Card (Crane Rental), Pricing Plan (Financial Services), Rate Card (Professional Services), Rate Plan (Travel), Fee Schedule (Health Care).
 
 ## Definition and detail
 
@@ -32,6 +32,7 @@ Logical attributes: Price List Identifier; Price List Name; Version; Currency; T
 | [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#rate-card) | Rate Card |
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#pricing-plan) | Pricing Plan |
 | [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#price-list) | Price List |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#fee-schedule) | Fee Schedule |
 
 ## Relationships
 

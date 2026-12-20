@@ -19,6 +19,12 @@ Logical attributes: Package Identifier; Package Type; Weight; Dimensions; Tracki
 |---|---|
 | [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#package) | Package |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Shipment](shipment.md) | contains | Package | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
+
 ## Integrity rules
 
 1. Each package of a parcel shipment has its own tracking reference; the shipment is Delivered only when every package is delivered.

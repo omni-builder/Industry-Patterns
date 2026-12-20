@@ -22,3 +22,10 @@ Logical attributes: Permit Identifier; Permit Type; Permit Number; Permit Status
 | Source | Term |
 |---|---|
 | [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#permit) | Permit |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Job Order](../../work/work-effort/work-order.md) | requires | Permit | 1:0..M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
+| Permit | covers | [Job Site](../../location/site/site.md) | M:1 | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |

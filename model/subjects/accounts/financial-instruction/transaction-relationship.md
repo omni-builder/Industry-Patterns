@@ -19,6 +19,13 @@ Logical attributes: Relationship Identifier; Relationship Type; Source Transacti
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#transaction-relationship) | Transaction Relationship |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Transaction Relationship | relates from | [Financial Transaction](financial-transaction.md) | M:1 | [financial-services](../../../../industry-patterns/financial-services.md) |
+| Transaction Relationship | relates to | [Financial Transaction](financial-transaction.md) | M:1 | [financial-services](../../../../industry-patterns/financial-services.md) |
+
 ## Integrity rules
 
 1. The total of refunds, returns, and reversals linked to one original transaction never exceeds the original amount.

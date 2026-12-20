@@ -360,6 +360,8 @@ Preventive maintenance intervals for machines and calibration intervals for tool
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
+The installation or commissioning of a finished, usually serialized, product at the customer's site; the commissioning date starts the warranty and moves the unit's genealogy record from shipped to installed, so field returns can be traced back to their production lots.
+
 ### Product Usage
 
 Canonical concept: [Usage Record](../model/subjects/measurement/usage-record/usage-record.md) (as Product Usage).

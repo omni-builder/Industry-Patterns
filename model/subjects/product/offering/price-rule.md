@@ -25,6 +25,13 @@ Logical attributes: Price Rule Identifier; Rule Type; Version; Condition; Unit; 
 |---|---|
 | [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#rating-rule) | Rating Rule |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Product Offering Price](price.md) | is calculated by | Rating Rule | 1:M | [telecommunications](../../../../industry-patterns/telecommunications.md) |
+| Rating Rule | rates | [Usage Event](../../measurement/usage-record/usage-record.md) | 1:M | [telecommunications](../../../../industry-patterns/telecommunications.md) |
+
 ## Lifecycle
 
 - **Draft → Active**: approved with its effective dates.

@@ -7,7 +7,7 @@ title: "Quote"
 
 Subject: [Requests, Quotes, and Orders](../README.md). ABE: [Quote](README.md).
 
-Also known as: Service Estimate (Service Management), Quote (Crane Rental), Quote (Insurance), Telecommunications Quote (Telecommunications), Travel Offer (Travel).
+Also known as: Service Estimate (Service Management), Quote (Crane Rental), Quote (Insurance), Telecommunications Quote (Telecommunications), Travel Offer (Travel), Service Quote (Equipment Service), Patient Responsibility Estimate (Health Care).
 
 ## Definition and detail
 
@@ -34,6 +34,8 @@ Logical attributes: Quote Identifier; Quote Number; Quote Status; Version; Issue
 | [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#quote) | Quote |
 | [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#quote) | Quote |
 | [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#telecommunications-quote) | Telecommunications Quote |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-quote-standard) | Service Quote (Standard) |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#patient-responsibility-estimate) | Patient Responsibility Estimate |
 
 ## Relationships
 

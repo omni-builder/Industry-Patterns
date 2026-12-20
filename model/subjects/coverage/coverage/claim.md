@@ -32,4 +32,3 @@ No pattern binds the base concept directly; the patterns bind its specialization
 - appeal
 - void
 - close
-- record-adjudication

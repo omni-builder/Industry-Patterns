@@ -30,6 +30,12 @@ Examples of purpose: billing, shipping, legal, service, emergency, personal, or 
 | [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#contact) | Contact |
 | [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#patient-contact) | Patient Contact |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Customer](../party/customer.md) | has | Contact | 1:M | [equipment-service](../../../../industry-patterns/equipment-service.md) |
+
 ## Integrity rules
 
 1. A Party has at most one primary Party Contact per purpose on any date.

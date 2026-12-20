@@ -214,6 +214,8 @@ A hold on supplier inventory before or during booking (an option on a cruise cab
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
+One held seat, cabin, room or vehicle within a Reservation, with its own hold expiry; a multi-item hold (a flight plus a hotel) can release one item without the others, and each item converts into its own Booking Item when the trip is booked.
+
 ### Booking
 
 Canonical concept: [Booking](../model/subjects/travel/booking/booking.md).
@@ -241,6 +243,8 @@ One Traveler on one Segment, with booking class, seat, special service requests,
 ### Supplier Confirmation
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
+
+The Supplier's confirmation number and the terms it confirmed for one Booking Item; an item is not confirmed to the traveler until it arrives, and a confirmation that differs from what was booked (another room type, a changed time) is a schedule or booking change to work, not a silent update.
 
 ## Payment and settlement
 

@@ -34,7 +34,7 @@ Payment and Ticketing. Tickets are issued on behalf of a validating carrier; age
 ## Flow
 
 1. The fare is revalidated against its conditions at the issue date, including advance purchase ([Fare Component.revalidate](../booking/fare-component.md#operations)).
-2. Payment is authorized for the total of fares, taxes, fees, and ancillaries.
+2. Payment is authorized for the total of fares, taxes, fees, and ancillaries — [Payment Authorization.authorize](../../finance/payment/payment-authorization.md#operations).
 3. A Ticket is issued for each Traveler, with conjunction tickets where the journey has more than four flight coupons ([Ticket.issue](../travel-document/ticket.md#operations)).
 4. Each coupon is linked to its Traveler Assignment, and each Traveler Assignment now has an open coupon.
 5. An EMD is issued for each paid ancillary and associated with the flight coupon it belongs to ([Electronic Miscellaneous Document.issue](../travel-document/electronic-miscellaneous-document.md#operations), [Electronic Miscellaneous Document.associate](../travel-document/electronic-miscellaneous-document.md#operations)).
@@ -43,7 +43,7 @@ Payment and Ticketing. Tickets are issued on behalf of a validating carrier; age
 ## Alternatives / Conditions
 
 1. **Advance purchase no longer met at step 1**: the fare is repriced; the customer accepts the new fare or the Booking stays unticketed until its time limit.
-2. **Payment declined at step 2**: nothing is issued; the Booking remains held until its time limit.
+2. **Payment declined at step 2**: [Payment Authorization.decline](../../finance/payment/payment-authorization.md#operations); nothing is issued; the Booking remains held until its time limit.
 3. **Validating carrier lacks an interline agreement with a marketing carrier at step 3**: issue is refused (Ticket rule 4); the journey is split and ticketed on separate validating carriers, and the connection between them becomes unprotected.
 4. **The customer cancels on the day of issue**: the Ticket and its EMDs are voided before the sales-reporting cut-off ([Ticket.void](../travel-document/ticket.md#operations), [Electronic Miscellaneous Document.void](../travel-document/electronic-miscellaneous-document.md#operations)); otherwise the [Cancel and Refund Booking](cancel-and-refund-booking.md) use case applies.
 
@@ -66,3 +66,7 @@ The Booking's ticketing status is fully ticketed, so the ticketing time limit no
 ## Related Use Cases
 
 Preceded by [Shop and Book Offer](shop-and-book-offer.md); followed, when needed, by [Handle Voluntary Change](handle-voluntary-change.md) or [Cancel and Refund Booking](cancel-and-refund-booking.md).
+
+## Invoked Entity Operations
+
+[Payment Authorization.authorize](../../finance/payment/payment-authorization.md#operations); [Payment Authorization.decline](../../finance/payment/payment-authorization.md#operations)

@@ -37,7 +37,7 @@ Servicing and Refunds. Cancellation stops the service; refund decides the money.
 2. The Booking Items are cancelled, or the whole Booking if nothing remains ([Booking Item.cancel](../booking/booking-item.md#operations), [Booking.cancel](../booking/booking.md#operations)).
 3. Air Segments are cancelled and the Travelers' places released ([Segment.cancel](../traveler/segment.md#operations)).
 4. For each ticket with open coupons, the refund is calculated: unused fare value, plus unflown taxes and fees, minus the penalty ([Ticket.refund](../travel-document/ticket.md#operations)); the coupons become Refunded ([Ticket Coupon.refund](../travel-document/ticket-coupon.md#operations)). EMDs for undelivered ancillaries are refunded as their conditions allow ([Electronic Miscellaneous Document.refund](../travel-document/electronic-miscellaneous-document.md#operations)).
-5. The refund is paid to the original form of payment; lodging and car penalties are charged under their guarantees.
+5. The refund is approved and paid to the original form of payment — [Refund.approve](../../finance/payment/refund.md#operations); [Refund.issue](../../finance/payment/refund.md#operations) ([Refund](../../finance/payment/refund.md#integrity-rules) rules 1–3); lodging and car penalties are charged under their guarantees.
 
 ## Alternatives / Conditions
 
@@ -67,3 +67,7 @@ Refunded coupons cannot be used; the Booking shows what was cancelled, when, and
 ## Related Use Cases
 
 [Handle Voluntary Change](handle-voluntary-change.md); [Handle Schedule Change or Disruption](handle-schedule-change-or-disruption.md).
+
+## Invoked Entity Operations
+
+[Refund.approve](../../finance/payment/refund.md#operations); [Refund.issue](../../finance/payment/refund.md#operations)

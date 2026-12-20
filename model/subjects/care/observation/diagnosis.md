@@ -7,6 +7,8 @@ title: "Diagnosis"
 
 Subject: [Health Care](../README.md). ABE: [Observation](README.md).
 
+Also known as: Treatment Diagnosis (Physical Therapy).
+
 ## Definition and detail
 
 A Provider's diagnostic assertion made in a particular Encounter, Episode, or Case, in a stated role (why the Patient was seen, what was treated, what is billed) and rank.
@@ -24,6 +26,7 @@ Keep the longitudinal Condition separate from the encounter-specific Diagnosis w
 | Source | Term |
 |---|---|
 | [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#diagnosis) | Diagnosis |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#treatment-diagnosis) | Treatment Diagnosis |
 
 ## Relationships
 

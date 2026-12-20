@@ -18,3 +18,9 @@ Logical attributes: Retention Policy Identifier; Record Class; Retention Period;
 | Source | Term |
 |---|---|
 | [modeling-patterns/data-migration.md](../../../../modeling-patterns/data-migration.md#retention-policy) | Retention Policy |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Retention Policy | applies to | [System](system.md) | M:M | [data-migration](../../../../modeling-patterns/data-migration.md) |

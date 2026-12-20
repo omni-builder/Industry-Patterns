@@ -35,3 +35,29 @@ Logical attributes: Authorization Identifier; Provider Reference; Requested Amou
 |---|---|---|---|---|
 | [Order Payment](../../request/order/order-payment.md) | is authorized by | Payment Authorization | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | Payment Authorization | may produce | [Payment](payment.md) | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
+
+## Lifecycle
+
+- **Requested → Authorized, Declined, or Challenged**: the issuer or provider decides; a challenge (for example 3-D Secure strong customer authentication) waits for the payer to authenticate and then is Authorized or Declined. Declined is terminal for that attempt.
+- **Authorized → Partially Captured → Captured**: amounts are captured against it, each capture producing a [Payment](payment.md); Captured is terminal.
+- **Authorized → Authorized (incremented)**: an incremental authorization raises the authorized amount where the payment scheme and merchant category allow it (lodging, car rental, tips).
+- **Authorized or Partially Captured → Reversed**: the uncaptured remainder is released to the payer. Terminal.
+- **Authorized or Partially Captured → Expired**: the validity period ends before full capture; the remainder can no longer be captured. Terminal.
+
+## Operations
+
+- request
+- authorize
+- decline
+- increment
+- capture
+- reverse
+- expire
+
+## Integrity rules
+
+1. The total captured never exceeds the authorized amount plus the over-capture tolerance the scheme allows (for example for tips or a weight-priced substitution); capturing more needs an incremental or a new authorization.
+2. Nothing is captured after the authorization expires or is reversed; a capture still needed is made under a new authorization (a reauthorization), which is a new Payment Authorization referencing the old one.
+3. An increment is requested only before expiry and only for a scheme and merchant category that permits incremental authorization; otherwise a separate authorization is obtained.
+4. When the order or booking it secures is reduced or cancelled, the uncaptured remainder is reversed promptly (by the end of the next business day by default) rather than left to expire, so the payer's funds are released.
+5. The decision, the authentication result, and the address and security-code check results are kept with the authorization; a decline is never retried with a changed amount to evade the decline.

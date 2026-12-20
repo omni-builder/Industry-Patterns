@@ -48,8 +48,34 @@ Logical attributes: Payment Identifier; Payment Date; Payment Amount; Currency; 
 | Payment | applies through | [Payment Allocation](payment-allocation.md) | 1:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
 | [Payment Authorization](payment-authorization.md) | may produce | Payment | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
 | Payment | applies through | [Payment Allocation](payment-allocation.md) | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |
-| [Adjudication](../../coverage/coverage/claim-assessment.md) | may produce | Payment | 1:M | [health-care](../../../../industry-patterns/health-care.md) |
-| Adjudication or Invoice (review) | receives | Payment | 1:M | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
+| [Remittance Advice](../../care/claim-adjudication/remittance-advice.md) | explains | Payment | 1:0..1 | [health-care](../../../../industry-patterns/health-care.md) |
+| [Remittance Advice](../../care/claim-adjudication/remittance-advice.md) | explains | Payment | 1:0..1 | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
+| [Patient Invoice](../invoice/invoice.md) | is settled by | Payment | 1:0..M | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
 | [Invoice](../invoice/invoice.md) | is settled by | Payment | M:M through Payment Allocation | [professional-services](../../../../industry-patterns/professional-services.md) |
 | [Booking](../../travel/booking/booking.md) | receives | Payment | M:M through Payment Allocation | [travel](../../../../industry-patterns/travel.md) |
 | [Billing Account](../invoice/billing-account.md) | receives | Payment | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
+
+## Lifecycle
+
+- **Pending → Received**: the payment is initiated or presented (a card capture, a direct debit collection, a transfer or check received, cash at a counter) and recorded with its reference.
+- **Received → Cleared**: the funds are confirmed (the bank settles, the check clears, the provider pays out); until then a payment may be applied provisionally, as the business's policy states.
+- **Received or Cleared → Allocated**: it is applied in full to one or more obligations through [Payment Allocations](payment-allocation.md); while part is unapplied it is **Partially Allocated**, and the remainder is held on account.
+- **Received or Cleared → Returned**: the payment fails after it was recorded (insufficient funds, a returned direct debit, a stopped check, a card chargeback); its allocations are reversed and the obligations it paid are due again. Terminal.
+- **Pending → Voided**: recorded in error, or cancelled before it was presented. Terminal.
+
+## Operations
+
+- receive
+- clear
+- allocate
+- reallocate
+- return
+- void
+
+## Integrity rules
+
+1. The sum of a payment's allocations never exceeds its amount; any unapplied remainder stays on account as a credit for the payer and is reported, never dropped.
+2. A payment is applied as the payer instructs (a remittance reference, an invoice number); without an instruction, by the terms of the agreement, and otherwise to the oldest open obligation first.
+3. A recorded payment is never edited or deleted. A correction is a reallocation (both the reversal and the new allocation are kept, with the reason) or a return.
+4. A returned payment reverses all its allocations on the return date: the obligations are due again from their original due dates, and a returned-payment fee is charged only where the agreement provides for it.
+5. A payment in a currency other than the obligation's records the exchange rate used; the difference between the amount allocated and the amount due in the obligation's currency is a realized exchange difference, not an underpayment.

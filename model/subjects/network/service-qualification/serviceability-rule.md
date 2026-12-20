@@ -19,6 +19,12 @@ Logical attributes: Rule Identifier; Rule Type; Version; Geography; Technology; 
 |---|---|
 | [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#serviceability-rule) | Serviceability Rule |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Service Qualification](service-qualification.md) | applies | Serviceability Rule | M:M | [telecommunications](../../../../industry-patterns/telecommunications.md) |
+
 ## Integrity rules
 
 1. Commercial eligibility, geographic coverage, technical feasibility, available capacity, and committed delivery date are independent decisions; one rule decides one of them.

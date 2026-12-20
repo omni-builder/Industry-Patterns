@@ -38,7 +38,7 @@ Claims setup. Opening decides which policy version, coverages and limits the cla
 3. For each claimant and each coverage the loss affects, open a Claim Exposure on that policy version's coverage — [Claim Exposure.open](../loss-event/claim-exposure.md#operations). Enforces [Claim Exposure](../loss-event/claim-exposure.md#integrity-rules) rule 1.
 4. Set each exposure's initial loss reserve from the average reserve for its exposure type, or the amount the adjuster sets — [Reserve.establish](../loss-event/reserve.md#operations). Enforces Claim Exposure rule 2 and [Reserve](../loss-event/reserve.md#integrity-rules) rules 1 and 5.
 5. Open the claim — [Insurance Claim.open](../coverage/insurance-claim.md#operations).
-6. Assign the claim and its exposures to an adjuster licensed in the loss jurisdiction whose [Authority Limit](../loss-event/authority-limit.md) suits the expected severity — [Insurance Claim.assign](../coverage/insurance-claim.md#operations).
+6. Assign the claim and its exposures to an adjuster licensed in the loss jurisdiction whose Authority Limit suits the expected severity — [Authority Limit.check](../loss-event/authority-limit.md#operations); [Insurance Claim.assign](../coverage/insurance-claim.md#operations).
 7. The adjuster contacts the insured and each claimant before the acknowledgement due date (Insurance Claim rule 5).
 
 ## Alternatives / Conditions
@@ -68,7 +68,7 @@ Follows [Report Loss](report-loss.md); followed by [Determine Coverage](determin
 
 ## Invoked Entity Operations
 
-[Policy.verify-in-force](../policy/policy.md#operations); [Claim Exposure.open](../loss-event/claim-exposure.md#operations); [Reserve.establish](../loss-event/reserve.md#operations); [Insurance Claim.open](../coverage/insurance-claim.md#operations); [Insurance Claim.assign](../coverage/insurance-claim.md#operations)
+[Policy.verify-in-force](../policy/policy.md#operations); [Claim Exposure.open](../loss-event/claim-exposure.md#operations); [Reserve.establish](../loss-event/reserve.md#operations); [Insurance Claim.open](../coverage/insurance-claim.md#operations); [Insurance Claim.assign](../coverage/insurance-claim.md#operations); [Authority Limit.check](../loss-event/authority-limit.md#operations)
 
 ## Role definitions
 

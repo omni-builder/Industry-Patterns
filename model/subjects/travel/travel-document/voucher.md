@@ -19,6 +19,13 @@ Logical attributes: Voucher Identifier; Voucher Number; Voucher Status; Service;
 |---|---|
 | [industry-patterns/travel.md](../../../../industry-patterns/travel.md#voucher) | Voucher |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Booking Item](../booking/booking-item.md) | is fulfilled by | Voucher | 1:0..M | [travel](../../../../industry-patterns/travel.md) |
+| [Supplier](../../party/party/party-role.md) | redeems | Voucher | 1:M | [travel](../../../../industry-patterns/travel.md) |
+
 ## Integrity rules
 
 1. A Voucher is redeemed once, by the Supplier named on it, within its validity; a second redemption is refused.

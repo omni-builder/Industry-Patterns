@@ -45,12 +45,13 @@ Logical attributes: Assignment Identifier; Assignment Role; Assignment Status; A
 | [Job Order](work-order.md) | has | Crew Assignment | 1:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
 | [Claim](../../coverage/coverage/insurance-claim.md) | receives | Claim Assignment | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
 | [Claim Exposure](../../coverage/loss-event/claim-exposure.md) | receives | Claim Assignment | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
-| [Therapy Provider](../../../../industry-patterns/physical-therapy-clinic.md#concepts-applications-typically-add) | receives | Provider Assignment | 1:M | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
+| [Therapy Provider](../../care/health-care-organization/provider.md) | receives | Provider Assignment | 1:M | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
 | [Project](../project/project.md) | has | Project Assignment | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
 | [Professional](../../workforce/worker/worker.md) | participates through | Project Assignment | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
 | [Service Work Order](service-work-order.md) | has | Service Request Assignment | 1:M | [equipment-service](../../../../industry-patterns/equipment-service.md) |
 | [Billing Rate](../../product/offering/price.md) | prices | Project Assignment | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
 | [Staffing Request](../../workforce/staffing-request/staffing-request.md) | is filled by | Project Assignment | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
+| Service Request Assignment | is assigned to | [Technician](../../workforce/worker/worker.md) | M:1 | [equipment-service](../../../../industry-patterns/equipment-service.md) |
 
 ## Lifecycle
 

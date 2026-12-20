@@ -19,6 +19,13 @@ Logical attributes: Specimen Identifier; Specimen Type; Specimen Status; Collect
 |---|---|
 | [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#specimen) | Specimen |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Specimen | is collected from | [Patient](../patient/patient.md) | M:1 | [health-care](../../../../industry-patterns/health-care.md) |
+| [Observation](observation.md) | is made on | Specimen | M:0..1 | [health-care](../../../../industry-patterns/health-care.md) |
+
 ## Lifecycle
 
 - **Collected → In Transit → Received → Available**; **Any → Unsatisfactory** (rejected for container, volume, labeling or stability) with reason; **Available → Consumed** or **Disposed**. Unsatisfactory, Consumed and Disposed are terminal.

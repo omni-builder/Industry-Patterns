@@ -40,7 +40,7 @@ Logical attributes: Adjudication Identifier; Health Care Claim; Payer; Payer Cla
 | [Remittance Advice](remittance-advice.md) | reports | Adjudication | 1:1..M | [health-care](../../../../industry-patterns/health-care.md) |
 | Adjudication | decides | [Claim Line](../../coverage/coverage/claim-line.md) | M:M | [health-care](../../../../industry-patterns/health-care.md) |
 | Adjudication | explains with | [Claim Adjustment](claim-adjustment.md) | 1:0..M | [health-care](../../../../industry-patterns/health-care.md) |
-| [Claim Denial](claim-denial.md) | arises from | Adjudication | M:1 | [health-care](../../../../industry-patterns/health-care.md) |
+| [Denial](claim-denial.md) | arises from | Adjudication | M:1 | [health-care](../../../../industry-patterns/health-care.md) |
 | [Appeal](appeal.md) | contests | Adjudication | M:0..1 | [health-care](../../../../industry-patterns/health-care.md) |
 
 ## Lifecycle

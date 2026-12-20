@@ -53,6 +53,7 @@ Logical attributes: Work Effort Identifier; Work Type; Work Name; Work Status; P
 | [Project](../project/project.md) | contains | Task | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
 | Task | is supported by | [Time Entry](../../workforce/time-entry/time-entry.md) | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
 | [Service Order](../../network/service-order/service-order.md) | contains | Provisioning Task | 1:M | [telecommunications](../../../../industry-patterns/telecommunications.md) |
+| Work Effort | contains | Work Effort | 1:M (parent to child) | [equipment-service](../../../../industry-patterns/equipment-service.md) |
 
 ## Lifecycle
 

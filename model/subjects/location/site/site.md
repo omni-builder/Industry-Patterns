@@ -29,6 +29,7 @@ A Site references a canonical [Geographic Location](../geographic-location/geogr
 |---|---|
 | [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#job-site) | Job Site |
 | [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-location) | Service Location |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-site-standard) | Service Site (Standard) |
 
 ## Relationships
 

@@ -45,7 +45,6 @@ Logical attributes: Product Version Identifier; Version or Revision; Status; Eff
 | [Insurance Offering](../offering/offering.md) | makes available | Product Version | M:1 | [insurance](../../../../industry-patterns/insurance.md) |
 | [Product](product.md) | has | Product Version | 1:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |
 | Product Version | has | [Product Specification](../../production/bill-of-material/product-specification.md) | 1:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |
-| Product Version | governed by | Bill of Material and Routing (review) | 1:M versions | [manufacturing](../../../../industry-patterns/manufacturing.md) |
 | [BOM Component](product-component.md) | references | Part Revision | M:1 | [manufacturing](../../../../industry-patterns/manufacturing.md) |
 | [Telecommunications Product](product.md) | has | Product Version | 1:M | [telecommunications](../../../../industry-patterns/telecommunications.md) |
 | Product Version | contains | [Product Component](product-component.md) | 1:M | [telecommunications](../../../../industry-patterns/telecommunications.md) |

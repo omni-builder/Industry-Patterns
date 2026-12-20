@@ -27,6 +27,7 @@ Logical attributes: Agreement Term Identifier; Term Type; Term Value; Unit; Effe
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#agreement-term) | Agreement Term |
 | [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#agreement-term) | Agreement Term |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#billing-milestone) | Billing Milestone |
 
 ## Relationships
 
@@ -36,6 +37,7 @@ Logical attributes: Agreement Term Identifier; Term Type; Term Value; Unit; Effe
 | [Engagement](engagement.md) | has | Billing Milestone | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
 | Billing Milestone | depends on | [Deliverable](../../work/project/deliverable.md) | M:0..1 | [professional-services](../../../../industry-patterns/professional-services.md) |
 | Billing Milestone | produces | [Billing Event](../../finance/invoice/charge.md) | 1:0..1 | [professional-services](../../../../industry-patterns/professional-services.md) |
+| [Equipment Agreement](agreement.md) | has | Agreement Term | 1:M | [equipment-service](../../../../industry-patterns/equipment-service.md) |
 
 ## Operations
 

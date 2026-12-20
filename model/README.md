@@ -75,4 +75,4 @@ node tools/coherent-model/validate.mjs
 
 ## Current coverage
 
-24 subjects, 80 ABEs, 307 concepts. Some concepts mentioned only in variant lists, diagrams, and future expansions still need detailed modeling; see the [review list](integration-review.md) for the relationship expressions still under review. The changes proposed for MDE's own meta-model remain in [Changes to MDE](../docs/changes-to-mde.md).
+24 subjects, 89 ABEs, 378 concepts, 123 requirements. Some concepts mentioned only in variant lists, diagrams, and future expansions still need detailed modeling; see the [review list](integration-review.md) for the relationship expressions still under review. The changes proposed for MDE's own meta-model remain in [Changes to MDE](../docs/changes-to-mde.md).

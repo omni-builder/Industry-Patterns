@@ -22,3 +22,9 @@ Logical attributes: Instruction Identifier; Instruction Type; Version; Status; L
 | Source | Term |
 |---|---|
 | [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#work-instruction) | Work Instruction |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Operation Definition](../../production/routing/operation-definition.md) | follows | Work Instruction | M:0..1 | [manufacturing](../../../../industry-patterns/manufacturing.md) |

@@ -18,3 +18,10 @@ Logical attributes: Compatibility Identifier; Parent Model or Asset; Component; 
 | Source | Term |
 |---|---|
 | [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#equipment-compatibility) | Equipment Compatibility |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Equipment Compatibility | permits | [Equipment Component](equipment-component.md) | M:1 | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
+| Equipment Compatibility | applies to | [Equipment Model](equipment-model.md) | M:1 | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |

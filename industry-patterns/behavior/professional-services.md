@@ -62,6 +62,8 @@ Rule: a person may hold several of these roles, but never approves their own tim
 | Invoice Line | bills | Billing Event | 1:M |
 | Billing Rate | prices | Invoice Line | 1:M |
 | Invoice | is settled by | Payment | M:M through Payment Allocation |
+| Engagement | contains | Performance Obligation | 1:1..M |
+| Engagement | has | Contract Balance | 1:M |
 
 ```mermaid
 erDiagram

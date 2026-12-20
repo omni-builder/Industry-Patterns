@@ -25,6 +25,13 @@ Logical attributes: Worker Skill Identifier; Worker; Skill; Proficiency Level; H
 |---|---|
 | [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#technician-skill) | Technician Skill |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Technician](worker.md) | has | Technician Skill | 1:M | [equipment-service](../../../../industry-patterns/equipment-service.md) |
+| Technician Skill | refers to | [Skill](skill.md) | M:1 | [equipment-service](../../../../industry-patterns/equipment-service.md) |
+
 ## Integrity rules
 
 1. A Worker Skill whose Skill requires certification counts as held, for assignment, only while its certifying Qualification is valid and unexpired; an expired or missing Qualification means the Skill is not held.

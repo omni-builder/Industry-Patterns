@@ -112,6 +112,8 @@ A registered customer with an account, or a guest known only by email and addres
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
+The browsing context (channel, device, referral, entry campaign) that links a cart to the visit that created it; it feeds conversion and attribution reporting and is discarded after the retention period, while the order keeps only the campaign it was attributed to.
+
 ### Cart
 
 Canonical concept: [Cart](../model/subjects/request/order/cart.md).
@@ -127,6 +129,8 @@ One offering and quantity in the cart, limited to the offering's maximum per ord
 ### Saved List
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
+
+A wish list or save-for-later list owned by a registered customer; moving an item to the cart reprices it at the current price, and a list may be shared or used for back-in-stock and price-drop notices.
 
 ## Order concepts
 
@@ -158,6 +162,8 @@ Tax per order line and per shipping charge, calculated for the ship-to address (
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
 
+The billing and ship-to addresses copied onto the order at checkout, so later edits to the customer's address book never change where a placed order ships or how it was taxed; a change of ship-to before shipment recalculates tax and shipping.
+
 ### Fraud Review
 
 Canonical concept: [Decision](../model/subjects/case/decision/decision.md) (as Fraud Review).
@@ -187,6 +193,8 @@ Warehouses, stores that ship or offer pickup, and drop-ship suppliers; sourcing 
 ### Availability Promise
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
+
+The delivery date shown on the product page and at checkout ("order in 3 hours, delivered Thursday"), calculated from available-to-promise stock by fulfillment location, cut-off times and carrier transit; the promise given is kept on the order line so a late delivery can be measured against it.
 
 ## Payment concepts
 
@@ -329,6 +337,8 @@ The returned quantity of one order line, its condition grade, disposition, and r
 ### Disposition
 
 Application detail: not in the canonical model; an application adds it ([concepts applications typically add](#concepts-applications-typically-add)).
+
+The decision taken at return inspection on what happens to the returned unit (restock as new, sell as open box, refurbish, return to vendor, scrap); it decides whether the unit goes back to available stock and whether a restocking fee or damage deduction applies to the refund.
 
 ### Customer Case
 

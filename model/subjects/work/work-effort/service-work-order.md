@@ -41,6 +41,7 @@ Logical attributes: Work Order Number; Work Type (breakdown repair, preventive m
 | Service Work Order | may require | [Service Quote](../../request/quote/quote.md) | 1:M | [equipment-service](../../../../industry-patterns/equipment-service.md) |
 | Service Work Order | produces | [Service Charge](../../finance/invoice/charge.md) | 1:M | [equipment-service](../../../../industry-patterns/equipment-service.md) |
 | Service Work Order | is billed to | [Customer](../../party/party/customer.md) | M:1 | [equipment-service](../../../../industry-patterns/equipment-service.md) |
+| Service Work Order | contains | [Work Effort](work-effort.md) | 1:M | [equipment-service](../../../../industry-patterns/equipment-service.md) |
 
 ## Lifecycle
 

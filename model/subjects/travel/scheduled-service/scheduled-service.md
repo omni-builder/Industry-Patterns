@@ -37,6 +37,7 @@ Examples: a specific flight, train, hotel-night stay, vehicle rental period, cru
 | [Availability](../../resource/resource/availability.md) | describes | Service Instance | M:1 | [travel](../../../../industry-patterns/travel.md) |
 | [Offer Item](../booking/offer-item.md) | proposes | Service Instance | M:0..1 | [travel](../../../../industry-patterns/travel.md) |
 | [Inventory Allotment](inventory-allotment.md) | reserves | Service Instance | M:M | [travel](../../../../industry-patterns/travel.md) |
+| [Reservation Item](../../../../industry-patterns/travel.md#concepts-applications-typically-add) | holds | Service Instance | M:1 | [travel](../../../../industry-patterns/travel.md) |
 
 ## Lifecycle
 

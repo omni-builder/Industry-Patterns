@@ -23,3 +23,9 @@ Logical attributes: Qualification Identifier; Qualification Type; Holder; Issuer
 | Source | Term |
 |---|---|
 | [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#qualification) | Qualification |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Operator](worker.md) | holds | Qualification | 1:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |

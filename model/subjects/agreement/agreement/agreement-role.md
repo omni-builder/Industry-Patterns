@@ -39,6 +39,7 @@ Examples: buyer, seller, policyholder, insurer, client, provider, guarantor, or 
 | [Agreement](agreement.md) | includes | Agreement Role | 1:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
 | [Party](../../party/party/party.md) | participates through | Agreement Role | 1:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
 | [Policy](../../coverage/policy/policy.md) | has | Policy Party | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
+| [Equipment Agreement](agreement.md) | has | Agreement Role | 1:M | [equipment-service](../../../../industry-patterns/equipment-service.md) |
 
 ## Operations
 

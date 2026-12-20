@@ -26,6 +26,7 @@ Logical attributes: Approval Identifier; Approval Subject Type; Approval Status;
 |---|---|
 | [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#plan-approval-or-certification) | Plan Approval or Certification |
 | [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#detailed-logical-model) | Approval |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#approval) | Approval |
 
 ## Relationships
 

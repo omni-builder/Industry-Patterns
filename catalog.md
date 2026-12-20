@@ -66,9 +66,9 @@ See the full [Financial Services model pattern](industry-patterns/financial-serv
 
 **Business overview:** Professional-services firms develop client relationships, agree engagements, staff projects with qualified professionals, plan and perform work, record time and expenses, produce deliverables, obtain approvals, and invoice and collect for services rendered.
 
-Concepts: Client, Client Contact, Professional, Engagement, Service Agreement, Project, Project Assignment, Task, Time Entry, Expense, Billing Rate, Deliverable, Approval, Invoice, Invoice Line, and Payment.
+Concepts: Client, Client Contact, Client Account, Engagement (with its Statement of Work), Change Order, Rate Card and Billing Rate, Billing Milestone, Project or Matter, Project Budget, Task, Deliverable, Professional, Skill, Staffing Request, Project Assignment, Time Entry, Timesheet, Expense, Approval, Billing Event, Write-down or Write-up, Invoice, Payment, Receivable, and revenue recognized from Performance Obligations.
 
-Enterprise extensions: Practice Area, Service Offering, Skill, Resource Plan, Client Account, Matter, Work Effort, and Billing Event.
+The principal distinctions are time and materials versus fixed fee, retainer and milestone billing; soft versus hard staffing; billable value versus billed value (realization); and billings versus recognized revenue.
 
 See [Professional Services](industry-patterns/professional-services.md).
 
@@ -76,7 +76,7 @@ See [Professional Services](industry-patterns/professional-services.md).
 
 **Business overview:** Travel suppliers and distributors publish transport, lodging, activity, and package offerings; assemble itineraries; reserve capacity; create bookings; collect payment; issue tickets or vouchers; fulfill travel services; and manage changes, disruption, cancellation, and refund.
 
-Concepts: Traveler, Travel Provider, Travel Product/Service, Itinerary, Reservation, Booking, Trip Segment, Location, Schedule, Fare, Rate, Ticket, Payment, Cancellation, and Status.
+Concepts: Traveler, Customer and Travel Arranger, Supplier, Agency, Travel Product and Service, Schedule, Availability and Inventory Allotment, Travel Offer and Offer Item, Fare and Fare Component, Fare Rule, Ancillary Service, Itinerary, Segment, Reservation, Booking (the PNR or order, with its record locator and ticketing time limit), Traveler Assignment, Payment, Ticket, Ticket Coupon, Electronic Miscellaneous Document, Voucher, Booking Change, Cancellation, Refund, Disruption, Reaccommodation, and Traveler Compensation.
 
 See the full [Travel model pattern](industry-patterns/travel.md).
 

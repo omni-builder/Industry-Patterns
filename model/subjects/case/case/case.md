@@ -21,6 +21,7 @@ Logical attributes: Case Identifier; Case Type; Case Status; Priority; Opened At
 - **Warranty or Field Issue** (Manufacturing): A reported failure, complaint, return, or service condition associated with deployed output. Attributes: Field Issue Identifier; Issue Type; Status; Reported Date; Product Unit or Lot; Customer; Symptom; Failure Mode; Resolution.
 - **Trouble Ticket** (Telecommunications): A managed case concerning degraded, unavailable, incorrect, or disputed Service behavior. Attributes: Ticket Identifier; Ticket Number; Ticket Type; Ticket Status; Reported At; Customer; Service; Priority; Impact; Assigned Group; Resolved At.
 - **Financial Crime Case** (Financial Services): An investigation of possible money laundering, sanctions evasion, or fraud that ends in a decision whether to report it: see [Financial Crime Case](../../accounts/due-diligence-case/financial-crime-case.md). A customer onboarding or periodic review is a [Due Diligence Case](../../accounts/due-diligence-case/due-diligence-case.md).
+- **Dunning Treatment** (Telecommunications): the pursuit of an overdue balance: see [Collection Case](../../finance/collection-case/collection-case.md).
 
 ## Source terminology
 

@@ -7,6 +7,8 @@ title: "Audit Event"
 
 Subject: [Information Governance](../README.md). ABE: [Consent](README.md).
 
+Also known as: Disclosure (Health Care).
+
 ## Definition and detail
 
 Evidence of access to, or an action upon, protected information or a controlled business function: who acted, on what, when, for what purpose, and with what outcome.
@@ -23,12 +25,13 @@ Logical attributes: Audit Event Identifier; Event Type; Occurred At; Actor; Acti
 | Source | Term |
 |---|---|
 | [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#audit-event) | Audit Event |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#disclosure) | Disclosure |
 
 ## Relationships
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| Audit Event | records access or action upon | Patient information (review) | M:1 | [health-care](../../../../industry-patterns/health-care.md) |
+| Audit Event | records access or action upon | [Patient](../../care/patient/patient.md) | M:0..1 | [health-care](../../../../industry-patterns/health-care.md) |
 
 ## Operations
 

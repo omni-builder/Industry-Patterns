@@ -20,6 +20,7 @@ Logical attributes: Agreement Identifier; Agreement Number; Agreement Type; Agre
 - **Equipment Agreement** (Equipment Service): Sale or Lease of an Equipment item to a Customer, with effective and expiration dates and lifecycle.
 - **Service Agreement** (Professional Services): Contractual terms governing the professional service. Attributes: Service Agreement Identifier; Agreement Number; Agreement Type; Agreement Status; Effective Date; Expiration Date; Payment Terms; Billing Frequency; Retainer Amount; Fixed Fee Amount.
 - **Customer Agreement** (Telecommunications): An Agreement defining products, terms, commitments, pricing, service levels, responsibilities, and effective periods. Attributes: Agreement Identifier; Agreement Number; Agreement Type; Agreement Status; Provider; Customer; Effective Date; Expiration Date; Currency; Renewal Policy.
+- **Master Service Agreement** (Crane Rental): the framework agreed with a large customer (rates, insurance requirements, liability caps, payment terms) under which each rental is issued as its own Rental Agreement referencing it; the rental takes the framework's terms unless it states otherwise. Attributes: Agreement Identifier; Customer; Rate Schedule; Insurance Requirements; Liability Cap; Payment Terms; Effective Date; Expiration Date.
 - **Rental Agreement** (Crane Rental): equipment rental with custody, rates, and on-rent and off-rent dates per line; see [Rental Agreement](rental-agreement.md).
 - **Supplier Agreement** (Travel): The contract between a distributor or corporate customer and a Supplier for negotiated fares and rates, allotments, commission, and payment terms. Attributes: Agreement Identifier; Supplier; Negotiated Fare or Rate Codes; Commission Terms; Allotment Terms; Effective Date; Expiration Date.
 - **Distribution Agreement** (Travel): The terms under which an agency may sell and issue a Supplier's documents: the right to ticket, the commission, and the settlement plan used. Attributes: Agreement Identifier; Supplier; Agency; Ticketing Authority; Commission Terms; Settlement Plan; Effective Date; Expiration Date.
@@ -32,6 +33,9 @@ Logical attributes: Agreement Identifier; Agreement Number; Agreement Type; Agre
 | [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#equipment-agreement) | Equipment Agreement |
 | [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#detailed-logical-model) | Service Agreement |
 | [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#customer-agreement) | Customer Agreement |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#supplier-agreement) | Supplier Agreement |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#distribution-agreement) | Distribution Agreement |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#master-service-agreement) | Master Service Agreement |
 
 ## Relationships
 

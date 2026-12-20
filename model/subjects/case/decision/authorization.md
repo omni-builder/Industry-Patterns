@@ -25,6 +25,13 @@ Logical attributes: Authorization Identifier; Authorization Type; Authorization 
 
 No pattern binds the base concept directly; the patterns bind its specializations named above.
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Authorization | is granted by | [Party](../../party/party/party.md) | M:1 | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+| Authorization | is granted to | [Party](../../party/party/party.md) | M:1 | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+
 ## Operations
 
 - request

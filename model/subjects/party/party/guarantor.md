@@ -22,3 +22,9 @@ Logical attributes: Guarantor Identifier; Guaranteed Party; Responsibility Statu
 | Source | Term |
 |---|---|
 | [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#guarantor) | Guarantor |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Patient Account](../../finance/invoice/billing-account.md) | belongs to | Guarantor | M:1 | [health-care](../../../../industry-patterns/health-care.md) |

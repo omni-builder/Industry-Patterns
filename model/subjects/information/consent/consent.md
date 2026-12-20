@@ -7,6 +7,8 @@ title: "Consent"
 
 Subject: [Information Governance](../README.md). ABE: [Consent](README.md).
 
+Also known as: Advance Beneficiary Notice (Physical Therapy).
+
 ## Definition and detail
 
 A party's or an authorized representative's permission, refusal, or directive concerning a specified use of their information or a specified activity, for a stated purpose, scope, and period.
@@ -23,12 +25,14 @@ Logical attributes: Consent Identifier; Consent Type; Consent Status; Decision; 
 | Source | Term |
 |---|---|
 | [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#consent) | Consent |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#advance-beneficiary-notice) | Advance Beneficiary Notice |
 
 ## Relationships
 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
-| Consent | given by | Patient or Related Person (review) | M:1 | [health-care](../../../../industry-patterns/health-care.md) |
+| Consent | given by | [Patient](../../care/patient/patient.md) | M:1 | [health-care](../../../../industry-patterns/health-care.md) |
+| Consent | given by | [Related Person](../../care/patient/related-person.md) | M:0..1 | [health-care](../../../../industry-patterns/health-care.md) |
 
 ## Operations
 

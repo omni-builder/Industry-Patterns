@@ -19,6 +19,12 @@ Logical attributes: Parameter Identifier; Operation Definition; Parameter Name; 
 |---|---|
 | [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#recipe-or-process-parameter) | Recipe or Process Parameter |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Operation Definition](operation-definition.md) | specifies | Recipe or Process Parameter | 1:M | [manufacturing](../../../../industry-patterns/manufacturing.md) |
+
 ## Integrity rules
 
 1. A parameter with limits has a lower limit not greater than its target and an upper limit not less than its target.

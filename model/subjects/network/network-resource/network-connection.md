@@ -19,6 +19,12 @@ Logical attributes: Connection Identifier; Connection Type; Status; Endpoint A; 
 |---|---|
 | [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#network-connection) | Network Connection |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Network Connection | connects | [Network Endpoint](network-endpoint.md) | M:M | [telecommunications](../../../../industry-patterns/telecommunications.md) |
+
 ## Integrity rules
 
 1. Both endpoints of a connection use compatible technology and the connection capacity does not exceed the smaller endpoint capacity.

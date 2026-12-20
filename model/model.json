@@ -126,7 +126,8 @@
       "path": "model/subjects/finance/README.md",
       "abes": [
         "model/subjects/finance/invoice/README.md",
-        "model/subjects/finance/payment/README.md"
+        "model/subjects/finance/payment/README.md",
+        "model/subjects/finance/collection-case/README.md"
       ]
     },
     {
@@ -1312,6 +1313,17 @@
       "entities": [
         "model/subjects/accounting/performance-obligation/performance-obligation.md",
         "model/subjects/accounting/performance-obligation/contract-balance.md"
+      ]
+    },
+    {
+      "path": "model/subjects/finance/collection-case/README.md",
+      "name": "Collection Case",
+      "subject": "Billing and Payments",
+      "primaryEntity": "model/subjects/finance/collection-case/collection-case.md",
+      "entities": [
+        "model/subjects/finance/collection-case/collection-case.md",
+        "model/subjects/finance/collection-case/dunning-plan.md",
+        "model/subjects/finance/collection-case/payment-arrangement.md"
       ]
     }
   ],
@@ -3940,6 +3952,27 @@
       "subject": "Accounting",
       "abe": "model/subjects/accounting/performance-obligation/README.md",
       "specializes": null
+    },
+    {
+      "path": "model/subjects/finance/collection-case/collection-case.md",
+      "name": "Collection Case",
+      "subject": "Billing and Payments",
+      "abe": "model/subjects/finance/collection-case/README.md",
+      "specializes": "model/subjects/case/case/case.md"
+    },
+    {
+      "path": "model/subjects/finance/collection-case/dunning-plan.md",
+      "name": "Dunning Plan",
+      "subject": "Billing and Payments",
+      "abe": "model/subjects/finance/collection-case/README.md",
+      "specializes": null
+    },
+    {
+      "path": "model/subjects/finance/collection-case/payment-arrangement.md",
+      "name": "Payment Arrangement",
+      "subject": "Billing and Payments",
+      "abe": "model/subjects/finance/collection-case/README.md",
+      "specializes": null
     }
   ],
   "patterns": [
@@ -4179,6 +4212,7 @@
       "source": "industry-patterns/professional-services.md",
       "abes": [
         "model/subjects/accounting/ledger-account/README.md",
+        "model/subjects/accounting/performance-obligation/README.md",
         "model/subjects/agreement/agreement/README.md",
         "model/subjects/case/decision/README.md",
         "model/subjects/finance/invoice/README.md",
@@ -4199,6 +4233,7 @@
       "abes": [
         "model/subjects/agreement/agreement/README.md",
         "model/subjects/case/case/README.md",
+        "model/subjects/finance/collection-case/README.md",
         "model/subjects/finance/invoice/README.md",
         "model/subjects/finance/payment/README.md",
         "model/subjects/location/site/README.md",
@@ -8596,6 +8631,41 @@
       "term": "Appeal",
       "concept": "model/subjects/care/claim-adjudication/appeal.md",
       "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/professional-services.md",
+      "section": "Billing and revenue",
+      "term": "Performance Obligation",
+      "concept": "model/subjects/accounting/performance-obligation/performance-obligation.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/professional-services.md",
+      "section": "Billing and revenue",
+      "term": "Contract Balance",
+      "concept": "model/subjects/accounting/performance-obligation/contract-balance.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/telecommunications.md",
+      "section": "Usage, mediation, rating, and billing",
+      "term": "Dunning Treatment",
+      "concept": "model/subjects/finance/collection-case/collection-case.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/telecommunications.md",
+      "section": "Usage, mediation, rating, and billing",
+      "term": "Dunning Plan",
+      "concept": "model/subjects/finance/collection-case/dunning-plan.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/telecommunications.md",
+      "section": "Usage, mediation, rating, and billing",
+      "term": "Payment Arrangement",
+      "concept": "model/subjects/finance/collection-case/payment-arrangement.md",
+      "kind": "canonical"
     }
   ],
   "relationships": [
@@ -14797,6 +14867,1176 @@
       "cardinality": "M:1",
       "sourceConcept": "model/subjects/care/encounter/therapy-visit.md",
       "targetConcept": "model/subjects/care/care-plan/therapy-plan-of-care.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/professional-services.md",
+      "sourceTerm": "Engagement",
+      "role": "contains",
+      "targetTerm": "Performance Obligation",
+      "cardinality": "1:1..M",
+      "sourceConcept": "model/subjects/agreement/agreement/engagement.md",
+      "targetConcept": "model/subjects/accounting/performance-obligation/performance-obligation.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/professional-services.md",
+      "sourceTerm": "Engagement",
+      "role": "has",
+      "targetTerm": "Contract Balance",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/agreement/agreement/engagement.md",
+      "targetConcept": "model/subjects/accounting/performance-obligation/contract-balance.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/equipment-service.md",
+      "sourceTerm": "Customer",
+      "role": "has",
+      "targetTerm": "Contact",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/party/party/customer.md",
+      "targetConcept": "model/subjects/party/contact-mechanism/party-contact.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/equipment-service.md",
+      "sourceTerm": "Equipment Model",
+      "role": "is classified by",
+      "targetTerm": "Equipment Category",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/resource/equipment-model/equipment-model.md",
+      "targetConcept": "model/subjects/classification/classification/classification.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/equipment-service.md",
+      "sourceTerm": "Skill Requirement",
+      "role": "requires",
+      "targetTerm": "Skill",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/scheduling/demand/requirement.md",
+      "targetConcept": "model/subjects/workforce/worker/skill.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/equipment-service.md",
+      "sourceTerm": "Service Type",
+      "role": "has",
+      "targetTerm": "Skill Requirement",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/product/product/service.md",
+      "targetConcept": "model/subjects/scheduling/demand/requirement.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/equipment-service.md",
+      "sourceTerm": "Equipment Category",
+      "role": "has",
+      "targetTerm": "Skill Requirement",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/classification/classification/classification.md",
+      "targetConcept": "model/subjects/scheduling/demand/requirement.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/equipment-service.md",
+      "sourceTerm": "Service Request Assignment",
+      "role": "is assigned to",
+      "targetTerm": "Technician",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/work/work-effort/assignment.md",
+      "targetConcept": "model/subjects/workforce/worker/worker.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/equipment-service.md",
+      "sourceTerm": "Technician",
+      "role": "has",
+      "targetTerm": "Technician Skill",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/workforce/worker/worker.md",
+      "targetConcept": "model/subjects/workforce/worker/worker-skill.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/equipment-service.md",
+      "sourceTerm": "Technician Skill",
+      "role": "refers to",
+      "targetTerm": "Skill",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/workforce/worker/worker-skill.md",
+      "targetConcept": "model/subjects/workforce/worker/skill.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/equipment-service.md",
+      "sourceTerm": "Technician",
+      "role": "has",
+      "targetTerm": "Technician Availability",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/workforce/worker/worker.md",
+      "targetConcept": "model/subjects/resource/resource/availability.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/equipment-service.md",
+      "sourceTerm": "Service Work Order",
+      "role": "contains",
+      "targetTerm": "Work Effort",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/work/work-effort/service-work-order.md",
+      "targetConcept": "model/subjects/work/work-effort/work-effort.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/equipment-service.md",
+      "sourceTerm": "Work Effort",
+      "role": "contains",
+      "targetTerm": "Work Effort",
+      "cardinality": "1:M (parent to child)",
+      "sourceConcept": "model/subjects/work/work-effort/work-effort.md",
+      "targetConcept": "model/subjects/work/work-effort/work-effort.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/equipment-service.md",
+      "sourceTerm": "Time Entry",
+      "role": "is recorded by",
+      "targetTerm": "Technician",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/workforce/time-entry/time-entry.md",
+      "targetConcept": "model/subjects/workforce/worker/worker.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/equipment-service.md",
+      "sourceTerm": "Equipment Agreement",
+      "role": "has",
+      "targetTerm": "Agreement Role",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/agreement/agreement/agreement.md",
+      "targetConcept": "model/subjects/agreement/agreement/agreement-role.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/equipment-service.md",
+      "sourceTerm": "Equipment Agreement",
+      "role": "has",
+      "targetTerm": "Agreement Term",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/agreement/agreement/agreement.md",
+      "targetConcept": "model/subjects/agreement/agreement/agreement-term.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/equipment-service.md",
+      "sourceTerm": "Service Work Order",
+      "role": "has",
+      "targetTerm": "Status History",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/work/work-effort/service-work-order.md",
+      "targetConcept": "model/subjects/work/status-type/status-history.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/telecommunications.md",
+      "sourceTerm": "Dunning Treatment",
+      "role": "pursues",
+      "targetTerm": "Billing Account",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/finance/collection-case/collection-case.md",
+      "targetConcept": "model/subjects/finance/invoice/billing-account.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/telecommunications.md",
+      "sourceTerm": "Dunning Treatment",
+      "role": "follows",
+      "targetTerm": "Dunning Plan",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/finance/collection-case/collection-case.md",
+      "targetConcept": "model/subjects/finance/collection-case/dunning-plan.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/telecommunications.md",
+      "sourceTerm": "Dunning Treatment",
+      "role": "may agree",
+      "targetTerm": "Payment Arrangement",
+      "cardinality": "1:0..M",
+      "sourceConcept": "model/subjects/finance/collection-case/collection-case.md",
+      "targetConcept": "model/subjects/finance/collection-case/payment-arrangement.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Chart of Accounts",
+      "role": "contains",
+      "targetTerm": "Ledger Account",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/accounting/ledger-account/chart-of-accounts.md",
+      "targetConcept": "model/subjects/accounting/ledger-account/ledger-account.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Organization",
+      "role": "maintains",
+      "targetTerm": "Chart of Accounts",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/party/party/organization.md",
+      "targetConcept": "model/subjects/accounting/ledger-account/chart-of-accounts.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Payable",
+      "role": "is recorded in",
+      "targetTerm": "Ledger Account",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/accounting/ledger-account/payable.md",
+      "targetConcept": "model/subjects/accounting/ledger-account/ledger-account.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Supplier Account",
+      "role": "has",
+      "targetTerm": "Payable",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/party/customer-account/supplier-account.md",
+      "targetConcept": "model/subjects/accounting/ledger-account/payable.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Disbursement",
+      "role": "settles",
+      "targetTerm": "Payable",
+      "cardinality": "M:M",
+      "sourceConcept": "model/subjects/finance/payment/disbursement.md",
+      "targetConcept": "model/subjects/accounting/ledger-account/payable.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/professional-services.md",
+      "sourceTerm": "Invoice",
+      "role": "creates",
+      "targetTerm": "Receivable",
+      "cardinality": "1:0..1",
+      "sourceConcept": "model/subjects/finance/invoice/invoice.md",
+      "targetConcept": "model/subjects/accounting/ledger-account/receivable.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Receivable",
+      "role": "is recorded in",
+      "targetTerm": "Ledger Account",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/accounting/ledger-account/receivable.md",
+      "targetConcept": "model/subjects/accounting/ledger-account/ledger-account.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/financial-services.md",
+      "sourceTerm": "Account Relationship",
+      "role": "relates from",
+      "targetTerm": "Account",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/accounts/financial-agreement/account-relationship.md",
+      "targetConcept": "model/subjects/accounts/financial-agreement/account.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/financial-services.md",
+      "sourceTerm": "Account Relationship",
+      "role": "relates to",
+      "targetTerm": "Account",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/accounts/financial-agreement/account-relationship.md",
+      "targetConcept": "model/subjects/accounts/financial-agreement/account.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/financial-services.md",
+      "sourceTerm": "Transaction Relationship",
+      "role": "relates from",
+      "targetTerm": "Financial Transaction",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/accounts/financial-instruction/transaction-relationship.md",
+      "targetConcept": "model/subjects/accounts/financial-instruction/financial-transaction.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/financial-services.md",
+      "sourceTerm": "Transaction Relationship",
+      "role": "relates to",
+      "targetTerm": "Financial Transaction",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/accounts/financial-instruction/transaction-relationship.md",
+      "targetConcept": "model/subjects/accounts/financial-instruction/financial-transaction.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/financial-services.md",
+      "sourceTerm": "Order",
+      "role": "is for",
+      "targetTerm": "Financial Instrument",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/accounts/financial-instrument/trade-order.md",
+      "targetConcept": "model/subjects/accounts/financial-instrument/financial-instrument.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/financial-services.md",
+      "sourceTerm": "Position",
+      "role": "holds",
+      "targetTerm": "Financial Instrument",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/accounts/financial-instrument/investment-position.md",
+      "targetConcept": "model/subjects/accounts/financial-instrument/financial-instrument.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/telecommunications.md",
+      "sourceTerm": "Subscription",
+      "role": "grants",
+      "targetTerm": "Allowance or Bucket",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/agreement/agreement/subscription.md",
+      "targetConcept": "model/subjects/agreement/agreement/allowance-or-bucket.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/telecommunications.md",
+      "sourceTerm": "Usage Event",
+      "role": "consumes",
+      "targetTerm": "Allowance or Bucket",
+      "cardinality": "M:M",
+      "sourceConcept": "model/subjects/measurement/usage-record/usage-record.md",
+      "targetConcept": "model/subjects/agreement/agreement/allowance-or-bucket.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/telecommunications.md",
+      "sourceTerm": "Customer Agreement",
+      "role": "establishes",
+      "targetTerm": "Minimum Term Commitment",
+      "cardinality": "1:0..M",
+      "sourceConcept": "model/subjects/agreement/agreement/agreement.md",
+      "targetConcept": "model/subjects/agreement/agreement/commitment.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/e-commerce.md",
+      "sourceTerm": "Order Line",
+      "role": "grants",
+      "targetTerm": "Digital Entitlement",
+      "cardinality": "1:0..M",
+      "sourceConcept": "model/subjects/request/order/order-line.md",
+      "targetConcept": "model/subjects/agreement/agreement/digital-entitlement.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/e-commerce.md",
+      "sourceTerm": "Customer",
+      "role": "holds",
+      "targetTerm": "Digital Entitlement",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/party/party/customer.md",
+      "targetConcept": "model/subjects/agreement/agreement/digital-entitlement.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/health-care.md",
+      "sourceTerm": "Medication Order",
+      "role": "is for",
+      "targetTerm": "Patient",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/care/care-plan/medication-order.md",
+      "targetConcept": "model/subjects/care/patient/patient.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/health-care.md",
+      "sourceTerm": "Provider",
+      "role": "prescribes",
+      "targetTerm": "Medication Order",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/care/health-care-organization/provider.md",
+      "targetConcept": "model/subjects/care/care-plan/medication-order.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/health-care.md",
+      "sourceTerm": "Specimen",
+      "role": "is collected from",
+      "targetTerm": "Patient",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/care/observation/specimen.md",
+      "targetConcept": "model/subjects/care/patient/patient.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/health-care.md",
+      "sourceTerm": "Observation",
+      "role": "is made on",
+      "targetTerm": "Specimen",
+      "cardinality": "M:0..1",
+      "sourceConcept": "model/subjects/care/observation/observation.md",
+      "targetConcept": "model/subjects/care/observation/specimen.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "sourceTerm": "Therapy Visit",
+      "role": "records",
+      "targetTerm": "Adverse Event",
+      "cardinality": "1:0..M",
+      "sourceConcept": "model/subjects/care/encounter/therapy-visit.md",
+      "targetConcept": "model/subjects/case/case/incident.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Authorization",
+      "role": "is granted by",
+      "targetTerm": "Party",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/case/decision/authorization.md",
+      "targetConcept": "model/subjects/party/party/party.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Authorization",
+      "role": "is granted to",
+      "targetTerm": "Party",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/case/decision/authorization.md",
+      "targetConcept": "model/subjects/party/party/party.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/crane-rental-orchestration.md",
+      "sourceTerm": "Job Order",
+      "role": "requires",
+      "targetTerm": "Permit",
+      "cardinality": "1:0..M",
+      "sourceConcept": "model/subjects/work/work-effort/work-order.md",
+      "targetConcept": "model/subjects/case/decision/permit.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/crane-rental-orchestration.md",
+      "sourceTerm": "Permit",
+      "role": "covers",
+      "targetTerm": "Job Site",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/case/decision/permit.md",
+      "targetConcept": "model/subjects/location/site/site.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Classification Assignment",
+      "role": "applies",
+      "targetTerm": "Classification",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/classification/classification/classification-assignment.md",
+      "targetConcept": "model/subjects/classification/classification/classification.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/insurance.md",
+      "sourceTerm": "Rating Plan",
+      "role": "uses",
+      "targetTerm": "Rating Factor",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/coverage/insurance-product/rating-plan.md",
+      "targetConcept": "model/subjects/coverage/insurance-product/rating-factor.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/insurance.md",
+      "sourceTerm": "Product Version",
+      "role": "is rated by",
+      "targetTerm": "Rating Plan",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/product/product/product-version.md",
+      "targetConcept": "model/subjects/coverage/insurance-product/rating-plan.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/insurance.md",
+      "sourceTerm": "Insurer",
+      "role": "grants",
+      "targetTerm": "Authority Limit",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/party/party/party-role.md",
+      "targetConcept": "model/subjects/coverage/loss-event/authority-limit.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/insurance.md",
+      "sourceTerm": "Settlement",
+      "role": "is authorized within",
+      "targetTerm": "Authority Limit",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/coverage/loss-event/claim-settlement.md",
+      "targetConcept": "model/subjects/coverage/loss-event/authority-limit.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/insurance.md",
+      "sourceTerm": "Salvage",
+      "role": "recovers",
+      "targetTerm": "Insured Object",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/coverage/loss-event/salvage.md",
+      "targetConcept": "model/subjects/coverage/policy/insured-object.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/insurance.md",
+      "sourceTerm": "Subrogation",
+      "role": "is pursued against",
+      "targetTerm": "Claim Party",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/coverage/loss-event/subrogation.md",
+      "targetConcept": "model/subjects/party/party/party-role.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/crane-rental-orchestration.md",
+      "sourceTerm": "Controlled Document",
+      "role": "supersedes",
+      "targetTerm": "Controlled Document",
+      "cardinality": "1:0..1",
+      "sourceConcept": "model/subjects/document/controlled-document/controlled-document.md",
+      "targetConcept": "model/subjects/document/controlled-document/controlled-document.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "sourceTerm": "Clinical Communication",
+      "role": "concerns",
+      "targetTerm": "Patient",
+      "cardinality": "M:0..1",
+      "sourceConcept": "model/subjects/document/evidence/communication.md",
+      "targetConcept": "model/subjects/care/patient/patient.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/equipment-service.md",
+      "sourceTerm": "Service Visit",
+      "role": "captures",
+      "targetTerm": "Service Evidence",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/work/service-event/service-event.md",
+      "targetConcept": "model/subjects/document/evidence/evidence.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/health-care.md",
+      "sourceTerm": "Claim",
+      "role": "is supported by",
+      "targetTerm": "Supporting Document",
+      "cardinality": "1:0..M",
+      "sourceConcept": "model/subjects/coverage/coverage/health-care-claim.md",
+      "targetConcept": "model/subjects/document/evidence/evidence.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/financial-services.md",
+      "sourceTerm": "Due Diligence Case",
+      "role": "relies on",
+      "targetTerm": "Identity Evidence",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/accounts/due-diligence-case/due-diligence-case.md",
+      "targetConcept": "model/subjects/document/evidence/evidence.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/e-commerce.md",
+      "sourceTerm": "Customer",
+      "role": "holds",
+      "targetTerm": "Payment Method",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/party/party/customer.md",
+      "targetConcept": "model/subjects/finance/payment/payment-method.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/e-commerce.md",
+      "sourceTerm": "Shipment",
+      "role": "contains",
+      "targetTerm": "Package",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/fulfillment/fulfillment/shipment.md",
+      "targetConcept": "model/subjects/fulfillment/fulfillment/package.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/health-care.md",
+      "sourceTerm": "Access Restriction",
+      "role": "protects information about",
+      "targetTerm": "Patient",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/information/consent/access-restriction.md",
+      "targetConcept": "model/subjects/care/patient/patient.md",
+      "status": "resolved"
+    },
+    {
+      "source": "modeling-patterns/data-migration.md",
+      "sourceTerm": "Match Candidate",
+      "role": "is resolved by",
+      "targetTerm": "Match Decision",
+      "cardinality": "1:0..1",
+      "sourceConcept": "model/subjects/information/external-identifier/match-candidate.md",
+      "targetConcept": "model/subjects/information/external-identifier/match-decision.md",
+      "status": "resolved"
+    },
+    {
+      "source": "modeling-patterns/data-migration.md",
+      "sourceTerm": "Match Decision",
+      "role": "may produce",
+      "targetTerm": "Merge/Split History",
+      "cardinality": "1:0..M",
+      "sourceConcept": "model/subjects/information/external-identifier/match-decision.md",
+      "targetConcept": "model/subjects/information/external-identifier/merge-split-history.md",
+      "status": "resolved"
+    },
+    {
+      "source": "modeling-patterns/data-migration.md",
+      "sourceTerm": "Golden Record",
+      "role": "is assembled from",
+      "targetTerm": "Record Link",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/information/external-identifier/golden-record.md",
+      "targetConcept": "model/subjects/information/external-identifier/record-link.md",
+      "status": "resolved"
+    },
+    {
+      "source": "modeling-patterns/data-migration.md",
+      "sourceTerm": "Golden Record",
+      "role": "has",
+      "targetTerm": "External Identifier",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/information/external-identifier/golden-record.md",
+      "targetConcept": "model/subjects/information/external-identifier/external-identifier.md",
+      "status": "resolved"
+    },
+    {
+      "source": "modeling-patterns/data-migration.md",
+      "sourceTerm": "Data Ownership Rule",
+      "role": "grants authority to",
+      "targetTerm": "System",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/information/system/data-ownership-rule.md",
+      "targetConcept": "model/subjects/information/system/system.md",
+      "status": "resolved"
+    },
+    {
+      "source": "modeling-patterns/data-migration.md",
+      "sourceTerm": "Retention Policy",
+      "role": "applies to",
+      "targetTerm": "System",
+      "cardinality": "M:M",
+      "sourceConcept": "model/subjects/information/system/retention-policy.md",
+      "targetConcept": "model/subjects/information/system/system.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Facility",
+      "role": "contains",
+      "targetTerm": "Building",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/location/facility/facility.md",
+      "targetConcept": "model/subjects/location/facility/building.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Building",
+      "role": "contains",
+      "targetTerm": "Space",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/location/facility/building.md",
+      "targetConcept": "model/subjects/location/facility/space.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Analytic Fact",
+      "role": "measures",
+      "targetTerm": "Measure",
+      "cardinality": "M:M",
+      "sourceConcept": "model/subjects/measurement/measure/analytic-fact.md",
+      "targetConcept": "model/subjects/measurement/measure/measure.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Measurement",
+      "role": "measures",
+      "targetTerm": "Measure",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/measurement/measure/measurement.md",
+      "targetConcept": "model/subjects/measurement/measure/measure.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "sourceTerm": "Outcome Measure Result",
+      "role": "applies",
+      "targetTerm": "Outcome Measure Definition",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/care/observation/observation.md",
+      "targetConcept": "model/subjects/measurement/measure/measure.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/telecommunications.md",
+      "sourceTerm": "Network Resource",
+      "role": "contains",
+      "targetTerm": "Network Component",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/network/network-resource/network-resource.md",
+      "targetConcept": "model/subjects/network/network-resource/network-component.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/telecommunications.md",
+      "sourceTerm": "Network Connection",
+      "role": "connects",
+      "targetTerm": "Network Endpoint",
+      "cardinality": "M:M",
+      "sourceConcept": "model/subjects/network/network-resource/network-connection.md",
+      "targetConcept": "model/subjects/network/network-resource/network-endpoint.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/telecommunications.md",
+      "sourceTerm": "Service Instance",
+      "role": "has",
+      "targetTerm": "Service Configuration",
+      "cardinality": "1:M versions",
+      "sourceConcept": "model/subjects/network/service-instance/service-instance.md",
+      "targetConcept": "model/subjects/network/service-activation/service-configuration.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/telecommunications.md",
+      "sourceTerm": "Service Qualification",
+      "role": "applies",
+      "targetTerm": "Serviceability Rule",
+      "cardinality": "M:M",
+      "sourceConcept": "model/subjects/network/service-qualification/service-qualification.md",
+      "targetConcept": "model/subjects/network/service-qualification/serviceability-rule.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Party",
+      "role": "has",
+      "targetTerm": "Supplier Account",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/party/party/party.md",
+      "targetConcept": "model/subjects/party/customer-account/supplier-account.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/financial-services.md",
+      "sourceTerm": "Financial Institution",
+      "role": "has",
+      "targetTerm": "Institution Unit",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/accounts/financial-institution/financial-institution.md",
+      "targetConcept": "model/subjects/party/party/organization-unit.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/financial-services.md",
+      "sourceTerm": "Institution Unit",
+      "role": "services",
+      "targetTerm": "Account",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/party/party/organization-unit.md",
+      "targetConcept": "model/subjects/accounts/financial-agreement/account.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Party Relationship",
+      "role": "relates from",
+      "targetTerm": "Party Role",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/party/party/party-relationship.md",
+      "targetConcept": "model/subjects/party/party/party-role.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Party Relationship",
+      "role": "relates to",
+      "targetTerm": "Party Role",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/party/party/party-relationship.md",
+      "targetConcept": "model/subjects/party/party/party-role.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Reporting Relationship",
+      "role": "relates from",
+      "targetTerm": "Position",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/party/party/reporting-relationship.md",
+      "targetConcept": "model/subjects/workforce/position/position.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Reporting Relationship",
+      "role": "relates to",
+      "targetTerm": "Position",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/party/party/reporting-relationship.md",
+      "targetConcept": "model/subjects/workforce/position/position.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/telecommunications.md",
+      "sourceTerm": "Product Offering Price",
+      "role": "is calculated by",
+      "targetTerm": "Rating Rule",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/product/offering/price.md",
+      "targetConcept": "model/subjects/product/offering/price-rule.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/telecommunications.md",
+      "sourceTerm": "Rating Rule",
+      "role": "rates",
+      "targetTerm": "Usage Event",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/product/offering/price-rule.md",
+      "targetConcept": "model/subjects/measurement/usage-record/usage-record.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/professional-services.md",
+      "sourceTerm": "Engagement",
+      "role": "includes",
+      "targetTerm": "Service Offering",
+      "cardinality": "M:M",
+      "sourceConcept": "model/subjects/agreement/agreement/engagement.md",
+      "targetConcept": "model/subjects/product/offering/service-offering.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/manufacturing.md",
+      "sourceTerm": "Master Production Schedule",
+      "role": "drives",
+      "targetTerm": "Planned Order",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/production/planned-order/master-production-schedule.md",
+      "targetConcept": "model/subjects/production/planned-order/planned-order.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/manufacturing.md",
+      "sourceTerm": "Nonconformance",
+      "role": "results in",
+      "targetTerm": "Scrap and Rework",
+      "cardinality": "1:0..M",
+      "sourceConcept": "model/subjects/quality/quality-plan/nonconformance.md",
+      "targetConcept": "model/subjects/production/production-run/scrap-and-rework.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/manufacturing.md",
+      "sourceTerm": "Scrap and Rework",
+      "role": "applies to",
+      "targetTerm": "Production Output",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/production/production-run/scrap-and-rework.md",
+      "targetConcept": "model/subjects/production/production-run/production-output.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/manufacturing.md",
+      "sourceTerm": "Operation Definition",
+      "role": "specifies",
+      "targetTerm": "Recipe or Process Parameter",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/production/routing/operation-definition.md",
+      "targetConcept": "model/subjects/production/routing/recipe-or-process-parameter.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/manufacturing.md",
+      "sourceTerm": "Operation Definition",
+      "role": "follows",
+      "targetTerm": "Work Instruction",
+      "cardinality": "M:0..1",
+      "sourceConcept": "model/subjects/production/routing/operation-definition.md",
+      "targetConcept": "model/subjects/work/work-effort/work-instruction.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/insurance.md",
+      "sourceTerm": "Insurance Application",
+      "role": "contains",
+      "targetTerm": "Application Answer",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/request/request/application.md",
+      "targetConcept": "model/subjects/request/request/application-answer.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "sourceTerm": "Patient Intake",
+      "role": "contains",
+      "targetTerm": "Intake Response",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/request/request/application.md",
+      "targetConcept": "model/subjects/request/request/application-answer.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/crane-rental-orchestration.md",
+      "sourceTerm": "Equipment Compatibility",
+      "role": "permits",
+      "targetTerm": "Equipment Component",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/resource/equipment-model/equipment-compatibility.md",
+      "targetConcept": "model/subjects/resource/equipment-model/equipment-component.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/crane-rental-orchestration.md",
+      "sourceTerm": "Equipment Compatibility",
+      "role": "applies to",
+      "targetTerm": "Equipment Model",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/resource/equipment-model/equipment-compatibility.md",
+      "targetConcept": "model/subjects/resource/equipment-model/equipment-model.md",
+      "status": "resolved"
+    },
+    {
+      "source": "modeling-patterns/service-scheduling.md",
+      "sourceTerm": "Resource",
+      "role": "has",
+      "targetTerm": "Capability",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/resource/resource/resource.md",
+      "targetConcept": "model/subjects/resource/resource/resource-capability.md",
+      "status": "resolved"
+    },
+    {
+      "source": "modeling-patterns/service-scheduling.md",
+      "sourceTerm": "Requirement",
+      "role": "is satisfied by",
+      "targetTerm": "Capability",
+      "cardinality": "M:M",
+      "sourceConcept": "model/subjects/scheduling/demand/requirement.md",
+      "targetConcept": "model/subjects/resource/resource/resource-capability.md",
+      "status": "resolved"
+    },
+    {
+      "source": "modeling-patterns/service-scheduling.md",
+      "sourceTerm": "Resource",
+      "role": "has",
+      "targetTerm": "Availability",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/resource/resource/resource.md",
+      "targetConcept": "model/subjects/resource/resource/availability.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Appointment Policy",
+      "role": "governs",
+      "targetTerm": "Appointment",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/scheduling/appointment/appointment-policy.md",
+      "targetConcept": "model/subjects/scheduling/appointment/appointment.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/physical-therapy-clinic.md",
+      "sourceTerm": "Therapy Appointment",
+      "role": "records",
+      "targetTerm": "Attendance Event",
+      "cardinality": "1:0..M",
+      "sourceConcept": "model/subjects/scheduling/appointment/appointment.md",
+      "targetConcept": "model/subjects/scheduling/appointment/attendance-event.md",
+      "status": "resolved"
+    },
+    {
+      "source": "modeling-patterns/service-scheduling.md",
+      "sourceTerm": "Demand",
+      "role": "is subject to",
+      "targetTerm": "Constraint",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/scheduling/demand/demand.md",
+      "targetConcept": "model/subjects/scheduling/demand/constraint.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/travel.md",
+      "sourceTerm": "Booking Item",
+      "role": "is fulfilled by",
+      "targetTerm": "Voucher",
+      "cardinality": "1:0..M",
+      "sourceConcept": "model/subjects/travel/booking/booking-item.md",
+      "targetConcept": "model/subjects/travel/travel-document/voucher.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/travel.md",
+      "sourceTerm": "Supplier",
+      "role": "redeems",
+      "targetTerm": "Voucher",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/party/party/party-role.md",
+      "targetConcept": "model/subjects/travel/travel-document/voucher.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/travel.md",
+      "sourceTerm": "Traveler",
+      "role": "holds",
+      "targetTerm": "Traveler Document",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/travel/traveler/traveler.md",
+      "targetConcept": "model/subjects/travel/traveler/traveler-document.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Status Transition",
+      "role": "goes from",
+      "targetTerm": "Status Type",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/work/status-type/status-transition.md",
+      "targetConcept": "model/subjects/work/status-type/status-type.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Status Transition",
+      "role": "goes to",
+      "targetTerm": "Status Type",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/work/status-type/status-transition.md",
+      "targetConcept": "model/subjects/work/status-type/status-type.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Status History",
+      "role": "records",
+      "targetTerm": "Status Type",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/work/status-type/status-history.md",
+      "targetConcept": "model/subjects/work/status-type/status-type.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Organization Unit",
+      "role": "has",
+      "targetTerm": "Position",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/party/party/organization-unit.md",
+      "targetConcept": "model/subjects/workforce/position/position.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Position",
+      "role": "is of",
+      "targetTerm": "Job",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/workforce/position/position.md",
+      "targetConcept": "model/subjects/workforce/position/job.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Position",
+      "role": "has",
+      "targetTerm": "Position Requirement",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/workforce/position/position.md",
+      "targetConcept": "model/subjects/workforce/position/position-requirement.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Position Requirement",
+      "role": "specifies",
+      "targetTerm": "Skill",
+      "cardinality": "M:0..1",
+      "sourceConcept": "model/subjects/workforce/position/position-requirement.md",
+      "targetConcept": "model/subjects/workforce/worker/skill.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Position Requirement",
+      "role": "specifies",
+      "targetTerm": "Qualification",
+      "cardinality": "M:0..1",
+      "sourceConcept": "model/subjects/workforce/position/position-requirement.md",
+      "targetConcept": "model/subjects/workforce/worker/qualification.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Employment",
+      "role": "employs",
+      "targetTerm": "Worker",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/workforce/worker/employment.md",
+      "targetConcept": "model/subjects/workforce/worker/worker.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Employment",
+      "role": "is with",
+      "targetTerm": "Organization",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/workforce/worker/employment.md",
+      "targetConcept": "model/subjects/party/party/organization.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/cross-industry.md",
+      "sourceTerm": "Employment",
+      "role": "fills",
+      "targetTerm": "Position",
+      "cardinality": "M:0..1",
+      "sourceConcept": "model/subjects/workforce/worker/employment.md",
+      "targetConcept": "model/subjects/workforce/position/position.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/crane-rental-orchestration.md",
+      "sourceTerm": "Operator",
+      "role": "holds",
+      "targetTerm": "Qualification",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/workforce/worker/worker.md",
+      "targetConcept": "model/subjects/workforce/worker/qualification.md",
       "status": "resolved"
     }
   ],

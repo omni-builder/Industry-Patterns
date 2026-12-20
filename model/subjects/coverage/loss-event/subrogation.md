@@ -21,6 +21,12 @@ Logical attributes: Liable Party; Liable Party's Insurer and Claim Number; Liabi
 |---|---|
 | [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#subrogation) | Subrogation |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Subrogation | is pursued against | [Claim Party](../../party/party/party-role.md) | M:1 | [insurance](../../../../industry-patterns/insurance.md) |
+
 ## Lifecycle
 
 - **Identified → Demand Sent**: a written demand goes to the liable party or its insurer.

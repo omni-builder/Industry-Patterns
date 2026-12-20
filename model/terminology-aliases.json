@@ -1306,6 +1306,11 @@
       "term": "Denial",
       "source": "industry-patterns/physical-therapy-clinic.md",
       "canonical": "model/subjects/care/claim-adjudication/claim-denial.md"
+    },
+    {
+      "term": "Dunning Treatment",
+      "source": "industry-patterns/telecommunications.md",
+      "canonical": "model/subjects/finance/collection-case/collection-case.md"
     }
   ]
 }

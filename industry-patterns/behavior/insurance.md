@@ -62,7 +62,8 @@ Rule: Party identity is independent of role. One Party may perform several roles
 | Coverage | produces | Premium | 1:M |
 | Policy Period | accumulates | Premium | 1:M |
 | Billing Account | bills | Policy | 1:M |
-| Billing Account | receives | Invoice and Payment | 1:M each |
+| Billing Account | receives | Invoice | 1:M |
+| Billing Account | receives | Payment | 1:M |
 | Producer | earns | Commission | 1:M |
 | Loss Event | gives rise to | Claim | 1:M |
 | Policy | responds to | Claim | 1:M |
@@ -77,7 +78,8 @@ Rule: Party identity is independent of role. One Party may perform several roles
 | Claim Exposure | has | Reserve (one per cost category) | 1:M |
 | Reserve | changes through | Reserve Transaction | 1:M |
 | Claim Exposure | resolves through | Settlement | 1:M |
-| Settlement or approved expense | produces | Claim Payment | 1:M |
+| Claim Settlement | produces | Claim Payment | 1:M |
+| Claim Exposure | is charged with | Claim Payment | 1:M |
 | Claim Payment | draws down through | Reserve Transaction | 1:M |
 | Claim | may produce | Recovery (Salvage, Subrogation) | 1:M |
 | Recovery | is credited to | Claim Exposure | M:1 |

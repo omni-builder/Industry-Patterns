@@ -24,3 +24,9 @@ Logical attributes: Communication Identifier; Communication Type; Status; Occurr
 | Source | Term |
 |---|---|
 | [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#clinical-communication) | Clinical Communication |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Clinical Communication | concerns | [Patient](../../care/patient/patient.md) | M:0..1 | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |

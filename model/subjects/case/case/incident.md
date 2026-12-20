@@ -29,6 +29,14 @@ Logical attributes: Incident Identifier; Incident Type; Incident Status; Occurre
 | [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#damage-report) | Damage Report |
 | [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#adverse-event) | Adverse Event |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Therapy Visit](../../care/encounter/therapy-visit.md) | records | Adverse Event | 1:0..M | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
+| [Job Order](../../work/work-effort/work-order.md) | records | Incident | 1:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
+| [Return](../../fulfillment/return/return.md) | may produce | Damage Report | 1:M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
+
 ## Lifecycle
 
 - **Reported → Under Investigation**: the severity calls for an investigation, or the responsible manager opens one.

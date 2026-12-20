@@ -29,3 +29,9 @@ A hard constraint must be satisfied for an Assignment to be valid. A soft constr
 | Source | Term |
 |---|---|
 | [modeling-patterns/service-scheduling.md](../../../../modeling-patterns/service-scheduling.md#constraint) | Constraint |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Demand](demand.md) | is subject to | Constraint | 1:M | [service-scheduling](../../../../modeling-patterns/service-scheduling.md) |

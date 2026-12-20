@@ -25,3 +25,10 @@ Logical attributes: Organization Name; Legal Form; Registration Number; Parent O
 |---|---|
 | [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#merchant) | Merchant |
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#organization) | Organization |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Party](party.md) | specializes as | Organization | 1:0..1 | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+| Merchant | operates | [Channel](../../product/offering/channel.md) | 1:M | [e-commerce](../../../../industry-patterns/e-commerce.md) |

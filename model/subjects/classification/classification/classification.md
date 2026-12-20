@@ -7,7 +7,7 @@ title: "Classification"
 
 Subject: [Classification](../README.md). ABE: [Classification](README.md).
 
-Also known as: Lift Classification (Crane Rental), Category (E-Commerce).
+Also known as: Lift Classification (Crane Rental), Category (E-Commerce), Equipment Category (Equipment Service).
 
 ## Definition and detail
 
@@ -28,6 +28,7 @@ Logical attributes: Classification Identifier; Classification Code; Classificati
 | [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#category) | Category |
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#classification) | Classification |
 | [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#lift-classification) | Lift Classification |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#equipment-category) | Equipment Category |
 
 ## Relationships
 

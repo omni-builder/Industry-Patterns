@@ -18,3 +18,10 @@ For people, a Capability may represent a skill, certification, specialty, langua
 | Source | Term |
 |---|---|
 | [modeling-patterns/service-scheduling.md](../../../../modeling-patterns/service-scheduling.md#capability) | Capability |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Resource](resource.md) | has | Capability | 1:M | [service-scheduling](../../../../modeling-patterns/service-scheduling.md) |
+| [Requirement](../../scheduling/demand/requirement.md) | is satisfied by | Capability | M:M | [service-scheduling](../../../../modeling-patterns/service-scheduling.md) |

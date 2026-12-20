@@ -36,15 +36,15 @@ Billing. Most invoice disputes in crane rental are about hours, standby, minimum
 1. For each line, take the chargeable time in the period: from on-rent (or the last Billed Through) to the period end or off-rent, less suspended breakdown time (Rental Agreement Line rules 3–6).
 2. Rate the time with the line's rates: hourly with the minimum call for operated rental; day, week, and 4-week with capping for bare rental ([Rental Rate](../agreement/rental-rate.md#integrity-rules) rules 2 and 4).
 3. Add overtime for usage beyond the included hours from verified meter readings or approved timesheets (Rental Rate rule 3), and standby where it was caused by the customer, site, or weather (Rental Rate rule 5).
-4. Add one-time charges once each, with the transport movement, setup activity, or permit that evidences them (Rental Rate rule 6), and the damage waiver for lines without a valid certificate of insurance (Rental Rate rule 7).
+4. Raise each amount as a Charge Event traced to its line, rate version and evidence — [Charge.raise](../../finance/invoice/charge.md#operations) ([Charge](../../finance/invoice/charge.md#integrity-rules) rules 1–2). Add one-time charges once each, with the transport movement, setup activity, or permit that evidences them (Rental Rate rule 6), and the damage waiver for lines without a valid certificate of insurance (Rental Rate rule 7).
 5. Record the line as billed through the period end — [Rental Agreement Line.bill-period](../agreement/rental-agreement-line.md#operations). Enforces [Rental Agreement Line](../agreement/rental-agreement-line.md#integrity-rules) rule 9.
-6. Issue the [Invoice](../../finance/invoice/invoice.md) with one [Invoice Line](../../finance/invoice/invoice-line.md) per line and charge type, the customer's purchase order, and the signed tickets attached.
+6. Draft and issue the invoice with one [Invoice Line](../../finance/invoice/invoice-line.md) per line and charge type, the customer's purchase order, and the signed tickets attached — [Invoice.draft](../../finance/invoice/invoice.md#operations); [Invoice.issue](../../finance/invoice/invoice.md#operations); the charges become billed — [Charge.bill](../../finance/invoice/charge.md#operations). Enforces [Invoice](../../finance/invoice/invoice.md#integrity-rules) rules 2–3.
 7. When every line is closed and finally billed, complete the agreement — [Rental Agreement.complete](../agreement/rental-agreement.md#operations).
 
 ## Alternatives / Conditions
 
 1. **Usage without evidence** (step 3): the hours are not billed as overtime until a reading or signed ticket is verified (Usage Record rule 2).
-2. **Period already billed** (step 5): refused; a correction is a credit and re-bill, never an edit of the invoice.
+2. **Period already billed** (step 5): refused; a correction is a credit and re-bill, never an edit of the invoice — [Invoice.credit](../../finance/invoice/invoice.md#operations); [Invoice.rebill](../../finance/invoice/invoice.md#operations) (Invoice rules 1 and 4).
 3. **Rate amended during the period** (step 2): each part of the period is rated with the rate version in force on its dates ([Agreement Term](../agreement/agreement-term.md#integrity-rules) rule 3).
 4. **Cross-hired line** (step 1): the customer is billed on the hire-out line's rates; the supplier's invoice for the hire-in line is matched against the same on-rent and off-rent dates.
 5. **Customer disputes the invoice**: a dispute is opened for the disputed lines only — [Dispute.open](../../case/case/dispute.md#operations); collection of the undisputed remainder continues ([Dispute](../../case/case/dispute.md#integrity-rules) rule 2). An upheld dispute is settled by a credit (Dispute rule 3).
@@ -68,7 +68,7 @@ Follows [Record On-Rent and Off-Rent](record-on-rent-and-off-rent.md).
 
 ## Invoked Entity Operations
 
-[Rental Agreement Line.bill-period](../agreement/rental-agreement-line.md#operations); [Rental Agreement.complete](../agreement/rental-agreement.md#operations); [Rental Agreement.cancel](../agreement/rental-agreement.md#operations); [Dispute.open](../../case/case/dispute.md#operations)
+[Rental Agreement Line.bill-period](../agreement/rental-agreement-line.md#operations); [Rental Agreement.complete](../agreement/rental-agreement.md#operations); [Rental Agreement.cancel](../agreement/rental-agreement.md#operations); [Dispute.open](../../case/case/dispute.md#operations); [Charge.raise](../../finance/invoice/charge.md#operations); [Invoice.draft](../../finance/invoice/invoice.md#operations); [Invoice.issue](../../finance/invoice/invoice.md#operations); [Charge.bill](../../finance/invoice/charge.md#operations); [Invoice.credit](../../finance/invoice/invoice.md#operations); [Invoice.rebill](../../finance/invoice/invoice.md#operations)
 
 ## Role definitions
 

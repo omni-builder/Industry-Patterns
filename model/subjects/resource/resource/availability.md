@@ -38,6 +38,7 @@ Declared availability (working calendars, shifts, absences, blocks) is recorded.
 |---|---|---|---|---|
 | Availability | describes | [Service Instance](../../travel/scheduled-service/scheduled-service.md) | M:1 | [travel](../../../../industry-patterns/travel.md) |
 | Availability | describes | [Service Instance](../../travel/scheduled-service/scheduled-service.md) | M:1 | [travel](../../../../industry-patterns/travel.md) |
+| [Technician](../../workforce/worker/worker.md) | has | Technician Availability | 1:M | [equipment-service](../../../../industry-patterns/equipment-service.md) |
 
 ## Integrity rules
 

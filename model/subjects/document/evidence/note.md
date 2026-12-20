@@ -7,7 +7,7 @@ title: "Note"
 
 Subject: [Documents and Evidence](../README.md). ABE: [Evidence](README.md).
 
-Also known as: Clinical Note (Health Care), Claim Note (Insurance).
+Also known as: Clinical Note (Health Care), Claim Note (Insurance), Therapy Assessment (Physical Therapy), Visit Note (Physical Therapy), Progress Report (Physical Therapy), Discharge Summary (Physical Therapy).
 
 ## Definition and detail
 
@@ -28,3 +28,18 @@ Logical attributes: Note Identifier; Note Type; Note Status; Authored At; Author
 |---|---|
 | [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#clinical-note) | Clinical Note |
 | [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#claim-note) | Claim Note |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#therapy-assessment) | Therapy Assessment |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#visit-note) | Visit Note |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#progress-report) | Progress Report |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#discharge-summary) | Discharge Summary |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Encounter](../../care/encounter/encounter.md) | records | Clinical Note | 1:0..M | [health-care](../../../../industry-patterns/health-care.md) |
+| [Claim](../../coverage/coverage/insurance-claim.md) | contains | Claim Note | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
+| [Plan of Care](../../care/care-plan/therapy-plan-of-care.md) | requires | Progress Report | 1:0..M | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
+| [Therapy Episode](../../care/encounter/episode-of-care.md) | concludes with | Discharge Summary | 1:0..1 | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
+| [Therapy Evaluation](../../care/encounter/therapy-visit.md) | produces | Therapy Assessment | 1:1..M | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
+| [Therapy Visit](../../care/encounter/therapy-visit.md) | has | Visit Note | 1:1..M versions | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |

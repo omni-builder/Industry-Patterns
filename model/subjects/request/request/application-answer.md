@@ -27,3 +27,10 @@ Logical attributes: Answer Identifier; Question Code; Answer Value; Answer Date;
 |---|---|
 | [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#application-answer) | Application Answer |
 | [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#intake-response) | Intake Response |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Insurance Application](application.md) | contains | Application Answer | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
+| [Patient Intake](application.md) | contains | Intake Response | 1:M | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |

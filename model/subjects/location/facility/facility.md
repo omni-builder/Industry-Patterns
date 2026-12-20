@@ -7,7 +7,7 @@ title: "Facility"
 
 Subject: [Locations and Sites](../README.md). ABE: [Facility](README.md).
 
-Also known as: Facility (Health Care), Manufacturing Facility (Manufacturing), Fulfillment Location (E-Commerce).
+Also known as: Facility (Health Care), Manufacturing Facility (Manufacturing), Fulfillment Location (E-Commerce), Clinic Location (Physical Therapy).
 
 ## Definition and detail
 
@@ -29,6 +29,7 @@ Logical attributes: Facility Identifier; Facility Name; Facility Type; Facility 
 | [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#fulfillment-location) | Fulfillment Location |
 | [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#facility) | Facility |
 | [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#manufacturing-facility) | Manufacturing Facility |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#clinic-location) | Clinic Location |
 
 ## Relationships
 

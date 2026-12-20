@@ -31,6 +31,7 @@ Rule: a status field alone is sufficient only when transition rules and history 
 | Source concept | Role | Target concept | Original cardinality | Pattern |
 |---|---|---|---|---|
 | Business subject (review) | records | Status History | 1:M | [cross-industry](../../../../industry-patterns/cross-industry.md) |
+| [Service Work Order](../work-effort/service-work-order.md) | has | Status History | 1:M | [equipment-service](../../../../industry-patterns/equipment-service.md) |
 
 ## Operations
 

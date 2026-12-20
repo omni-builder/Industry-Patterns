@@ -20,6 +20,13 @@ A contract asset becomes a [Receivable](../ledger-account/receivable.md) once th
 | Source | Term |
 |---|---|
 | ASC 606; IFRS 15 | Contract asset; Contract liability |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#contract-balance) | Contract Balance |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Engagement](../../agreement/agreement/engagement.md) | has | Contract Balance | 1:M | [professional-services](../../../../industry-patterns/professional-services.md) |
 
 ## Integrity rules
 

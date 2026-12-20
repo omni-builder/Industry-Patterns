@@ -26,7 +26,7 @@ Core concepts: Customer; Telecommunications Product; Product Offering; Product I
 
 Use as the default for an operational provider.
 
-Adds: Product Version; Product Offering Price; Product Component; Service Specification; Resource Specification; Service Qualification; Customer Agreement; Minimum Term Commitment; Billing Account; Product Order Item; Service Order; Service Order Item; Resource-Facing Service; Service Location; Network Endpoint; Circuit; Network Connection; Service-Resource Assignment; SIM Profile; Port Request; Resource Reservation; Provisioning Task; Activation Test; Service Activation; Trouble Ticket; Alarm; Service Level Agreement; Mediation Record; Rating Rule; Allowance or Bucket; Adjustment; Billing Dispute.
+Adds: Product Version; Product Offering Price; Product Component; Service Specification; Resource Specification; Service Qualification; Customer Agreement; Minimum Term Commitment; Billing Account; Product Order Item; Service Order; Service Order Item; Resource-Facing Service; Service Location; Network Endpoint; Circuit; Network Connection; Service-Resource Assignment; SIM Profile; Port Request; Resource Reservation; Provisioning Task; Activation Test; Service Activation; Trouble Ticket; Alarm; Service Level Agreement; Mediation Record; Rating Rule; Allowance or Bucket; Adjustment; Billing Dispute; Dunning Treatment; Dunning Plan; Payment Arrangement.
 
 ### Enterprise
 
@@ -434,6 +434,24 @@ Canonical concept: [Dispute](../model/subjects/case/case/dispute.md) (as Billing
 
 A customer challenge to a charge; the disputed amount is excluded from dunning while the dispute is open.
 
+### Dunning Treatment
+
+Canonical concept: [Collection Case](../model/subjects/finance/collection-case/collection-case.md) (as Dunning Treatment).
+
+The collection path an overdue billing account is on: which step it has reached (reminder, barring, suspension, termination, referral), what is collectable once disputes and arrangements are excluded, and who approved any hold or skip. Its barring and suspension steps act on the account's Service Instances and are lifted only by it.
+
+### Dunning Plan
+
+Canonical concept: [Dunning Plan](../model/subjects/finance/collection-case/dunning-plan.md).
+
+The steps, days past due, notices and tolerance for one customer segment and credit class; consumer and business accounts, and protected customers, normally follow different plans.
+
+### Payment Arrangement
+
+Canonical concept: [Payment Arrangement](../model/subjects/finance/collection-case/payment-arrangement.md).
+
+Installments agreed by a Collections Agent for an overdue balance; dunning holds while they are paid on time and resumes at the step reached when one is missed.
+
 ## Partners, interconnect, and settlement
 
 ### Interconnect Agreement
@@ -678,6 +696,9 @@ This pattern selects and connects concepts in the [coherent model](../model/READ
 | Payment | [Payment](../model/subjects/finance/payment/payment.md) | [Payment](../model/subjects/finance/payment/README.md) |
 | Adjustment | [Adjustment](../model/subjects/finance/invoice/adjustment.md) | [Invoice](../model/subjects/finance/invoice/README.md) |
 | Billing Dispute | [Billing Dispute](../model/subjects/case/case/dispute.md) | [Case](../model/subjects/case/case/README.md) |
+| Dunning Treatment | [Dunning Treatment](../model/subjects/finance/collection-case/collection-case.md) | [Collection Case](../model/subjects/finance/collection-case/README.md) |
+| Dunning Plan | [Dunning Plan](../model/subjects/finance/collection-case/dunning-plan.md) | [Collection Case](../model/subjects/finance/collection-case/README.md) |
+| Payment Arrangement | [Payment Arrangement](../model/subjects/finance/collection-case/payment-arrangement.md) | [Collection Case](../model/subjects/finance/collection-case/README.md) |
 | Interconnect Agreement | [Interconnect Agreement](../model/subjects/network/interconnect-agreement/interconnect-agreement.md) | [Interconnect Agreement](../model/subjects/network/interconnect-agreement/README.md) |
 | Partner Service | [Partner Service](../model/subjects/network/interconnect-agreement/partner-service.md) | [Interconnect Agreement](../model/subjects/network/interconnect-agreement/README.md) |
 | Partner Usage | [Partner Usage](../model/subjects/network/interconnect-agreement/partner-usage.md) | [Interconnect Agreement](../model/subjects/network/interconnect-agreement/README.md) |
@@ -702,5 +723,4 @@ Not in the canonical model: specific to this kind of business, or nothing an app
 - **Credit Check and Credit Class**: the result of a credit bureau check and the class that limits lines, device value, and deposit (specializes [Decision](../model/subjects/case/decision/decision.md)).
 - **Security Deposit**: money held against the credit risk of an account and returned or applied after a period of good payment (specializes [Payment](../model/subjects/finance/payment/payment.md)).
 - **Device Installment Plan**: a separate agreement to pay for a handset in monthly installments, whose remaining balance falls due on early termination (specializes [Agreement](../model/subjects/agreement/agreement/agreement.md)).
-- **Dunning Treatment**: the collection path applied to an overdue billing account, with its steps, days, and thresholds (specializes [Case](../model/subjects/case/case/case.md)); see [Apply Dunning](../model/subjects/network/use-cases/apply-dunning.md).
 - **Number Block**: a range of numbers allocated by the numbering authority to the provider (groups [Communication Identifiers](../model/subjects/network/network-resource/communication-identifier.md)).

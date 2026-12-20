@@ -29,6 +29,7 @@ Logical attributes: Adjustment Identifier; Adjustment Type; Adjustment Status; D
 | [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#order-adjustment) | Order Adjustment |
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#adjustment) | Adjustment |
 | [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#adjustment) | Adjustment |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#write-down-or-write-up) | Write-down or Write-up |
 
 ## Relationships
 
@@ -38,3 +39,27 @@ Logical attributes: Adjustment Identifier; Adjustment Type; Adjustment Status; D
 | [Dispute](../../case/case/dispute.md) | may produce | Adjustment | 1:M | [financial-services](../../../../industry-patterns/financial-services.md) |
 | [Transaction Dispute](../../accounts/financial-instruction/transaction-dispute.md) | grants | Adjustment | 1:M | [financial-services](../../../../industry-patterns/financial-services.md) |
 | Write-down or Write-up | adjusts | [Billing Event](charge.md) | M:1 | [professional-services](../../../../industry-patterns/professional-services.md) |
+
+## Lifecycle
+
+- **Requested → Approved or Rejected**: the adjustment is checked against the amount it corrects and approved by someone within whose limit it falls; rejection records the reason. Rejected is terminal.
+- **Approved → Applied**: it takes effect: it is posted to the account, or included on the next invoice, or reflected on the order or billing event it adjusts. An adjustment never changes an issued invoice; it appears on the next one or on a credit note.
+- **Applied (provisional) → Applied (final)**: a provisional credit (for example while a [Transaction Dispute](../../accounts/financial-instruction/transaction-dispute.md) is investigated) is made final when the dispute is decided for the customer.
+- **Applied → Reversed**: the adjustment is undone by a new, opposite adjustment that references it (a provisional credit reversed after a dispute decided against the customer, an error corrected). Terminal.
+
+## Operations
+
+- request
+- approve
+- reject
+- apply
+- finalize
+- reverse
+
+## Integrity rules
+
+1. Every adjustment records its type, reason, source (the charge, invoice, order, or transaction it corrects) and approver; the original amount is never overwritten.
+2. A credit adjustment never exceeds the amount still owed or creditable on what it corrects (for a charge, its billed amount less earlier credits).
+3. The approver is someone other than the requester, and the amount is within the approver's limit for that adjustment type; amounts above the limit go to the next level.
+4. A reversal is a new adjustment of the opposite sign referencing the original; an applied adjustment is never deleted.
+5. A provisional adjustment carries the date by which it must be made final or reversed, and the customer is told before a provisional credit is reversed (for US consumer electronic fund transfer disputes, in writing as Regulation E requires).

@@ -41,7 +41,7 @@ Validation checks canonical ownership, specialization, bindings, aliases, relati
 
 ## Industry patterns
 
-Start with the [Catalog](catalog.md). Each pattern provides business context, complexity variants, canonical selections, modeling questions, guidance, and pitfalls. Definitions of entities, relationships, roles, lifecycles, events, and rules live in the linked model pages.
+Start with the [Catalog](catalog.md). Each pattern provides business context, complexity variants, canonical selections with a line on how the industry uses each concept, modeling questions with a default answer, guidance, pitfalls, and what applications typically add. Definitions, relationships, lifecycles, operations, and integrity rules live in the linked model pages; each industry also has a first slice of use cases, from demand to money, listed in [Pattern anatomy](pattern-anatomy.md#current-coverage).
 
 - [Cross-industry concepts](industry-patterns/cross-industry.md)
 - [Manufacturing](industry-patterns/manufacturing.md)

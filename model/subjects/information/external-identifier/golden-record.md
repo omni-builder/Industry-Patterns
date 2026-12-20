@@ -18,3 +18,10 @@ Logical attributes: Golden Record Identifier; Concept Type; Golden Record Status
 | Source | Term |
 |---|---|
 | [modeling-patterns/data-migration.md](../../../../modeling-patterns/data-migration.md#golden-record) | Golden Record |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Golden Record | is assembled from | [Record Link](record-link.md) | 1:M | [data-migration](../../../../modeling-patterns/data-migration.md) |
+| Golden Record | has | [External Identifier](external-identifier.md) | 1:M | [data-migration](../../../../modeling-patterns/data-migration.md) |

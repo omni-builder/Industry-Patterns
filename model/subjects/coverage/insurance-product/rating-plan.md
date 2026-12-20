@@ -19,6 +19,13 @@ Logical attributes: Rating Plan Identifier; Plan Name; Version; Jurisdiction; St
 |---|---|
 | [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#rating-plan) | Rating Plan |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| Rating Plan | uses | [Rating Factor](rating-factor.md) | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
+| [Product Version](../../product/product/product-version.md) | is rated by | Rating Plan | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
+
 ## Integrity rules
 
 1. A Policy Period is rated on the version effective for its jurisdiction on the term effective date: new-business terms by the New Business Effective Date, renewals by the Renewal Effective Date.

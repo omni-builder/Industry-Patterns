@@ -19,6 +19,12 @@ Logical attributes: Configuration Identifier; Service; Version; Intended or Actu
 |---|---|
 | [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-configuration) | Service Configuration |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Service Instance](../service-instance/service-instance.md) | has | Service Configuration | 1:M versions | [telecommunications](../../../../industry-patterns/telecommunications.md) |
+
 ## Integrity rules
 
 1. An applied configuration version is never edited; a change is a new version from a service order item or an approved network change.

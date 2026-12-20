@@ -39,9 +39,9 @@ Billing and Revenue. Time and expenses become Billing Events, Billing Events bec
    - fixed fee: the installments due;
    - milestone: the milestones whose Deliverable is accepted or whose date is reached ([Deliverable.accept](../../work/project/deliverable.md#operations));
    - periodic retainer: the period fee plus hours over the allowance.
-2. The Engagement Manager reviews the draft bill, edits narratives, and proposes write-downs, write-ups, or holds; write-downs above 10% of the bill's standard value go to the Engagement Partner for approval with a reason.
+2. The Engagement Manager reviews the draft bill, edits narratives, and proposes write-downs, write-ups, or holds ([Write-down or Write-up.request](../../finance/invoice/adjustment.md#operations)); write-downs above 10% of the bill's standard value go to the Engagement Partner for approval with a reason ([Write-down or Write-up.approve](../../finance/invoice/adjustment.md#operations); [Adjustment](../../finance/invoice/adjustment.md#integrity-rules) rules 1 and 3).
 3. An advance retainer balance is applied first ([Engagement.draw-down-retainer](../agreement/engagement.md#operations)).
-4. The invoice is issued; the billed Time Entries and Expenses move to Billed or Written Off, and held items stay unbilled work in progress.
+4. The invoice is issued ([Invoice.issue](../../finance/invoice/invoice.md#operations); [Invoice](../../finance/invoice/invoice.md#integrity-rules) rules 2–3); the billed Time Entries and Expenses move to Billed or Written Off, and held items stay unbilled work in progress.
 5. Revenue and billing are compared for the period (see [Recognize Engagement Revenue](recognize-engagement-revenue.md)).
 
 ## Alternatives / Conditions
@@ -72,3 +72,7 @@ Billed entries cannot be billed again; standard and billed values are both kept.
 ## Related Use Cases
 
 [Submit and Approve Timesheet](../../workforce/use-cases/submit-and-approve-timesheet.md); [Recognize Engagement Revenue](recognize-engagement-revenue.md).
+
+## Invoked Entity Operations
+
+[Write-down or Write-up.request](../../finance/invoice/adjustment.md#operations); [Write-down or Write-up.approve](../../finance/invoice/adjustment.md#operations); [Invoice.issue](../../finance/invoice/invoice.md#operations)

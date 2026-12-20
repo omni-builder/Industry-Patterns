@@ -18,3 +18,9 @@ Logical attributes: Attendance Event Identifier; Event Type; Event Time; Appoint
 | Source | Term |
 |---|---|
 | [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#attendance-event) | Attendance Event |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Therapy Appointment](appointment.md) | records | Attendance Event | 1:0..M | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |

@@ -7,7 +7,7 @@ title: "Evidence"
 
 Subject: [Documents and Evidence](../README.md). ABE: [Evidence](README.md).
 
-Also known as: Certificate of Insurance (Crane Rental), Identity Evidence (Financial Services), Evidence Item (Insurance).
+Also known as: Certificate of Insurance (Crane Rental), Identity Evidence (Financial Services), Evidence Item (Insurance), Service Evidence (Equipment Service), Supporting Document (Health Care).
 
 ## Definition and detail
 
@@ -31,3 +31,15 @@ Logical attributes: Evidence Identifier; Evidence Type; Evidence Status; Source;
 | [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#certificate-of-insurance) | Certificate of Insurance |
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#identity-evidence) | Identity Evidence |
 | [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#evidence-item) | Evidence Item |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-evidence-standard) | Service Evidence (Standard) |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#supporting-document) | Supporting Document |
+
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Service Visit](../../work/service-event/service-event.md) | captures | Service Evidence | 1:M | [equipment-service](../../../../industry-patterns/equipment-service.md) |
+| [Claim](../../coverage/coverage/health-care-claim.md) | is supported by | Supporting Document | 1:0..M | [health-care](../../../../industry-patterns/health-care.md) |
+| [Due Diligence Case](../../accounts/due-diligence-case/due-diligence-case.md) | relies on | Identity Evidence | 1:M | [financial-services](../../../../industry-patterns/financial-services.md) |
+| [Rental Agreement](../../agreement/agreement/rental-agreement.md) | requires | Certificate of Insurance | 1:0..M | [crane-rental-orchestration](../../../../industry-patterns/crane-rental-orchestration.md) |
+| [Claim](../../coverage/coverage/insurance-claim.md) | contains | Evidence Item | 1:M | [insurance](../../../../industry-patterns/insurance.md) |

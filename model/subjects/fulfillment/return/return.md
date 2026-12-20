@@ -7,7 +7,7 @@ title: "Return"
 
 Subject: [Fulfillment and Logistics](../README.md). ABE: [Return](README.md).
 
-Also known as: Return (Crane Rental).
+Also known as: Return (Crane Rental), Return Material Authorization (Equipment Service).
 
 ## Definition and detail
 
@@ -26,6 +26,7 @@ Logical attributes: Return Identifier; Return Number; Return Status; Return Reas
 | Source | Term |
 |---|---|
 | [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#return) | Return |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#return-material-authorization-enterprise) | Return Material Authorization (Enterprise) |
 
 ## Relationships
 

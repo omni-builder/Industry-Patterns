@@ -19,6 +19,12 @@ Logical attributes: Component Identifier; Component Type; Model; Serial or Logic
 |---|---|
 | [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#network-component) | Network Component |
 
+## Relationships
+
+| Source concept | Role | Target concept | Original cardinality | Pattern |
+|---|---|---|---|---|
+| [Network Resource](network-resource.md) | contains | Network Component | 1:M | [telecommunications](../../../../industry-patterns/telecommunications.md) |
+
 ## Integrity rules
 
 1. A component occupies at most one position (slot, port, rack unit) in one parent resource at a time; moves are recorded with dates.

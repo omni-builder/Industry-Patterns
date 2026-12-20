@@ -37,7 +37,7 @@ Most duplicate records are created at registration, usually by a search that was
 2. If no candidate is above the threshold, staff create the record ([Patient.register](../patient/patient.md#operations)); otherwise staff confirm the existing record and update it ([Patient.update-demographics](../patient/patient.md#operations)). *Rules:* [patient-identity-must-be-traceable](../rules/patient-identity-must-be-traceable.md).
 3. Staff record related persons with their relationship and authority (parent of a minor, legal guardian, health-care agent) ([Patient.record-related-person](../patient/patient.md#operations); [Related Person.record](../patient/related-person.md#operations)).
 4. Staff record each coverage from the cards with subscriber and relationship, and set the payer order (Medicare Secondary Payer questions for Medicare beneficiaries) ([Health Coverage.record](../../coverage/coverage/health-coverage.md#operations); [Health Coverage.set-order](../../coverage/coverage/health-coverage.md#operations)).
-5. Staff record the guarantor responsible for the patient balance (the Patient, or a parent or guardian for a minor) on the Patient Account.
+5. Staff open the Patient Account with the guarantor responsible for the patient balance (the Patient, or a parent or guardian for a minor) — [Patient Account.open](../../finance/invoice/billing-account.md#operations); a later change of guarantor applies from a date — [Patient Account.change-responsible-party](../../finance/invoice/billing-account.md#operations) ([Billing Account](../../finance/invoice/billing-account.md#integrity-rules) rule 1).
 6. Eligibility is verified for the first service date ([Verify Eligibility and Benefits](verify-eligibility-and-benefits.md)).
 
 ## Alternatives / Conditions
@@ -66,7 +66,7 @@ Every identifier keeps its source and dates; possible duplicates are queued for 
 
 ## Invoked Entity Operations
 
-[Patient.search](../patient/patient.md#operations); [Patient.register](../patient/patient.md#operations); [Patient.update-demographics](../patient/patient.md#operations); [Patient.record-related-person](../patient/patient.md#operations); [Patient.reconcile-identity](../patient/patient.md#operations); [Related Person.record](../patient/related-person.md#operations); [Related Person.verify-authority](../patient/related-person.md#operations); [Health Coverage.record](../../coverage/coverage/health-coverage.md#operations); [Health Coverage.set-order](../../coverage/coverage/health-coverage.md#operations)
+[Patient.search](../patient/patient.md#operations); [Patient.register](../patient/patient.md#operations); [Patient.update-demographics](../patient/patient.md#operations); [Patient.record-related-person](../patient/patient.md#operations); [Patient.reconcile-identity](../patient/patient.md#operations); [Related Person.record](../patient/related-person.md#operations); [Related Person.verify-authority](../patient/related-person.md#operations); [Health Coverage.record](../../coverage/coverage/health-coverage.md#operations); [Health Coverage.set-order](../../coverage/coverage/health-coverage.md#operations); [Patient Account.open](../../finance/invoice/billing-account.md#operations); [Patient Account.change-responsible-party](../../finance/invoice/billing-account.md#operations)
 
 ## Role definitions
 

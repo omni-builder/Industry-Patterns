@@ -7,7 +7,7 @@ title: "Schedule"
 
 Subject: [Scheduling and Reservations](../README.md). ABE: [Appointment](README.md).
 
-Also known as: Schedule (Health Care), Production Schedule (Manufacturing), Schedule (Travel).
+Also known as: Schedule (Health Care), Production Schedule (Manufacturing), Schedule (Travel), Provider Schedule (Physical Therapy).
 
 ## Definition and detail
 
@@ -31,6 +31,7 @@ Logical attributes: Schedule Identifier; Schedule Type; Effective From; Effectiv
 | [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#schedule) | Schedule |
 | [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#production-schedule) | Production Schedule |
 | [industry-patterns/travel.md](../../../../industry-patterns/travel.md#schedule) | Schedule |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#provider-schedule) | Provider Schedule |
 
 ## Relationships
 
