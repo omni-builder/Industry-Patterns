@@ -4,35 +4,35 @@ export function normalize(value: string): string { return value.replace(/([a-z\d
 function similarity(a: string, b: string): number { const x = new Set(normalize(a).split(/\s+/).filter(Boolean)); const y = new Set(normalize(b).split(/\s+/).filter(Boolean)); if (!x.size || !y.size)
     return 0; return [...x].filter(t => y.has(t)).length / new Set([...x, ...y]).size; }
 function compatibleAlias(c: MdeConcept, entity: ReferenceEntity, system: string): string[] { return [...(c.aliases ?? []), ...(c.scopedAliases ?? []).filter(a => a.source === entity.provenance?.file || a.source.toLowerCase() === system.toLowerCase()).map(a => a.term)]; }
-function candidates(entity: ReferenceEntity, domain: string, abe: string, catalog: MdeCatalog, system: string) {
+function candidates(entity: ReferenceEntity, domain: string, mainEntity: string, catalog: MdeCatalog, system: string) {
     const scored = catalog.concepts.map(c => {
         const score = Math.max(similarity(entity.name, c.entity), ...compatibleAlias(c, entity, system).map(a => similarity(entity.name, a)));
-        const context = (normalize(c.domain) === normalize(domain) ? 2 : 0) + (normalize(c.abe) === normalize(abe) ? 1 : 0);
+        const context = (normalize(c.domain) === normalize(domain) ? 2 : 0) + (normalize(c.mainEntity) === normalize(mainEntity) ? 1 : 0);
         return { concept: c, score, context };
-    }).filter(c => c.score >= 0.2).sort((a, b) => b.score - a.score || b.context - a.context || (a.concept.path ?? `${a.concept.domain}/${a.concept.abe}/${a.concept.entity}`).localeCompare(b.concept.path ?? `${b.concept.domain}/${b.concept.abe}/${b.concept.entity}`));
+    }).filter(c => c.score >= 0.2).sort((a, b) => b.score - a.score || b.context - a.context || (a.concept.path ?? `${a.concept.domain}/${a.concept.mainEntity}/${a.concept.entity}`).localeCompare(b.concept.path ?? `${b.concept.domain}/${b.concept.mainEntity}/${b.concept.entity}`));
     const best = scored[0];
     return { best, ties: best ? scored.filter(c => c.score === best.score && c.context === best.context) : [] };
 }
-function structure(source: string, choices: string[], kind: 'domain' | 'abe' | 'capability' | 'interface', domain?: string, provenance?: StructuralMatch['provenance']): StructuralMatch {
+function structure(source: string, choices: string[], kind: 'domain' | 'mainEntity' | 'capability' | 'interface', domain?: string, provenance?: StructuralMatch['provenance']): StructuralMatch {
     const exact = choices.filter(c => normalize(c) === normalize(source));
     const near = choices.filter(c => similarity(c, source) >= 0.55);
     const candidates = [...new Set(exact.length ? exact : near)].sort();
-    return { source, domain, provenance, candidates, classification: exact.length === 1 ? 'match' : exact.length > 1 ? 'conflict' : near.length ? 'extension' : kind === 'abe' ? 'candidate-main-entity' : 'candidate-entity', rationale: exact.length === 1 ? 'Name-aligned structure; business equivalence requires review.' : exact.length > 1 ? 'Several contexts have the same name; review the intended scope.' : near.length ? 'Related terminology; inspect scope before reuse.' : `No existing ${kind} name alignment. Review the source grouping and business meaning.`, action: 'review' };
+    return { source, domain, provenance, candidates, classification: exact.length === 1 ? 'match' : exact.length > 1 ? 'conflict' : near.length ? 'extension' : kind === 'mainEntity' ? 'candidate-main-entity' : 'candidate-entity', rationale: exact.length === 1 ? 'Name-aligned structure; business equivalence requires review.' : exact.length > 1 ? 'Several contexts have the same name; review the intended scope.' : near.length ? 'Related terminology; inspect scope before reuse.' : `No existing ${kind === 'mainEntity' ? 'main entity' : kind} name alignment. Review the source grouping and business meaning.`, action: 'review' };
 }
-function legacyCatalog(concepts: MdeConcept[]): MdeCatalog { return { concepts, domains: [...new Set(concepts.map(c => c.domain))], abes: [...new Map(concepts.map(c => [`${c.domain}\0${c.abe}`, { name: c.abe, domain: c.domain }])).values()], capabilities: [], interfaces: [], warnings: [] }; }
+function legacyCatalog(concepts: MdeConcept[]): MdeCatalog { return { concepts, domains: [...new Set(concepts.map(c => c.domain))], mainEntities: [...new Map(concepts.map(c => [`${c.domain}\0${c.mainEntity}`, { name: c.mainEntity, domain: c.domain }])).values()], capabilities: [], interfaces: [], warnings: [] }; }
 export function analyze(input: ReferenceModel, model: MdeCatalog | MdeConcept[]): AnalysisReport {
     const reference = validateReference(input);
     const catalog = Array.isArray(model) ? legacyCatalog(model) : model;
     const matches: AnalysisMatch[] = [];
     const warnings = [...(reference.warnings ?? []), ...catalog.warnings];
-    const sourceEntities = reference.domains.flatMap(d => d.abes.flatMap(a => a.entities.map(e => ({ entity: e, domain: d.name, abe: a.name }))));
+    const sourceEntities = reference.domains.flatMap(d => d.mainEntities.flatMap(a => a.entities.map(e => ({ entity: e, domain: d.name, mainEntity: a.name }))));
     const mapped = new Map<ReferenceEntity, AnalysisMatch>();
-    for (const { entity: e, domain, abe } of sourceEntities) {
+    for (const { entity: e, domain, mainEntity } of sourceEntities) {
         if (e.provenance?.originalType && e.provenance.alignedType !== 'Entity') {
             warnings.push(`Source type ${e.provenance.originalType} is not aligned to Entity: ${e.name}; retained for review.`);
             continue;
         }
-        const { best, ties } = candidates(e, domain, abe, catalog, reference.source.system);
+        const { best, ties } = candidates(e, domain, mainEntity, catalog, reference.source.system);
         let classification: MatchClassification = 'candidate-entity';
         let rationale = 'No strong concept alignment. Review whether this introduces reusable meaning.';
         let candidate: MdeConcept | undefined = best?.concept;
@@ -43,7 +43,7 @@ export function analyze(input: ReferenceModel, model: MdeCatalog | MdeConcept[])
         }
         else if (ties.length > 1 && best!.score >= 0.55) {
             classification = 'conflict';
-            rationale = 'Equally ranked concepts have different canonical homes. Domain/ABE context does not resolve the ambiguity.';
+            rationale = 'Equally ranked concepts have different canonical homes. Domain/main-entity context does not resolve the ambiguity.';
             candidate = undefined;
             confidence = 0;
         }
@@ -66,27 +66,27 @@ export function analyze(input: ReferenceModel, model: MdeCatalog | MdeConcept[])
             classification = 'conflict';
             rationale = 'Source and canonical attribute types or required constraints disagree; review both definitions.';
         }
-        const result: AnalysisMatch = { source: { system: reference.source.system, domain, abe, entity: e.name, id: e.id, provenance: e.provenance }, candidate, alternatives: ties.length > 1 ? ties.slice(0, 10).map(t => t.concept) : undefined, classification, confidence: Number(confidence.toFixed(2)), rationale, action: 'review', attributeGaps, relationshipFindings: [] };
+        const result: AnalysisMatch = { source: { system: reference.source.system, domain, mainEntity, entity: e.name, id: e.id, provenance: e.provenance }, candidate, alternatives: ties.length > 1 ? ties.slice(0, 10).map(t => t.concept) : undefined, classification, confidence: Number(confidence.toFixed(2)), rationale, action: 'review', attributeGaps, relationshipFindings: [] };
         matches.push(result);
         mapped.set(e, result);
     }
-    const sourceTarget = (target: string, domain: string, abe: string) => {
+    const sourceTarget = (target: string, domain: string, mainEntity: string) => {
         const byid = sourceEntities.filter(x => x.entity.id === target);
         if (byid.length)
             return byid;
         const same = sourceEntities.filter(x => normalize(x.entity.name) === normalize(target));
-        const local = same.filter(x => x.domain === domain && x.abe === abe);
+        const local = same.filter(x => x.domain === domain && x.mainEntity === mainEntity);
         if (local.length)
             return local;
         const within = same.filter(x => x.domain === domain);
         return within.length ? within : same;
     };
-    for (const { entity: e, domain, abe } of sourceEntities) {
+    for (const { entity: e, domain, mainEntity } of sourceEntities) {
         const result = mapped.get(e);
         if (!result)
             continue;
         if (e.specializes) {
-            const parents = sourceTarget(e.specializes, domain, abe);
+            const parents = sourceTarget(e.specializes, domain, mainEntity);
             const parent = parents.length === 1 ? mapped.get(parents[0].entity)?.candidate : undefined;
             if (parent) {
                 if (!['conflict', 'source-specific'].includes(result.classification)) {
@@ -105,7 +105,7 @@ export function analyze(input: ReferenceModel, model: MdeCatalog | MdeConcept[])
                 warnings.push(`Unresolved or ambiguous specialization parent ${e.specializes} for ${e.name}.`);
         }
         for (const rel of e.relationships ?? []) {
-            const targets = sourceTarget(rel.target, domain, abe);
+            const targets = sourceTarget(rel.target, domain, mainEntity);
             const target = targets.length === 1 ? mapped.get(targets[0].entity)?.candidate : undefined;
             let status = 'unresolved-target';
             if (targets.length > 1)
@@ -131,11 +131,11 @@ export function analyze(input: ReferenceModel, model: MdeCatalog | MdeConcept[])
         }
     }
     const domainMatches = reference.domains.map(d => structure(d.name, catalog.domains, 'domain', undefined, d.provenance));
-    const abeMatches = reference.domains.flatMap(d => d.abes.map(a => structure(a.name, catalog.abes.filter(x => normalize(x.domain) === normalize(d.name)).map(x => x.name), 'abe', d.name, a.provenance)));
+    const mainEntityMatches = reference.domains.flatMap(d => d.mainEntities.map(a => structure(a.name, catalog.mainEntities.filter(x => normalize(x.domain) === normalize(d.name)).map(x => x.name), 'mainEntity', d.name, a.provenance)));
     const capabilityMatches = (reference.capabilities ?? []).map(c => structure(c.name, catalog.capabilities.map(x => x.name), 'capability', undefined, c.provenance));
     const interfaceMatches = (reference.interfaces ?? []).map(c => structure(c.name, catalog.interfaces.map(x => x.name), 'interface', undefined, c.provenance));
     const categories: MatchClassification[] = ['match', 'specialization', 'extension', 'candidate-main-entity', 'candidate-entity', 'source-specific', 'conflict'];
-    const all = [...matches, ...domainMatches, ...abeMatches, ...capabilityMatches, ...interfaceMatches];
+    const all = [...matches, ...domainMatches, ...mainEntityMatches, ...capabilityMatches, ...interfaceMatches];
     const summary = Object.fromEntries(categories.map(category => [category, all.filter(m => m.classification === category).length])) as Record<MatchClassification, number>;
-    return { source: reference.source, matches, domainMatches, abeMatches, capabilityMatches, interfaceMatches, summary, unmapped: reference.unmapped ?? [], warnings, adoption: 'manual-review-only' };
+    return { source: reference.source, matches, domainMatches, mainEntityMatches, capabilityMatches, interfaceMatches, summary, unmapped: reference.unmapped ?? [], warnings, adoption: 'manual-review-only' };
 }

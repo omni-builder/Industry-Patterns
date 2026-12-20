@@ -51,8 +51,8 @@ You can also invoke the CLI directly: `node src/index.ts analyze /path/openapi.y
 
 | Adapter | Input | Extracted detail |
 |---|---|---|
-| `behavior-json` | Vendor-neutral behavior exchange JSON | Capabilities, use cases, process/workflow steps, roles, rules, events, provenance and unrecognized types; behavior retained for review, not automatically adopted |\n| `normalized` | Hierarchical normalized JSON | Domains, ABEs, entities, attributes, relationships, capabilities, interfaces, modules, workflows, unknown fields |
-| `records-json` | JSON array or `{source, records}` | Named typed records with optional domain/ABE placement and nested arrays |
+| `behavior-json` | Vendor-neutral behavior exchange JSON | Capabilities, use cases, process/workflow steps, roles, rules, events, provenance and unrecognized types; behavior retained for review, not automatically adopted |\n| `normalized` | Hierarchical normalized JSON | Domains, main entities (each with the entities filed with it), entities, attributes, relationships, capabilities, interfaces, modules, workflows, unknown fields |
+| `records-json` | JSON array or `{source, records}` | Named typed records with optional domain/main-entity placement and nested arrays |
 | `csv` | CSV using the record contract | Quoted commas/newlines, escaped quotes, JSON array cells |
 | `sid-xmi` | UML/XMI XML | Named Classes, Package context, ownedAttribute references, binary ownedEnd associations, multiplicities, generalization |
 | `bian-json` / `bian-csv` | BIAN records using the record contract | Business Objects → Entities; Service Domains → Modules; Service Operations/Semantic APIs → Interfaces |
@@ -69,10 +69,10 @@ No external artifacts are downloaded automatically. Use authorized local exports
   "source": { "system": "SID", "version": "example" },
   "records": [
     { "name": "Party", "type": "Domain" },
-    { "name": "Party", "type": "ABE", "domain": "Party" },
+    { "name": "Party", "type": "MainEntity", "domain": "Party" },
     {
       "id": "person-source-id", "name": "Person", "type": "Business Entity",
-      "domain": "Party", "abe": "Party",
+      "domain": "Party", "mainEntity": "Party",
       "attributes": [{ "name": "Given Name", "type": "string" }],
       "relationships": [{ "name": "represents", "target": "other-source-id", "cardinality": "0..1" }]
     }
@@ -80,19 +80,19 @@ No external artifacts are downloaded automatically. Use authorized local exports
 }
 ```
 
-`type` or `sourceType` is aligned through [terminology-aliases.json](terminology-aliases.json). Unknown and untyped records go to `unmapped` with their original payload. Missing placement uses an explicit `Imported` analysis container. Duplicate source identifiers and duplicate explicit Domain/ABE records fail instead of overwriting identity. Input order does not matter.
+`type` or `sourceType` is aligned through [terminology-aliases.json](terminology-aliases.json). Unknown and untyped records go to `unmapped` with their original payload. Missing placement uses an explicit `Imported` analysis container. Duplicate source identifiers and duplicate explicit Domain/main-entity records fail instead of overwriting identity. Input order does not matter.
 
-CSV uses the same field names. `attributes`, `relationships`, `operations`, and `relatedAbes` cells contain quoted JSON arrays; other columns are retained. `specializes` and relationship targets can use source IDs or names. Ambiguous targets remain findings. `sourceSpecific` accepts `true` or `false`.
+CSV uses the same field names. `attributes`, `relationships`, `operations`, and `relatedMainEntities` cells contain quoted JSON arrays; other columns are retained. `specializes` and relationship targets can use source IDs or names. Ambiguous targets remain findings. `sourceSpecific` accepts `true` or `false`.
 
 See the [normalized JSON Schema](schema/reference-model.schema.json). Runtime checks also enforce source identifier uniqueness and report malformed input locations.
 
 ## Analysis and review
 
-The catalog loader reads canonical paths, each entity's folder (named after its main entity, used as comparison context; the catalog has no concept for it), specialization references, source-aware business aliases, logical attribute names, and resolved relationship evidence. Legacy arrays of `{domain, abe, entity, aliases}` remain supported.
+The catalog loader reads canonical paths, each entity's folder (named after its main entity, used as comparison context; the catalog has no concept for it), specialization references, source-aware business aliases, logical attribute names, and resolved relationship evidence. Legacy arrays of `{domain, mainEntity, entity, aliases}` remain supported.
 
-Matching uses camel-case-aware names, applicable source aliases, and Domain/ABE context. Ties become conflicts with alternatives. Scores measure terminology alignment, not semantic certainty. Even exact matches require review.
+Matching uses camel-case-aware names, applicable source aliases, and Domain/main-entity context. Ties become conflicts with alternatives. Scores measure terminology alignment, not semantic certainty. Even exact matches require review.
 
-Reports contain entity mapping candidates, source-declared specialization, attribute gaps/type conflicts, relationship target ambiguity, missing relationships, cardinality review, declared relationship kind/lifecycle/cascade conflicts, Domain/ABE comparisons, capability/interface candidates, and unmapped constructs.
+Reports contain entity mapping candidates, source-declared specialization, attribute gaps/type conflicts, relationship target ambiguity, missing relationships, cardinality review, declared relationship kind/lifecycle/cascade conflicts, Domain/main-entity comparisons, capability/interface candidates, and unmapped constructs.
 
 Canonical cardinalities sometimes contain prose. They are preserved and flagged for review instead of guessing lifecycle/cascade behavior. The manifest's requirements registry supplies a partial Health Care capability inventory. Other capability and interface gaps remain review candidates; reports say so. Imported modules/workflows remain in normalized output for review.
 

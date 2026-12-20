@@ -45,7 +45,7 @@ test('OpenAPI YAML preserves multiline text, aliases, local references, operatio
     assert.equal(api.info.description, 'First line\nSecond line\n');
     assert.equal(api.paths['/claims'].post['x-retain'], 'yes');
     assert.deepEqual(api.components.schemas.Person.properties.nickname, { type: 'string' });
-    assert.equal(result.domains[0].abes[0].entities[1].relationships![0].target, 'Person');
+    assert.equal(result.domains[0].mainEntities[0].entities[1].relationships![0].target, 'Person');
     assert.equal(result.interfaces![0].name, 'createClaim');
     assert.equal(result.source.sha256, createHash('sha256').update(yaml).digest('hex'));
     const json = importModel(JSON.stringify(api), 'bian-openapi', options);
@@ -74,7 +74,7 @@ test('CLI analyzes raw YAML like imported normalized JSON and explains a missing
     const dir = await mkdtemp(path.join(os.tmpdir(), 'mde-yaml-analyze-test-'));
     try {
         const model = path.join(dir, 'concepts.json');
-        await writeFile(model, JSON.stringify([{ domain: 'Party', abe: 'Party', entity: 'Person' }]));
+        await writeFile(model, JSON.stringify([{ domain: 'Party', mainEntity: 'Party', entity: 'Person' }]));
         const cli = (...args: string[]) => spawnSync(process.execPath, [path.join(tool, 'src/index.ts'), ...args], { encoding: 'utf8' });
         for (const extension of ['yaml', 'yml']) {
             const input = path.join(dir, `source.${extension}`);

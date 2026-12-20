@@ -32,7 +32,7 @@ The source term is never discarded.
 |---|---|---|
 | Entity | Business Entity | SID |
 | Entity | Business Object | BIAN |
-| ABE | Aggregate Business Entity | SID |
+| Main Entity | Aggregate Business Entity, ABE | SID |
 | Capability | Business Capability | BIAN |
 | Module | Service Domain | BIAN |
 | Interface | Service Operation | BIAN |

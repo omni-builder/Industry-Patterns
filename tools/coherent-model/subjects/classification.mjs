@@ -230,40 +230,6 @@ export const NEW_CONCEPTS = [
   ["accounting", "Payable", "An amount the Organization owes, recorded from a supplier invoice or other obligation until paid.", "Accounting"],
 ];
 
-// ABE grouping, by hand, where a concept's former ABE does not carry over: subject → { concept: ABE }.
-// The ABE is named after its primary entity, which belongs to it.
-export const ABE_GROUPS = {
-  party: { Customer: "Party", Guarantor: "Party", "Organization Unit": "Party", "Reporting Relationship": "Party", "Supplier Account": "Customer Account" },
-  location: { Building: "Facility", Space: "Facility" },
-  product: { Price: "Offering", "Price List": "Offering", "Price Rule": "Offering", "Price Component": "Offering", "Service Offering": "Offering", "Service Package": "Offering",
-    Channel: "Offering", Catalog: "Offering", Promotion: "Offering", "Product Variant": "Product", "Financial Product": "Product" },
-  agreement: { "Rental Agreement": "Agreement", "Digital Entitlement": "Agreement", Engagement: "Agreement", "Service Level Agreement": "Agreement", "Allowance or Bucket": "Agreement" },
-  request: { "Order Line": "Order", "Service Request": "Request", "Service Plan": "Request", Application: "Request", "Application Answer": "Request", Quote: "Quote", "Quote Line": "Quote",
-    Cart: "Order", "Cart Line": "Order", "Change Request": "Order", Cancellation: "Order" },
-  fulfillment: { Fulfillment: "Fulfillment", "Fulfillment Order": "Fulfillment", "Fulfillment Line": "Fulfillment", Return: "Return", "Return Line": "Return" },
-  work: { "Business Event": "Status Type", Assignment: "Work Effort", "Service Event": "Service Event", "Work Order": "Work Effort", "Work Instruction": "Work Effort" },
-  case: { Case: "Case", Incident: "Case", Dispute: "Case", Exception: "Case", Decision: "Decision", Approval: "Decision", Authorization: "Decision" },
-  document: { Note: "Evidence", Communication: "Evidence" },
-  scheduling: { Schedule: "Appointment", "Attendance Event": "Appointment", Reservation: "Reservation" },
-  workforce: { Qualification: "Worker", Employment: "Worker", Job: "Position", "Position Requirement": "Position" },
-  resource: { "Maintenance Requirement": "Equipment Model" },
-  finance: { Charge: "Invoice", Adjustment: "Invoice", "Billing Account": "Invoice", Commission: "Invoice", Expense: "Invoice",
-    Payment: "Payment", "Payment Allocation": "Payment", "Payment Method": "Payment", "Payment Authorization": "Payment", Refund: "Payment", Settlement: "Payment", Reconciliation: "Payment" },
-  accounting: { "Chart of Accounts": "Ledger Account", Receivable: "Ledger Account", Payable: "Ledger Account", "Posting Batch": "Journal Entry", "Accounting Period": "Journal Entry" },
-  measurement: {},
-  information: { "System of Record Assignment": "System", "Data Ownership Rule": "System", "Retention Policy": "System", "Data Quality Finding": "Data Quality Rule" },
-  care: { Condition: "Observation", Diagnosis: "Observation", Procedure: "Observation", Specimen: "Observation",
-    "Care Goal": "Care Plan", "Planned Activity": "Care Plan", Referral: "Care Plan", "Medication Order": "Care Plan" },
-  coverage: { "Quote Option": "Underwriting Case", "Risk Item": "Underwriting Case", "Underwriting Requirement": "Underwriting Case", "Eligibility Verification": "Coverage" },
-  accounts: { "Beneficial Ownership": "Due Diligence Case", "Screening Result": "Due Diligence Case", Statement: "Financial Agreement" },
-  network: { "Resource Specification": "Service Specification", "Qualification Result": "Service Qualification", "Serviceability Rule": "Service Qualification",
-    "Service Order Item": "Service Order", "Resource Order": "Service Order", "Service Configuration": "Service Activation", "Activation Test": "Service Activation",
-    Alarm: "Outage", "Service Impact": "Outage" },
-  production: { Part: "Bill of Material", "Product Specification": "Bill of Material", "Engineering Change": "Bill of Material", "Capacity Plan": "Work Center",
-    "Work Order Operation": "Manufacturing Order", "Material Requirement": "Manufacturing Order", "Product Genealogy": "Production Run" },
-  travel: { "Ancillary Service": "Scheduled Service", "Offer Item": "Booking", "Booking Item": "Booking", Reaccommodation: "Disruption", "Duty of Care Case": "Disruption" },
-};
-
 /** A concept's code, by its current domain folder and name. */
 export function codeOf(domain, name) {
   const d = CLASSIFICATION[domain];

@@ -7,7 +7,7 @@ import { object, name, list, validateReference } from './validation.ts';
 export const adapters = ['normalized', 'records-json', 'csv', 'sid-xmi', 'bian-json', 'bian-csv', 'bian-openapi', 'behavior-json'] as const;
 export type Adapter = typeof adapters[number];
 export function alignType(term: string, system: string, aliases: ImportOptions['aliases']): string | undefined {
-    if (['Domain', 'ABE', 'Entity', 'Capability', 'Module', 'Interface', 'Workflow'].includes(term))
+    if (['Domain', 'MainEntity', 'Entity', 'Capability', 'Module', 'Interface', 'Workflow'].includes(term))
         return term;
     return Object.entries(aliases ?? {}).find(([, entries]) => entries.some(x => x.alias.toLowerCase() === term.toLowerCase() && x.source.toLowerCase() === system.toLowerCase()))?.[0];
 }
@@ -22,12 +22,12 @@ function recordsModel(value: unknown, options: ImportOptions, adapter: string): 
     const opts = { ...options, system: options.system ?? originalSource.system, version: options.version ?? originalSource.version };
     const m: ReferenceModel = { source: { ...originalSource, ...source(opts, adapter) }, domains: [], capabilities: [], interfaces: [], modules: [], workflows: [], unmapped: [], warnings: [] };
     const getDomain = (n: string) => { let d = m.domains.find(d => d.name === n); if (!d) {
-        d = { name: n, abes: [] };
+        d = { name: n, mainEntities: [] };
         m.domains.push(d);
     } return d; };
-    const getAbe = (dn: string, n: string) => { const d = getDomain(dn); let a = d.abes.find(a => a.name === n); if (!a) {
+    const getMainEntity = (dn: string, n: string) => { const d = getDomain(dn); let a = d.mainEntities.find(a => a.name === n); if (!a) {
         a = { name: n, entities: [] };
-        d.abes.push(a);
+        d.mainEntities.push(a);
     } return a; };
     const ids = new Set<string>();
     const structures = new Set<string>();
@@ -42,20 +42,20 @@ function recordsModel(value: unknown, options: ImportOptions, adapter: string): 
             ids.add(r.id);
         }
         const dn = r.domain === undefined ? 'Imported' : name(r.domain, 'record.domain');
-        const an = r.abe === undefined ? 'Imported' : name(r.abe, 'record.abe');
+        const an = r.mainEntity === undefined ? 'Imported' : name(r.mainEntity, 'record.mainEntity');
         const row = { ...r, name: r.name as string, provenance: p };
-        if (kind === 'Domain' || kind === 'ABE') {
-            const key = `${kind}:${kind === 'ABE' ? dn : ''}:${r.name}`;
+        if (kind === 'Domain' || kind === 'MainEntity') {
+            const key = `${kind}:${kind === 'MainEntity' ? dn : ''}:${r.name}`;
             if (structures.has(key))
-                throw new Error(`Duplicate structural record: ${key}; use distinct domain/ABE names or a hierarchical normalized export`);
+                throw new Error(`Duplicate structural record: ${key}; use distinct domain/main-entity names or a hierarchical normalized export`);
             structures.add(key);
         }
         if (kind === 'Domain')
-            Object.assign(getDomain(r.name), row, { abes: getDomain(r.name).abes });
-        else if (kind === 'ABE')
-            Object.assign(getAbe(dn, r.name), row, { entities: getAbe(dn, r.name).entities });
+            Object.assign(getDomain(r.name), row, { mainEntities: getDomain(r.name).mainEntities });
+        else if (kind === 'MainEntity')
+            Object.assign(getMainEntity(dn, r.name), row, { entities: getMainEntity(dn, r.name).entities });
         else if (kind === 'Entity')
-            getAbe(dn, an).entities.push(row as ReferenceEntity);
+            getMainEntity(dn, an).entities.push(row as ReferenceEntity);
         else if (kind === 'Capability')
             m.capabilities!.push(row as any);
         else if (kind === 'Interface')
@@ -68,8 +68,8 @@ function recordsModel(value: unknown, options: ImportOptions, adapter: string): 
             m.unmapped!.push({ name: r.name, sourceType: p.originalType ?? 'unknown', provenance: p });
     }
     m.extensions = Object.fromEntries(Object.entries(container).filter(([k]) => !['records', 'source'].includes(k)));
-    if (m.domains.some(d => d.name === 'Imported' || d.abes.some(a => a.name === 'Imported')))
-        m.warnings!.push('Records omit domain/ABE placement. Imported is an analysis container, not a proposed MDE Domain or ABE.');
+    if (m.domains.some(d => d.name === 'Imported' || d.mainEntities.some(a => a.name === 'Imported')))
+        m.warnings!.push('Records omit domain/main-entity placement. Imported is an analysis container, not a proposed MDE Domain or main entity.');
     return validateReference(m);
 }
 export function parseCsv(text: string): Array<Record<string, unknown>> {
@@ -134,10 +134,10 @@ export function parseCsv(text: string): Array<Record<string, unknown>> {
         if (values.length !== headers.length)
             throw new Error(`CSV row ${i + 2} has ${values.length} fields; expected ${headers.length}`);
         const result: Record<string, unknown> = Object.fromEntries(headers.map((h, j) => [h, values[j]]));
-        for (const key of ['attributes', 'relationships', 'operations', 'relatedAbes'])
+        for (const key of ['attributes', 'relationships', 'operations', 'relatedMainEntities'])
             if (typeof result[key] === 'string' && result[key])
                 result[key] = JSON.parse(result[key] as string);
-        for (const key of ['attributes', 'relationships', 'operations', 'relatedAbes', 'domain', 'abe', 'id', 'sourceType', 'type', 'specializes'])
+        for (const key of ['attributes', 'relationships', 'operations', 'relatedMainEntities', 'domain', 'mainEntity', 'id', 'sourceType', 'type', 'specializes'])
             if (result[key] === '')
                 delete result[key];
         if (result.sourceSpecific !== undefined) {
@@ -176,7 +176,7 @@ function importOpenApi(value: unknown, options: ImportOptions): ReferenceModel {
             else
                 attrs.push({ name: key, type: p.type, required: (s.required ?? []).includes(key), original: p });
         }
-        records.push({ id: `schema:${n}`, name: n, type: 'Business Object', domain: title, abe: title, description: s.description, attributes: attrs, relationships: rels, originalSchema: s });
+        records.push({ id: `schema:${n}`, name: n, type: 'Business Object', domain: title, mainEntity: title, description: s.description, attributes: attrs, relationships: rels, originalSchema: s });
     }
     for (const [route, item] of Object.entries(api.paths ?? {})) {
         const methods = object(item, `path ${route}`);
@@ -198,7 +198,7 @@ function importXmi(text: string, options: ImportOptions): ReferenceModel {
     const classes: Array<{
         node: any;
         domain: string;
-        abe: string;
+        mainEntity: string;
     }> = [];
     const associations: any[] = [];
     const ids = new Map<string, string>();
@@ -217,7 +217,7 @@ function importXmi(text: string, options: ImportOptions): ReferenceModel {
                     throw new Error(`Duplicate XMI identifier: ${a['xmi:id']}`);
                 ids.set(a['xmi:id'], nname);
             }
-            classes.push({ node: n, domain: packages[0] ?? 'Imported', abe: packages.at(-1) ?? 'Imported' });
+            classes.push({ node: n, domain: packages[0] ?? 'Imported', mainEntity: packages.at(-1) ?? 'Imported' });
         }
         else if (kind === 'Association') {
             associations.push(n);
@@ -229,7 +229,7 @@ function importXmi(text: string, options: ImportOptions): ReferenceModel {
     }
     for (const n of children(xml))
         walk(n, []);
-    for (const { node, domain, abe } of classes) {
+    for (const { node, domain, mainEntity } of classes) {
         const a = node.attributes;
         const attributes = [];
         const relationships = [];
@@ -252,7 +252,7 @@ function importXmi(text: string, options: ImportOptions): ReferenceModel {
                     generalizations.push(target);
             }
         }
-        records.push({ id: a['xmi:id'], name: a.name, type: 'Business Entity', domain, abe, attributes, relationships, specializes: generalizations.length === 1 ? generalizations[0] : undefined, generalizations, originalElement: node, originalUmlType: a['xmi:type'] });
+        records.push({ id: a['xmi:id'], name: a.name, type: 'Business Entity', domain, mainEntity, attributes, relationships, specializes: generalizations.length === 1 ? generalizations[0] : undefined, generalizations, originalElement: node, originalUmlType: a['xmi:type'] });
     }
     for (const association of associations) {
         const ends = children(association).filter((n: any) => local(n.name) === 'ownedEnd');
@@ -272,7 +272,7 @@ function importXmi(text: string, options: ImportOptions): ReferenceModel {
             records.push({ name: association.attributes?.name ?? `Association ${association.attributes?.['xmi:id'] ?? '(unnamed)'}`, id: association.attributes?.['xmi:id'], type: 'uml:Association', originalElement: association });
     }
     const model = recordsModel({ records, originalXml: xml }, { ...options, system: options.system ?? 'SID' }, 'sid-xmi');
-    model.warnings!.push('UML Package hierarchy provides provisional Domain/ABE containers. Named Classes, ownedAttribute references, binary ownedEnd associations, multiplicities, and one generalization are extracted. Multiple inheritance, memberEnd-only associations, stereotypes, and the original XML tree are preserved for review.');
+    model.warnings!.push('UML Package hierarchy provides provisional Domain/main-entity containers. Named Classes, ownedAttribute references, binary ownedEnd associations, multiplicities, and one generalization are extracted. Multiple inheritance, memberEnd-only associations, stereotypes, and the original XML tree are preserved for review.');
     for (const r of records)
         if (r.generalizations?.length > 1)
             model.warnings!.push(`Multiple inheritance for ${r.name} retained in generalizations; no single parent was chosen.`);
@@ -288,10 +288,10 @@ export function importModel(text: string, adapter: Adapter, options: ImportOptio
         model.source = { ...input.source, ...source({ ...options, system: options.system ?? input.source.system, version: options.version ?? input.source.version }, adapter) };
         for (const [di, d] of model.domains.entries()) {
             d.provenance = provenance(d, `domains[${di}]`, { ...options, system: model.source.system }, 'Domain');
-            for (const [ai, a] of d.abes.entries()) {
-                a.provenance = provenance(a, `domains[${di}].abes[${ai}]`, { ...options, system: model.source.system }, 'ABE');
+            for (const [ai, a] of d.mainEntities.entries()) {
+                a.provenance = provenance(a, `domains[${di}].mainEntities[${ai}]`, { ...options, system: model.source.system }, 'MainEntity');
                 for (const [ei, e] of a.entities.entries()) {
-                    e.provenance = provenance(e, `domains[${di}].abes[${ai}].entities[${ei}]`, { ...options, system: model.source.system }, (e.sourceType as string) ?? 'Entity');
+                    e.provenance = provenance(e, `domains[${di}].mainEntities[${ai}].entities[${ei}]`, { ...options, system: model.source.system }, (e.sourceType as string) ?? 'Entity');
                     if (e.provenance.alignedType !== 'Entity') {
                         model.unmapped ??= [];
                         model.unmapped.push({ name: e.name, sourceType: e.provenance.originalType!, provenance: e.provenance });

@@ -28,8 +28,8 @@ export function validateReference(value: unknown): ReferenceModel {
     } return row; };
     for (const [di, domain] of list(m.domains, 'domains').entries()) {
         const d = named(domain, `domains[${di}]`);
-        for (const [ai, abe] of list(d.abes, `${d.name}.abes`).entries()) {
-            const a = named(abe, `${d.name}.abes[${ai}]`);
+        for (const [ai, mainEntity] of list(d.mainEntities, `${d.name}.mainEntities`).entries()) {
+            const a = named(mainEntity, `${d.name}.mainEntities[${ai}]`);
             for (const [ei, entity] of list(a.entities, `${a.name}.entities`).entries()) {
                 const e = named(entity, `${a.name}.entities[${ei}]`);
                 for (const attr of e.attributes === undefined ? [] : list(e.attributes, `${e.name}.attributes`)) {
@@ -58,7 +58,7 @@ export function validateReference(value: unknown): ReferenceModel {
         if (m[key] !== undefined)
             for (const item of list(m[key], key)) {
                 const r = named(item, key);
-                for (const field of ['relatedAbes', 'operations'])
+                for (const field of ['relatedMainEntities', 'operations'])
                     if (r[field] !== undefined)
                         for (const x of list(r[field], field))
                             name(x, field);

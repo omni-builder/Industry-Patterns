@@ -9,9 +9,13 @@
       "source": "BIAN"
     }
   ],
-  "ABE": [
+  "MainEntity": [
     {
       "alias": "Aggregate Business Entity",
+      "source": "SID"
+    },
+    {
+      "alias": "ABE",
       "source": "SID"
     }
   ],

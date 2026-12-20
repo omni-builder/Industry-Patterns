@@ -35,7 +35,7 @@ export type ReferenceEntity = {
     provenance?: Provenance;
     [key: string]: unknown;
 };
-export type ReferenceAbe = {
+export type ReferenceMainEntity = {
     id?: string;
     name: string;
     description?: string;
@@ -47,7 +47,7 @@ export type ReferenceDomain = {
     id?: string;
     name: string;
     description?: string;
-    abes: ReferenceAbe[];
+    mainEntities: ReferenceMainEntity[];
     provenance?: Provenance;
     [key: string]: unknown;
 };
@@ -55,7 +55,7 @@ export type ReferenceCapability = {
     id?: string;
     name: string;
     description?: string;
-    relatedAbes?: string[];
+    relatedMainEntities?: string[];
     provenance?: Provenance;
     [key: string]: unknown;
 };
@@ -97,7 +97,7 @@ export type ReferenceModel = {
 };
 export type MdeConcept = {
     domain: string;
-    abe: string;
+    mainEntity: string;
     entity: string;
     path?: string;
     aliases?: string[];
@@ -112,7 +112,7 @@ export type MdeConcept = {
 export type MdeCatalog = {
     concepts: MdeConcept[];
     domains: string[];
-    abes: Array<{
+    mainEntities: Array<{
         name: string;
         domain: string;
         path?: string;
@@ -126,7 +126,7 @@ export type AnalysisMatch = {
     source: {
         system: string;
         domain: string;
-        abe: string;
+        mainEntity: string;
         entity: string;
         id?: string;
         provenance?: Provenance;
@@ -157,7 +157,7 @@ export type AnalysisReport = {
     matches: AnalysisMatch[];
     summary: Record<MatchClassification, number>;
     domainMatches: StructuralMatch[];
-    abeMatches: StructuralMatch[];
+    mainEntityMatches: StructuralMatch[];
     capabilityMatches: StructuralMatch[];
     interfaceMatches: StructuralMatch[];
     unmapped: ReferenceModel['unmapped'];

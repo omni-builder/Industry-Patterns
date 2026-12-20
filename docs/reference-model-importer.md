@@ -49,15 +49,15 @@ ReferenceModel
   source
   version
   domains[]
-    abes[]            the source's own grouping of entities
-      entities[]
+    mainEntities[]    a main entity, named as the source groups its entities
+      entities[]      the entities filed with it
         attributes[]
         relationships[]
   capabilities[]
   interfaces[]
 ```
 
-The normalized model is an analysis structure only. It is not the MDE canonical model. Its `abes` keep the source's own grouping of entities, named after TM Forum SID's Aggregate Business Entity; on the MDE side such a grouping maps to a subject, or to a main entity with the entities filed with it, never to an MDE concept of its own.
+The normalized model is an analysis structure only. It is not the MDE canonical model. Its `mainEntities` keep the source's own grouping of entities (a TM Forum SID Aggregate Business Entity, a UML package, a BIAN schema) as a main entity with the entities filed with it, the way the catalog files them; a source grouping may also map to a subject. A record typed `ABE` or `Aggregate Business Entity` from SID is aligned to `MainEntity` through the [terminology aliases](../tools/reference-model-analyzer/terminology-aliases.json).
 
 ## Source adapters
 
