@@ -1,3 +1,9 @@
+---
+type: industry-behavior
+title: "Travel: behavior"
+description: "The roles, relationships, lifecycles, business events and baseline rules of travel, linking to the definitions in the model."
+---
+
 # Travel Model Pattern: business definitions
 
 An overview of the travel roles, relationships, lifecycles, events, and rules. The [industry pattern](../travel.md) supplies context, variants, selection guidance, and modeling questions. The detail lives on the canonical concept pages linked below: each lifecycle and integrity rule has one home, on the concept it governs.

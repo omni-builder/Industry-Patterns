@@ -1,0 +1,26 @@
+{
+  "plugins": {
+    "viewer": {
+      "on": true,
+      "settings": {
+        "markdownFrontMatter": "hidden",
+        "metamodel": "industry-patterns/workbench/types"
+      }
+    },
+    "concepts": {
+      "on": true,
+      "settings": {
+        "metamodel": "industry-patterns/workbench/types"
+      }
+    },
+    "review": {
+      "on": true,
+      "settings": {
+        "scopes": "model=model, industry-patterns=industry-patterns, modeling-patterns=modeling-patterns, docs=docs"
+      }
+    },
+    "running-app": {
+      "on": false
+    }
+  }
+}

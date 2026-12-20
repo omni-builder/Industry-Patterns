@@ -1,3 +1,9 @@
+---
+type: industry-behavior
+title: "Legacy Conversion: behavior"
+description: "The roles, relationships, lifecycles, business events and baseline rules of a legacy conversion, linking to the definitions in the model."
+---
+
 # Real-World Extensions and Legacy Conversion Pattern: business definitions
 
 These reusable definitions belong to the canonical model. The [industry pattern](../../modeling-patterns/data-migration.md) supplies context, variants, selection guidance, and modeling questions. Applications select and specialize these requirements and define their own architecture.

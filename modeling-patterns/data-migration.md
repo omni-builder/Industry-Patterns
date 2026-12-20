@@ -1,3 +1,9 @@
+---
+type: modeling-pattern
+title: "Data Migration"
+description: "Moving a legacy system's records into the new model: source mapping, conversion, reconciliation and cut-over."
+---
+
 # Data Migration
 
 ## Intent

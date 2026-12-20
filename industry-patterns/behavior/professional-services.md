@@ -1,3 +1,9 @@
+---
+type: industry-behavior
+title: "Professional Services: behavior"
+description: "The roles, relationships, lifecycles, business events and baseline rules of professional services, linking to the definitions in the model."
+---
+
 # Professional Services Pattern: business definitions
 
 An overview of the professional-services roles, relationships, lifecycles, events, and rules. The [industry pattern](../professional-services.md) supplies context, variants, selection guidance, and modeling questions. The detail lives on the canonical concept pages linked below: each lifecycle and integrity rule has one home, on the concept it governs.

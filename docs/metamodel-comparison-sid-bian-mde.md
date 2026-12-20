@@ -1,3 +1,9 @@
+---
+type: doc
+title: "SID, BIAN and MDE Compared"
+description: "The meta models of TM Forum SID, BIAN and MDE, side by side."
+---
+
 # Meta-Model Comparison: MDE, TM Forum SID, and BIAN
 
 ## Purpose

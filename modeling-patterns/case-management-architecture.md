@@ -1,3 +1,9 @@
+---
+type: modeling-pattern
+title: "Case Management"
+description: "A reference architecture for long-lived cases: participants, work, evidence, decisions and outcome."
+---
+
 # Case Management Reference Architecture
 
 ## Purpose

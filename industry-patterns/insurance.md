@@ -1,3 +1,9 @@
+---
+type: industry-pattern
+title: "Insurance"
+description: "Products and policies, underwriting, written and earned premium, claims, reserves, settlement, recovery, reinsurance."
+---
+
 # Insurance Model Pattern
 
 ## Intent

@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Resources and Assets"
+description: "What capacity is drawn from: resources and their capabilities and availability, equipment and its models, components, configurations, maintenance, inventory."
+---
+
 # Resources and Assets
 
 What capacity is drawn from: resources and their capabilities and availability, equipment and its models, components, configurations, meters, and maintenance, and inventory with its lots, serialized units, and transactions.

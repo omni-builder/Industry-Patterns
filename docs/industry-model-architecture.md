@@ -1,3 +1,9 @@
+---
+type: doc
+title: "Industry Model Architecture"
+description: "How the catalog is organized: subjects, main entities, capabilities, modules, interfaces and their ownership."
+---
+
 # Industry Model Architecture
 
 ## Purpose

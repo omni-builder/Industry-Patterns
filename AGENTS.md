@@ -48,6 +48,8 @@ When the right subject is unclear, or a merge would change a definition other in
 - `model/subjects/<subject>/<main-entity>/<entity>.md`: `type: entity`, `title`; then `Subject: …`, optional `Specializes:` and `Also known as:` lines, and the sections *Definition and detail* (with `Logical attributes: …; …` and *In industries*), *Source terminology*, *Relationships*, and, where they apply, *Integrity rules*, *Operations*, *Lifecycle*.
 - Subject-owned requirements (capabilities, roles, rules, use cases, workflows) sit beside the entity folders, registered in [requirements.json](model/requirements.json).
 - An industry's roles, lifecycles, events, and rules overview: `industry-patterns/behavior/<industry>.md`.
+- Front matter `type`, `title` and `description` on every page the Workbench lists: `subject` (a subject's README), `industry-pattern`, `industry-behavior`, `modeling-pattern`, `guide`, `doc`, besides the requirement types. A new type needs its page in `workbench/types/`.
+- The MDE Workbench's navigator, [navigation.yaml](navigation.yaml), names every subject: a new subject gets its line there. Custom views are in `workbench/views/`, declared in [workbench.json](workbench.json).
 
 ### Keeping it valid
 

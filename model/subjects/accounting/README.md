@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Accounting"
+description: "Recording business transactions: the chart of accounts, accounting periods, ledger accounts, journal entries and their posting, receivables and payables."
+---
+
 # Accounting
 
 Recording business transactions: the chart of accounts, accounting periods, ledger accounts, journal entries and their posting, receivables and payables, and the performance obligations and contract balances by which revenue from contracts with customers is recognized.

@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Classification"
+description: "Governed vocabularies and categories, and their assignment to anything."
+---
+
 # Classification
 
 Governed vocabularies and categories, and their assignment to anything.

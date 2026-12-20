@@ -1,3 +1,9 @@
+---
+type: industry-pattern
+title: "Health Care"
+description: "Patients, providers and encounters, care plans, clinical evidence, coverage, prior authorization and claims."
+---
+
 # Health Care Model Pattern
 
 ## Intent

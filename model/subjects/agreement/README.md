@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Agreements and Entitlements"
+description: "Rights and obligations: agreements of every kind, their parties and terms, commitments, entitlements, subscriptions, allowances, warranties, service levels."
+---
+
 # Agreements and Entitlements
 
 Rights and obligations: agreements of every kind, their parties and terms, commitments, entitlements, subscriptions, allowances, warranties, service levels.

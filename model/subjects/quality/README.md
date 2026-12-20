@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Quality and Inspection"
+description: "Whether something meets its requirements: quality plans, inspections and their results, nonconformances, corrective actions."
+---
+
 # Quality and Inspection
 
 Whether something meets its requirements: quality plans and their inspection characteristics, inspections, their results and findings, nonconformances and their disposition, corrective actions.

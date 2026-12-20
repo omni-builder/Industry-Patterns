@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Workforce"
+description: "The people who do the work: workers and their employment, jobs and positions, skills and qualifications, and the time they record."
+---
+
 # Workforce
 
 The people who do the work: workers and their employment, jobs and positions, skills and qualifications, the requests that staff them on work, and the time they record.

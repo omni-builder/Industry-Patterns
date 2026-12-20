@@ -1,3 +1,9 @@
+---
+type: industry-behavior
+title: "Health Care: behavior"
+description: "The roles, relationships, lifecycles, business events and baseline rules of health care, linking to the definitions in the model."
+---
+
 # Health Care Model Pattern: business definitions
 
 This page is the overview of the health-care relationships, lifecycles, events and rules. The detail lives on the concept pages linked from each section; the [industry pattern](../health-care.md) supplies context, variants, selection guidance, and modeling questions. Applications select and specialize these requirements and define their own architecture.

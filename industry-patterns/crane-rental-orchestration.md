@@ -1,3 +1,9 @@
+---
+type: industry-pattern
+title: "Crane Rental"
+description: "Renting cranes with operators and crews: quotes, lift plans, dispatch, on- and off-rent, inspections, billing."
+---
+
 # Industrial & Commercial Crane Rental Orchestration Model Pattern
 
 ## Classification

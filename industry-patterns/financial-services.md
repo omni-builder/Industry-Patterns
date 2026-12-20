@@ -1,3 +1,9 @@
+---
+type: industry-pattern
+title: "Financial Services"
+description: "Accounts and balances, transactions and payments, lending, onboarding and compliance for financial institutions."
+---
+
 # Financial Services Model Pattern
 
 ## Intent

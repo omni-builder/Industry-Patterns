@@ -1,3 +1,9 @@
+---
+type: doc
+title: "Reference Model Importer"
+description: "Importing external reference models (SID, BIAN) to compare them with the catalog, without adopting them."
+---
+
 # Reference Model Importer and Analyzer
 
 ## Purpose

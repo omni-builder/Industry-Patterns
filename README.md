@@ -22,11 +22,23 @@ tools/              reference-model import, analysis, and canonical-model valida
 docs/               architecture and modeling guidance
 references/         upstream source snapshots with license and provenance
 workday/            independent Workday source model (not canonical model/)
+workbench/          the MDE Workbench's custom views and type descriptions for this catalog
 ```
 
 Subjects live under `model/subjects/`; each concept has one canonical home. The [reference snapshots](references/README.md) are inputs for analysis, separate from the canonical model.
 
 See [repository responsibilities and migration details](docs/repository-structure.md) for how definitions, industry guidance, and application decisions fit together.
+
+## Browsing in the MDE Workbench
+
+Open this folder as a workspace in the MDE Workbench. Its navigator has three tabs: **Catalog** (the industry and modeling patterns), **Model** (every subject by name, with its entities and requirements) and **Reference** (docs, reference models, tools). The home page and the Industry patterns, Modeling patterns, The model and Docs folders open custom views that list their pages with a line on each; the Types, Tags and Graph pages group every page by its type.
+
+- [navigation.yaml](navigation.yaml): the navigator.
+- [workbench.json](workbench.json): which folder opens which custom view, and the home page.
+- [workbench.config.json](workbench.config.json): the workspace's settings: front matter hidden, review scopes for the catalog's folders, no application to run, types described by [workbench/types](workbench/types/).
+- [workbench/views](workbench/views/): the custom views, Markdown with `{{list:<type>}}` directives.
+
+The type descriptions are read from the workspace named `industry-patterns`; under another name, change the `metamodel` setting to `<name>/workbench/types`.
 
 ## Validation
 

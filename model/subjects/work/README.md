@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Work and Projects"
+description: "Work done: work efforts and orders, projects and tasks, assignments, service events, deliverables, outcomes, and status."
+---
+
 # Work and Projects
 
 Work done: work efforts and orders (including service work orders and their service level clocks), projects and tasks, assignments, service events, deliverables, outcomes, and status.

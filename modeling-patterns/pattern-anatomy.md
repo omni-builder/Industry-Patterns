@@ -1,3 +1,9 @@
+---
+type: guide
+title: "Modeling Pattern Anatomy"
+description: "What a modeling pattern is made of, and how it binds to the canonical model."
+---
+
 # Modeling Pattern Anatomy
 
 ## Purpose

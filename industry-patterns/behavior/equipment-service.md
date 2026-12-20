@@ -1,3 +1,9 @@
+---
+type: industry-behavior
+title: "Equipment and Field Service: behavior"
+description: "The roles, relationships, lifecycles, business events and baseline rules of equipment and field service, linking to the definitions in the model."
+---
+
 # Equipment Service and Field Service Model Pattern: business definitions
 
 This page is the industry overview of roles, relationships, lifecycles, events, and rules for the [Equipment Service pattern](../equipment-service.md). Lifecycles, operations, and integrity rules are defined on the canonical entity pages linked below; this page says how they fit together. Applications select and specialize them and define their own architecture.

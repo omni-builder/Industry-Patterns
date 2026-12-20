@@ -1,3 +1,9 @@
+---
+type: industry-pattern
+title: "Manufacturing"
+description: "Products and bills of material, engineering change, production orders and runs, quality, inventory."
+---
+
 # Manufacturing Model Pattern
 
 ## Intent

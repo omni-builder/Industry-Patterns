@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Insurance Coverage and Claims"
+description: "Protection against loss and its claims: insurance products and policies, coverage and its terms, underwriting, premium, loss events, claims and their assessment, reserves, recoveries, reinsurance. Shared by insurance and health care."
+---
+
 # Insurance Coverage and Claims
 
 Protection against loss and its claims: insurance products and policies, coverage and its terms, underwriting, premium, loss events, claims and their assessment, reserves, recoveries, reinsurance. Shared by insurance and health care.

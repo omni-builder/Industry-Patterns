@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Billing and Payments"
+description: "Money owed and settled: charges, invoices, billing accounts, payments and their methods and authorizations, refunds, adjustments, commissions, settlements, reconciliations, expenses."
+---
+
 # Billing and Payments
 
 Money owed and settled: charges, invoices, billing accounts, payments and their methods and authorizations, refunds, adjustments, commissions, settlements, reconciliations, expenses, and the collection of overdue balances.

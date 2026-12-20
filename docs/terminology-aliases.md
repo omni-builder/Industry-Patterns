@@ -1,3 +1,9 @@
+---
+type: doc
+title: "Terminology Aliases"
+description: "How source terms are kept and aligned with the catalog's terms."
+---
+
 # Terminology Aliases
 
 ## Purpose

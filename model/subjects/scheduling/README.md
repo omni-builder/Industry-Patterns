@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Scheduling and Reservations"
+description: "Time and capacity commitments: demand, requirements and constraints, schedules, appointments, reservations, attendance."
+---
+
 # Scheduling and Reservations
 
 Time and capacity commitments: demand, requirements and constraints, schedules, appointments, reservations, attendance.

@@ -1,3 +1,9 @@
+---
+type: industry-behavior
+title: "Insurance: behavior"
+description: "The roles, relationships, lifecycles, business events and baseline rules of insurance, linking to the definitions in the model."
+---
+
 # Insurance Model Pattern: business definitions
 
 This page is the overview of insurance behavior. The rules, lifecycles and operations themselves live on the canonical concept pages in [Insurance Coverage and Claims](../../model/subjects/coverage/README.md), linked below; the [industry pattern](../insurance.md) supplies context, variants, selection guidance, and modeling questions. Applications select and specialize these requirements and define their own architecture.

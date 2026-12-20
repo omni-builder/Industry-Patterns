@@ -79,6 +79,34 @@ for (const folder of entityFolders) for (const file of fs.readdirSync(path.join(
   if (file.endsWith('.md') && !concepts.has(page)) errors.push(/^type: abe\s*$/m.test(fs.readFileSync(path.join(root, page), 'utf8'))
     ? `Retired ABE page: ${page}` : `Entity folder holds a page that is no concept: ${page}`);
 }
+// The MDE Workbench's navigation and custom views: every path they name exists, every subject is in the navigator,
+// and every page type has its description in workbench/types/.
+const navigationFile = path.join(root, 'navigation.yaml');
+if (fs.existsSync(navigationFile)) {
+  const named = [...fs.readFileSync(navigationFile, 'utf8').matchAll(/\b(?:folder|file): ([^,}\s]+)/g)].map(m => m[1]);
+  for (const p of named) check(exists(p), `Navigation names a missing path: ${p}`);
+  for (const s of subjects.values()) check(named.includes(path.posix.dirname(s.path)), `Subject missing from the navigation: ${s.name}`);
+}
+const workbenchFile = path.join(root, 'workbench.json');
+if (fs.existsSync(workbenchFile)) {
+  const workbench = JSON.parse(fs.readFileSync(workbenchFile, 'utf8'));
+  for (const [folder, page] of Object.entries(workbench.views ?? {})) check(exists(folder) && exists(page), `Invalid view: ${folder} → ${page}`);
+  if (workbench.landing) check(exists(workbench.landing), `Missing landing view: ${workbench.landing}`);
+}
+const typesFolder = path.join(root, 'workbench/types');
+if (fs.existsSync(typesFolder)) {
+  const described = new Set(fs.readdirSync(typesFolder).map(f => f.replace(/\.md$/, '')));
+  const used = new Set();
+  const walk = dir => { for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (e.name.startsWith('.') || e.name === 'node_modules' || e.name === 'output') continue;
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) walk(p);
+    else if (e.name.endsWith('.md')) { const t = fs.readFileSync(p, 'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1].match(/^type: *(.+?)\s*$/m)?.[1]; if (t && t !== 'concept-type') used.add(t); }
+  } };
+  walk(root);
+  for (const t of used) check(described.has(t), `Page type without a description in workbench/types: ${t}`);
+}
+
 for (const legacy of ['patterns', 'knowledge-bases', 'model/domains']) check(!fs.existsSync(path.join(root, legacy)), `Retired folder remains: ${legacy}`);
 const requirements = validateRequirements(root, model);
 errors.push(...requirements.errors);

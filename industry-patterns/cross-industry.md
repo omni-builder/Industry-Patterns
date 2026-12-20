@@ -1,3 +1,9 @@
+---
+type: industry-pattern
+title: "Cross-Industry Concepts"
+description: "The concepts every industry pattern shares, and where each is defined."
+---
+
 # Cross-Industry Concepts
 
 | Concept | Purpose |

@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Fulfillment and Logistics"
+description: "How what was ordered reaches its recipient: fulfillment, fulfillment orders, shipments, packages, routes, delivery, and returns."
+---
+
 # Fulfillment and Logistics
 
 How what was ordered reaches its recipient: fulfillment, fulfillment orders, shipments, packages, routes, delivery, and returns.

@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Financial Accounts"
+description: "Financial positions and their movements, as a financial institution keeps them: accounts and balances, holds and limits, instructions and transactions, payment orders and clearing, credit and loans, instruments and trades. One industry owns it."
+---
+
 # Financial Accounts
 
 Financial positions and their movements, as a financial institution keeps them: accounts and balances, holds and limits, instructions and transactions, payment orders and clearing, credit and loans, instruments and trades, and the due diligence and financial-crime monitoring that decide whom the institution serves. One industry owns it.

@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Measurement and Usage"
+description: "What is measured and consumed: measures, measurements, usage records, analytic facts."
+---
+
 # Measurement and Usage
 
 What is measured and consumed: measures, measurements, usage records, analytic facts.

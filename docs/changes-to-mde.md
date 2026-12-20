@@ -1,3 +1,9 @@
+---
+type: doc
+title: "Changes to MDE"
+description: "What the catalog asked of MDE's meta model, and what MDE adopted, changed or retired."
+---
+
 # Changes to MDE
 
 ## Purpose

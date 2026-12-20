@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Requests, Quotes, and Orders"
+description: "What is asked for and accepted: requests and applications, quotes, orders and order lines, changes and cancellations."
+---
+
 # Requests, Quotes, and Orders
 
 What is asked for and accepted: requests and applications, quotes, orders and order lines, changes and cancellations.

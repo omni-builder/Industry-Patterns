@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Products, Offerings, and Prices"
+description: "What is provided and on what terms: products, versions and components, services, offerings, channels, catalogs, promotions, prices and price rules."
+---
+
 # Products, Offerings, and Prices
 
 What is provided and on what terms: products, versions and components, services, offerings, channels, catalogs, promotions, prices and price rules, and the product instances customers hold.

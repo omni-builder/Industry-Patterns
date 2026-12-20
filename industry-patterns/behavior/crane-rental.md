@@ -1,3 +1,9 @@
+---
+type: industry-behavior
+title: "Crane Rental: behavior"
+description: "The roles, relationships, lifecycles, business events and baseline rules of crane rental, linking to the definitions in the model."
+---
+
 # Industrial & Commercial Crane Rental Orchestration Model Pattern: business definitions
 
 These reusable definitions belong to the canonical model. The [industry pattern](../crane-rental-orchestration.md) supplies context, variants, selection guidance, and modeling questions. Applications select and specialize these requirements and define their own architecture.

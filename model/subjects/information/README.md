@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Information Governance"
+description: "How information is identified, owned, protected, and kept: external identifiers, matching and golden records, systems of record, data quality, consent, access, provenance, audit, retention."
+---
+
 # Information Governance
 
 How information is identified, owned, protected, and kept: external identifiers, matching and golden records, systems of record, data quality, consent, access, provenance, audit, retention.

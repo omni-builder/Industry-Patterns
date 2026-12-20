@@ -1,3 +1,9 @@
+---
+type: guide
+title: "Modeling Pattern Catalog"
+description: "The cross-industry modeling patterns (case, assignment, approval, SLA, work queue, …) and how to recognize each."
+---
+
 # Modeling Pattern Catalog
 
 ## Purpose

@@ -1,3 +1,9 @@
+---
+type: industry-pattern
+title: "Professional Services"
+description: "Client engagements, staffing and time, work in progress, billing and revenue for firms selling their people's time."
+---
+
 # Professional Services Pattern
 
 ## Intent

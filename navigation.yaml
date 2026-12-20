@@ -1,0 +1,51 @@
+# The MDE Workbench's navigator for this catalog. Each tab is a tree; each item a folder or a page, labeled.
+# A folder with a custom view (workbench.json "views") opens it when the folder is opened. The validator checks
+# that every path here exists and that every subject is listed (tools/coherent-model/validate.mjs).
+
+tabs:
+  - id: catalog
+    label: Catalog
+    items:
+      - { id: start, label: Start here, file: README.md }
+      - { id: catalog, label: Industry catalog, file: catalog.md }
+      - { id: industries, label: Industry patterns, folder: industry-patterns, order: [cross-industry.md, "*", behavior] }
+      - { id: modeling, label: Modeling patterns, folder: modeling-patterns, order: [catalog.md, "*"] }
+      - { id: anatomy, label: How a pattern is built, file: pattern-anatomy.md }
+
+  - id: model
+    label: Model
+    items:
+      - { id: model, label: The model, folder: model, order: [README.md, relationships.md, integration-review.md, "*", subjects] }
+      - { id: "subject-party", label: "Parties and Roles", folder: model/subjects/party, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-location", label: "Locations and Sites", folder: model/subjects/location, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-classification", label: "Classification", folder: model/subjects/classification, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-product", label: "Products, Offerings, and Prices", folder: model/subjects/product, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-agreement", label: "Agreements and Entitlements", folder: model/subjects/agreement, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-request", label: "Requests, Quotes, and Orders", folder: model/subjects/request, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-fulfillment", label: "Fulfillment and Logistics", folder: model/subjects/fulfillment, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-work", label: "Work and Projects", folder: model/subjects/work, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-case", label: "Cases and Decisions", folder: model/subjects/case, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-document", label: "Documents and Evidence", folder: model/subjects/document, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-scheduling", label: "Scheduling and Reservations", folder: model/subjects/scheduling, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-workforce", label: "Workforce", folder: model/subjects/workforce, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-resource", label: "Resources and Assets", folder: model/subjects/resource, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-quality", label: "Quality and Inspection", folder: model/subjects/quality, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-finance", label: "Billing and Payments", folder: model/subjects/finance, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-accounting", label: "Accounting", folder: model/subjects/accounting, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-measurement", label: "Measurement and Usage", folder: model/subjects/measurement, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-information", label: "Information Governance", folder: model/subjects/information, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-care", label: "Health Care", folder: model/subjects/care, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-coverage", label: "Insurance Coverage and Claims", folder: model/subjects/coverage, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-accounts", label: "Financial Accounts", folder: model/subjects/accounts, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-network", label: "Service Provisioning and Networks", folder: model/subjects/network, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-production", label: "Production", folder: model/subjects/production, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+      - { id: "subject-travel", label: "Travel", folder: model/subjects/travel, order: [README.md, "*", capabilities, roles, rules, use-cases, workflows, diagrams.md] }
+
+  - id: reference
+    label: Reference
+    items:
+      - { id: docs, label: Docs, folder: docs }
+      - { id: references, label: Reference models, folder: references }
+      - { id: tools, label: Tools, folder: tools }
+      - { id: workbench, label: Workbench views and types, folder: workbench }
+      - { id: agents, label: Changing the catalog, file: AGENTS.md }

@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Production"
+description: "Making products: routings and operations, work centers, bills of material, production orders and runs, output, scrap and rework, genealogy."
+---
+
 # Production
 
 Making products: bills of material and engineering change, routings and work centers, material requirements planning, manufacturing orders and their execution, output, scrap and rework, genealogy, and product cost.

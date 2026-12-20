@@ -1,3 +1,9 @@
+---
+type: industry-behavior
+title: "Physical Therapy Clinic: behavior"
+description: "The roles, relationships, lifecycles, business events and baseline rules of physical therapy clinic, linking to the definitions in the model."
+---
+
 # Physical Therapy Clinic Model Pattern: business definitions
 
 This page is the overview of the physical therapy relationships, lifecycles, events and rules. The detail lives on the concept pages linked from each section; the [industry pattern](../physical-therapy-clinic.md) supplies context, variants, selection guidance, and modeling questions. Everything in the [Health Care overview](health-care.md) applies as well. Applications select and specialize these requirements and define their own architecture.

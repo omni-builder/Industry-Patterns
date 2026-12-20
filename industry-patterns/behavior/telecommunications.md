@@ -1,3 +1,9 @@
+---
+type: industry-behavior
+title: "Telecommunications: behavior"
+description: "The roles, relationships, lifecycles, business events and baseline rules of telecommunications, linking to the definitions in the model."
+---
+
 # Telecommunications Model Pattern: business definitions
 
 This page is the overview of telecommunications behavior. The [industry pattern](../telecommunications.md) supplies context, variants, selection guidance, and modeling questions. Each lifecycle and rule summarized here is defined on the concept page it governs; follow the links for the detail. Applications select and specialize these requirements and define their own architecture.

@@ -1,3 +1,9 @@
+---
+type: industry-behavior
+title: "Manufacturing: behavior"
+description: "The roles, relationships, lifecycles, business events and baseline rules of manufacturing, linking to the definitions in the model."
+---
+
 # Manufacturing Model Pattern: business definitions
 
 This page is the industry overview of roles, relationships, lifecycles, events, and rules for the [Manufacturing pattern](../manufacturing.md). The lifecycles, operations, and integrity rules themselves live on the canonical entity pages linked below; this page says how they fit together. Applications select and specialize them and define their own architecture.

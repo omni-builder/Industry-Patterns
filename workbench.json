@@ -1,0 +1,12 @@
+{
+  "views": {
+    "industry-patterns": "workbench/views/industry-patterns.md",
+    "modeling-patterns": "workbench/views/modeling-patterns.md",
+    "model": "workbench/views/model.md",
+    "docs": "workbench/views/docs.md"
+  },
+  "landing": "workbench/views/home.md",
+  "exclude": [
+    "node_modules"
+  ]
+}

@@ -1,3 +1,9 @@
+---
+type: modeling-pattern
+title: "Recurring Service and Scheduling"
+description: "Recurring service demand matched to constrained people, teams, places and equipment."
+---
+
 # Recurring Service and Constraint-Based Scheduling Pattern
 
 ## Purpose

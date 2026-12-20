@@ -1,3 +1,9 @@
+---
+type: industry-pattern
+title: "Telecommunications"
+description: "Products, services and network resources, service orders and provisioning, number porting, usage, billing."
+---
+
 # Telecommunications Model Pattern
 
 ## Intent

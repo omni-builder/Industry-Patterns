@@ -1,3 +1,9 @@
+---
+type: doc
+title: "Repository Structure"
+description: "Where each kind of file lives in this repository."
+---
+
 # Repository structure and ownership
 
 > **Since the subject reclassification,** the canonical model is organized by subject (`model/subjects/`), not by domain: industries are patterns, and an industry's behavior overview lives in `industry-patterns/behavior/`. The history below describes the earlier domain layout; see the [subject reclassification](subject-reclassification.md).

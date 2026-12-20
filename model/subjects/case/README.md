@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Cases and Decisions"
+description: "Managed matters and their resolution: cases, disputes, incidents, exceptions, approvals, authorizations, and decisions."
+---
+
 # Cases and Decisions
 
 Managed matters and their resolution: cases, disputes, incidents, exceptions, approvals, authorizations, and decisions.

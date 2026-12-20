@@ -1,3 +1,9 @@
+---
+type: industry-pattern
+title: "Physical Therapy Clinic"
+description: "Referrals and intake, plans of care, therapy visits and their billing in an outpatient clinic; specializes Health Care."
+---
+
 # Physical Therapy Clinic Model Pattern
 
 ## Classification

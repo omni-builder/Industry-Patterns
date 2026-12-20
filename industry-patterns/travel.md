@@ -1,3 +1,9 @@
+---
+type: industry-pattern
+title: "Travel"
+description: "Offers and bookings, itineraries and tickets, traveler documents, disruption and reaccommodation."
+---
+
 # Travel Model Pattern
 
 ## Intent

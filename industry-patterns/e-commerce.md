@@ -1,3 +1,9 @@
+---
+type: industry-pattern
+title: "E-Commerce"
+description: "Selling online: catalogs and offers, carts and checkout, orders, payment, fulfillment, returns and refunds."
+---
+
 # E-Commerce Model Pattern
 
 ## Intent

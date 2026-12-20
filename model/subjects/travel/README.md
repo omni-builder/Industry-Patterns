@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Travel"
+description: "Travel itineraries and bookings: itineraries, segments, bookings and tickets, traveler documents, disruptions and reaccommodation. One industry owns it."
+---
+
 # Travel
 
 Travel itineraries and bookings: offers and their items, bookings (passenger name records and orders), traveler assignments, fares, tickets, miscellaneous documents and vouchers, allotments, booking changes, disruptions, reaccommodation, and compensation. One industry owns it.

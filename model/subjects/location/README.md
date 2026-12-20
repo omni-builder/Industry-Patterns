@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Locations and Sites"
+description: "Where things happen: geographic locations, facilities with their buildings and spaces, the sites where work or service is delivered, and their assessment."
+---
+
 # Locations and Sites
 
 Where things happen: geographic locations, facilities with their buildings and spaces, the sites where work or service is delivered, and their assessment.

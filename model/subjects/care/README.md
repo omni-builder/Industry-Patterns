@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Health Care"
+description: "Care of a patient: patients and providers, encounters and episodes, conditions, observations, diagnoses, procedures, care plans and goals, orders, care teams. One industry owns it."
+---
+
 # Health Care
 
 Care of a patient and the provider's side of paying for it: patients and providers, encounters and episodes, conditions, observations, diagnoses, procedures, care plans and goals, orders, care teams, and the payer's response to a claim (adjudication, adjustments, remittance, denials and appeals). Coverage, claims, eligibility and prior authorization are specializations filed with [Coverage](../coverage/coverage/coverage.md) and [Decision](../case/decision/decision.md), in other subjects. One industry owns it; the [physical therapy clinic](../../../industry-patterns/physical-therapy-clinic.md) pattern specializes it.

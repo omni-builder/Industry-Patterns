@@ -1,3 +1,9 @@
+---
+type: industry-behavior
+title: "Financial Services: behavior"
+description: "The roles, relationships, lifecycles, business events and baseline rules of financial services, linking to the definitions in the model."
+---
+
 # Financial Services Model Pattern: business definitions
 
 These reusable definitions belong to the canonical model. The [industry pattern](../financial-services.md) supplies context, variants, selection guidance, and modeling questions. Applications select and specialize these requirements and define their own architecture.

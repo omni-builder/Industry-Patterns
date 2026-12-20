@@ -1,3 +1,9 @@
+---
+type: guide
+title: "Requirements Modeling Overview"
+description: "The terms and steps of modeling requirements with the catalog."
+---
+
 # Requirements Modeling Overview
 
 ## Terminology

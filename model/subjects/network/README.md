@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Service Provisioning and Networks"
+description: "Delivering a technical service: service and resource specifications, service instances, network resources and endpoints, provisioning and activation, alarms and outages."
+---
+
 # Service Provisioning and Networks
 
 Delivering a technical service: service and resource specifications, service and resource inventory, service and resource orders, number portability, qualification, provisioning and activation, alarms and outages, and partner interconnect. The layering follows TM Forum SID: a customer's [Product Instance](../product/product-instance/product-instance.md) is realized by customer-facing services, which are implemented by resource-facing services on network resources.

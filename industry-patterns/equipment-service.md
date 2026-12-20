@@ -1,3 +1,9 @@
+---
+type: industry-pattern
+title: "Equipment and Field Service"
+description: "Servicing installed equipment: service requests, work orders, technicians and parts, warranties and service contracts."
+---
+
 # Equipment Service and Field Service Model Pattern
 
 ## Classification

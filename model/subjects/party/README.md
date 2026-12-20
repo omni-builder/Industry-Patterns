@@ -1,3 +1,9 @@
+---
+type: subject
+title: "Parties and Roles"
+description: "Who takes part: persons, organizations and their units, the roles they play in a context, their relationships (reporting among them), contacts, and customer and supplier accounts."
+---
+
 # Parties and Roles
 
 Who takes part: persons, organizations and their units, the roles they play in a context, their relationships (reporting among them), contacts, and customer and supplier accounts.

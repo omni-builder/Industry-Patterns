@@ -1,3 +1,9 @@
+---
+type: industry-behavior
+title: "E-Commerce: behavior"
+description: "The roles, relationships, lifecycles, business events and baseline rules of e-commerce, linking to the definitions in the model."
+---
+
 # E-Commerce Model Pattern: business definitions
 
 This page is the overview of e-commerce behavior. The [industry pattern](../e-commerce.md) supplies context, variants, selection guidance, and modeling questions. Each lifecycle and rule summarized here is defined on the concept page it governs; follow the links for the detail. Applications select and specialize these requirements and define their own architecture.
