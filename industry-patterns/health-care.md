@@ -6,6 +6,8 @@ description: "Patients, providers and encounters, care plans, clinical evidence,
 
 # Health Care Model Pattern
 
+Domain: [Health Care Clinics](../domains/function-matrix.md#health-care-clinics): the business functions to discover first ([all functions](../business-functions/functions.md)).
+
 ## Intent
 
 Model organizations that register patients, coordinate providers and facilities, schedule and deliver care, record encounters and clinical evidence, manage care plans and cases, obtain consent and authorization, and bill for care through claims, remittances, denials and patient statements.

@@ -20,7 +20,7 @@ In card schemes, the merchant's acquirer presents a clearing record for each aut
 | Source | Term |
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#clearing-item) | Clearing Item |
-| [BIAN 14.0.0](../../../../references/bian-14.0.0/README.md) service domain | Card Clearing; Cheque Processing; Trade Clearing |
+| [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Card Clearing; Cheque Processing; Trade Clearing |
 
 ## Relationships
 

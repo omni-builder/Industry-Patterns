@@ -1,35 +1,55 @@
+---
+type: domain-views
+title: "Domain to business functions"
+description: "For each domain, the business functions to discover first, and its industry patterns."
+---
+
 # Domain → Business Function Suggestions
 
 **Draft navigation matrix.** Each heading is a domain selection view. Listed names reference the [single canonical function hierarchy](../business-functions/functions.md). They are **suggestions for requirements discovery**, not required functionality, and the user can add or remove any function.
 
 ## Retail and E-commerce
+Industry pattern: [E-Commerce](../industry-patterns/e-commerce.md).
+
 Manage Marketing Campaigns; Manage Prospects; Manage Product and Service Catalogs; Manage Pricing and Terms; Prepare and Accept Orders; Manage Inventory; Plan Fulfillment; Deliver Products; Collect and Disburse Payments; Manage Returns and Delivery Exceptions; Provide Customer and Member Support.
 
 ## Wholesale and Distribution
 Manage Party Relationships; Manage Accounts and Contacts; Manage Pricing and Terms; Prepare and Accept Orders; Plan Demand; Manage Purchasing; Manage Suppliers; Manage Inventory; Coordinate Logistics and Transportation; Fulfill Orders; Bill and Invoice; Manage Payables and Receivables.
 
 ## Manufacturing
+Industry pattern: [Manufacturing](../industry-patterns/manufacturing.md).
+
 Research Markets and Needs; Design and Develop Offerings; Manage Offering Lifecycle; Plan Demand; Manage Purchasing; Manage Inventory; Plan Production; Execute Production; Manage Manufacturing Instructions; Schedule Resources; Maintain Equipment and Assets; Inspect and Verify Results; Deliver Products; Manage Costs and Expenses.
 
 ## Construction
 Prepare Proposals and Quotations; Manage Contracts and Agreements; Initiate Work; Define Work Scope and Outcomes; Organize Work Hierarchies; Manage Projects; Schedule Resources; Manage Suppliers; Manage Purchasing; Allocate Resources; Inspect and Verify Results; Track Commitments; Bill and Invoice.
 
 ## Professional Services
+Industry pattern: [Professional Services](../industry-patterns/professional-services.md).
+
 Manage Prospects; Manage Sales Opportunities; Prepare Proposals and Quotations; Manage Contracts and Agreements; Define Work Scope and Outcomes; Manage Projects; Assign and Coordinate Work; Plan and Schedule Activities; Manage Skills and Qualifications; Monitor Work Progress; Manage Costs and Expenses; Bill and Invoice; Collect and Disburse Payments.
 
 ## Equipment and Field Maintenance
+Industry patterns: [Equipment and Field Service](../industry-patterns/equipment-service.md); [Crane Rental](../industry-patterns/crane-rental-orchestration.md).
+
 Manage Party Relationships; Receive and Evaluate Requests; Manage Contracts and Agreements; Manage Service Requests; Initiate Work; Assign and Coordinate Work; Manage Availability; Schedule Resources; Manage Facilities and Locations; Maintain Equipment and Assets; Manage Inventory; Deliver Services; Inspect and Verify Results; Bill and Invoice.
 
 ## Health Care Clinics
+Industry patterns: [Health Care](../industry-patterns/health-care.md); [Physical Therapy Clinic](../industry-patterns/physical-therapy-clinic.md).
+
 Manage Party Relationships; Manage Applications and Eligibility; Manage Appointments and Reservations; Manage Availability; Manage Skills and Qualifications; Receive and Evaluate Requests; Deliver Services; Manage Cases and Exceptions; Manage Business Information; Manage Documents and Records; Govern Information Access; Define Quality and Outcome Measures; Assess Program and Mission Impact; Bill and Invoice.
 
 ## Education and Training
 Research Markets and Needs; Design Programs; Manage Applications and Eligibility; Manage Party Relationships; Plan and Schedule Activities; Manage Appointments and Reservations; Allocate Resources; Deliver Programs and Assistance; Manage Performance and Development; Assess Program and Mission Impact; Bill and Invoice.
 
 ## Insurance
+Industry pattern: [Insurance](../industry-patterns/insurance.md).
+
 Manage Prospects; Manage Party Relationships; Design and Develop Offerings; Manage Pricing and Terms; Manage Contracts and Agreements; Receive and Evaluate Requests; Manage Cases and Exceptions; Resolve Cases and Disputes; Manage Risk; Manage Compliance; Establish Charges; Collect and Disburse Payments; Produce Financial Reports.
 
 ## Financial Services
+Industry pattern: [Financial Services](../industry-patterns/financial-services.md).
+
 Manage Party Relationships; Manage Product and Service Catalogs; Manage Applications and Eligibility; Manage Risk; Manage Compliance; Manage Contracts and Agreements; Manage Funding and Cash; Collect and Disburse Payments; Record Accounting Transactions; Reconcile Accounts; Govern Information Access; Produce Financial Reports.
 
 ## Nonprofit Membership Association
@@ -45,10 +65,17 @@ Set Mission and Strategy; Manage Party Relationships; Recruit and Enroll Members
 Set Objectives; Govern the Organization; Manage Compliance; Manage Stakeholder Accountability; Receive and Evaluate Requests; Manage Applications and Eligibility; Manage Cases and Exceptions; Deliver Programs and Assistance; Manage Facilities and Locations; Manage Purchasing; Plan Budgets and Forecasts; Produce Financial Reports; Assess Program and Mission Impact.
 
 ## Hospitality and Travel
+Industry pattern: [Travel](../industry-patterns/travel.md).
+
 Manage Marketing Campaigns; Manage Product and Service Catalogs; Manage Pricing and Terms; Manage Appointments and Reservations; Manage Availability; Prepare and Accept Orders; Manage Party Relationships; Manage Facilities and Locations; Schedule Workforce; Deliver Services; Collect and Disburse Payments; Respond to Inquiries; Manage Service Follow-up.
 
 ## Property Management
 Manage Party Relationships; Manage Contracts and Agreements; Manage Facilities and Locations; Maintain Equipment and Assets; Manage Service Requests; Assign and Coordinate Work; Schedule Resources; Manage Suppliers; Manage Purchasing; Establish Charges; Bill and Invoice; Collect and Disburse Payments; Manage Complaints.
+
+## Telecommunications
+Industry pattern: [Telecommunications](../industry-patterns/telecommunications.md).
+
+Manage Product and Service Catalogs; Manage Pricing and Terms; Manage Subscriptions; Prepare and Accept Orders; Manage Contracts and Agreements; Manage Facilities and Locations; Manage Asset Lifecycle; Monitor Resource Utilization; Deliver Services; Manage Service Requests; Manage Incidents; Establish Charges; Bill and Invoice; Collect and Disburse Payments; Provide Customer and Member Support.
 
 ## Terminology examples (labels, not copied function definitions)
 

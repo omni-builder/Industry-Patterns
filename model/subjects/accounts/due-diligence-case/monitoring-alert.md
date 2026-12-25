@@ -20,7 +20,7 @@ A scenario describes behavior to look for: structured cash deposits just under a
 | Source | Term |
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#monitoring-alert) | Monitoring Alert |
-| [BIAN 14.0.0](../../../../references/bian-14.0.0/README.md) service domain | Fraud Evaluation; Regulatory Compliance |
+| [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Fraud Evaluation; Regulatory Compliance |
 
 ## Relationships
 

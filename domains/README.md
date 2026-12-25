@@ -1,3 +1,9 @@
+---
+type: guide
+title: "Domains"
+description: "Kinds of organization, each a view that suggests the business functions to discover first."
+---
+
 # Domains — Function Discovery Views
 
 **Status:** draft. Domains are **selection/navigation views**, not distinct enterprise schemas. Pick multiple domains if the organization spans several.
@@ -11,6 +17,9 @@
 | Finance | [Insurance](function-matrix.md#insurance); [Financial Services](function-matrix.md#financial-services) |
 | Membership and Public Benefit | [Nonprofit Membership Association](function-matrix.md#nonprofit-membership-association); [Charity and Foundation](function-matrix.md#charity-and-foundation); [Religious or Community Organization](function-matrix.md#religious-or-community-organization); [Government and Public Services](function-matrix.md#government-and-public-services) |
 | Travel, Property and Hospitality | [Hospitality and Travel](function-matrix.md#hospitality-and-travel); [Property Management](function-matrix.md#property-management) |
+| Communications and Utilities | [Telecommunications](function-matrix.md#telecommunications) |
+
+Every domain builds on the [cross-industry pattern](../industry-patterns/cross-industry.md). Where a domain has an [industry pattern](../catalog.md), its section in the matrix links to it: the industry's concepts, variants, questions and pitfalls.
 
 See [domain-to-function mappings](function-matrix.md). Each view lists suggested canonical function names; users may select any function from the [full catalog](../business-functions/functions.md). A domain label is contextual terminology, not evidence of a different underlying function.
 

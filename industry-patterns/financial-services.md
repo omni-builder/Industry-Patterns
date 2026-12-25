@@ -6,6 +6,8 @@ description: "Accounts and balances, transactions and payments, lending, onboard
 
 # Financial Services Model Pattern
 
+Domain: [Financial Services](../domains/function-matrix.md#financial-services): the business functions to discover first ([all functions](../business-functions/functions.md)).
+
 ## Intent
 
 Model banks, credit unions, payment institutions, lenders, investment firms, and financial intermediaries that offer financial products; onboard and identify customers; establish agreements and accounts; accept instructions; authorize, post, clear, and settle transactions; manage balances, fees, interest, limits, risk, disputes, and regulatory obligations.

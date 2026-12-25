@@ -6,6 +6,8 @@ description: "Offers and bookings, itineraries and tickets, traveler documents, 
 
 # Travel Model Pattern
 
+Domain: [Hospitality and Travel](../domains/function-matrix.md#hospitality-and-travel): the business functions to discover first ([all functions](../business-functions/functions.md)).
+
 ## Intent
 
 Model travel businesses that publish and sell transport, lodging, activities, packages, and related services; shop and price offers; build itineraries; hold and book supplier inventory; issue tickets, miscellaneous documents, and vouchers; collect payment; service changes and cancellations; respond to schedule changes and operational disruptions; compensate travelers; and settle with suppliers.

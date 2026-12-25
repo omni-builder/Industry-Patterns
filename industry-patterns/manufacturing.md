@@ -6,6 +6,8 @@ description: "Products and bills of material, engineering change, production ord
 
 # Manufacturing Model Pattern
 
+Domain: [Manufacturing](../domains/function-matrix.md#manufacturing): the business functions to discover first ([all functions](../business-functions/functions.md)).
+
 ## Intent
 
 Model organizations that define and engineer products, manage bills of material and process plans, plan material and capacity, authorize and execute production, record consumption and output, assure quality, maintain production resources, trace lot- and serial-controlled items, cost what they make, and feed field performance back into engineering.

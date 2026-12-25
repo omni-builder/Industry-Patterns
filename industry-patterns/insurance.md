@@ -6,6 +6,8 @@ description: "Products and policies, underwriting, written and earned premium, c
 
 # Insurance Model Pattern
 
+Domain: [Insurance](../domains/function-matrix.md#insurance): the business functions to discover first ([all functions](../business-functions/functions.md)).
+
 ## Intent
 
 Model insurers and intermediaries that define insurance products, evaluate risk, issue and maintain policies, collect premium, receive and investigate claims, determine coverage and liability, establish reserves, settle losses, recover amounts, and meet regulatory and financial obligations. The pattern is written from property and casualty practice; life, health and specialty lines reuse the same policy, premium and claim concepts with their own coverage definitions.

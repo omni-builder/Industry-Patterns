@@ -18,7 +18,7 @@ Logical attributes: Instrument Identifier; Instrument Type; Instrument Name; Iss
 | Source | Term |
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#financial-instrument) | Financial Instrument |
-| [BIAN 14.0.0](../../../../references/bian-14.0.0/README.md) service domain | Financial Instrument Reference Data Management |
+| [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Financial Instrument Reference Data Management |
 
 ## Relationships
 

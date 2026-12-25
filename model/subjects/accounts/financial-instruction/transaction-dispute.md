@@ -22,7 +22,7 @@ Two clocks run at once. The **regulatory clock** runs between the institution an
 | Source | Term |
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#transaction-dispute) | Transaction Dispute |
-| [BIAN 14.0.0](../../../../references/bian-14.0.0/README.md) service domain | Card Case; Customer Case |
+| [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Card Case; Customer Case |
 
 ## Relationships
 

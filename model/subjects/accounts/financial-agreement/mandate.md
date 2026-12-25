@@ -22,7 +22,7 @@ Logical attributes: Mandate Identifier; Mandate Type (signing authority, direct 
 | Source | Term |
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#mandate) | Mandate |
-| [BIAN 14.0.0](../../../../references/bian-14.0.0/README.md) service domain | Servicing Mandate; Direct Debit Mandate |
+| [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Servicing Mandate; Direct Debit Mandate |
 
 ## Relationships
 

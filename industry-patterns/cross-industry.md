@@ -6,6 +6,8 @@ description: "The concepts every industry pattern shares, and where each is defi
 
 # Cross-Industry Concepts
 
+Applies to every [domain](../domains/README.md): the concepts all of them build on.
+
 | Concept | Purpose |
 |---|---|
 | Party and Party Role | Represent people and organizations independently of the roles they perform. |

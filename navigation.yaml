@@ -7,6 +7,8 @@ tabs:
     label: Catalog
     items:
       - { id: start, label: Start here, file: README.md }
+      - { id: domains, label: Domains, folder: domains, order: [README.md, function-matrix.md] }
+      - { id: functions, label: Business functions, folder: business-functions, order: [README.md, functions.md] }
       - { id: catalog, label: Industry catalog, file: catalog.md }
       - { id: industries, label: Industry patterns, folder: industry-patterns, order: [cross-industry.md, "*", behavior] }
       - { id: modeling, label: Modeling patterns, folder: modeling-patterns, order: [catalog.md, "*"] }
@@ -45,7 +47,7 @@ tabs:
     label: Reference
     items:
       - { id: docs, label: Docs, folder: docs }
-      - { id: references, label: Reference models, folder: references }
+      - { id: sources, label: Sources (BIAN, Workday), folder: sources }
       - { id: tools, label: Tools, folder: tools }
       - { id: workbench, label: Workbench views and types, folder: workbench }
       - { id: agents, label: Changing the catalog, file: AGENTS.md }

@@ -103,7 +103,7 @@ See the [architecture](../../docs/reference-model-importer.md), [coherent model]
 Use a documented exchange JSON contract to stage functional knowledge as well as entities:
 
 ```bash
-npm run run -- ../../references/workday/behavior-public-examples.json --adapter behavior-json --out output/workday-behavior
+npm run run -- ../../sources/workday/seed/behavior-public-examples.json --adapter behavior-json --out output/workday-behavior
 ```
 
 Input has `source: { system, version?, urls?, license? }` and `records: [{id?, name, type, ...}]`. Supported types: `capability`, `use-case`, `process`, `workflow`, `business-rule`, `event`, and `role`. Each record may provide triggers, actors, security, steps, branches, outcomes, preconditions, constraints, evidence and links to entity IDs. The importer **retains** those properties with per-record provenance instead of guessing semantics. Unrecognized kinds are held in `unmapped`. Business rules, events and roles are saved under `extensions` because the base analysis report currently compares only entities, capabilities and interfaces; workflows are preserved but not yet semantically compared. Consequently, the existing analysis report **does not certify** equivalent behavior. Do not treat sample processes as a full tenant export.

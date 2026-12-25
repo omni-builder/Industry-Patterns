@@ -1,6 +1,6 @@
 # AI Agent Instructions
 
-This repository is the MDE Industry Patterns catalog: a canonical model of **common business models**, organized by subject, and the industry and modeling patterns that select from it. Read this before using or changing anything here. The [README](README.md) explains the repository; the [model README](model/README.md) explains the model.
+This repository is the MDE Industry Patterns catalog: **business functions** (what an organization does, viewed by domain), a canonical model of **common business models**, organized by subject, and the industry and modeling patterns that select from it. Read this before using or changing anything here. The [README](README.md) explains the repository; the [model README](model/README.md) explains the model.
 
 There are two ways to work here. Know which one you are doing.
 
@@ -8,12 +8,13 @@ There are two ways to work here. Know which one you are doing.
 
 You are eliciting the requirements of an application, usually as an MDE agent following its industry-patterns Feature. You read here; you never write here.
 
-1. **Find the pattern.** Read [catalog.md](catalog.md), then the industry pattern (or patterns) closest to the business. A crane-rental business starts from crane rental; a field-service business from equipment service. Choose the variant the Goal needs: **Simple** for a focused application or a prototype, **Standard**, or **Enterprise**.
-2. **Take common concepts from the subjects.** The pattern links each concept it uses to its canonical page in [model/subjects/](model/subjects/index.md). Take its definition and attributes as the starting point, in the business's own words. A page's *Also known as* and *In industries* sections show how other industries name and refine it: use them to recognize the concept, not to copy every attribute.
-3. **Take only what the business needs.** Nothing comes in because the pattern has it. Include the specialization ancestors you need to understand a concept; inheritance does not mean a table per ancestor.
-4. **Add what the model does not carry.** Each pattern's *Concepts applications typically add* names what that kind of business usually needs on top (a lift plan, a home exercise program). Define these in the application's own Specs, specializing the canonical concept named.
-5. **Ask the pattern's questions.** Its modeling questions find the policy the business has not stated: ask them, with the pattern's default. Check the model against its pitfalls.
-6. **Record what you took.** In the application's Domain, under *Industry patterns*: each pattern and variant used, what was taken, what was left out.
+1. **Start from the business functions.** Pick the business's [domains](domains/README.md) (one or more), review the [business functions](business-functions/functions.md) each suggests, select those that apply and add what is missing. A selected function is something to investigate with the business, not behavior to implement.
+2. **Find the pattern.** A domain links to its industry patterns; [catalog.md](catalog.md) lists them all. Read the industry pattern (or patterns) closest to the business. A crane-rental business starts from crane rental; a field-service business from equipment service. Choose the variant the Goal needs: **Simple** for a focused application or a prototype, **Standard**, or **Enterprise**.
+3. **Take common concepts from the subjects.** The pattern links each concept it uses to its canonical page in [model/subjects/](model/subjects/index.md). Take its definition and attributes as the starting point, in the business's own words. A page's *Also known as* and *In industries* sections show how other industries name and refine it: use them to recognize the concept, not to copy every attribute.
+4. **Take only what the business needs.** Nothing comes in because the pattern has it. Include the specialization ancestors you need to understand a concept; inheritance does not mean a table per ancestor.
+5. **Add what the model does not carry.** Each pattern's *Concepts applications typically add* names what that kind of business usually needs on top (a lift plan, a home exercise program). Define these in the application's own Specs, specializing the canonical concept named.
+6. **Ask the pattern's questions.** Its modeling questions find the policy the business has not stated: ask them, with the pattern's default. Check the model against its pitfalls.
+7. **Record what you took.** In the application's Domain, under *Industry patterns*: the domains and functions selected, each pattern and variant used, what was taken, what was left out.
 
 Relationships marked `review` in the model are open semantic questions: decide them for the application; do not assume them.
 
@@ -63,5 +64,5 @@ When the right subject is unclear, or a merge would change a definition other in
   ```
 
   Both must pass. Do not edit the validator to make a change pass.
-- `references/` holds upstream source snapshots (BIAN), with their license: inputs for analysis, never edited, never part of the model.
+- `sources/` holds input material: upstream source snapshots (BIAN) with their license, and the separate Workday source model with its seed records. Inputs for analysis, never edited, never part of the model.
 - [docs/subject-reclassification.md](docs/subject-reclassification.md) records the move from domains to subjects; it is history, not a place to classify new concepts.

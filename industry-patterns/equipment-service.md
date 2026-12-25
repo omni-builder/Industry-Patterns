@@ -6,6 +6,8 @@ description: "Servicing installed equipment: service requests, work orders, tech
 
 # Equipment Service and Field Service Model Pattern
 
+Domain: [Equipment and Field Maintenance](../domains/function-matrix.md#equipment-and-field-maintenance): the business functions to discover first ([all functions](../business-functions/functions.md)).
+
 ## Classification
 
 **Applied industry extension — outside the original industry subject list.**

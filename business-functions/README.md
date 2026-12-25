@@ -1,6 +1,12 @@
-# Business Functions — Draft Discovery Catalog
+---
+type: guide
+title: "Business functions"
+description: "Where discovery starts: what an organization needs to do, as one list of canonical business functions."
+---
 
-**Status:** exploratory, not a prescribed enterprise model.
+# Business Functions — Discovery Catalog
+
+**Status:** draft v1, and the catalog's starting point for discovery. Not a prescribed enterprise model.
 
 This catalog starts from **what an organization needs to do**, not from entity designs. Functions are canonical prompts for AI-assisted requirements discovery. No function implies a table, module, workflow, API, or mandatory feature.
 
@@ -27,4 +33,11 @@ A user chooses one or more domains, reviews suggested functions, selects applica
 5. Keep entries concise. Defer entities, cardinality, API design, inheritance, runtime logic, and detailed verification until application requirements are known.
 6. The hierarchy is a **discovery aid**, not necessarily an organization's departments or software architecture.
 
-Existing `model/`, `industry-patterns/`, and `modeling-patterns/` content remains intact while this alternative is reviewed.
+## How it connects
+
+Discovery goes from what the organization does to what the model defines:
+
+1. **[Domains](../domains/README.md)** suggest the functions a kind of organization usually needs. Pick one or more.
+2. **Functions** (this catalog) are what to investigate with the business. Select, add, and discuss the actual requirements.
+3. **[Industry patterns](../catalog.md)**, where a domain has one, give that industry's concepts, variants, modeling questions and pitfalls. Each domain's section in the [matrix](../domains/function-matrix.md) links to its patterns.
+4. **[The model](../model/README.md)** defines the concepts the requirements end up using, by subject.

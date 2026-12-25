@@ -30,7 +30,7 @@ Logical attributes: Settlement Identifier; Settlement Type; Settlement Status; C
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#settlement) | Settlement |
 | [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#settlement) | Settlement |
 | [industry-patterns/travel.md](../../../../industry-patterns/travel.md#supplier-settlement) | Supplier Settlement |
-| [BIAN 14.0.0](../../../../references/bian-14.0.0/README.md) service domain | Card Financial Settlement; Trade Settlement |
+| [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Card Financial Settlement; Trade Settlement |
 
 ## Relationships
 

@@ -22,7 +22,7 @@ Logical attributes: Journal Entry Identifier; Entry Number; Entry Type (original
 | Source | Term |
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#journal-entry) | Journal Entry |
-| [BIAN 14.0.0](../../../../references/bian-14.0.0/README.md) service domain | Financial Accounting |
+| [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Financial Accounting |
 
 ## Relationships
 

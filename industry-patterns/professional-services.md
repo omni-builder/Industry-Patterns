@@ -6,6 +6,8 @@ description: "Client engagements, staffing and time, work in progress, billing a
 
 # Professional Services Pattern
 
+Domain: [Professional Services](../domains/function-matrix.md#professional-services): the business functions to discover first ([all functions](../business-functions/functions.md)).
+
 ## Intent
 
 Model organizations that sell expert work by the hour, by the deliverable, or by the period: consultancies, IT services firms, engineering and architecture practices, accounting and audit firms, law firms, agencies. The pattern covers contracting engagements and statements of work, staffing projects, recording and approving time and expenses, billing on time and materials, fixed fee, milestones, caps, and retainers, managing write-downs and realization, recognizing revenue, and controlling budgets, utilization, and backlog.

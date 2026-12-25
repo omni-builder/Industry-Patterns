@@ -1,3 +1,9 @@
+---
+type: business-functions
+title: "Canonical business functions"
+description: "18 groups of business functions, one list for every kind of organization: what to investigate with the business."
+---
+
 # Canonical Business Function Hierarchy
 
 **Draft v1.** Every entry is a candidate business function, not a prescribed capability. Functions can be selected across groups. Group headings aid navigation only.

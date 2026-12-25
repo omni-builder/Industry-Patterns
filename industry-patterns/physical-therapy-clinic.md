@@ -6,6 +6,8 @@ description: "Referrals and intake, plans of care, therapy visits and their bill
 
 # Physical Therapy Clinic Model Pattern
 
+Domain: [Health Care Clinics](../domains/function-matrix.md#health-care-clinics): the business functions to discover first ([all functions](../business-functions/functions.md)).
+
 ## Classification
 
 **Applied industry extension — outside the original industry subject list.**

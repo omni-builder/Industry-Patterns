@@ -18,7 +18,7 @@ Logical attributes: Report Identifier; Report Type (initial, continuing, amended
 | Source | Term |
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#suspicious-activity-report) | Suspicious Activity Report |
-| [BIAN 14.0.0](../../../../references/bian-14.0.0/README.md) service domain | Regulatory Reporting |
+| [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Regulatory Reporting |
 
 ## Relationships
 

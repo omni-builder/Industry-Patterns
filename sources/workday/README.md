@@ -1,12 +1,12 @@
 # Workday reference model (separate, independent)
 
-**Scope:** Workday as its **own source model**, in this repository under `workday/`, not under `model/`. This is *not* an MDE canonical merge. Workday is a proprietary commercial system: publicly accessible material is **not a complete export of its internal model or configured behavior**.
+**Scope:** Workday as its **own source model**, in this repository under `sources/workday/`, not under `model/`. This is *not* an MDE canonical merge. Workday is a proprietary commercial system: publicly accessible material is **not a complete export of its internal model or configured behavior**.
 
 ## Current content (2026-10-14)
 
 - [Public WWS 47.0 / 2026R2 service directory](sources/wws-v47-services.json) — inventory of **55 named services** from Workday's published production directory, including Human Resources, Staffing, Payroll, Financial Management, Recruiting, Learning, Professional Services Automation, Student, and others. Names reflect the directory, **not** downloaded schemas.
 - [Extractor](tools/extract.py) — standalone Python standard-library reader for **a supplied Data Cloud XLSX** and a directory of **supplied WSDL/XSD** files. Saves object, field, relationship, security-domain, service, API operation, and type candidate inventories as JSON. Produces unparsed/error inventories; never silently promotes into the MDE canonical model.
-- Prior hand-curated example records remain in [references/workday](../references/workday/README.md); they are not complete source captures or the canonical model.
+- Prior hand-curated example records remain in [seed/](seed/README.md); they are not complete source captures or the canonical model.
 
 ## Official sources
 
@@ -21,10 +21,10 @@ Download source files using their official Workday links under the permissions a
 
 ```sh
 # From repository root; Python 3.10+ (no dependencies)
-python workday/tools/extract.py \
+python sources/workday/tools/extract.py \
   --catalog-xlsx /path/to/Workday_Data_Cloud_Catalog_09162026.xlsx \
   --wsdl-dir /path/to/workday-wsdl-and-xsd \
-  --output workday/output/extracted.json
+  --output sources/workday/output/extracted.json
 ```
 
 Both inputs are optional individually; specify at least one. To obtain WSDLs/XSDs, use the links in the official public WWS directory and preserve version and source URL for each downloaded artifact. The extractor processes input files already downloaded by the operator; it does **not** crawl Workday, sign into a tenant, or circumvent access controls.
@@ -32,8 +32,10 @@ Both inputs are optional individually; specify at least one. To obtain WSDLs/XSD
 ## Organization
 
 ```text
-workday/
+sources/workday/
   README.md
+  seed/                        hand-curated records from public documentation (for semantic review)
+  docs/                        extraction notes and audits
   sources/
     wws-v47-services.json      directory inventory
   tools/

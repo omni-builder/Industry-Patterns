@@ -24,7 +24,7 @@ A reconciliation matches items by **match rules** applied in a stated order (for
 | Source | Term |
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#reconciliation) | Reconciliation |
-| [BIAN 14.0.0](../../../../references/bian-14.0.0/README.md) service domain | Account Reconciliation |
+| [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Account Reconciliation |
 
 ## Relationships
 

@@ -1,5 +1,7 @@
 # Industry Pattern Catalog
 
+Start from what the business does: pick its [domains](domains/README.md), and select the [business functions](business-functions/functions.md) they suggest. A domain links to its industry patterns, listed below.
+
 ## Canonical model
 
 This catalog is a discovery view of the [coherent industry model](model/README.md). Select patterns here, then follow their canonical bindings to [Subjects and their entities](model/subjects/index.md). Shared definitions are reused; industry specializations preserve distinct meaning. See the [integration review](model/integration-review.md) for unresolved relationship expressions.

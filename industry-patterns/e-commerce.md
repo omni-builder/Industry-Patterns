@@ -6,6 +6,8 @@ description: "Selling online: catalogs and offers, carts and checkout, orders, p
 
 # E-Commerce Model Pattern
 
+Domain: [Retail and E-commerce](../domains/function-matrix.md#retail-and-e-commerce): the business functions to discover first ([all functions](../business-functions/functions.md)).
+
 ## Intent
 
 Model businesses that present products or services through digital catalogs, accept customer orders, collect payment, fulfill goods or services, and manage cancellations, returns, refunds, chargebacks, and customer service.

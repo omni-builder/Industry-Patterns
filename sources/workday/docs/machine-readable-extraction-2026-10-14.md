@@ -22,14 +22,14 @@ The 2.2 MB generated JSON and the original workbook are **not committed to GitHu
 Run from the root:
 
 ```sh
-python workday/tools/extract_wws_operations.py \
-  --service-inventory workday/sources/wws-v47-services.json \
-  --out workday/output/wws-v47-operations.json
+python sources/workday/tools/extract_wws_operations.py \
+  --service-inventory sources/workday/sources/wws-v47-services.json \
+  --out sources/workday/output/wws-v47-operations.json
 ```
 
 It will enumerate all listed services, fetch their public HTML operation directories, record operation names, descriptions and exact URLs, and retain fetch failures for review. Optional `--max-services 2` gives a small test. Requires internet access to Workday's public site.
 
-For downloaded WSDL/XSD and the catalog, use existing `workday/tools/extract.py`. **No operation directory crawler substitutes for WSDL/XSD ingestion**.
+For downloaded WSDL/XSD and the catalog, use existing `sources/workday/tools/extract.py`. **No operation directory crawler substitutes for WSDL/XSD ingestion**.
 
 ## Verified vs pending
 

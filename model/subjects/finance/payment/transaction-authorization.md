@@ -26,7 +26,7 @@ Logical attributes: Authorization Identifier; Authorization Status; Requested Ti
 | Source | Term |
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#authorization) | Authorization |
-| [BIAN 14.0.0](../../../../references/bian-14.0.0/README.md) service domain | Transaction Authorization; Card Authorization |
+| [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Transaction Authorization; Card Authorization |
 
 ## Relationships
 

@@ -22,7 +22,7 @@ Logical attributes: Ledger Account Identifier; Ledger Account Code; Ledger Accou
 | Source | Term |
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#ledger-account) | Ledger Account |
-| [BIAN 14.0.0](../../../../references/bian-14.0.0/README.md) service domain | Financial Accounting |
+| [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Financial Accounting |
 
 ## Relationships
 

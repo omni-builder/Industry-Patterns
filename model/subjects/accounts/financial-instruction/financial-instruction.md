@@ -20,7 +20,7 @@ An Instruction expresses intent; a [Transaction Authorization](../../finance/pay
 | Source | Term |
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#financial-instruction) | Financial Instruction |
-| [BIAN 14.0.0](../../../../references/bian-14.0.0/README.md) service domain | Servicing Order; Standing Order |
+| [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Servicing Order; Standing Order |
 
 ## Relationships
 

@@ -26,7 +26,7 @@ Balance types and how they are derived:
 | Source | Term |
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#balance) | Balance |
-| [BIAN 14.0.0](../../../../references/bian-14.0.0/README.md) service domain | Position Keeping; Customer Position |
+| [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Position Keeping; Customer Position |
 
 ## Relationships
 

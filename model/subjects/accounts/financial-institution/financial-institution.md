@@ -22,7 +22,7 @@ Each legal entity that books business is its own Financial Institution; branches
 | Source | Term |
 |---|---|
 | [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#financial-institution) | Financial Institution |
-| [BIAN 14.0.0](../../../../references/bian-14.0.0/README.md) service domain | Legal Entity Directory; Correspondent Bank Directory |
+| [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Legal Entity Directory; Correspondent Bank Directory |
 
 ## Relationships
 

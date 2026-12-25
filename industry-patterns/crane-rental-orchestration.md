@@ -6,6 +6,8 @@ description: "Renting cranes with operators and crews: quotes, lift plans, dispa
 
 # Industrial & Commercial Crane Rental Orchestration Model Pattern
 
+Domain: [Equipment and Field Maintenance](../domains/function-matrix.md#equipment-and-field-maintenance): the business functions to discover first ([all functions](../business-functions/functions.md)).
+
 ## Classification
 
 **Applied industry extension — outside the original industry subject list.**

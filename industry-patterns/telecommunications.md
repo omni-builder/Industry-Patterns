@@ -6,6 +6,8 @@ description: "Products, services and network resources, service orders and provi
 
 # Telecommunications Model Pattern
 
+Domain: [Telecommunications](../domains/function-matrix.md#telecommunications): the business functions to discover first ([all functions](../business-functions/functions.md)).
+
 ## Intent
 
 Model telecommunications providers that define commercial products and technical services; qualify service availability; quote and contract customers; capture and decompose orders; reserve, configure, activate, and assure network resources; manage subscriptions, numbers, SIMs, and number portability; collect and mediate usage; rate and bill charges; collect overdue balances; settle partners; and disconnect or migrate services.

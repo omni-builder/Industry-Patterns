@@ -35,7 +35,7 @@ These are **actual source-metadata observations**, useful for aligning the MDE m
 
 ## Extraction method
 
-Run `python workday/tools/catalog_behavior_candidates.py --catalog-json workday/output/workday-data-cloud-extracted.json --output workday/output/behavior-candidates.json` after producing the catalog JSON with the provided workbook extraction. The script preserves individual source field and relationship descriptions and labels its candidates as schema metadata only. Review false positives, map actual Workday operation documentation, and only then propose canonical reuse.
+Run `python sources/workday/tools/catalog_behavior_candidates.py --catalog-json sources/workday/output/workday-data-cloud-extracted.json --output sources/workday/output/behavior-candidates.json` after producing the catalog JSON with the provided workbook extraction. The script preserves individual source field and relationship descriptions and labels its candidates as schema metadata only. Review false positives, map actual Workday operation documentation, and only then propose canonical reuse.
 
 ## External documentation access
 

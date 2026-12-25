@@ -22,7 +22,7 @@ From the repository root, on a machine with Node.js 22.18+ and installed analyze
 ```sh
 cd tools/reference-model-analyzer
 npm install
-npm run run -- ../../references/workday/public-docs-seed.json --adapter records-json --out output/workday-public-docs
+npm run run -- ../../sources/workday/seed/public-docs-seed.json --adapter records-json --out output/workday-public-docs
 ```
 
 Review `normalized.json`, `report.json` and `report.md`. The importer must preserve unknown/unsupported source records rather than discard them. Verify that `Capability` and `Workflow` records are recognized as intended; if not, extend the record adapter and its tests before broad ingestion. Do not mistake a generated mapping score for verified semantic equivalence.
