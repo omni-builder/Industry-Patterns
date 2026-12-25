@@ -150,7 +150,7 @@ The [Resources and Assets](../model/subjects/resource/README.md) subject lists i
 
 Main entities are useful because AI and human modelers should not have to reason at the level of hundreds of individual entities when selecting an application model. They start from the main entities and how they connect, before going inside one.
 
-This follows the MDE meta-model, which retired the Aggregate Business Entity (ABE) in Method 0.7.0: the capability groups the entities, and composition says which are parts of others. The catalog's folders read the same way as an MDE entity's folder.
+This follows the MDE meta-model, which since Method 0.7.0 has no grouping concept between the capability and the entity: the capability groups the entities, and composition says which are parts of others. The catalog's folders read the same way as an MDE entity's folder.
 
 ### Levels of detail
 

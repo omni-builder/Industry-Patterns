@@ -63,7 +63,7 @@ ReferenceModel
   interfaces[]
 ```
 
-The normalized model is an analysis structure only. It is not the MDE canonical model. Its `mainEntities` keep the source's own grouping of entities (a TM Forum SID Aggregate Business Entity, a UML package, a BIAN schema) as a main entity with the entities filed with it, the way the catalog files them; a source grouping may also map to a subject. A record typed `ABE` or `Aggregate Business Entity` from SID is aligned to `MainEntity` through the [terminology aliases](../tools/reference-model-analyzer/terminology-aliases.json).
+The normalized model is an analysis structure only. It is not the MDE canonical model. Its `mainEntities` keep the source's own grouping of entities (a TM Forum SID grouping, a UML package, a BIAN schema) as a main entity with the entities filed with it, the way the catalog files them; a source grouping may also map to a subject. A record of SID's grouping type is aligned to `MainEntity` through the [terminology aliases](../tools/reference-model-analyzer/terminology-aliases.json).
 
 ## Source adapters
 
@@ -103,7 +103,7 @@ Questions:
 
 Industry Patterns starts from main entities: the things the business is about, each with the entities that serve it filed in a folder named after it. The folder is a container only.
 
-The analyzer should detect cohesive clusters of concepts in the source (a SID Aggregate Business Entity, for instance) that may correspond to:
+The analyzer should detect cohesive clusters of concepts in the source (a SID grouping, for instance) that may correspond to:
 
 - an existing MDE main entity with the entities filed with it;
 - additional detail within an existing main entity;
@@ -273,7 +273,7 @@ Example:
 SID: Business Entity
   → MDE: Entity
 
-SID: Aggregate Business Entity
+SID: grouping of business entities
   → MDE: a subject, or a main entity with the entities filed with it
 
 BIAN: Service Domain

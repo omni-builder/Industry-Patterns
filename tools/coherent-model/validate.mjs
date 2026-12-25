@@ -71,13 +71,10 @@ for (const relationship of model.relationships) {
     `Invalid resolved relationship: ${relationship.sourceTerm} → ${relationship.targetTerm}`);
 }
 
-// ABE is retired: no page declares it, and the manifest has no ABEs.
-check(!('abes' in model) && model.concepts.every(c => !('abe' in c)), 'Retired ABE entries remain in the manifest');
 const entityFolders = new Set([...concepts.keys()].map(p => path.posix.dirname(p)));
 for (const folder of entityFolders) for (const file of fs.readdirSync(path.join(root, folder))) {
   const page = `${folder}/${file}`;
-  if (file.endsWith('.md') && !concepts.has(page)) errors.push(/^type: abe\s*$/m.test(fs.readFileSync(path.join(root, page), 'utf8'))
-    ? `Retired ABE page: ${page}` : `Entity folder holds a page that is no concept: ${page}`);
+  if (file.endsWith('.md') && !concepts.has(page)) errors.push(`Entity folder holds a page that is no concept: ${page}`);
 }
 // The MDE Workbench's navigation and custom views: every path they name exists, every subject is in the navigator,
 // and every page type has its description in workbench/types/.

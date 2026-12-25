@@ -12,11 +12,11 @@ This document records the MDE meta-model and modeling changes agreed during the 
 
 The intent is to keep the MDE model small and clear while adopting the strongest structural ideas from those reference models.
 
-Sections 1 to 4, 10 and 11 first proposed an Aggregate Business Entity (ABE) as a first-class concept. MDE adopted it and then retired it in Method 0.7.0: the capability groups the entities, and composition says which are parts of others. Those sections now record what replaced it. The Industry Patterns catalog followed: ABE is not a term or a concept there either, and an entity's folder survives only as a container.
+Sections 1 to 4, 10 and 11 first proposed a grouping concept between the capability and the entity. Since Method 0.7.0 MDE has none: the capability groups the entities, and composition says which are parts of others. Those sections record that structure. The Industry Patterns catalog follows it: an entity's folder is only a container.
 
 ## 1. No grouping concept but the capability
 
-ABE is retired (Method 0.7.0). MDE has no grouping concept between Capability and Entity ([Entity, Location](https://github.com/AI-MDE/mde/blob/main/method/metamodel/requirements/model/entity.md#location)).
+Since Method 0.7.0, MDE has no grouping concept between Capability and Entity ([Entity, Location](https://github.com/AI-MDE/mde/blob/main/method/metamodel/requirements/model/entity.md#location)).
 
 ```text
 Domain
@@ -36,7 +36,7 @@ The capability groups the entities whose home it is.
 - Entity names stay unique across the application, and each entity has one home capability.
 - A separate Profile concept is not required.
 
-Why ABE was retired: it was a type with no file, defined by a folder convention, between the capability and the entity. The capability already groups entities, and composition, which the requirements state, says what is part of what. A third grouping concept was one too many.
+Why there is none: such a concept would be a type with no file, defined by a folder convention, between the capability and the entity. The capability already groups entities, and composition, which the requirements state, says what is part of what. A third grouping concept would be one too many.
 
 ## 2. Main entities
 
@@ -337,7 +337,7 @@ Capability
   Entities: its own first, then those it uses
 ```
 
-A capability's overview lists `## Entities`, its own first (an overview from before Method 0.7.0 has `## ABEs`, read the same way).
+A capability's overview lists `## Entities`, its own first (an overview from before Method 0.7.0 may name that section differently; it is read the same way).
 
 The Capability does not own every concept it uses.
 
@@ -449,7 +449,7 @@ Data Model
 
 ## Summary of planned changes
 
-1. No grouping concept but the capability: ABE was adopted, then retired in Method 0.7.0.
+1. No grouping concept but the capability (Method 0.7.0).
 2. Main entities: those no composition makes another's part; an ordinary `type: entity`, no new type.
 3. Entity specs under their home capability; an entity with parts may have a folder named after it, a container only.
 4. Add distinct Workbench icons for Capability and Entity, derived from the structure.
@@ -465,5 +465,5 @@ Data Model
 
 ## Still to plan
 
-- **Migration** is settled by Method 0.7.0: none is needed. An ABE folder is read as an entity's folder, an overview's `## ABEs` as `## Entities`, and `specs/requirements/entities/<entity>.md` is still read.
+- **Migration** is settled by Method 0.7.0: none is needed. An older grouping folder is read as an entity's folder, an older overview's grouping section as `## Entities`, and `specs/requirements/entities/<entity>.md` is still read.
 - **Specialization in Design and diagrams:** how a specialization is persisted, and how the logical data model draws it.

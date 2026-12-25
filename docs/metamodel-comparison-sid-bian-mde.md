@@ -37,7 +37,7 @@ Design adds:
 - Integration
 - Data Model
 
-There is no grouping concept between Capability and Entity. MDE retired its Aggregate Business Entity (ABE) in Method 0.7.0: the capability groups the entities, and composition (an entity's Relationships row, Kind `composition`) says which are parts of others. An entity with parts may have a folder named after it; the folder only keeps the files together.
+There is no grouping concept between Capability and Entity (Method 0.7.0): the capability groups the entities, and composition (an entity's Relationships row, Kind `composition`) says which are parts of others. An entity with parts may have a folder named after it; the folder only keeps the files together.
 
 Architecture currently records durable structural decisions and diagrams but does not define a first-class Module or logical Interface concept.
 
@@ -46,7 +46,7 @@ Architecture currently records durable structural decisions and diagrams but doe
 | Concern | SID | BIAN | Current MDE | Assessment |
 |---|---|---|---|---|
 | Broad semantic area | Domain | Business Area / Business Domain | Domain | Covered |
-| Mid-level semantic aggregate | **ABE** | Service Domain / business-information groupings play related but different roles | None: main entities, with the entities composed with them | Covered without a new concept: a SID ABE maps to a subject, or to a main entity with the entities filed with it |
+| Mid-level semantic aggregate | **Grouping of business entities** | Service Domain / business-information groupings play related but different roles | None: main entities, with the entities composed with them | Covered without a new concept: a SID grouping maps to a subject, or to a main entity with the entities filed with it |
 | Detailed business concept | Business Entity | Business Object | Entity | Covered |
 | Business ability | Adjacent TM Forum frameworks align capabilities/functions | Business Capability | Capability | Covered |
 | Bounded implementation/function owner | ODA components/functions outside SID proper | **Service Domain** is an atomic functional capacity | Only generic Architecture | **Add Module** |
@@ -57,24 +57,24 @@ Architecture currently records durable structural decisions and diagrams but doe
 | Event | Event concepts | Event-driven model / Service Domain Event | Business Event | Covered |
 | State/lifecycle | Entity status/state patterns | Control Record state machines | Entity states/transitions | Covered |
 | Roles | Party/business roles | Roles/capabilities | Role | Covered |
-| Specialization | UML generalization; abstract Pattern ABEs/BEs | Specialization in metamodel | Only implicit in Entity relationships | **Strengthen** |
-| Aggregate containment | Domain → ABE → ABE/BE | Business structures and Control Record decomposition | Capability lists its Entities; composition says which are parts of others | Covered by composition |
+| Specialization | UML generalization; abstract pattern groupings and Business Entities | Specialization in metamodel | Only implicit in Entity relationships | **Strengthen** |
+| Aggregate containment | Domain → grouping → grouping or Business Entity | Business structures and Control Record decomposition | Capability lists its Entities; composition says which are parts of others | Covered by composition |
 | Relationship semantics | UML associations, cardinality, aggregation/generalization | UML relationships | Relationship prose in Entity | **Strengthen relationship structure** |
-| Pattern abstraction | Patterns domain contains abstract ABEs/BEs requiring specialization | Functional Patterns + Generic Artifacts | Industry Pattern reference only | Useful, but no new application meta-type yet |
+| Pattern abstraction | Patterns domain contains abstract groupings and Business Entities requiring specialization | Functional Patterns + Generic Artifacts | Industry Pattern reference only | Useful, but no new application meta-type yet |
 | Specification vs instance | EntitySpec/Entity and CharacteristicSpec/value patterns | Business Object vs contextual Control Record information | Entity spec vs runtime instance is implicit | Covered conceptually; may need clearer declaration |
 | Provenance/reference source | Model documentation/versioning | Model artifact provenance | Industry Pattern reference in Domain | Strengthen importer provenance, not necessarily meta-model |
 
 ## SID observations
 
-SID's information model uses Domains to organize semantic areas. Within a Domain, **Aggregate Business Entities (ABEs)** provide an explicit middle level. An ABE may contain Business Entities or other ABEs. Business Entities have attributes and relationships and are modeled in UML.
+SID's information model uses Domains to organize semantic areas. Within a Domain, a **grouping of business entities** provides an explicit middle level. A grouping may contain Business Entities or other groupings. Business Entities have attributes and relationships and are modeled in UML.
 
-SID also has a Patterns domain containing abstract ABEs and Business Entities that require specialization before use.
+SID also has a Patterns domain containing abstract groupings and Business Entities that require specialization before use.
 
 Important ideas for MDE:
 
-1. In SID, Domain → ABE → Entity is explicit.
-2. In SID, the ABE is a first-class modeling construct.
-3. In SID, ABEs may nest.
+1. In SID, Domain → grouping → Entity is explicit.
+2. In SID, the grouping is a first-class modeling construct.
+3. In SID, groupings may nest.
 4. Relationships have formal UML semantics rather than only prose.
 5. Abstract concepts and specialization are explicit.
 6. Generic patterns can be reused across domains.
@@ -112,11 +112,11 @@ Important ideas for MDE:
 
 ## Recommended MDE changes
 
-### 1. SID's ABE — not a concept in MDE
+### 1. SID's grouping construct — not a concept in MDE
 
-SID's ABE was first proposed here as a new requirements concept. MDE had such a concept and retired it in Method 0.7.0: it was a type with no file, defined by a folder convention, between the capability and the entity. The capability already groups entities, and composition, which the requirements state, says what is part of what.
+SID's grouping construct was first proposed here as a new requirements concept. MDE has no such concept (Method 0.7.0): it would be a type with no file, defined by a folder convention, between the capability and the entity. The capability already groups entities, and composition, which the requirements state, says what is part of what.
 
-What SID's ABE offers is kept in other terms:
+What SID's grouping offers is kept in other terms:
 
 - **Main entities first.** Reasoning starts at the main entities (those no composition makes another's part) and how they connect, before going inside one.
 - **Parts by composition.** That an entity belongs to another is its parent's Relationships row, Kind `composition`; nesting is a composition of a composition.
@@ -316,7 +316,7 @@ Two existing areas should be strengthened rather than expanded with new types:
 3. Entity relationship semantics, including composition.
 4. Entity specialization / abstraction.
 
-SID's ABE is not among them: MDE retired the ABE in Method 0.7.0, and a SID ABE maps to a subject, or to a main entity with the entities filed with it.
+SID's grouping construct is not among them: MDE has no grouping concept (Method 0.7.0), and a SID grouping maps to a subject, or to a main entity with the entities filed with it.
 
 Most other SID and BIAN meta-model constructs can be mapped onto existing MDE concepts or retained as source-specific ideas for the reference-model analyzer.
 

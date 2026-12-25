@@ -31,7 +31,6 @@ export function validateRequirements(root, model) {
     const expected = subject && folder ? path.posix.join(path.posix.dirname(subject.path), folder) + '/' : null;
     check(expected && typeof entry.path === 'string' && entry.path.startsWith(expected), `Wrong requirement owner: ${entry.path}`);
     check(!concepts.has(entry.path), `Requirement duplicates structural identity: ${entry.path}`);
-    check(entry.relatedAbes === undefined, `Retired relatedAbes: ${entry.path}`);
     if (entry.relatedEntities !== undefined) {
       check(Array.isArray(entry.relatedEntities) && entry.relatedEntities.every(a => concepts.has(a)), `Unknown capability entity: ${entry.path}`);
     }
