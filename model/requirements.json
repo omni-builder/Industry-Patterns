@@ -805,6 +805,72 @@
       "name": "Physical Therapy Episode",
       "subject": "Health Care",
       "path": "model/subjects/care/workflows/physical-therapy-episode.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Accept Customer Order",
+      "subject": "Requests, Quotes, and Orders",
+      "path": "model/subjects/request/use-cases/accept-customer-order.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Place Purchase Order",
+      "subject": "Requests, Quotes, and Orders",
+      "path": "model/subjects/request/use-cases/place-purchase-order.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Pick and Ship Customer Order",
+      "subject": "Fulfillment and Logistics",
+      "path": "model/subjects/fulfillment/use-cases/pick-and-ship-customer-order.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Receive Goods",
+      "subject": "Fulfillment and Logistics",
+      "path": "model/subjects/fulfillment/use-cases/receive-goods.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Return Goods to Supplier",
+      "subject": "Fulfillment and Logistics",
+      "path": "model/subjects/fulfillment/use-cases/return-goods-to-supplier.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Invoice Delivered Goods",
+      "subject": "Billing and Payments",
+      "path": "model/subjects/finance/use-cases/invoice-delivered-goods.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Apply Customer Payment",
+      "subject": "Billing and Payments",
+      "path": "model/subjects/finance/use-cases/apply-customer-payment.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Match and Approve Supplier Invoice",
+      "subject": "Billing and Payments",
+      "path": "model/subjects/finance/use-cases/match-and-approve-supplier-invoice.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Replenish Stock",
+      "subject": "Resources and Assets",
+      "path": "model/subjects/resource/use-cases/replenish-stock.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Transfer Stock Between Warehouses",
+      "subject": "Resources and Assets",
+      "path": "model/subjects/resource/use-cases/transfer-stock-between-warehouses.md"
+    },
+    {
+      "type": "use-case",
+      "name": "Count and Adjust Stock",
+      "subject": "Resources and Assets",
+      "path": "model/subjects/resource/use-cases/count-and-adjust-stock.md"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Integration review
 
-The initial integration mapped 568 detailed definition occurrences into 543 canonical concept pages across 23 Domains; the [small-business service additions](small-business-services-gap-review.md) brought the manifest to 553 concepts. The [reclassification by subject](../docs/subject-reclassification.md) merged them into the current 378 concepts in 24 subjects.
+The initial integration mapped 568 detailed definition occurrences into 543 canonical concept pages across 23 Domains; the [small-business service additions](small-business-services-gap-review.md) brought the manifest to 553 concepts. The [reclassification by subject](../docs/subject-reclassification.md) merged them into 378 concepts in 24 subjects; the [Wholesale and Distribution](../industry-patterns/wholesale-distribution.md) pattern added 18, for the current 396.
 
 Preserved every migrated definition, attribute list, inline rule, and example in its canonical page. Original industry narratives, lifecycle descriptions, events, baseline rule sections, and variants remain in the pattern views.
 

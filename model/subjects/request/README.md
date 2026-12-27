@@ -23,15 +23,20 @@ Each entry is the main entity of a folder; indented beneath it, the entities fil
   - [Order Payment](order/order-payment.md)
   - [Product Order](order/product-order.md)
   - [Product Order Item](order/product-order-item.md)
+  - [Purchase Order](order/purchase-order.md)
+  - [Purchase Order Line](order/purchase-order-line.md)
 - [Quote](quote/quote.md)
   - [Quote Line](quote/quote-line.md)
+  - [Request for Quotation](quote/request-for-quotation.md)
+  - [Supplier Quote](quote/supplier-quote.md)
 - [Request](request/request.md)
   - [Application](request/application.md)
   - [Application Answer](request/application-answer.md)
   - [Health Care Service Request](request/health-care-service-request.md)
+  - [Purchase Requisition](request/purchase-requisition.md)
   - [Service Plan](request/service-plan.md)
   - [Service Request](request/service-request.md)
 
 ## Use cases
 
-- [E-commerce order use cases](use-cases/README.md)
+- [Order and purchasing use cases](use-cases/README.md) (E-Commerce; Wholesale and Distribution)

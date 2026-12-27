@@ -17,6 +17,7 @@ Each entry is the main entity of a folder; indented beneath it, the entities fil
 - [Contact Mechanism](contact-mechanism/contact-mechanism.md)
   - [Party Contact](contact-mechanism/party-contact.md)
 - [Customer Account](customer-account/customer-account.md)
+  - [Credit Limit](customer-account/credit-limit.md)
   - [Supplier Account](customer-account/supplier-account.md)
 - [Party](party/party.md)
   - [Customer](party/customer.md)

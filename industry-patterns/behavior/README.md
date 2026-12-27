@@ -14,3 +14,4 @@ Each industry's overview of roles, relationships, lifecycles, business events, a
 - [Professional Services](professional-services.md)
 - [Telecommunications](telecommunications.md)
 - [Travel](travel.md)
+- [Wholesale and Distribution](wholesale-distribution.md)

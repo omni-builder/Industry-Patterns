@@ -7,7 +7,7 @@ title: "Price Rule"
 
 Subject: [Products, Offerings, and Prices](../README.md).
 
-Also known as: Rating Rule (Telecommunications).
+Also known as: Rating Rule (Telecommunications), Pricing Rule (Wholesale and Distribution).
 
 ## Definition and detail
 
@@ -17,6 +17,7 @@ Logical attributes: Price Rule Identifier; Rule Type; Version; Condition; Unit; 
 
 ### In industries
 
+- **Pricing Rule** (Wholesale and Distribution): discounts and special prices by customer, customer group, territory, product, product category, or brand, with quantity or value breaks and validity dates; a margin floor (no sale below cost or below last purchase price without approval) is a rule of this kind. Attributes: Pricing Rule Identifier; Applies To (product, category, brand); Applies For (customer, group, territory); Minimum Quantity or Amount; Rate or Discount; Priority; Effective From; Effective Through.
 - **Rating Rule** (Telecommunications): A rule converting usage, subscription, time, destination, quality, allowance, or event conditions into charge amounts. Attributes: Rating Rule Identifier; Rule Type; Version; Effective From; Effective Through; Unit; Rate; Currency; Condition; Priority.
 
 ## Source terminology

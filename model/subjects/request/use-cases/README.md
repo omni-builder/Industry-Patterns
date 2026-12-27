@@ -5,3 +5,8 @@ Reusable business requirements for ordering and payment in the [E-Commerce domai
 - [Check Out Cart](check-out-cart.md)
 - [Authorize and Capture Payment](authorize-and-capture-payment.md)
 - [Handle Chargeback](handle-chargeback.md)
+
+For the [Wholesale and Distribution domain](../../../../industry-patterns/wholesale-distribution.md), selling to business customers and buying from suppliers:
+
+- [Accept Customer Order](accept-customer-order.md)
+- [Place Purchase Order](place-purchase-order.md)

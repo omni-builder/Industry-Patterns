@@ -24,6 +24,10 @@ Each entry is the main entity of a folder; indented beneath it, the entities fil
   - [Commission](invoice/commission.md)
   - [Expense](invoice/expense.md)
   - [Invoice Line](invoice/invoice-line.md)
+  - [Invoice Match](invoice/invoice-match.md)
+  - [Payment Instalment](invoice/payment-instalment.md)
+  - [Payment Terms](invoice/payment-terms.md)
+  - [Supplier Invoice](invoice/supplier-invoice.md)
 - [Payment](payment/payment.md)
   - [Disbursement](payment/disbursement.md)
   - [Payment Allocation](payment/payment-allocation.md)
@@ -33,3 +37,7 @@ Each entry is the main entity of a folder; indented beneath it, the entities fil
   - [Refund](payment/refund.md)
   - [Settlement](payment/settlement.md)
   - [Transaction Authorization](payment/transaction-authorization.md)
+
+## Use cases
+
+- [Wholesale billing, payment, and supplier invoice use cases](use-cases/README.md)

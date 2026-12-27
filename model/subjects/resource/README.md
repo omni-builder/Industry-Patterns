@@ -22,9 +22,16 @@ Each entry is the main entity of a folder; indented beneath it, the entities fil
   - [Equipment Meter](equipment-model/equipment-meter.md)
   - [Maintenance Requirement](equipment-model/maintenance-requirement.md)
 - [Inventory Item](inventory-item/inventory-item.md)
+  - [Inventory Cost Layer](inventory-item/inventory-cost-layer.md)
   - [Inventory Transaction](inventory-item/inventory-transaction.md)
+  - [Landed Cost](inventory-item/landed-cost.md)
   - [Material Lot](inventory-item/material-lot.md)
+  - [Replenishment Policy](inventory-item/replenishment-policy.md)
   - [Serialized Unit](inventory-item/serialized-unit.md)
 - [Resource](resource/resource.md)
   - [Availability](resource/availability.md)
   - [Resource Capability](resource/resource-capability.md)
+
+## Use cases
+
+- [Wholesale inventory use cases](use-cases/README.md)

@@ -7,7 +7,7 @@ title: "Invoice"
 
 Subject: [Billing and Payments](../README.md).
 
-Also known as: Patient Invoice (Physical Therapy), Patient Statement (Health Care).
+Also known as: Patient Invoice (Physical Therapy), Patient Statement (Health Care), Sales Invoice (Wholesale and Distribution).
 
 ## Definition and detail
 
@@ -17,6 +17,7 @@ Logical attributes: Invoice Identifier; Invoice Number; Invoice Date; Due Date; 
 
 ### In industries
 
+- **Sales Invoice** (Wholesale and Distribution): issued for delivered quantities (or in advance where the order's terms say so), one per delivery or consolidated per customer and period, due by its [Payment Instalments](payment-instalment.md); a received supplier invoice is a [Supplier Invoice](supplier-invoice.md). Attributes: Invoice Identifier; Invoice Number; Selling Legal Entity; Trade Account; Customer Purchase Order Number; Invoice Date; Payment Terms; Due Date; Currency; Subtotal; Tax; Total; Orders and Deliveries Billed.
 - **Patient Invoice** (Physical Therapy): A request for payment of Patient or guarantor responsibility. Attributes: Invoice Identifier; Invoice Number; Invoice Date; Due Date; Invoice Status; Patient or Guarantor; Amount; Currency; Source Charges.
 - **Invoice** (Crane Rental): A request for payment under an Agreement for one or more approved Charge Events. Attributes: Invoice Identifier; Invoice Number; Invoice Date; Due Date; Invoice Status; Customer; Agreement; Currency; Subtotal; Tax; Total.
 - **Invoice** (Insurance): A request for payment of premium, tax, fees, or adjustments. Attributes: Invoice Identifier; Invoice Number; Invoice Date; Due Date; Invoice Status; Total Amount; Currency.
@@ -37,6 +38,7 @@ Logical attributes: Invoice Identifier; Invoice Number; Invoice Date; Due Date; 
 | [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#patient-invoice) | Patient Invoice |
 | [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#invoice-standard) | Invoice (Standard) |
 | [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#patient-statement) | Patient Statement |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#sales-invoice) | Sales Invoice |
 
 ## Relationships
 
@@ -52,6 +54,8 @@ Logical attributes: Invoice Identifier; Invoice Number; Invoice Date; Due Date; 
 | Invoice | is settled by | [Payment](../payment/payment.md) | M:M through Payment Allocation | [professional-services](../../../../industry-patterns/professional-services.md) |
 | [Billing Account](billing-account.md) | receives | Invoice | 1:M | [insurance](../../../../industry-patterns/insurance.md) |
 | Patient Invoice | is settled by | [Payment](../payment/payment.md) | 1:0..M | [physical-therapy-clinic](../../../../industry-patterns/physical-therapy-clinic.md) |
+| Sales Invoice | is scheduled by | [Payment Instalment](payment-instalment.md) | 1:M | [wholesale-distribution](../../../../industry-patterns/wholesale-distribution.md) |
+| Sales Invoice | creates | [Receivable](../../accounting/ledger-account/receivable.md) | 1:1 | [wholesale-distribution](../../../../industry-patterns/wholesale-distribution.md) |
 
 ## Lifecycle
 

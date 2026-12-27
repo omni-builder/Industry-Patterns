@@ -126,6 +126,16 @@ Reusable patterns: Asset/Fleet, On-Demand Service Request, Recurring Maintenance
 
 See the full [Industrial & Commercial Crane Rental Orchestration model pattern](industry-patterns/crane-rental-orchestration.md).
 
+### Wholesale and Distribution
+
+**Business overview:** Distributors buy goods in bulk from suppliers, hold them in warehouses, and resell them on credit to business customers: they keep trade accounts with price lists, payment terms, and credit limits, accept orders within credit, reserve and ship stock, invoice deliveries, replenish from projected availability, place and approve purchase orders, receive and inspect goods, match supplier invoices to orders and receipts, value inventory, and keep stock and ledgers in agreement.
+
+Concepts: Distributor, Customer, Trade Account, Credit Limit, Supplier, Product, Unit of Measure, Unit Conversion, Price List, Pricing Rule, Quote, Sales Order, Inventory Reservation, Fulfillment Order, Shipment, Delivery, Customer Return, Purchase Requisition, Request for Quotation, Supplier Quote, Purchase Order, Goods Receipt, Supplier Return, Warehouse, Stock Item, Stock Movement, Inventory Cost Layer, Landed Cost, Replenishment Policy, Sales Invoice, Supplier Invoice, Invoice Match, Payment Terms, Payment Instalment, Payment, Receivable, Payable, and Journal Entry.
+
+Reusable patterns: Party/Account, Credit Control, Price List and Rule, Order (selling and buying), Reservation, Fulfillment, Goods Receipt, Three-Way Match, Inventory Valuation, Replenishment, Approval by Authority, and Perpetual Inventory Accounting.
+
+See the full [Wholesale and Distribution model pattern](industry-patterns/wholesale-distribution.md).
+
 ### Equipment Service and Field Service
 
 **Business overview:** Equipment service organizations register customer equipment, receive on-demand service requests and generate planned maintenance and inspections, derive the skills the work requires, schedule and assign qualified technicians, perform the work in workshops or at customer sites, record labor and outcomes, keep an auditable service history, and may also sell or lease the equipment they service.

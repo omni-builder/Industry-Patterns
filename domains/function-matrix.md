@@ -14,6 +14,8 @@ Industry pattern: [E-Commerce](../industry-patterns/e-commerce.md).
 Manage Marketing Campaigns; Manage Prospects; Manage Product and Service Catalogs; Manage Pricing and Terms; Prepare and Accept Orders; Manage Inventory; Plan Fulfillment; Deliver Products; Collect and Disburse Payments; Manage Returns and Delivery Exceptions; Provide Customer and Member Support.
 
 ## Wholesale and Distribution
+Industry pattern: [Wholesale and Distribution](../industry-patterns/wholesale-distribution.md).
+
 Manage Party Relationships; Manage Accounts and Contacts; Manage Pricing and Terms; Prepare and Accept Orders; Plan Demand; Manage Purchasing; Manage Suppliers; Manage Inventory; Coordinate Logistics and Transportation; Fulfill Orders; Bill and Invoice; Manage Payables and Receivables.
 
 ## Manufacturing

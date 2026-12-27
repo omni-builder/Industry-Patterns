@@ -4,3 +4,9 @@ Reusable business requirements for fulfillment and returns in the [E-Commerce do
 
 - [Allocate and Ship Order](allocate-and-ship-order.md)
 - [Process Return and Refund](process-return-and-refund.md)
+
+For the [Wholesale and Distribution domain](../../../../industry-patterns/wholesale-distribution.md):
+
+- [Pick and Ship Customer Order](pick-and-ship-customer-order.md)
+- [Receive Goods](receive-goods.md)
+- [Return Goods to Supplier](return-goods-to-supplier.md)

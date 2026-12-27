@@ -82,6 +82,7 @@ These patterns extend the catalog beyond the original book-derived industry subj
 - [Physical Therapy Clinic](industry-patterns/physical-therapy-clinic.md)
 - [Industrial & Commercial Crane Rental Orchestration](industry-patterns/crane-rental-orchestration.md)
 - [Equipment Service and Field Service](industry-patterns/equipment-service.md)
+- [Wholesale and Distribution](industry-patterns/wholesale-distribution.md)
 
 ### Complexity variants
 

@@ -7,7 +7,7 @@ title: "Price List"
 
 Subject: [Products, Offerings, and Prices](../README.md).
 
-Also known as: Rate Card (Crane Rental), Pricing Plan (Financial Services), Rate Card (Professional Services), Rate Plan (Travel), Fee Schedule (Health Care).
+Also known as: Rate Card (Crane Rental), Pricing Plan (Financial Services), Rate Card (Professional Services), Rate Plan (Travel), Fee Schedule (Health Care), Price List (Wholesale and Distribution).
 
 ## Definition and detail
 
@@ -17,6 +17,7 @@ Logical attributes: Price List Identifier; Price List Name; Version; Currency; T
 
 ### In industries
 
+- **Price List** (Wholesale and Distribution): selling price lists per customer group, currency, and channel (trade, contract, export), and buying price lists per supplier; a price may differ by unit (each or case) and by quantity break, and a customer-specific price overrides the group's. Attributes: Price List Identifier; Price List Name; Direction (selling, buying); Customer Group or Supplier; Currency; Prices Include Tax; Effective From; Effective Through; Status.
 - **Rate Card** (Crane Rental): An effective-dated set of rental, labor, transport, overtime, standby, fuel, mobilization, permit, and other rates used to price Quotes and charges. Attributes: Rate Card Identifier; Rate Card Name; Version; Currency; Territory; Customer Segment; Effective From; Effective Through; Status.
 - **Pricing Plan** (Financial Services): A governed definition of rates, fees, waivers, tiers, and calculation methods. Attributes: Pricing Plan Identifier; Plan Name; Version; Currency; Status; Effective From; Effective Through; Calculation Rule Reference.
 - **Rate Plan** (Travel): A lodging or car Supplier's named set of rates with shared conditions (best available, advance purchase non-refundable, corporate negotiated, breakfast included); it decides the guarantee and cancellation policy of the bookings made on it. Attributes: Rate Plan Code; Rate Plan Name; Room or Car Types; Meal Plan; Guarantee Policy; Cancellation Policy; Effective From; Effective Through.

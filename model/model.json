@@ -2366,6 +2366,114 @@
       "name": "Payment Arrangement",
       "subject": "Billing and Payments",
       "specializes": null
+    },
+    {
+      "path": "model/subjects/request/order/purchase-order.md",
+      "name": "Purchase Order",
+      "subject": "Requests, Quotes, and Orders",
+      "specializes": "model/subjects/request/order/order.md"
+    },
+    {
+      "path": "model/subjects/request/order/purchase-order-line.md",
+      "name": "Purchase Order Line",
+      "subject": "Requests, Quotes, and Orders",
+      "specializes": "model/subjects/request/order/order-line.md"
+    },
+    {
+      "path": "model/subjects/request/request/purchase-requisition.md",
+      "name": "Purchase Requisition",
+      "subject": "Requests, Quotes, and Orders",
+      "specializes": "model/subjects/request/request/request.md"
+    },
+    {
+      "path": "model/subjects/request/quote/request-for-quotation.md",
+      "name": "Request for Quotation",
+      "subject": "Requests, Quotes, and Orders",
+      "specializes": "model/subjects/request/request/request.md"
+    },
+    {
+      "path": "model/subjects/request/quote/supplier-quote.md",
+      "name": "Supplier Quote",
+      "subject": "Requests, Quotes, and Orders",
+      "specializes": "model/subjects/request/quote/quote.md"
+    },
+    {
+      "path": "model/subjects/fulfillment/fulfillment/goods-receipt.md",
+      "name": "Goods Receipt",
+      "subject": "Fulfillment and Logistics",
+      "specializes": "model/subjects/fulfillment/fulfillment/delivery.md"
+    },
+    {
+      "path": "model/subjects/fulfillment/fulfillment/goods-receipt-line.md",
+      "name": "Goods Receipt Line",
+      "subject": "Fulfillment and Logistics",
+      "specializes": null
+    },
+    {
+      "path": "model/subjects/fulfillment/return/supplier-return.md",
+      "name": "Supplier Return",
+      "subject": "Fulfillment and Logistics",
+      "specializes": "model/subjects/fulfillment/return/return.md"
+    },
+    {
+      "path": "model/subjects/finance/invoice/supplier-invoice.md",
+      "name": "Supplier Invoice",
+      "subject": "Billing and Payments",
+      "specializes": "model/subjects/finance/invoice/invoice.md"
+    },
+    {
+      "path": "model/subjects/finance/invoice/invoice-match.md",
+      "name": "Invoice Match",
+      "subject": "Billing and Payments",
+      "specializes": null
+    },
+    {
+      "path": "model/subjects/finance/invoice/payment-terms.md",
+      "name": "Payment Terms",
+      "subject": "Billing and Payments",
+      "specializes": null
+    },
+    {
+      "path": "model/subjects/finance/invoice/payment-instalment.md",
+      "name": "Payment Instalment",
+      "subject": "Billing and Payments",
+      "specializes": null
+    },
+    {
+      "path": "model/subjects/party/customer-account/credit-limit.md",
+      "name": "Credit Limit",
+      "subject": "Parties and Roles",
+      "specializes": null
+    },
+    {
+      "path": "model/subjects/resource/inventory-item/inventory-cost-layer.md",
+      "name": "Inventory Cost Layer",
+      "subject": "Resources and Assets",
+      "specializes": null
+    },
+    {
+      "path": "model/subjects/resource/inventory-item/landed-cost.md",
+      "name": "Landed Cost",
+      "subject": "Resources and Assets",
+      "specializes": null
+    },
+    {
+      "path": "model/subjects/resource/inventory-item/replenishment-policy.md",
+      "name": "Replenishment Policy",
+      "subject": "Resources and Assets",
+      "specializes": null
+    },
+    {
+      "path": "model/subjects/measurement/measure/unit-of-measure.md",
+      "name": "Unit of Measure",
+      "subject": "Measurement and Usage",
+      "specializes": null
+    },
+    {
+      "path": "model/subjects/measurement/measure/unit-conversion.md",
+      "name": "Unit Conversion",
+      "subject": "Measurement and Usage",
+      "specializes": null
     }
   ],
   "patterns": [
@@ -2570,6 +2678,23 @@
         "Resources and Assets",
         "Scheduling and Reservations",
         "Travel"
+      ]
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "subjects": [
+        "Accounting",
+        "Billing and Payments",
+        "Cases and Decisions",
+        "Classification",
+        "Fulfillment and Logistics",
+        "Locations and Sites",
+        "Measurement and Usage",
+        "Parties and Roles",
+        "Products, Offerings, and Prices",
+        "Requests, Quotes, and Orders",
+        "Resources and Assets",
+        "Scheduling and Reservations"
       ]
     },
     {
@@ -6951,6 +7076,349 @@
       "term": "Payment Arrangement",
       "concept": "model/subjects/finance/collection-case/payment-arrangement.md",
       "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Parties and accounts concepts",
+      "term": "Distributor",
+      "concept": "model/subjects/party/party/organization.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Parties and accounts concepts",
+      "term": "Customer",
+      "concept": "model/subjects/party/party/customer.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Parties and accounts concepts",
+      "term": "Trade Account",
+      "concept": "model/subjects/party/customer-account/customer-account.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Parties and accounts concepts",
+      "term": "Credit Limit",
+      "concept": "model/subjects/party/customer-account/credit-limit.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Parties and accounts concepts",
+      "term": "Supplier",
+      "concept": "model/subjects/party/customer-account/supplier-account.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Product, unit, and price concepts",
+      "term": "Product",
+      "concept": "model/subjects/product/product/product.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Product, unit, and price concepts",
+      "term": "Product Category",
+      "concept": "model/subjects/classification/classification/classification.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Product, unit, and price concepts",
+      "term": "Unit of Measure",
+      "concept": "model/subjects/measurement/measure/unit-of-measure.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Product, unit, and price concepts",
+      "term": "Unit Conversion",
+      "concept": "model/subjects/measurement/measure/unit-conversion.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Product, unit, and price concepts",
+      "term": "Price List",
+      "concept": "model/subjects/product/offering/price-list.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Product, unit, and price concepts",
+      "term": "Price",
+      "concept": "model/subjects/product/offering/price.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Product, unit, and price concepts",
+      "term": "Pricing Rule",
+      "concept": "model/subjects/product/offering/price-rule.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Product, unit, and price concepts",
+      "term": "Tax",
+      "concept": "model/subjects/product/offering/price-component.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Selling concepts",
+      "term": "Quote",
+      "concept": "model/subjects/request/quote/quote.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Selling concepts",
+      "term": "Sales Order",
+      "concept": "model/subjects/request/order/order.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Selling concepts",
+      "term": "Sales Order Line",
+      "concept": "model/subjects/request/order/order-line.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Selling concepts",
+      "term": "Inventory Reservation",
+      "concept": "model/subjects/scheduling/reservation/reservation.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Selling concepts",
+      "term": "Fulfillment Order",
+      "concept": "model/subjects/fulfillment/fulfillment/fulfillment-order.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Selling concepts",
+      "term": "Shipment",
+      "concept": "model/subjects/fulfillment/fulfillment/shipment.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Selling concepts",
+      "term": "Delivery",
+      "concept": "model/subjects/fulfillment/fulfillment/delivery.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Selling concepts",
+      "term": "Customer Return",
+      "concept": "model/subjects/fulfillment/return/sales-return.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Purchasing concepts",
+      "term": "Purchase Requisition",
+      "concept": "model/subjects/request/request/purchase-requisition.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Purchasing concepts",
+      "term": "Request for Quotation",
+      "concept": "model/subjects/request/quote/request-for-quotation.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Purchasing concepts",
+      "term": "Supplier Quote",
+      "concept": "model/subjects/request/quote/supplier-quote.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Purchasing concepts",
+      "term": "Purchase Order",
+      "concept": "model/subjects/request/order/purchase-order.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Purchasing concepts",
+      "term": "Purchase Order Line",
+      "concept": "model/subjects/request/order/purchase-order-line.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Purchasing concepts",
+      "term": "Goods Receipt",
+      "concept": "model/subjects/fulfillment/fulfillment/goods-receipt.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Purchasing concepts",
+      "term": "Goods Receipt Line",
+      "concept": "model/subjects/fulfillment/fulfillment/goods-receipt-line.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Purchasing concepts",
+      "term": "Supplier Return",
+      "concept": "model/subjects/fulfillment/return/supplier-return.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Purchasing concepts",
+      "term": "Approval",
+      "concept": "model/subjects/case/decision/approval.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Inventory concepts",
+      "term": "Warehouse",
+      "concept": "model/subjects/location/facility/facility.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Inventory concepts",
+      "term": "Storage Location",
+      "concept": "model/subjects/location/facility/space.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Inventory concepts",
+      "term": "Stock Item",
+      "concept": "model/subjects/resource/inventory-item/inventory-item.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Inventory concepts",
+      "term": "Stock Movement",
+      "concept": "model/subjects/resource/inventory-item/inventory-transaction.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Inventory concepts",
+      "term": "Batch",
+      "concept": "model/subjects/resource/inventory-item/material-lot.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Inventory concepts",
+      "term": "Inventory Cost Layer",
+      "concept": "model/subjects/resource/inventory-item/inventory-cost-layer.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Inventory concepts",
+      "term": "Landed Cost",
+      "concept": "model/subjects/resource/inventory-item/landed-cost.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Inventory concepts",
+      "term": "Replenishment Policy",
+      "concept": "model/subjects/resource/inventory-item/replenishment-policy.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Billing, payment, and accounting concepts",
+      "term": "Sales Invoice",
+      "concept": "model/subjects/finance/invoice/invoice.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Billing, payment, and accounting concepts",
+      "term": "Supplier Invoice",
+      "concept": "model/subjects/finance/invoice/supplier-invoice.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Billing, payment, and accounting concepts",
+      "term": "Invoice Match",
+      "concept": "model/subjects/finance/invoice/invoice-match.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Billing, payment, and accounting concepts",
+      "term": "Payment Terms",
+      "concept": "model/subjects/finance/invoice/payment-terms.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Billing, payment, and accounting concepts",
+      "term": "Payment Instalment",
+      "concept": "model/subjects/finance/invoice/payment-instalment.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Billing, payment, and accounting concepts",
+      "term": "Payment",
+      "concept": "model/subjects/finance/payment/payment.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Billing, payment, and accounting concepts",
+      "term": "Payment Allocation",
+      "concept": "model/subjects/finance/payment/payment-allocation.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Billing, payment, and accounting concepts",
+      "term": "Receivable",
+      "concept": "model/subjects/accounting/ledger-account/receivable.md",
+      "kind": "reuse"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Billing, payment, and accounting concepts",
+      "term": "Payable",
+      "concept": "model/subjects/accounting/ledger-account/payable.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Billing, payment, and accounting concepts",
+      "term": "Journal Entry",
+      "concept": "model/subjects/accounting/journal-entry/journal-entry.md",
+      "kind": "canonical"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "section": "Billing, payment, and accounting concepts",
+      "term": "Accounting Period",
+      "concept": "model/subjects/accounting/journal-entry/accounting-period.md",
+      "kind": "reuse"
     }
   ],
   "relationships": [
@@ -14322,6 +14790,436 @@
       "cardinality": "1:M",
       "sourceConcept": "model/subjects/workforce/worker/worker.md",
       "targetConcept": "model/subjects/workforce/worker/qualification.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Customer",
+      "role": "owns",
+      "targetTerm": "Trade Account",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/party/party/customer.md",
+      "targetConcept": "model/subjects/party/customer-account/customer-account.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Trade Account",
+      "role": "has",
+      "targetTerm": "Credit Limit",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/party/customer-account/customer-account.md",
+      "targetConcept": "model/subjects/party/customer-account/credit-limit.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Trade Account",
+      "role": "uses",
+      "targetTerm": "Payment Terms",
+      "cardinality": "M:0..1",
+      "sourceConcept": "model/subjects/party/customer-account/customer-account.md",
+      "targetConcept": "model/subjects/finance/invoice/payment-terms.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Trade Account",
+      "role": "uses",
+      "targetTerm": "Price List",
+      "cardinality": "M:0..1",
+      "sourceConcept": "model/subjects/party/customer-account/customer-account.md",
+      "targetConcept": "model/subjects/product/offering/price-list.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Supplier",
+      "role": "uses",
+      "targetTerm": "Payment Terms",
+      "cardinality": "M:0..1",
+      "sourceConcept": "model/subjects/party/customer-account/supplier-account.md",
+      "targetConcept": "model/subjects/finance/invoice/payment-terms.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Product",
+      "role": "has",
+      "targetTerm": "Unit Conversion",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/product/product/product.md",
+      "targetConcept": "model/subjects/measurement/measure/unit-conversion.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Unit Conversion",
+      "role": "converts from",
+      "targetTerm": "Unit of Measure",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/measurement/measure/unit-conversion.md",
+      "targetConcept": "model/subjects/measurement/measure/unit-of-measure.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Unit Conversion",
+      "role": "converts to",
+      "targetTerm": "Unit of Measure",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/measurement/measure/unit-conversion.md",
+      "targetConcept": "model/subjects/measurement/measure/unit-of-measure.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Trade Account",
+      "role": "places",
+      "targetTerm": "Sales Order",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/party/customer-account/customer-account.md",
+      "targetConcept": "model/subjects/request/order/order.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Sales Order",
+      "role": "contains",
+      "targetTerm": "Sales Order Line",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/request/order/order.md",
+      "targetConcept": "model/subjects/request/order/order-line.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Sales Order Line",
+      "role": "receives",
+      "targetTerm": "Inventory Reservation",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/request/order/order-line.md",
+      "targetConcept": "model/subjects/scheduling/reservation/reservation.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Sales Order",
+      "role": "releases",
+      "targetTerm": "Fulfillment Order",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/request/order/order.md",
+      "targetConcept": "model/subjects/fulfillment/fulfillment/fulfillment-order.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Sales Order",
+      "role": "is billed by",
+      "targetTerm": "Sales Invoice",
+      "cardinality": "M:M",
+      "sourceConcept": "model/subjects/request/order/order.md",
+      "targetConcept": "model/subjects/finance/invoice/invoice.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Sales Invoice",
+      "role": "is scheduled by",
+      "targetTerm": "Payment Instalment",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/finance/invoice/invoice.md",
+      "targetConcept": "model/subjects/finance/invoice/payment-instalment.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Payment Terms",
+      "role": "produces",
+      "targetTerm": "Payment Instalment",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/finance/invoice/payment-terms.md",
+      "targetConcept": "model/subjects/finance/invoice/payment-instalment.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Sales Invoice",
+      "role": "creates",
+      "targetTerm": "Receivable",
+      "cardinality": "1:1",
+      "sourceConcept": "model/subjects/finance/invoice/invoice.md",
+      "targetConcept": "model/subjects/accounting/ledger-account/receivable.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Replenishment Policy",
+      "role": "applies to",
+      "targetTerm": "Stock Item",
+      "cardinality": "1:1..M",
+      "sourceConcept": "model/subjects/resource/inventory-item/replenishment-policy.md",
+      "targetConcept": "model/subjects/resource/inventory-item/inventory-item.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Replenishment Policy",
+      "role": "raises",
+      "targetTerm": "Purchase Requisition",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/resource/inventory-item/replenishment-policy.md",
+      "targetConcept": "model/subjects/request/request/purchase-requisition.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Purchase Requisition",
+      "role": "is sourced through",
+      "targetTerm": "Request for Quotation",
+      "cardinality": "M:M",
+      "sourceConcept": "model/subjects/request/request/purchase-requisition.md",
+      "targetConcept": "model/subjects/request/quote/request-for-quotation.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Request for Quotation",
+      "role": "invites",
+      "targetTerm": "Supplier",
+      "cardinality": "M:M",
+      "sourceConcept": "model/subjects/request/quote/request-for-quotation.md",
+      "targetConcept": "model/subjects/party/customer-account/supplier-account.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Request for Quotation",
+      "role": "receives",
+      "targetTerm": "Supplier Quote",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/request/quote/request-for-quotation.md",
+      "targetConcept": "model/subjects/request/quote/supplier-quote.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Supplier Quote",
+      "role": "may become",
+      "targetTerm": "Purchase Order",
+      "cardinality": "1:0..M",
+      "sourceConcept": "model/subjects/request/quote/supplier-quote.md",
+      "targetConcept": "model/subjects/request/order/purchase-order.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Supplier",
+      "role": "receives",
+      "targetTerm": "Purchase Order",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/party/customer-account/supplier-account.md",
+      "targetConcept": "model/subjects/request/order/purchase-order.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Purchase Order",
+      "role": "contains",
+      "targetTerm": "Purchase Order Line",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/request/order/purchase-order.md",
+      "targetConcept": "model/subjects/request/order/purchase-order-line.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Purchase Order",
+      "role": "receives",
+      "targetTerm": "Approval",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/request/order/purchase-order.md",
+      "targetConcept": "model/subjects/case/decision/approval.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Purchase Order Line",
+      "role": "satisfies",
+      "targetTerm": "Purchase Requisition",
+      "cardinality": "M:M",
+      "sourceConcept": "model/subjects/request/order/purchase-order-line.md",
+      "targetConcept": "model/subjects/request/request/purchase-requisition.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Goods Receipt",
+      "role": "contains",
+      "targetTerm": "Goods Receipt Line",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/fulfillment/fulfillment/goods-receipt.md",
+      "targetConcept": "model/subjects/fulfillment/fulfillment/goods-receipt-line.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Goods Receipt",
+      "role": "is received at",
+      "targetTerm": "Warehouse",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/fulfillment/fulfillment/goods-receipt.md",
+      "targetConcept": "model/subjects/location/facility/facility.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Goods Receipt Line",
+      "role": "receives",
+      "targetTerm": "Purchase Order Line",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/fulfillment/fulfillment/goods-receipt-line.md",
+      "targetConcept": "model/subjects/request/order/purchase-order-line.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Goods Receipt Line",
+      "role": "posts",
+      "targetTerm": "Stock Movement",
+      "cardinality": "1:1..M",
+      "sourceConcept": "model/subjects/fulfillment/fulfillment/goods-receipt-line.md",
+      "targetConcept": "model/subjects/resource/inventory-item/inventory-transaction.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Goods Receipt Line",
+      "role": "creates",
+      "targetTerm": "Inventory Cost Layer",
+      "cardinality": "1:0..1",
+      "sourceConcept": "model/subjects/fulfillment/fulfillment/goods-receipt-line.md",
+      "targetConcept": "model/subjects/resource/inventory-item/inventory-cost-layer.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Landed Cost",
+      "role": "is allocated to",
+      "targetTerm": "Goods Receipt Line",
+      "cardinality": "M:M",
+      "sourceConcept": "model/subjects/resource/inventory-item/landed-cost.md",
+      "targetConcept": "model/subjects/fulfillment/fulfillment/goods-receipt-line.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Supplier",
+      "role": "sends",
+      "targetTerm": "Supplier Invoice",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/party/customer-account/supplier-account.md",
+      "targetConcept": "model/subjects/finance/invoice/supplier-invoice.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Supplier Invoice",
+      "role": "is checked by",
+      "targetTerm": "Invoice Match",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/finance/invoice/supplier-invoice.md",
+      "targetConcept": "model/subjects/finance/invoice/invoice-match.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Invoice Match",
+      "role": "compares",
+      "targetTerm": "Purchase Order Line",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/finance/invoice/invoice-match.md",
+      "targetConcept": "model/subjects/request/order/purchase-order-line.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Invoice Match",
+      "role": "compares",
+      "targetTerm": "Goods Receipt Line",
+      "cardinality": "M:M",
+      "sourceConcept": "model/subjects/finance/invoice/invoice-match.md",
+      "targetConcept": "model/subjects/fulfillment/fulfillment/goods-receipt-line.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Supplier Invoice",
+      "role": "creates",
+      "targetTerm": "Payable",
+      "cardinality": "1:1",
+      "sourceConcept": "model/subjects/finance/invoice/supplier-invoice.md",
+      "targetConcept": "model/subjects/accounting/ledger-account/payable.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Supplier Invoice",
+      "role": "is scheduled by",
+      "targetTerm": "Payment Instalment",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/finance/invoice/supplier-invoice.md",
+      "targetConcept": "model/subjects/finance/invoice/payment-instalment.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Supplier Return",
+      "role": "refers to",
+      "targetTerm": "Goods Receipt Line",
+      "cardinality": "M:M",
+      "sourceConcept": "model/subjects/fulfillment/return/supplier-return.md",
+      "targetConcept": "model/subjects/fulfillment/fulfillment/goods-receipt-line.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Stock Item",
+      "role": "is held at",
+      "targetTerm": "Warehouse",
+      "cardinality": "M:1",
+      "sourceConcept": "model/subjects/resource/inventory-item/inventory-item.md",
+      "targetConcept": "model/subjects/location/facility/facility.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Stock Item",
+      "role": "is valued by",
+      "targetTerm": "Inventory Cost Layer",
+      "cardinality": "1:M",
+      "sourceConcept": "model/subjects/resource/inventory-item/inventory-item.md",
+      "targetConcept": "model/subjects/resource/inventory-item/inventory-cost-layer.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Stock Movement",
+      "role": "consumes",
+      "targetTerm": "Inventory Cost Layer",
+      "cardinality": "M:M",
+      "sourceConcept": "model/subjects/resource/inventory-item/inventory-transaction.md",
+      "targetConcept": "model/subjects/resource/inventory-item/inventory-cost-layer.md",
+      "status": "resolved"
+    },
+    {
+      "source": "industry-patterns/wholesale-distribution.md",
+      "sourceTerm": "Stock Movement",
+      "role": "is accounted by",
+      "targetTerm": "Journal Entry",
+      "cardinality": "M:0..1",
+      "sourceConcept": "model/subjects/resource/inventory-item/inventory-transaction.md",
+      "targetConcept": "model/subjects/accounting/journal-entry/journal-entry.md",
       "status": "resolved"
     }
   ],

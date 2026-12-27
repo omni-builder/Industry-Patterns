@@ -75,4 +75,4 @@ node tools/coherent-model/validate.mjs
 
 ## Current coverage
 
-24 subjects, 378 concepts, 123 requirements. Some concepts mentioned only in variant lists, diagrams, and future expansions still need detailed modeling; see the [review list](integration-review.md) for the relationship expressions still under review. The changes proposed for MDE's own meta-model remain in [Changes to MDE](../docs/changes-to-mde.md).
+24 subjects, 396 concepts, 134 requirements. Some concepts mentioned only in variant lists, diagrams, and future expansions still need detailed modeling; see the [review list](integration-review.md) for the relationship expressions still under review. The changes proposed for MDE's own meta-model remain in [Changes to MDE](../docs/changes-to-mde.md).

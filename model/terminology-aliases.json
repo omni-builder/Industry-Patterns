@@ -1311,6 +1311,86 @@
       "term": "Dunning Treatment",
       "source": "industry-patterns/telecommunications.md",
       "canonical": "model/subjects/finance/collection-case/collection-case.md"
+    },
+    {
+      "term": "Distributor",
+      "source": "industry-patterns/wholesale-distribution.md",
+      "canonical": "model/subjects/party/party/organization.md"
+    },
+    {
+      "term": "Trade Account",
+      "source": "industry-patterns/wholesale-distribution.md",
+      "canonical": "model/subjects/party/customer-account/customer-account.md"
+    },
+    {
+      "term": "Supplier",
+      "source": "industry-patterns/wholesale-distribution.md",
+      "canonical": "model/subjects/party/customer-account/supplier-account.md"
+    },
+    {
+      "term": "Product Category",
+      "source": "industry-patterns/wholesale-distribution.md",
+      "canonical": "model/subjects/classification/classification/classification.md"
+    },
+    {
+      "term": "Pricing Rule",
+      "source": "industry-patterns/wholesale-distribution.md",
+      "canonical": "model/subjects/product/offering/price-rule.md"
+    },
+    {
+      "term": "Tax",
+      "source": "industry-patterns/wholesale-distribution.md",
+      "canonical": "model/subjects/product/offering/price-component.md"
+    },
+    {
+      "term": "Sales Order",
+      "source": "industry-patterns/wholesale-distribution.md",
+      "canonical": "model/subjects/request/order/order.md"
+    },
+    {
+      "term": "Sales Order Line",
+      "source": "industry-patterns/wholesale-distribution.md",
+      "canonical": "model/subjects/request/order/order-line.md"
+    },
+    {
+      "term": "Inventory Reservation",
+      "source": "industry-patterns/wholesale-distribution.md",
+      "canonical": "model/subjects/scheduling/reservation/reservation.md"
+    },
+    {
+      "term": "Customer Return",
+      "source": "industry-patterns/wholesale-distribution.md",
+      "canonical": "model/subjects/fulfillment/return/sales-return.md"
+    },
+    {
+      "term": "Warehouse",
+      "source": "industry-patterns/wholesale-distribution.md",
+      "canonical": "model/subjects/location/facility/facility.md"
+    },
+    {
+      "term": "Storage Location",
+      "source": "industry-patterns/wholesale-distribution.md",
+      "canonical": "model/subjects/location/facility/space.md"
+    },
+    {
+      "term": "Stock Item",
+      "source": "industry-patterns/wholesale-distribution.md",
+      "canonical": "model/subjects/resource/inventory-item/inventory-item.md"
+    },
+    {
+      "term": "Stock Movement",
+      "source": "industry-patterns/wholesale-distribution.md",
+      "canonical": "model/subjects/resource/inventory-item/inventory-transaction.md"
+    },
+    {
+      "term": "Batch",
+      "source": "industry-patterns/wholesale-distribution.md",
+      "canonical": "model/subjects/resource/inventory-item/material-lot.md"
+    },
+    {
+      "term": "Sales Invoice",
+      "source": "industry-patterns/wholesale-distribution.md",
+      "canonical": "model/subjects/finance/invoice/invoice.md"
     }
   ]
 }
