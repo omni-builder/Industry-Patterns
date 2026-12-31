@@ -19,7 +19,7 @@ Logical attributes: Scrap or Rework Identifier; Type (Scrap or Rework); Quantity
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#scrap-and-rework) | Scrap and Rework |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#production-execution) | Scrap and Rework |
 
 ## Relationships
 

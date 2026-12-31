@@ -19,7 +19,7 @@ Logical attributes: Entitlement Identifier; Entitlement Type; Entitlement Status
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#digital-entitlement) | Digital Entitlement |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#digital-goods-and-subscriptions) | Digital Entitlement |
 
 ## Relationships
 

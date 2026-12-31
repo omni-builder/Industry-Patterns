@@ -24,7 +24,7 @@ An Assignment is planned allocation; a Service Event records what actually happe
 | Source | Term |
 |---|---|
 | [modeling-patterns/service-scheduling.md](../../../../modeling-patterns/service-scheduling.md#service-event) | Service Event |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-visit-standard) | Service Visit (Standard) |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-execution) | Service Visit (Standard) |
 
 ## Relationships
 

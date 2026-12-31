@@ -27,7 +27,7 @@ An Assignment that fills it is booked **soft** (tentative: a proposed candidate,
 
 | Source | Term |
 |---|---|
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#staffing-request) | Staffing Request |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#staffing) | Staffing Request |
 
 ## Relationships
 

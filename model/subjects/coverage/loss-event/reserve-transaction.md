@@ -17,7 +17,7 @@ Logical attributes: Reserve Transaction Identifier; Reserve; Transaction Type (e
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#reserve-transaction) | Reserve Transaction |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#reserves-settlement-and-payment) | Reserve Transaction |
 
 ## Relationships
 

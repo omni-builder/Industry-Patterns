@@ -24,7 +24,7 @@ Logical attributes: Measure Identifier; Measure Name; Measure Type; Unit of Meas
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#measure) | Measure |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#outcome-measure-definition) | Outcome Measure Definition |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#evaluation-and-outcome-measures) | Outcome Measure Definition |
 
 ## Relationships
 

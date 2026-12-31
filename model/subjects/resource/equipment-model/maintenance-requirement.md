@@ -24,8 +24,8 @@ Under **fixed** scheduling the next due point is the previous due point plus the
 
 | Source | Term |
 |---|---|
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#maintenance-requirement-standard) | Maintenance Requirement (Standard) |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#maintenance-requirement) | Maintenance Requirement |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#planned-maintenance) | Maintenance Requirement (Standard) |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#maintenance) | Maintenance Requirement |
 
 ## Relationships
 

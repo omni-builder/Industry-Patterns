@@ -24,8 +24,8 @@ Logical attributes: Remittance Identifier; Payer; Payee (billing Provider, its N
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#remittance-advice) | Remittance Advice |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#remittance-advice) | Remittance Advice |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#remittance-denials-and-appeals) | Remittance Advice |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#claims-and-remittance) | Remittance Advice |
 | X12 835 (standard) | Health Care Claim Payment/Advice; Financial Information (BPR); Reassociation Trace Number (TRN); Provider Adjustment (PLB) |
 
 ## Relationships

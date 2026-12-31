@@ -17,7 +17,7 @@ Logical attributes: Relationship Identifier; Relationship Type; Source Transacti
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#transaction-relationship) | Transaction Relationship |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#instructions-and-transactions) | Transaction Relationship |
 
 ## Relationships
 

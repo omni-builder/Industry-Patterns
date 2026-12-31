@@ -25,10 +25,10 @@ Logical attributes: Classification Identifier; Classification Code; Classificati
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#category) | Category |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#catalog-and-offers) | Category |
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#classification) | Classification |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#lift-classification) | Lift Classification |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#equipment-category) | Equipment Category |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#lift-requests-and-assessment) | Lift Classification |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#customers-and-installed-equipment) | Equipment Category |
 
 ## Relationships
 

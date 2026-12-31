@@ -8,7 +8,7 @@ Start with the [Subject index](subjects/index.md), use the [industry catalog](..
 
 The canonical model is organized as **Subject → Entity**. A **subject** is an area of reusable business knowledge with one coherent responsibility (the *subject data areas* of the Data Model Resource Book): Parties and Roles, Agreements and Entitlements, Billing and Payments, Workforce, and so on. Most subjects serve every industry; a few are owned by one (Health Care, Insurance Coverage and Claims, Financial Accounts, Service Provisioning and Networks, Production, Travel).
 
-**Industries are not subjects.** Health care, crane rental, and travel are [industry patterns](../industry-patterns/): they select and explain subjects, give variants and modeling questions, and name the concepts an application of that kind typically adds (each pattern's *Concepts applications typically add*). A concept many applications of an industry need stays in the model, specializing a common one; a concept only one kind of business needs is the application's.
+**Industries are not subjects.** Health care, crane rental, and travel are [industry patterns](../industry-patterns/): each describes one kind of business by capability, links its entities to the concepts here, and names the concepts an application of that kind typically adds (each pattern's *Concepts applications typically add*). A concept many applications of an industry need stays in the model, specializing a common one; a concept only one kind of business needs is the application's.
 
 Each Entity has its own Markdown page (`type: entity`). Entities understood and selected together are filed in a folder named after their **main entity**. The folder is only a container: it has no page, no type and no entry in the manifest. What is part of what is said by **composition**, a Relationships row of Kind `composition` on the owning entity's page, not by where a file sits. A merged concept's page gives its common definition, the names it is known by in industries (*Also known as*), and each industry's own definition and attributes (*In industries*).
 
@@ -29,7 +29,7 @@ subjects/care/
 └── diagrams.md       business views
 ```
 
-An industry's relationship, role, lifecycle, event, and rule overview is industry context: it lives with the patterns, in [industry-patterns/behavior/](../industry-patterns/behavior/).
+An industry's roles, capabilities, and how its entities, lifecycles, events and rules fit together are industry context: they are on its [pattern's page](../catalog.md).
 
 Applications select and specialize this knowledge; their architecture, implementation, UI, and deployment stay in the application. An application places the entities it selects under its own capabilities, as MDE does (a capability groups its entities; composition says which are parts of others); reusing an entity across capabilities does not give it multiple canonical definitions.
 
@@ -45,19 +45,19 @@ The [business terminology table](terminology-aliases.json) preserves source term
 
 ## Pattern views
 
-The files in `industry-patterns/` provide business context, variants, modeling questions, selection guidance, and pitfalls. Their concept sections link to canonical definitions, or say that a concept is application detail. Each pattern's bindings select its entities, and through them its subjects. A pattern explains which requirements to use; the model owns their definitions.
+The files in `industry-patterns/` describe each kind of business by capability. Their entity tables link to canonical definitions, or say that an entity is not in the model. Each pattern's bindings select its entities, and through them its subjects. A pattern explains which requirements to use; the model owns their definitions.
 
 [Modeling patterns](../modeling-patterns/catalog.md) bind their abstract roles to the canonical model. [Data Migration](../modeling-patterns/data-migration.md), formerly the Legacy Conversion domain, describes a migration project rather than the business; identity, ownership, and data quality are in the Information Governance subject.
 
 ## Composition
 
-1. Understand the business goal and required capabilities.
-2. Select applicable industry and modeling patterns, then the main entities, the entities they need, and the detail needed.
+1. Find the industry pattern for the business, and any modeling patterns that apply.
+2. Select the capabilities needed, then their main entities and the entities that serve them, at the level needed.
 3. Bind selected concepts to the application's vocabulary; reuse existing concepts first.
 4. Include shared definitions and specialization ancestors needed to understand the selected concepts. Inheritance does not require generating a separate database table for every ancestor.
 5. Add what the application needs and the model does not carry: the pattern's *Concepts applications typically add*, specializing the canonical concepts named.
 6. Reconcile identities, relationships, lifecycle restrictions, rule conflicts, and overlapping constraints. Leave unresolved expressions explicit until business interpretation resolves them.
-7. Verify the application model against concrete scenarios and the Strategy's verification requirements.
+7. Verify the application model against concrete scenarios and the application's requirements.
 
 ## Machine-readable navigation
 

@@ -24,7 +24,7 @@ Rule: a status field alone is sufficient only when transition rules and history 
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#status-history) | Status History |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#status-history) | Status History |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-intake) | Status History |
 
 ## Relationships
 

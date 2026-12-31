@@ -21,7 +21,7 @@ Rule: cart price, availability, tax, and delivery values are estimates until che
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#cart-line) | Cart Line |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#customers-and-shopping) | Cart Line |
 
 ## Relationships
 

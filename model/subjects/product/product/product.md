@@ -27,10 +27,10 @@ Logical attributes: Product Identifier; Product Name; Product Type; Product Stat
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#product) | Product |
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#product) | Product |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#product) | Product |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#telecommunications-product) | Telecommunications Product |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#travel-product) | Travel Product |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#catalog-and-offers) | Product |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#product-engineering) | Product |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#product-catalog) | Telecommunications Product |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#services-schedules-and-availability) | Travel Product |
 
 ## Relationships
 

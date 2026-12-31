@@ -17,7 +17,7 @@ Logical attributes: Impact Identifier; Event; Customer-Facing Service; Impact Ty
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-impact) | Service Impact |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-assurance) | Service Impact |
 
 ## Relationships
 

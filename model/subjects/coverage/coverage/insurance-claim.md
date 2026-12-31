@@ -23,7 +23,7 @@ The first notice of loss is usually received on an ACORD loss notice (ACORD 1 pr
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#claim) | Claim |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#claim-intake) | Claim |
 
 ## Relationships
 

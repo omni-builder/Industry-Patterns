@@ -24,7 +24,7 @@ Logical attributes: Scheme Identifier; Scheme Name; Scheme Version; Scheme Statu
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#classification-scheme) | Classification Scheme |
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#code-system) | Code System |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#providers-facilities-and-services) | Code System |
 
 ## Relationships
 

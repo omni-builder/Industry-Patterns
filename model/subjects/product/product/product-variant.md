@@ -19,7 +19,7 @@ Examples: size, color, capacity, format, license tier, or package size.
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#product-variant) | Product Variant |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#catalog-and-offers) | Product Variant |
 
 ## Relationships
 

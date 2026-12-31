@@ -28,9 +28,9 @@ Declared availability (working calendars, shifts, absences, blocks) is recorded.
 | Source | Term |
 |---|---|
 | [modeling-patterns/service-scheduling.md](../../../../modeling-patterns/service-scheduling.md#availability) | Availability |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#asset-availability) | Asset Availability |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#technician-availability-standard) | Technician Availability (Standard) |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#availability) | Availability |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#fleet-and-configurations) | Asset Availability |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#technicians-and-skills) | Technician Availability (Standard) |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#services-schedules-and-availability) | Availability |
 
 ## Relationships
 

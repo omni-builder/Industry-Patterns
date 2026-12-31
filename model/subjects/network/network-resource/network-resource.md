@@ -19,7 +19,7 @@ Logical attributes: Resource Identifier; Resource Type; Resource Specification; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#network-resource) | Network Resource |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-and-network-inventory) | Network Resource |
 | TM Forum SID / Open API TMF639 | Resource (PhysicalResource, LogicalResource) |
 
 ## Relationships

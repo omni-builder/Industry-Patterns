@@ -72,4 +72,4 @@ Follows [Report Loss](report-loss.md); followed by [Determine Coverage](determin
 
 ## Role definitions
 
-- [Claims Supervisor, Claim Adjuster](../../../../industry-patterns/behavior/insurance.md#insurance-roles)
+- [Claims Supervisor, Claim Adjuster](../../../../industry-patterns/insurance.md#roles)

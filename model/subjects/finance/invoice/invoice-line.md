@@ -23,8 +23,8 @@ Logical attributes: Invoice Line Identifier; Line Number; Description; Quantity;
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#invoice-line) | Invoice Line |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#invoice-line) | Invoice Line |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#detailed-logical-model) | Invoice Line |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#billing-and-payment) | Invoice Line |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#billing-and-collection) | Invoice Line |
 
 ## Relationships
 

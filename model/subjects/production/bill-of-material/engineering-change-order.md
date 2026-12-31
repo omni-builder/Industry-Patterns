@@ -17,7 +17,7 @@ Logical attributes: Change Order Identifier; Change Order Number; Implemented Ch
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#engineering-change-order) | Engineering Change Order |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#engineering-change) | Engineering Change Order |
 
 ## Relationships
 

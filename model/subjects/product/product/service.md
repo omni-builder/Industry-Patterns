@@ -27,8 +27,8 @@ Logical attributes: Service Identifier; Service Name; Service Type; Service Stat
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#service) | Service |
 | [modeling-patterns/service-scheduling.md](../../../../modeling-patterns/service-scheduling.md#service) | Service |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-type) | Service Type |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#travel-service) | Travel Service |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-intake) | Service Type |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#services-schedules-and-availability) | Travel Service |
 
 ## Relationships
 

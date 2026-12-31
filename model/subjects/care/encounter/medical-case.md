@@ -21,7 +21,7 @@ Examples: a care-management case for a high-risk Patient, a workers' compensatio
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#medical-case) | Medical Case |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#care-coordination) | Medical Case |
 
 ## Relationships
 

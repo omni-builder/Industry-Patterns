@@ -23,7 +23,7 @@ Logical attributes: Service Offering Identifier; Name; Service; Scope Descriptio
 
 | Source | Term |
 |---|---|
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#service-offering) | Service Offering |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#clients-and-engagements) | Service Offering |
 
 ## Relationships
 

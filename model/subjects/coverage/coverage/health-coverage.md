@@ -25,8 +25,8 @@ Logical attributes: Coverage Identifier; Coverage Type (commercial, Medicare, Me
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#coverage) | Coverage |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#coverage) | Coverage |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#coverage-eligibility-and-authorization) | Coverage |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#coverage-and-authorization) | Coverage |
 | HL7 FHIR (standard) | Coverage |
 
 ## Relationships

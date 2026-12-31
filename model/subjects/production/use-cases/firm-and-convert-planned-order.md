@@ -13,7 +13,7 @@ Supply proposed by the planning run becomes committed production at the right qu
 
 ## Actors
 
-Production planner ([Planner](../../../../industry-patterns/behavior/manufacturing.md#roles)) (primary); planning run (supplies proposals and exception messages); production supervisor (informed).
+Production planner ([Planner](../../../../industry-patterns/manufacturing.md#roles)) (primary); planning run (supplies proposals and exception messages); production supervisor (informed).
 
 ## Trigger
 

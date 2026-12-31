@@ -21,7 +21,7 @@ Account Status records where the Account is in its life. **Restrictions** are a 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#account) | Account |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#agreements-and-accounts) | Account |
 | [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Current Account; Savings Account; Term Deposit; Corporate Current Account |
 
 ## Relationships

@@ -13,7 +13,7 @@ Open a deposit Account for a new or existing customer, with every owner identifi
 
 ## Actors
 
-Applicant; Account Officer (branch or digital onboarding); Financial Crime Analyst; Compliance Officer for enhanced due diligence. See [financial-services roles](../../../../industry-patterns/behavior/financial-services.md#financial-services-roles).
+Applicant; Account Officer (branch or digital onboarding); Financial Crime Analyst; Compliance Officer for enhanced due diligence. See [financial-services roles](../../../../industry-patterns/financial-services.md#roles).
 
 ## Trigger
 

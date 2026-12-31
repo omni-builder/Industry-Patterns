@@ -19,7 +19,7 @@ Logical attributes: Facility Identifier; Facility Type; Revolving Indicator; Fac
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#credit-facility) | Credit Facility |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#lending) | Credit Facility |
 | [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Credit Facility |
 
 ## Relationships

@@ -21,7 +21,7 @@ A part of an Organization with its own responsibility: a department, business un
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#institution-unit) | Institution Unit |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#institution-products-and-pricing) | Institution Unit |
 
 ## Relationships
 

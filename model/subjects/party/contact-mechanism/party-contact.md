@@ -27,8 +27,8 @@ Examples of purpose: billing, shipping, legal, service, emergency, personal, or 
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#party-contact) | Party Contact |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#contact) | Contact |
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#patient-contact) | Patient Contact |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#customers-and-installed-equipment) | Contact |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#patients-and-identity) | Patient Contact |
 
 ## Relationships
 

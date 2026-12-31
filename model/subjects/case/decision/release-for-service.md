@@ -25,7 +25,7 @@ Logical attributes: Release Identifier; Release Status; Equipment; Configuration
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#release-for-service) | Release for Service |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#delivery-setup-and-release) | Release for Service |
 
 ## Relationships
 

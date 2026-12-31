@@ -26,8 +26,8 @@ Logical attributes: Order Identifier; Order Number; Order Type; Order Status; Or
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#order) | Order |
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#order) | Order |
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#sales-order) | Sales Order |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#checkout-and-orders) | Order |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#quotes-and-sales-orders) | Sales Order |
 
 ## Relationships
 

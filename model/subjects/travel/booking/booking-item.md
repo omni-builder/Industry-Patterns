@@ -21,7 +21,7 @@ Booking Items preserve the accepted service, price, conditions, tax, and partici
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#booking-item) | Booking Item |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#itinerary-and-booking) | Booking Item |
 | IATA NDC and ONE Order | Order Item |
 
 ## Relationships

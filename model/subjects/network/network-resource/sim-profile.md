@@ -19,7 +19,7 @@ Logical attributes: SIM Identifier (ICCID); Form (physical SIM or eSIM); IMSI; e
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#sim-profile) | SIM Profile |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#numbers-sims-and-porting) | SIM Profile |
 | GSMA SGP.22 | eSIM Profile |
 
 ## Relationships

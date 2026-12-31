@@ -21,7 +21,7 @@ Logical attributes: Work Order Number; Work Type (breakdown repair, preventive m
 
 | Source | Term |
 |---|---|
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-work-order-standard) | Service Work Order (Standard) |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-intake) | Service Work Order (Standard) |
 
 ## Relationships
 

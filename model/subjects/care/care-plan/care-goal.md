@@ -23,8 +23,8 @@ Logical attributes: Goal Identifier; Goal Description; Goal Category; Lifecycle 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#care-goal) | Care Goal |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#therapy-goal) | Therapy Goal |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#orders-and-care-planning) | Care Goal |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#plan-of-care-and-goals) | Therapy Goal |
 | HL7 FHIR (standard) | Goal |
 
 ## Relationships

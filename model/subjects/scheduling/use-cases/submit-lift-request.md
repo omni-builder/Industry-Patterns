@@ -72,4 +72,4 @@ Followed by [Build and Accept Rental Quote](../../agreement/use-cases/build-and-
 
 ## Role definitions
 
-- [Sales Representative, Dispatcher, Customer](../../../../industry-patterns/behavior/crane-rental.md#actors-and-roles)
+- [Sales Representative, Dispatcher, Customer](../../../../industry-patterns/crane-rental-orchestration.md#roles)

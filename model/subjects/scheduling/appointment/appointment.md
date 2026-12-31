@@ -24,8 +24,8 @@ Logical attributes: Appointment Identifier; Appointment Type; Appointment Status
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#appointment) | Appointment |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#therapy-appointment) | Therapy Appointment |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#scheduling-and-access) | Appointment |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#scheduling-and-attendance) | Therapy Appointment |
 
 ## Relationships
 

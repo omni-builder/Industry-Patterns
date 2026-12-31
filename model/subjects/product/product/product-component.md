@@ -25,8 +25,8 @@ Logical attributes: Component Identifier; Quantity; Unit of Measure; Effective F
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#product-component) | Product Component |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#bom-component) | BOM Component |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#product-component) | Product Component |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#product-engineering) | BOM Component |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#product-catalog) | Product Component |
 
 ## Relationships
 

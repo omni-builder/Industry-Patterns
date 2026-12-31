@@ -24,8 +24,8 @@ Logical attributes: Condition Identifier; Condition Type; Condition Status; Cond
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#fare-rule-or-rate-rule) | Fare Rule or Rate Rule |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#eligibility-rule) | Eligibility Rule |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#shopping-offers-and-pricing) | Fare Rule or Rate Rule |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#product-catalog) | Eligibility Rule |
 
 ## Relationships
 

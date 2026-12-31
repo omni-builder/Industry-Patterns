@@ -19,7 +19,7 @@ Logical attributes: Authority Limit Identifier; Granted To (person or role); Aut
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#authority-limit) | Authority Limit |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#reserves-settlement-and-payment) | Authority Limit |
 
 ## Relationships
 

@@ -73,4 +73,4 @@ Follows [Submit Lift Request](submit-lift-request.md) and [Build and Accept Rent
 
 ## Role definitions
 
-- [Dispatcher, Crane Operator, Rigger, Signal Person](../../../../industry-patterns/behavior/crane-rental.md#actors-and-roles)
+- [Dispatcher, Crane Operator, Rigger, Signal Person](../../../../industry-patterns/crane-rental-orchestration.md#roles)

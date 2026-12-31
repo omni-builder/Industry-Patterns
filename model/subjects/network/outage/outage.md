@@ -21,7 +21,7 @@ Rule: Alarm, Trouble Ticket, Incident, Outage, Service Impact, and SLA violation
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#outage) | Outage |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-assurance) | Outage |
 
 ## Relationships
 

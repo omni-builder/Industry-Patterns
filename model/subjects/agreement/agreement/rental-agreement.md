@@ -23,7 +23,7 @@ Logical attributes: Agreement Identifier; Agreement Number; Agreement Type; Agre
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#rental-agreement) | Rental Agreement |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#quotes-and-rental-agreements) | Rental Agreement |
 
 ## Relationships
 

@@ -13,7 +13,7 @@ The customer is billed exactly for the billable work done and agreed, covered wo
 
 ## Actors
 
-Service manager ([Service Manager](../../../../industry-patterns/behavior/equipment-service.md#actors-and-roles)) (primary, billing review); billing clerk; Contract Administrator (for contract billing questions).
+Service manager ([Service Manager](../../../../industry-patterns/equipment-service.md#roles)) (primary, billing review); billing clerk; Contract Administrator (for contract billing questions).
 
 ## Trigger
 

@@ -19,7 +19,7 @@ Logical attributes: Offer Item Identifier; Item Type; Travelers or Occupancy; Qu
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#offer-item) | Offer Item |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#shopping-offers-and-pricing) | Offer Item |
 | IATA NDC | Offer Item |
 
 ## Relationships

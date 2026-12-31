@@ -19,7 +19,7 @@ Logical attributes: Instalment Identifier; Invoice or Order reference; Sequence;
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#payment-instalment) | Payment Instalment |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#customer-invoicing-and-payment) | Payment Instalment |
 
 ## Relationships
 

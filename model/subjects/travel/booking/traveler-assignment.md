@@ -19,7 +19,7 @@ Logical attributes: Traveler Assignment Identifier; Traveler; Booking Item; Segm
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#traveler-assignment) | Traveler Assignment |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#itinerary-and-booking) | Traveler Assignment |
 | IATA reservations practice | Passenger–segment association; Special Service Request (SSR) |
 
 ## Relationships

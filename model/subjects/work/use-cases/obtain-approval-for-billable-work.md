@@ -13,7 +13,7 @@ The customer is never billed for work they did not agree to: work above the not-
 
 ## Actors
 
-Service coordinator ([Service Coordinator](../../../../industry-patterns/behavior/equipment-service.md#actors-and-roles)) (primary); Technician (provides the diagnosis and estimate); Customer Contact (accepts or refuses); service manager (approves discounts).
+Service coordinator ([Service Coordinator](../../../../industry-patterns/equipment-service.md#roles)) (primary); Technician (provides the diagnosis and estimate); Customer Contact (accepts or refuses); service manager (approves discounts).
 
 ## Trigger
 

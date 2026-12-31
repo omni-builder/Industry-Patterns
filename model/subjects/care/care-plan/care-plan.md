@@ -19,7 +19,7 @@ Specializations: [Therapy Plan of Care](therapy-plan-of-care.md) (a therapy plan
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#care-plan) | Care Plan |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#orders-and-care-planning) | Care Plan |
 | HL7 FHIR (standard) | CarePlan |
 
 ## Relationships

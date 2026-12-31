@@ -22,8 +22,8 @@ Logical attributes: Timesheet Identifier; Worker; Period Start; Period End; Tota
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#timesheet) | Timesheet |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#timesheet) | Timesheet |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#billing-and-payment) | Timesheet |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#time-and-expense) | Timesheet |
 
 ## Relationships
 

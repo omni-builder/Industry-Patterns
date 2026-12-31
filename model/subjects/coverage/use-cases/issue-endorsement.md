@@ -73,4 +73,4 @@ Precedes claims that test the changed coverage: [Open Claim](open-claim.md).
 
 ## Role definitions
 
-- [Underwriter, Producer, Policyholder](../../../../industry-patterns/behavior/insurance.md#insurance-roles)
+- [Underwriter, Producer, Policyholder](../../../../industry-patterns/insurance.md#roles)

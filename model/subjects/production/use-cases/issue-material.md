@@ -13,7 +13,7 @@ Every component consumed by an order is taken out of inventory once, from usable
 
 ## Actors
 
-Materials handler or operator ([Operator](../../../../industry-patterns/behavior/manufacturing.md#roles)) (primary); production supervisor (approves over-issues); quality (for blocked stock).
+Materials handler or operator ([Operator](../../../../industry-patterns/manufacturing.md#roles)) (primary); production supervisor (approves over-issues); quality (for blocked stock).
 
 ## Trigger
 

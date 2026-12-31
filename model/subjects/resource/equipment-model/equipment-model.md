@@ -24,8 +24,8 @@ Logical attributes: Model Identifier; Manufacturer; Model Name; Equipment Type; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#equipment-model) | Equipment Model |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#equipment-model) | Equipment Model |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#fleet-and-configurations) | Equipment Model |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#customers-and-installed-equipment) | Equipment Model |
 
 ## Relationships
 

@@ -24,7 +24,7 @@ Logical attributes: Policy Identifier; Product; Location; Method (reorder point,
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#replenishment-policy) | Replenishment Policy |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#replenishment) | Replenishment Policy |
 
 ## Relationships
 

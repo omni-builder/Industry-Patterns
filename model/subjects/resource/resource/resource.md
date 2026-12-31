@@ -33,7 +33,7 @@ Resource types may include:
 | Source | Term |
 |---|---|
 | [modeling-patterns/service-scheduling.md](../../../../modeling-patterns/service-scheduling.md#resource) | Resource |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#therapy-resource) | Therapy Resource |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#scheduling-and-attendance) | Therapy Resource |
 
 ## Relationships
 

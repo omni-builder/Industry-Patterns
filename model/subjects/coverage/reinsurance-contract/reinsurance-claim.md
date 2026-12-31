@@ -19,7 +19,7 @@ Logical attributes: Reinsurance Claim Identifier; Status; Reported Date; Gross L
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#reinsurance-claim) | Reinsurance Claim |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#reinsurance) | Reinsurance Claim |
 
 ## Relationships
 

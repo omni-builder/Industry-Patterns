@@ -23,7 +23,7 @@ The Booking carries the record locator of the system that holds it; each Supplie
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#booking) | Booking |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#itinerary-and-booking) | Booking |
 | IATA reservations practice | Passenger Name Record (PNR); Record Locator |
 | IATA NDC and ONE Order | Order; Order Identifier |
 

@@ -17,7 +17,7 @@ Logical attributes: Fulfillment Order Identifier; Fulfillment Type (ship, pickup
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#fulfillment-order) | Fulfillment Order |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#fulfillment-and-delivery) | Fulfillment Order |
 
 ## Relationships
 

@@ -32,10 +32,10 @@ Typical examples: equipment breakdown, repair request, account servicing request
 | Source | Term |
 |---|---|
 | [modeling-patterns/service-scheduling.md](../../../../modeling-patterns/service-scheduling.md#service-request) | Service Request |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#lift-request) | Lift Request |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-request) | Service Request |
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#service-request) | Service Request |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-request) | Service Request |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#lift-requests-and-assessment) | Lift Request |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-intake) | Service Request |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#statements-servicing-and-disputes) | Service Request |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-qualification) | Service Request |
 
 ## Relationships
 

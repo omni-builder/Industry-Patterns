@@ -17,7 +17,7 @@ Logical attributes: Serialized Unit Identifier; Serial Number; Part; As-Built Pa
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#serialized-unit) | Serialized Unit |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#inventory-and-material-control) | Serialized Unit |
 
 ## Relationships
 

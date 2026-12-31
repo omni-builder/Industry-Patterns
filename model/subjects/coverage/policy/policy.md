@@ -21,7 +21,7 @@ ACORD applications and certificates name the same participants and dates Named I
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#policy) | Policy |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#policy-issuance-and-servicing) | Policy |
 
 ## Relationships
 

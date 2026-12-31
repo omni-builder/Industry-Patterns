@@ -17,7 +17,7 @@ Logical attributes: Reinsurance Coverage Identifier; Coverage Type; Attachment P
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#reinsurance-coverage) | Reinsurance Coverage |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#reinsurance) | Reinsurance Coverage |
 
 ## Relationships
 

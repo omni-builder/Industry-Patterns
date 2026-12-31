@@ -23,8 +23,8 @@ Logical attributes: Referral Identifier; Referral Type; Referral Status; Patient
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#referral) | Referral |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#referral) | Referral |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#scheduling-and-access) | Referral |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#referral-intake-and-episode) | Referral |
 | HL7 FHIR (standard) | ServiceRequest (category referral) |
 
 ## Relationships

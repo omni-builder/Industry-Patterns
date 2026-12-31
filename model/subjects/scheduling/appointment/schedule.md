@@ -21,17 +21,17 @@ Logical attributes: Schedule Identifier; Schedule Type; Effective From; Effectiv
 - **Production Schedule** (Manufacturing): A time-phased commitment or proposal for manufacturing work. Attributes: Schedule Identifier; Schedule Type; Period; Facility; Status; Frozen Horizon; Planned Quantity.
 - **Schedule** (Travel): A governed pattern of planned Service Instances. Attributes: Schedule Identifier; Schedule Type; Operating Days; Start Time; End Time; Time Zone; Effective From; Effective Through; Schedule Status.
 - **Business Day Calendar** (Financial Services): The days and cut-off times on which an institution, a currency's payment system, or a market processes business, with the date-adjustment conventions for non-business days: see [Business Day Calendar](../../accounts/financial-institution/business-day-calendar.md).
-- **Provider Schedule** (Physical Therapy): A therapist's working template by location, with slot lengths by appointment type (evaluation commonly 45 to 60 minutes, follow-up 30 to 60) and blocks for documentation. Medicare timed codes need one-on-one contact, so overlapping Patients in one slot are billed as group therapy or not at all; the schedule records whether a slot allows overlap. See [Provider Schedule](../../../../industry-patterns/physical-therapy-clinic.md#provider-schedule).
+- **Provider Schedule** (Physical Therapy): A therapist's working template by location, with slot lengths by appointment type (evaluation commonly 45 to 60 minutes, follow-up 30 to 60) and blocks for documentation. Medicare timed codes need one-on-one contact, so overlapping Patients in one slot are billed as group therapy or not at all; the schedule records whether a slot allows overlap. See [Provider Schedule](../../../../industry-patterns/physical-therapy-clinic.md#scheduling-and-attendance).
 
 ## Source terminology
 
 | Source | Term |
 |---|---|
 | [modeling-patterns/service-scheduling.md](../../../../modeling-patterns/service-scheduling.md#schedule) | Schedule |
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#schedule) | Schedule |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#production-schedule) | Production Schedule |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#schedule) | Schedule |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#provider-schedule) | Provider Schedule |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#scheduling-and-access) | Schedule |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#planning) | Production Schedule |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#services-schedules-and-availability) | Schedule |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#scheduling-and-attendance) | Provider Schedule |
 
 ## Relationships
 

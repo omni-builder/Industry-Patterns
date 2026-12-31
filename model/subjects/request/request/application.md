@@ -26,9 +26,9 @@ Logical attributes: Application Identifier; Application Number; Application Type
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#product-application) | Product Application |
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#insurance-application) | Insurance Application |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#patient-intake) | Patient Intake |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#customer-onboarding-and-due-diligence) | Product Application |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#application-and-underwriting) | Insurance Application |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#referral-intake-and-episode) | Patient Intake |
 
 ## Relationships
 

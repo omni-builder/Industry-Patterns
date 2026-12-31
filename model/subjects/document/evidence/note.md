@@ -26,12 +26,12 @@ Logical attributes: Note Identifier; Note Type; Note Status; Authored At; Author
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#clinical-note) | Clinical Note |
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#claim-note) | Claim Note |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#therapy-assessment) | Therapy Assessment |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#visit-note) | Visit Note |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#progress-report) | Progress Report |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#discharge-summary) | Discharge Summary |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#encounters-and-clinical-documentation) | Clinical Note |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#claim-investigation-and-coverage-decisions) | Claim Note |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#evaluation-and-outcome-measures) | Therapy Assessment |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#treatment-visits) | Visit Note |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#progress-and-discharge) | Progress Report |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#progress-and-discharge) | Discharge Summary |
 
 ## Relationships
 

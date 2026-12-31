@@ -17,7 +17,7 @@ Logical attributes: Circuit Identifier; Circuit Number; Circuit Type; Circuit St
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#circuit) | Circuit |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-and-network-inventory) | Circuit |
 
 ## Relationships
 

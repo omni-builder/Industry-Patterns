@@ -71,4 +71,4 @@ Followed by [Open Claim](open-claim.md).
 
 ## Role definitions
 
-- [First Notice of Loss Representative, Claimant, Producer](../../../../industry-patterns/behavior/insurance.md#insurance-roles)
+- [First Notice of Loss Representative, Claimant, Producer](../../../../industry-patterns/insurance.md#roles)

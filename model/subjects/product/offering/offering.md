@@ -27,12 +27,12 @@ Logical attributes: Offering Identifier; Offering Name; Offering Status; Availab
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#rental-offering) | Rental Offering |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#quotes-and-rental-agreements) | Rental Offering |
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#offering) | Offering |
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#offering) | Offering |
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#financial-offering) | Financial Offering |
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#insurance-offering) | Insurance Offering |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#product-offering) | Product Offering |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#catalog-and-offers) | Offering |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#institution-products-and-pricing) | Financial Offering |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#products-and-rating) | Insurance Offering |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#product-catalog) | Product Offering |
 
 ## Relationships
 

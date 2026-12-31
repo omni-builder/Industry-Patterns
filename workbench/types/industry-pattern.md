@@ -2,9 +2,9 @@
 type: concept-type
 title: "Industry Pattern"
 icon: "🏭"
-description: "How one kind of business uses the model: the concepts it selects, its variants, the questions to ask with their defaults, the mistakes to avoid, and what applications typically add."
+description: "One kind of business, by capability: the entities of each with their level, lifecycles, rules and use cases, the questions to ask with their defaults, the mistakes to avoid, and what applications typically add."
 ---
 
 # Industry Pattern
 
-How one kind of business uses the model: the concepts it selects, its variants, the questions to ask with their defaults, the mistakes to avoid, and what applications typically add.
+One kind of business, by capability: the entities of each with their level, lifecycles, rules and use cases, the questions to ask with their defaults, the mistakes to avoid, and what applications typically add.

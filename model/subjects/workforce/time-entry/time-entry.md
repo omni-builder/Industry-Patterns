@@ -27,9 +27,9 @@ Approval status and, where time is billed, billing status are separate dimension
 
 | Source | Term |
 |---|---|
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#time-entry) | Time Entry |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#labor-entry) | Labor Entry |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#time-entry) | Time Entry |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-execution) | Time Entry |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#production-execution) | Labor Entry |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#time-and-expense) | Time Entry |
 
 ## Relationships
 

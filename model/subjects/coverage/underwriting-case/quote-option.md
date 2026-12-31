@@ -17,7 +17,7 @@ Logical attributes: Quote Option Identifier; Option Name; Option Status; Premium
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#quote-option) | Quote Option |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#quoting) | Quote Option |
 
 ## Relationships
 

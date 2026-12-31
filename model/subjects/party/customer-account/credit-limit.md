@@ -22,7 +22,7 @@ Logical attributes: Credit Limit Identifier; Customer Account or Customer Group;
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#credit-limit) | Credit Limit |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#trade-accounts-and-credit) | Credit Limit |
 
 ## Relationships
 

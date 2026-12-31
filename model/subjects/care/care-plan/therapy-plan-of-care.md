@@ -25,7 +25,7 @@ Logical attributes: Plan Identifier; Episode of Care; Version; Status; Establish
 
 | Source | Term |
 |---|---|
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#plan-of-care) | Plan of Care |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#plan-of-care-and-goals) | Plan of Care |
 
 ## Relationships
 

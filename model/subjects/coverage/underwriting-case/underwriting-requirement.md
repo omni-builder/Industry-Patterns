@@ -17,7 +17,7 @@ Logical attributes: Requirement Identifier; Requirement Type; Requirement Status
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#underwriting-requirement) | Underwriting Requirement |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#application-and-underwriting) | Underwriting Requirement |
 
 ## Relationships
 

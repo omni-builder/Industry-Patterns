@@ -25,8 +25,8 @@ Logical attributes: Return Identifier; Return Number; Return Status; Return Reas
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#return) | Return |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#return-material-authorization-enterprise) | Return Material Authorization (Enterprise) |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#return-and-maintenance) | Return |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-intake) | Return Material Authorization (Enterprise) |
 
 ## Relationships
 

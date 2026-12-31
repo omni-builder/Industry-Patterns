@@ -23,8 +23,8 @@ Logical attributes: Procedure Identifier; Procedure Code (code system and versio
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#procedure) | Procedure |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#intervention-delivery) | Intervention Delivery |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#encounters-and-clinical-documentation) | Procedure |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#treatment-visits) | Intervention Delivery |
 | HL7 FHIR (standard) | Procedure |
 
 ## Relationships

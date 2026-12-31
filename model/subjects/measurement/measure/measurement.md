@@ -26,8 +26,8 @@ Logical attributes: Measurement Identifier; Measured Value; Measured At; Period 
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#measurement) | Measurement |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#process-measurement) | Process Measurement |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#performance-measurement) | Performance Measurement |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#production-execution) | Process Measurement |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-assurance) | Performance Measurement |
 
 ## Integrity rules
 

@@ -17,7 +17,7 @@ Logical attributes: Component Identifier; Component Type; Model; Serial or Logic
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#network-component) | Network Component |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-and-network-inventory) | Network Component |
 
 ## Relationships
 

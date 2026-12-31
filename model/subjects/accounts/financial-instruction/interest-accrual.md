@@ -26,7 +26,7 @@ Logical attributes: Accrual Identifier; Accrual Type (credit interest, debit int
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#interest-accrual) | Interest Accrual |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#fees-and-interest) | Interest Accrual |
 
 ## Relationships
 

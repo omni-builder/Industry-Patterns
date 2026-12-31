@@ -19,7 +19,7 @@ Examples: baggage, seat, meal, lounge, transfer, insurance, equipment, early che
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#ancillary-service) | Ancillary Service |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#services-schedules-and-availability) | Ancillary Service |
 
 ## Relationships
 

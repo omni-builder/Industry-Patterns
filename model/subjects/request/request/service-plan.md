@@ -36,7 +36,7 @@ Examples:
 | Source | Term |
 |---|---|
 | [modeling-patterns/service-scheduling.md](../../../../modeling-patterns/service-scheduling.md#service-plan) | Service Plan |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-plan-standard) | Service Plan (Standard) |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#planned-maintenance) | Service Plan (Standard) |
 
 ## Relationships
 

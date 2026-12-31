@@ -17,7 +17,7 @@ Logical attributes: Insured Object Identifier; Object Type; Description; Externa
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#insured-object) | Insured Object |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#policy-issuance-and-servicing) | Insured Object |
 
 ## Relationships
 

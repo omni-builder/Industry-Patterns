@@ -17,7 +17,7 @@ Logical attributes: Exclusion Identifier; Exclusion Code; Description; Policy Fo
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#exclusion) | Exclusion |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#policy-issuance-and-servicing) | Exclusion |
 
 ## Relationships
 

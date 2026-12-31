@@ -24,8 +24,8 @@ Logical attributes: Inspection Identifier; Inspection Type; Status; Inspected Ob
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#inspection) | Inspection |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#inspection) | Inspection |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#delivery-setup-and-release) | Inspection |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#quality-and-traceability) | Inspection |
 
 ## Relationships
 

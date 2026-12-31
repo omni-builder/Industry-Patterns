@@ -19,7 +19,7 @@ Logical attributes: Ownership Identifier; Owned Party; Beneficial Owner; Ownersh
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#beneficial-ownership) | Beneficial Ownership |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#customer-onboarding-and-due-diligence) | Beneficial Ownership |
 
 ## Relationships
 

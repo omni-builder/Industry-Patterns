@@ -21,7 +21,7 @@ Logical attributes: Landed Cost Identifier; Cost Type; Amount; Currency; Source 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#landed-cost) | Landed Cost |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#stock-valuation-and-accounting) | Landed Cost |
 
 ## Relationships
 

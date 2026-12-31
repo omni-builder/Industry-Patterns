@@ -21,7 +21,7 @@ Care (meals, refreshments, hotel, transport to it) owed while the Traveler waits
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#traveler-compensation) | Traveler Compensation |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#disruption-and-reaccommodation) | Traveler Compensation |
 | EU Regulation 261/2004 | Compensation; Right to Care; Right to Reimbursement or Re-routing |
 
 ## Relationships

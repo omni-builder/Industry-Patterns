@@ -17,7 +17,7 @@ Logical attributes: Exposure Identifier; Exposure Type (property damage, bodily 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#claim-exposure) | Claim Exposure |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#claim-intake) | Claim Exposure |
 
 ## Relationships
 

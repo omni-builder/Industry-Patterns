@@ -17,7 +17,7 @@ Logical attributes: Partner Usage Identifier; Partner; Direction; Service Type; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#partner-usage) | Partner Usage |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#partners-and-settlement) | Partner Usage |
 | GSMA TAP / RAP | Transferred Account Procedure records |
 
 ## Relationships

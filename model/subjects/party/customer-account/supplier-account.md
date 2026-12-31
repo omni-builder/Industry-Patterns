@@ -23,7 +23,7 @@ Logical attributes: Supplier Account Identifier; Account Number; Supplier Party;
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#supplier) | Supplier |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#suppliers-and-purchase-orders) | Supplier |
 
 ## Relationships
 

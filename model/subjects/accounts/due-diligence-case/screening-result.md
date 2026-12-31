@@ -19,7 +19,7 @@ Rule: identity evidence and screening results are sourced assertions. Preserve s
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#screening-result) | Screening Result |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#customer-onboarding-and-due-diligence) | Screening Result |
 | [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Party Lifecycle Management |
 
 ## Relationships

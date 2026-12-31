@@ -72,4 +72,4 @@ Follows [Determine Coverage](determine-coverage.md); followed by [Issue Claim Pa
 
 ## Role definitions
 
-- [Claim Adjuster, Claims Supervisor, Claimant](../../../../industry-patterns/behavior/insurance.md#insurance-roles)
+- [Claim Adjuster, Claims Supervisor, Claimant](../../../../industry-patterns/insurance.md#roles)

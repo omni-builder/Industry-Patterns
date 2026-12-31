@@ -21,7 +21,7 @@ The case decides two things: whether the institution will take on or keep the re
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#due-diligence-case) | Due Diligence Case |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#customer-onboarding-and-due-diligence) | Due Diligence Case |
 | [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Party Lifecycle Management; Regulatory Compliance |
 
 ## Relationships

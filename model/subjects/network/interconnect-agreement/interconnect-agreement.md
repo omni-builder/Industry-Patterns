@@ -19,7 +19,7 @@ Logical attributes: Agreement Identifier; Agreement Number; Agreement Type (inte
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#interconnect-agreement) | Interconnect Agreement |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#partners-and-settlement) | Interconnect Agreement |
 | GSMA | International Roaming Agreement |
 
 ## Relationships

@@ -17,7 +17,7 @@ Logical attributes: Capacity Plan Identifier; Planning Run; Planning Level (roug
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#capacity-plan) | Capacity Plan |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#planning) | Capacity Plan |
 
 ## Relationships
 

@@ -24,21 +24,21 @@ Logical attributes: Invoice Identifier; Invoice Number; Invoice Date; Due Date; 
 - **Invoice** (Professional Services): Billing document sent to a Client. Attributes: Invoice Identifier; Invoice Number; Invoice Date; Invoice Status; Invoice Total Amount; Due Date.
 - **Invoice** (Telecommunications): A request for payment grouping approved Charges. Attributes: Invoice Identifier; Invoice Number; Invoice Date; Due Date; Billing Account; Invoice Status; Currency; Previous Balance; New Charges; Tax; Total Due.
 - **Invoice** (Equipment Service): The customer invoice for completed billable service work, one per work order or consolidated per customer and period for contract customers, carrying the work order, equipment, and technician's report as supporting detail.
-- **Patient Statement** (Health Care): The guarantor's statement of patient-responsibility balances after the applicable Payers have adjudicated: each visit's charges, payer payments and adjustments, prior payments, and amount due, sent on a cycle before collection steps. Contractual (group CO) adjustments never appear as amounts due. See [Patient Statement](../../../../industry-patterns/health-care.md#patient-statement).
+- **Patient Statement** (Health Care): The guarantor's statement of patient-responsibility balances after the applicable Payers have adjudicated: each visit's charges, payer payments and adjustments, prior payments, and amount due, sent on a cycle before collection steps. Contractual (group CO) adjustments never appear as amounts due. See [Patient Statement](../../../../industry-patterns/health-care.md#charges-patient-billing-and-payments).
 
 ## Source terminology
 
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#invoice) | Invoice |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#invoice) | Invoice |
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#invoice) | Invoice |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#detailed-logical-model) | Invoice |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#invoice) | Invoice |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#patient-invoice) | Patient Invoice |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#invoice-standard) | Invoice (Standard) |
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#patient-statement) | Patient Statement |
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#sales-invoice) | Sales Invoice |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#billing-and-payment) | Invoice |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#billing-and-commission) | Invoice |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#billing-and-collection) | Invoice |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#billing-and-payments) | Invoice |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#patient-billing-and-payment) | Patient Invoice |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#billing) | Invoice (Standard) |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#charges-patient-billing-and-payments) | Patient Statement |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#customer-invoicing-and-payment) | Sales Invoice |
 
 ## Relationships
 

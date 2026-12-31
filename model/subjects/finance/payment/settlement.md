@@ -26,10 +26,10 @@ Logical attributes: Settlement Identifier; Settlement Type; Settlement Status; C
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#settlement) | Settlement |
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#settlement) | Settlement |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#settlement) | Settlement |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#supplier-settlement) | Supplier Settlement |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#settlement-and-seller-payouts) | Settlement |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#payments-clearing-and-settlement) | Settlement |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#partners-and-settlement) | Settlement |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#distribution-and-settlement) | Supplier Settlement |
 | [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Card Financial Settlement; Trade Settlement |
 
 ## Relationships

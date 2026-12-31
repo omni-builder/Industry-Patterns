@@ -19,7 +19,7 @@ ACORD loss notices and claim messages call the loss date the "date of loss"; a c
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#loss-event) | Loss Event |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#claim-intake) | Loss Event |
 
 ## Relationships
 

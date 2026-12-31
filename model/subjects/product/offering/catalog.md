@@ -17,7 +17,7 @@ Logical attributes: Catalog Identifier; Catalog Name; Catalog Type; Catalog Stat
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#catalog) | Catalog |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#catalog-and-offers) | Catalog |
 
 ## Relationships
 

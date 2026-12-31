@@ -26,8 +26,8 @@ The business records a reference to the means of payment, never the full card cr
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#gift-card-or-store-credit) | Gift Card or Store Credit |
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#payment-method) | Payment Method |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#payments) | Gift Card or Store Credit |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#payments) | Payment Method |
 
 ## Relationships
 

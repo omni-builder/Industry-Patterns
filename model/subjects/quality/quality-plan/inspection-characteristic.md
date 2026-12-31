@@ -24,8 +24,8 @@ Logical attributes: Characteristic Identifier; Quality Plan; Sequence; Name; Cha
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#inspection-characteristic) | Inspection Characteristic |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#checklist-item-standard) | Checklist Item (Standard) |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#quality-and-traceability) | Inspection Characteristic |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-execution) | Checklist Item (Standard) |
 
 ## Relationships
 

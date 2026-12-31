@@ -36,8 +36,8 @@ The Contract Type decides how billing is produced:
 
 | Source | Term |
 |---|---|
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#engagement) | Engagement |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#statement-of-work) | Statement of Work |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#clients-and-engagements) | Engagement |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#clients-and-engagements) | Statement of Work |
 | ASC 606 and IFRS 15 | Contract with a customer; Performance obligation; Contract asset; Contract liability |
 
 ## Relationships

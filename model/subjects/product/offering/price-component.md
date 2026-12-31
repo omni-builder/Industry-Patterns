@@ -29,8 +29,8 @@ Logical attributes: Price Component Identifier; Component Type; Description; Amo
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#price-component) | Price Component |
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#tax) | Tax |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#shopping-offers-and-pricing) | Price Component |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#checkout-and-orders) | Tax |
 
 ## Relationships
 

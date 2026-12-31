@@ -28,9 +28,9 @@ Examples: buyer, seller, policyholder, insurer, client, provider, guarantor, or 
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#agreement-role) | Agreement Role |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#agreement-role) | Agreement Role |
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#policy-party) | Policy Party |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#subscription-party) | Subscription Party |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#equipment-sales-and-lease) | Agreement Role |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#policy-issuance-and-servicing) | Policy Party |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#customers-accounts-and-subscriptions) | Subscription Party |
 
 ## Relationships
 

@@ -19,7 +19,7 @@ Types: new business (issue), policy change (midterm endorsement), renewal, cance
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#policy-transaction) | Policy Transaction |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#policy-issuance-and-servicing) | Policy Transaction |
 
 ## Relationships
 

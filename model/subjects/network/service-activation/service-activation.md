@@ -17,7 +17,7 @@ Logical attributes: Activation Identifier; Service; Activation Status; Requested
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-activation) | Service Activation |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#fulfillment-and-activation) | Service Activation |
 
 ## Relationships
 

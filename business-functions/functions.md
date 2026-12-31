@@ -36,4 +36,4 @@ description: "18 groups of business functions, one list for every kind of organi
 - **Manage Volunteers** is not automatically equivalent to **Manage Employment**; both may reuse assignment, participation, and scheduling knowledge.
 - **Plan Events / Conduct Events** refers to business events such as conferences or fundraising dinners, not the technical concept of a software event.
 - **Work** can organize any undertaking at arbitrary depth; project, task, activity, case, and operation are business classifications, not mandatory structural boundaries.
-- Domain terminology is maintained in domain views, without multiplying canonical definitions solely because names differ.
+- A business's own terms stay in its pattern or in [familiar labels](sectors.md#familiar-labels), without multiplying canonical definitions solely because names differ.

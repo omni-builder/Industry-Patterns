@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validateLinks } from './links.mjs';
 import { validateRequirements } from './requirements.mjs';
+import { validatePatterns } from './patterns.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const model = JSON.parse(fs.readFileSync(path.join(root, 'model/model.json'), 'utf8'));
@@ -104,7 +105,11 @@ if (fs.existsSync(typesFolder)) {
   for (const t of used) check(described.has(t), `Page type without a description in workbench/types: ${t}`);
 }
 
-for (const legacy of ['patterns', 'knowledge-bases', 'model/domains']) check(!fs.existsSync(path.join(root, legacy)), `Retired folder remains: ${legacy}`);
+// An industry pattern is one page by capability: every entity row has a level, each entity appears once, and each
+// binding's section is the capability whose entity table names its term. Cross-industry has no capabilities.
+errors.push(...validatePatterns(root, model));
+
+for (const legacy of ['patterns', 'knowledge-bases', 'model/domains', 'domains', 'industry-patterns/behavior']) check(!fs.existsSync(path.join(root, legacy)), `Retired folder remains: ${legacy}`);
 const requirements = validateRequirements(root, model);
 errors.push(...requirements.errors);
 

@@ -21,7 +21,7 @@ Logical attributes: Transaction Identifier; Transaction Type; Transaction Code; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#financial-transaction) | Financial Transaction |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#instructions-and-transactions) | Financial Transaction |
 | [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Position Keeping |
 
 ## Relationships

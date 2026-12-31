@@ -28,10 +28,10 @@ Inventory status says whether the stock may be used: **available** (unrestricted
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#inventory-item) | Inventory Item |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#inventory-item) | Inventory Item |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#van-stock-standard) | Van Stock (Standard) |
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#stock-item) | Stock Item |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#inventory-and-availability) | Inventory Item |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#inventory-and-material-control) | Inventory Item |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#parts) | Van Stock (Standard) |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#warehouses-and-stock) | Stock Item |
 
 ## Relationships
 

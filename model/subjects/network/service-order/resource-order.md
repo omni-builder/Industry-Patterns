@@ -19,7 +19,7 @@ Logical attributes: Resource Order Identifier; Order Type; Status; Service Order
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#resource-order) | Resource Order |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#fulfillment-and-activation) | Resource Order |
 | TM Forum Open API TMF652 | Resource Order |
 
 ## Relationships

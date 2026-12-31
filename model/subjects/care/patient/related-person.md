@@ -19,7 +19,7 @@ Logical attributes: Related Person Identifier; Relationship Type (parent, spouse
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#related-person) | Related Person |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#patients-and-identity) | Related Person |
 
 ## Relationships
 

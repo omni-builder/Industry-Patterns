@@ -19,7 +19,7 @@ Logical attributes: Product Identifier; Product Name; Product Type; Line of Busi
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#insurance-product) | Insurance Product |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#products-and-rating) | Insurance Product |
 
 ## Relationships
 

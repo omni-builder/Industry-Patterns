@@ -17,7 +17,7 @@ Logical attributes: Pegging Identifier; Demand Reference; Supply Reference; Part
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#supply-pegging) | Supply Pegging |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#planning) | Supply Pegging |
 
 ## Relationships
 

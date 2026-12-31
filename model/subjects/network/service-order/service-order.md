@@ -19,7 +19,7 @@ Logical attributes: Service Order Identifier; Service Order Number; Order Type; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-order) | Service Order |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#fulfillment-and-activation) | Service Order |
 | TM Forum Open API TMF641 | Service Order |
 
 ## Relationships

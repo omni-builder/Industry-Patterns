@@ -27,9 +27,9 @@ A Project's plan and its measures against plan are its [Project Budget](project-
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#project) | Project |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#project) | Project |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#matter) | Matter |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#customers-and-job-sites) | Project |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#projects-and-delivery) | Project |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#projects-and-delivery) | Matter |
 
 ## Relationships
 

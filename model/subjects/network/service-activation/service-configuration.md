@@ -17,7 +17,7 @@ Logical attributes: Configuration Identifier; Service; Version; Intended or Actu
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-configuration) | Service Configuration |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#fulfillment-and-activation) | Service Configuration |
 
 ## Relationships
 

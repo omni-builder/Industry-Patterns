@@ -13,7 +13,7 @@ The work done on site is recorded completely and truthfully, at the times it hap
 
 ## Actors
 
-Technician ([Technician](../../../../industry-patterns/behavior/equipment-service.md#actors-and-roles)) (primary); Customer Contact (accepts); Inspector (for regulated inspections); service manager (reviews refusals).
+Technician ([Technician](../../../../industry-patterns/equipment-service.md#roles)) (primary); Customer Contact (accepts); Inspector (for regulated inspections); service manager (reviews refusals).
 
 ## Trigger
 

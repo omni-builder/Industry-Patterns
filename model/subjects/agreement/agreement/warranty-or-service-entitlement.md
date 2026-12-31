@@ -26,8 +26,8 @@ Logical attributes: Entitlement Identifier; Entitlement Source (manufacturer war
 
 | Source | Term |
 |---|---|
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#warranty-or-service-entitlement-standard) | Warranty or Service Entitlement (Standard) |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#warranty) | Warranty |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#coverage-and-service-levels) | Warranty or Service Entitlement (Standard) |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#field-feedback) | Warranty |
 
 ## Relationships
 

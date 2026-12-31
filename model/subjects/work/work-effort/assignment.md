@@ -30,11 +30,11 @@ Logical attributes: Assignment Identifier; Assignment Role; Assignment Status; A
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#assignment) | Assignment |
 | [modeling-patterns/service-scheduling.md](../../../../modeling-patterns/service-scheduling.md#assignment) | Assignment |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#crew-assignment) | Crew Assignment |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-request-assignment) | Service Request Assignment |
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#claim-assignment) | Claim Assignment |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#provider-assignment) | Provider Assignment |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#detailed-logical-model) | Project Assignment |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#reservation-crew-and-dispatch) | Crew Assignment |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#scheduling-and-dispatch) | Service Request Assignment |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#claim-intake) | Claim Assignment |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#patients-providers-and-clinic) | Provider Assignment |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#staffing) | Project Assignment |
 
 ## Relationships
 

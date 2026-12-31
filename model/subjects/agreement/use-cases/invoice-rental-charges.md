@@ -72,4 +72,4 @@ Follows [Record On-Rent and Off-Rent](record-on-rent-and-off-rent.md).
 
 ## Role definitions
 
-- [Customer](../../../../industry-patterns/behavior/crane-rental.md#actors-and-roles)
+- [Customer](../../../../industry-patterns/crane-rental-orchestration.md#roles)

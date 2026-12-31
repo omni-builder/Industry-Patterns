@@ -13,7 +13,7 @@ The shop floor's actual work is recorded where it happened: quantities by outcom
 
 ## Actors
 
-Operator ([Operator](../../../../industry-patterns/behavior/manufacturing.md#roles)) (primary); production supervisor; quality inspector (for inspection points).
+Operator ([Operator](../../../../industry-patterns/manufacturing.md#roles)) (primary); production supervisor; quality inspector (for inspection points).
 
 ## Trigger
 

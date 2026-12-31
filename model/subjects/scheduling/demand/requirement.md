@@ -28,9 +28,9 @@ Logical attributes: Requirement Identifier; Requirement Type; Resource Type; Req
 | Source | Term |
 |---|---|
 | [modeling-patterns/service-scheduling.md](../../../../modeling-patterns/service-scheduling.md#requirement) | Requirement |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#resource-requirement) | Resource Requirement |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#skill-requirement) | Skill Requirement |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#resource-requirement) | Resource Requirement |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#reservation-crew-and-dispatch) | Resource Requirement |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#technicians-and-skills) | Skill Requirement |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#process-engineering) | Resource Requirement |
 
 ## Relationships
 

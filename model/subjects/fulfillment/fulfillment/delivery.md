@@ -24,8 +24,8 @@ Logical attributes: Delivery Identifier; Delivery Status; Shipment; Delivered At
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#delivery) | Delivery |
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#delivery) | Delivery |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#delivery-setup-and-release) | Delivery |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#fulfillment-and-delivery) | Delivery |
 
 ## Relationships
 

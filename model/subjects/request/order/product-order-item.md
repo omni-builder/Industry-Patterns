@@ -19,7 +19,7 @@ Logical attributes: Order Item Identifier; Action (add, modify, suspend, resume,
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#product-order-item) | Product Order Item |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#ordering) | Product Order Item |
 | TM Forum SID / Open API TMF622 | ProductOrderItem |
 
 ## Relationships

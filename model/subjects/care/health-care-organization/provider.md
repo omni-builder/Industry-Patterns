@@ -27,8 +27,8 @@ On a claim the same Party can appear in several capacities: the **billing provid
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#provider) | Provider |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#therapy-provider) | Therapy Provider |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#providers-facilities-and-services) | Provider |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#patients-providers-and-clinic) | Therapy Provider |
 | HL7 FHIR (standard) | Practitioner; Organization |
 
 ## Relationships

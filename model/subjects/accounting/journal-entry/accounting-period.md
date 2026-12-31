@@ -21,7 +21,7 @@ Logical attributes: Period Identifier; Period Name; Fiscal Year; Start Date; End
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#accounting-period) | Accounting Period |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#ledger-and-accounting) | Accounting Period |
 
 ## Relationships
 

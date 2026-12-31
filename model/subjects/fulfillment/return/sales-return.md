@@ -21,7 +21,7 @@ Logical attributes: Return Identifier; Return Number (RMA); Return Status; Order
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#return) | Return |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#returns-and-refunds) | Return |
 
 ## Relationships
 

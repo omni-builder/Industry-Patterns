@@ -6,14 +6,13 @@ MDE consults this catalog when it elicits the requirements of a new domain or ca
 
 The industry patterns adapt recurring business concepts inspired by *The Data Model Resource Book, Revised Edition, Volume 2: A Library of Universal Data Models by Industry Types*. This is a derived MDE planning and knowledge resource, not a reproduction of the book.
 
-## Start from what the business does
+## Start here
 
-Discovery starts from functions, not entities:
+Open the **[Catalog](catalog.md)** and find the kind of business. Each has one self-contained page, organized the way requirements are written:
 
-1. **[Domains](domains/README.md)**: kinds of organization (Insurance, Construction, Charity and Foundation, …). Each suggests the business functions it usually needs, and links to its industry patterns.
-2. **[Business functions](business-functions/functions.md)**: one canonical list, 18 groups, for every kind of organization. A selected function is something to investigate, not behavior to implement.
-3. **[Industry patterns](catalog.md)**: an industry's concepts, variants, modeling questions and pitfalls.
-4. **[The model](model/README.md)**: the concepts themselves, by subject.
+**Kind of business → Capability → Entity**
+
+with the roles, lifecycles, rules, use cases, and questions with their defaults. When no pattern matches, the catalog says where to start instead. Why it is organized this way: [Industry Model Architecture](docs/industry-model-architecture.md).
 
 ## Coherent model
 
@@ -22,13 +21,12 @@ The [canonical model](model/README.md) owns reusable business definitions and be
 ## Repository areas
 
 ```text
-domains/            kinds of organization: the business functions each suggests (start here)
-business-functions/ the canonical list of business functions
-catalog.md          discovery index of industry patterns
-model/              canonical business definitions, requirements, and navigation
-industry-patterns/  industry context, variants, selection guidance, and questions
+catalog.md          the entry point: kinds of business and their capabilities
+industry-patterns/  one self-contained page per kind of business
 modeling-patterns/  cross-industry requirements patterns bound to canonical concepts
-pattern-anatomy.md  target anatomy of an industry pattern and roadmap
+pattern-anatomy.md  what an industry pattern page contains
+business-functions/ the canonical list of functions, and the sectors without a pattern
+model/              canonical concepts by subject, and reusable requirements
 tools/              reference-model import, analysis, and canonical-model validation
 docs/               architecture and modeling guidance
 sources/            input material: source snapshots (BIAN) and the Workday source model, with licenses and provenance
@@ -37,11 +35,11 @@ workbench/          the MDE Workbench's custom views and type descriptions for t
 
 Subjects live under `model/subjects/`; each concept has one canonical home. The [sources](sources/README.md) are inputs for analysis, separate from the canonical model.
 
-See [repository responsibilities and migration details](docs/repository-structure.md) for how definitions, industry guidance, and application decisions fit together.
+See [what lives where](docs/industry-model-architecture.md#what-lives-where) for how definitions, industry guidance, and application decisions fit together.
 
 ## Browsing in the MDE Workbench
 
-Open this folder as a workspace in the MDE Workbench. Its navigator has three tabs: **Catalog** (domains, business functions, and the industry and modeling patterns), **Model** (every subject by name, with its entities and requirements) and **Reference** (docs, sources, tools). The home page and the Industry patterns, Modeling patterns, The model and Docs folders open custom views that list their pages with a line on each; the Types, Tags and Graph pages group every page by its type.
+Open this folder as a workspace in the MDE Workbench. Its navigator has three tabs: **Catalog** (the industry and modeling patterns, and the business functions), **Model** (every subject by name, with its entities and requirements) and **Reference** (docs, sources, tools). The home page and the Industry patterns, Modeling patterns, The model and Docs folders open custom views that list their pages with a line on each; the Types, Tags and Graph pages group every page by its type.
 
 - [navigation.yaml](navigation.yaml): the navigator.
 - [workbench.json](workbench.json): which folder opens which custom view, the home page, and who may use it from another machine: anyone may read, signed in or not; changing settings or adding notes needs an admin or someone the Access settings name.
@@ -63,7 +61,7 @@ Validation checks canonical ownership, specialization, bindings, aliases, relati
 
 ## Industry patterns
 
-Start with the [Catalog](catalog.md). Each pattern provides business context, complexity variants, canonical selections with a line on how the industry uses each concept, modeling questions with a default answer, guidance, pitfalls, and what applications typically add. Definitions, relationships, lifecycles, operations, and integrity rules live in the linked model pages; each industry also has a first slice of use cases, from demand to money, listed in [Pattern anatomy](pattern-anatomy.md#current-coverage).
+Start with the [Catalog](catalog.md). Each pattern gives the business's capabilities and, for each, its entities with their level, relationships, lifecycles, rules, events, use cases, and questions with a default answer. Full definitions, attributes and operations live in the linked model pages. What a page contains, and each industry's first slice of use cases, is in [Pattern anatomy](pattern-anatomy.md).
 
 - [Cross-industry concepts](industry-patterns/cross-industry.md)
 - [Manufacturing](industry-patterns/manufacturing.md)
@@ -84,7 +82,7 @@ These patterns extend the catalog beyond the original book-derived industry subj
 - [Equipment Service and Field Service](industry-patterns/equipment-service.md)
 - [Wholesale and Distribution](industry-patterns/wholesale-distribution.md)
 
-### Complexity variants
+### Levels
 
 - **Simple**: the minimum concepts a focused application or a prototype needs.
 - **Standard**: normal operational coverage and controls.
@@ -121,10 +119,10 @@ The [importer and analyzer](tools/reference-model-analyzer/README.md) imports au
 
 An MDE agent eliciting requirements:
 
-1. Picks the business's [domains](domains/README.md) and selects the [business functions](business-functions/functions.md) to investigate; then reads the industry pattern or patterns the domains link to (all are in the [Catalog](catalog.md)), and any modeling patterns the requirements signal.
-2. Chooses the variant the goal needs.
-3. Follows canonical bindings, reuses shared concepts, and resolves overlaps and specialization before choosing the application vocabulary. Takes only what the business confirms (concepts, relationships, lifecycles, baseline rules, roles), named in the business's own words. A pattern informs the meaning, never the vocabulary.
-4. Turns unanswered modeling questions into open Questions with the pattern's suggested defaults, and checks the model against the anti-patterns.
-5. Records in the Domain's `## Industry patterns` section the domains and functions selected, which patterns and variants were used, what was taken, and what was left out.
+1. Finds the kind of business in the [Catalog](catalog.md) and reads its pattern, and any modeling patterns the requirements signal.
+2. Chooses the level the request needs.
+3. Takes the capabilities and entities the business needs at that level, named in the business's own words. A pattern informs the meaning, never the vocabulary. It opens a canonical concept only for attribute-level detail.
+4. Turns unanswered questions into open Questions with the pattern's defaults, and checks the model against the anti-patterns.
+5. Records in the Domain's `## Industry patterns` section which patterns and levels were used, what was taken, and what was left out.
 
 The resulting specifications remain application-specific and traceable.

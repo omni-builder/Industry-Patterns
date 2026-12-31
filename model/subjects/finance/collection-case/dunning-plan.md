@@ -21,7 +21,7 @@ Logical attributes: Dunning Plan Identifier; Name; Version; Segment or Credit Cl
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#dunning-plan) | Dunning Plan |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#collections) | Dunning Plan |
 
 ## Relationships
 

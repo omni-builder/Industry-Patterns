@@ -17,7 +17,7 @@ Logical attributes: Order Payment Identifier; Payment Method; Tender Type; Seque
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#order-payment) | Order Payment |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#payments) | Order Payment |
 
 ## Relationships
 

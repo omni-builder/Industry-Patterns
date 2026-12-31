@@ -17,7 +17,7 @@ Logical attributes: Result Identifier; Result Type; Qualified Characteristics; F
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#qualification-result) | Qualification Result |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-qualification) | Qualification Result |
 
 ## Relationships
 

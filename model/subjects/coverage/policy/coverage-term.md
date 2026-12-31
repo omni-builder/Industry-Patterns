@@ -17,7 +17,7 @@ Logical attributes: Coverage Term Identifier; Term Type; Applies Per (occurrence
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#coverage-term) | Coverage Term |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#policy-issuance-and-servicing) | Coverage Term |
 
 ## Relationships
 

@@ -17,7 +17,7 @@ Logical attributes: Relationship Identifier; Relationship Type; Status; Effectiv
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#account-relationship) | Account Relationship |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#agreements-and-accounts) | Account Relationship |
 
 ## Relationships
 

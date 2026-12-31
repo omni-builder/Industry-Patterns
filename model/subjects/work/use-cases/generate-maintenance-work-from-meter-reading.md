@@ -13,7 +13,7 @@ Preventive and regulated maintenance is done inside its tolerance window, trigge
 
 ## Actors
 
-Service coordinator or planner ([Service Coordinator](../../../../industry-patterns/behavior/equipment-service.md#actors-and-roles)) (primary); Technician or Customer Contact (reports readings); connected equipment (sends readings); service manager (reviews held readings).
+Service coordinator or planner ([Service Coordinator](../../../../industry-patterns/equipment-service.md#roles)) (primary); Technician or Customer Contact (reports readings); connected equipment (sends readings); service manager (reviews held readings).
 
 ## Trigger
 

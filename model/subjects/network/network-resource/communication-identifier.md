@@ -19,7 +19,7 @@ Examples include telephone number (MSISDN, geographic or non-geographic number),
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#communication-identifier) | Communication Identifier |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#numbers-sims-and-porting) | Communication Identifier |
 | TM Forum SID | LogicalResource (TelephoneNumber, IPAddress) |
 
 ## Relationships

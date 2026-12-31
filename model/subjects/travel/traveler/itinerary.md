@@ -17,7 +17,7 @@ Logical attributes: Itinerary Identifier; Itinerary Name; Itinerary Status; Star
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#itinerary) | Itinerary |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#itinerary-and-booking) | Itinerary |
 
 ## Relationships
 

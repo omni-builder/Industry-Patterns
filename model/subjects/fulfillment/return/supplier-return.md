@@ -25,7 +25,7 @@ Logical attributes: Supplier Return Identifier; Return Number; Supplier Account;
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#supplier-return) | Supplier Return |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#returns) | Supplier Return |
 
 ## Relationships
 

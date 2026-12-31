@@ -19,7 +19,7 @@ A connection is protected when both Segments are on one Ticket (or one Booking w
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#connection) | Connection |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#itinerary-and-booking) | Connection |
 | IATA airline practice | Minimum Connecting Time (MCT) |
 
 ## Relationships

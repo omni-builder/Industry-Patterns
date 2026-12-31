@@ -17,7 +17,7 @@ Logical attributes: Work Operation Identifier; Manufacturing Order; Sequence; Op
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#work-order-operation) | Work Order Operation |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#manufacturing-orders) | Work Order Operation |
 
 ## Relationships
 

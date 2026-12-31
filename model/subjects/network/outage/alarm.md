@@ -17,7 +17,7 @@ Logical attributes: Alarm Identifier; Alarm Type; Perceived Severity; Alarm Stat
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#alarm) | Alarm |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-assurance) | Alarm |
 | TM Forum Open API TMF642 / ITU-T X.733 | Alarm |
 
 ## Relationships

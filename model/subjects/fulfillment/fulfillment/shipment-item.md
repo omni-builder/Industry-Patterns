@@ -17,7 +17,7 @@ Logical attributes: Shipment Item Identifier; Quantity Shipped; Package referenc
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#shipment-item) | Shipment Item |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#fulfillment-and-delivery) | Shipment Item |
 
 ## Relationships
 

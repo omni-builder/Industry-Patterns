@@ -13,7 +13,7 @@ The order reaches the shop floor with everything it needs: the effective BOM and
 
 ## Actors
 
-Production planner or scheduler ([Planner](../../../../industry-patterns/behavior/manufacturing.md#roles)) (primary); production supervisor; materials handler (stages material).
+Production planner or scheduler ([Planner](../../../../industry-patterns/manufacturing.md#roles)) (primary); production supervisor; materials handler (stages material).
 
 ## Trigger
 

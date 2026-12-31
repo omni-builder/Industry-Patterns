@@ -31,14 +31,14 @@ Logical attributes: Charge Identifier; Charge Type; Charge Date; Amount; Currenc
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#charge) | Charge |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#charge-event) | Charge Event |
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#fee) | Fee |
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#charge) | Charge |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#therapy-charge) | Therapy Charge |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#detailed-logical-model) | Billing Event |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#rated-usage) | Rated Usage |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#charge) | Charge |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-charge-standard) | Service Charge (Standard) |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#billing-and-payment) | Charge Event |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#fees-and-interest) | Fee |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#charges-patient-billing-and-payments) | Charge |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#claims-and-remittance) | Therapy Charge |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#billing-and-collection) | Billing Event |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#usage-and-rating) | Rated Usage |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#billing-and-payments) | Charge |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#billing) | Service Charge (Standard) |
 
 ## Relationships
 

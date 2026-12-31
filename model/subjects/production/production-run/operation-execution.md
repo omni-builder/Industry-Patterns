@@ -17,7 +17,7 @@ Logical attributes: Execution Identifier; Work Operation; Production Run; Status
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#operation-execution) | Operation Execution |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#production-execution) | Operation Execution |
 
 ## Relationships
 

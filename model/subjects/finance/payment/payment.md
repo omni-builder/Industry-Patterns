@@ -28,14 +28,14 @@ Logical attributes: Payment Identifier; Payment Date; Payment Amount; Currency; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#payment) | Payment |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#billing-and-payments) | Payment |
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#payment) | Payment |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#payment) | Payment |
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#payment) | Payment |
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#payment) | Payment |
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#payment) | Payment |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#payment) | Payment |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#detailed-logical-model) | Payment |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#billing-and-payment) | Payment |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#payments) | Payment |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#charges-patient-billing-and-payments) | Payment |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#billing-and-commission) | Payment |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#patient-billing-and-payment) | Payment |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#billing-and-collection) | Payment |
 | [industry-patterns/travel.md](../../../../industry-patterns/travel.md#payment) | Payment |
 
 ## Relationships

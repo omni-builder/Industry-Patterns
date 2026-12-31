@@ -23,7 +23,7 @@ Logical attributes: Commitment Identifier; Commitment Type; Commitment Status; D
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#minimum-term-commitment) | Minimum Term Commitment |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#customers-accounts-and-subscriptions) | Minimum Term Commitment |
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#commitment) | Commitment |
 
 ## Relationships

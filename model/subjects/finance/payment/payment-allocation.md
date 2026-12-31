@@ -28,9 +28,9 @@ Rule: keep Payment separate from its allocation so one payment may settle severa
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#payment-allocation) | Payment Allocation |
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#payment-allocation) | Payment Allocation |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#payment-allocation) | Payment Allocation |
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#loan-payment-application) | Loan Payment Application |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#payments) | Payment Allocation |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#payment) | Payment Allocation |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#lending) | Loan Payment Application |
 
 ## Relationships
 

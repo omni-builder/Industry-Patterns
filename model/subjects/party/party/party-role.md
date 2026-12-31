@@ -38,19 +38,19 @@ Rule: a Party is not permanently equated with one role. The same Party may perfo
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#party-role) | Party Role |
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#account-party) | Account Party |
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#payment-party) | Payment Party |
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#appointment-participant) | Appointment Participant |
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#care-team-member) | Care Team Member |
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#claim-party) | Claim Party |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#booking-party) | Booking Party |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#travel-arranger) | Travel Arranger |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#supplier) | Supplier |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#agency) | Agency |
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#insurer) | Insurer |
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#producer) | Producer |
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#applicant) | Applicant |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#client-contact) | Client Contact |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#agreements-and-accounts) | Account Party |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#payments-clearing-and-settlement) | Payment Party |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#scheduling-and-access) | Appointment Participant |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#care-coordination) | Care Team Member |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#claim-intake) | Claim Party |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#itinerary-and-booking) | Booking Party |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#travelers-and-customers) | Travel Arranger |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#services-schedules-and-availability) | Supplier |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#distribution-and-settlement) | Agency |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#customers-and-parties) | Insurer |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#customers-and-parties) | Producer |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#customers-and-parties) | Applicant |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#clients-and-engagements) | Client Contact |
 
 ## Relationships
 

@@ -23,7 +23,7 @@ The receivable is the accounting view of what an issued [Invoice](../../finance/
 
 | Source | Term |
 |---|---|
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#receivable) | Receivable |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#billing-and-collection) | Receivable |
 
 ## Relationships
 

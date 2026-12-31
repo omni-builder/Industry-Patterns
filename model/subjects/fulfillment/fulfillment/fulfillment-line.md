@@ -17,7 +17,7 @@ Logical attributes: Fulfillment Line Identifier; Quantity Assigned; Quantity Pic
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#fulfillment-line) | Fulfillment Line |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#fulfillment-and-delivery) | Fulfillment Line |
 
 ## Relationships
 

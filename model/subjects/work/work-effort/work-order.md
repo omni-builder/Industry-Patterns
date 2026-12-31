@@ -28,10 +28,10 @@ Logical attributes: Work Order Identifier; Work Order Number; Work Order Type; W
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#job-order) | Job Order |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#maintenance-work-order) | Maintenance Work Order |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#maintenance-work-order) | Maintenance Work Order |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#field-work-order) | Field Work Order |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#job-planning-and-compliance) | Job Order |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#return-and-maintenance) | Maintenance Work Order |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#maintenance) | Maintenance Work Order |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#fulfillment-and-activation) | Field Work Order |
 
 ## Relationships
 

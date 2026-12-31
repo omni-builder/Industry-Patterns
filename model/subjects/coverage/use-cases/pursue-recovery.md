@@ -72,4 +72,4 @@ Follows [Issue Claim Payment](issue-claim-payment.md).
 
 ## Role definitions
 
-- [Recovery Specialist, Claim Adjuster](../../../../industry-patterns/behavior/insurance.md#insurance-roles)
+- [Recovery Specialist, Claim Adjuster](../../../../industry-patterns/insurance.md#roles)

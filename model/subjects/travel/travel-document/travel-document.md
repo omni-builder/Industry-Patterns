@@ -19,7 +19,7 @@ Kinds with their own rules: [Ticket](ticket.md) with its [Ticket Coupons](ticket
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#travel-document) | Travel Document |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#ticketing-and-travel-documents) | Travel Document |
 
 ## Relationships
 

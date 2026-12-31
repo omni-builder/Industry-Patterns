@@ -19,7 +19,7 @@ The conditions are [Fare Rules](../../product/offering/offering-condition.md); a
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#fare-component) | Fare Component |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#shopping-offers-and-pricing) | Fare Component |
 | IATA fare construction | Fare Component; Fare Basis; Fare Calculation |
 
 ## Relationships

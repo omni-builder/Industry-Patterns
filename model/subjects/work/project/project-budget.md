@@ -23,7 +23,7 @@ Derived measures, recalculated as actuals arrive: Actual to Date; Estimate to Co
 
 | Source | Term |
 |---|---|
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#project-budget) | Project Budget |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#budget-and-progress-control) | Project Budget |
 
 ## Relationships
 

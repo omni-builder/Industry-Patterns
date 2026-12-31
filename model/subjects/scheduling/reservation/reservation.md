@@ -28,11 +28,11 @@ Logical attributes: Reservation Identifier; Reservation Status; Reserved Resourc
 | Source | Term |
 |---|---|
 | [modeling-patterns/service-scheduling.md](../../../../modeling-patterns/service-scheduling.md#reservation) | Reservation |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#reservation) | Reservation |
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#inventory-reservation) | Inventory Reservation |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#material-reservation) | Material Reservation |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#resource-reservation) | Resource Reservation |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#reservation) | Reservation |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#reservation-crew-and-dispatch) | Reservation |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#inventory-and-availability) | Inventory Reservation |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#inventory-and-material-control) | Material Reservation |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#fulfillment-and-activation) | Resource Reservation |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#itinerary-and-booking) | Reservation |
 
 ## Relationships
 

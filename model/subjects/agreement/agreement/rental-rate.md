@@ -25,7 +25,7 @@ Charge types commonly include time rental, operator labor, travel, mobilization,
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#rental-rate) | Rental Rate |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#quotes-and-rental-agreements) | Rental Rate |
 
 ## Relationships
 

@@ -25,8 +25,8 @@ Logical attributes: Worker Identifier; Person; Worker Type; Worker Status; Home 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#technician) | Technician |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#professional) | Professional |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#technicians-and-skills) | Technician |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#staffing) | Professional |
 
 ## Relationships
 

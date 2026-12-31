@@ -25,13 +25,13 @@ A Party, in the customer role, that buys, receives, or is entitled to the provid
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#customer) | Customer |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#customer) | Customer |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#customer) | Customer |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#customer) | Customer |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#detailed-logical-model) | Client |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#customer) | Customer |
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#customer) | Customer |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#customers-and-shopping) | Customer |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#customers-accounts-and-subscriptions) | Customer |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#customers-and-job-sites) | Customer |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#customers-and-installed-equipment) | Customer |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#clients-and-engagements) | Client |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#travelers-and-customers) | Customer |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#customers-and-parties) | Customer |
 
 ## Relationships
 

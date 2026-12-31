@@ -21,7 +21,7 @@ Logical attributes: Unit Identifier; Unit Code; Unit Name; Dimension; Whole Numb
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#unit-of-measure) | Unit of Measure |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#products-units-and-prices) | Unit of Measure |
 
 ## Relationships
 

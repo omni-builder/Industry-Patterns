@@ -17,7 +17,7 @@ Logical attributes: Action Identifier; Action Type (corrective, preventive); Sou
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#corrective-action) | Corrective Action |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#quality-and-traceability) | Corrective Action |
 
 ## Relationships
 

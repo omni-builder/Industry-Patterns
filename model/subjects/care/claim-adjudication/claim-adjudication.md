@@ -26,8 +26,8 @@ Logical attributes: Adjudication Identifier; Health Care Claim; Payer; Payer Cla
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#adjudication) | Adjudication |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#adjudication) | Adjudication |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#remittance-denials-and-appeals) | Adjudication |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#claims-and-remittance) | Adjudication |
 | X12 835 (standard) | Claim Payment Information; Service Payment Information |
 | HL7 FHIR (standard) | ExplanationOfBenefit; ClaimResponse |
 

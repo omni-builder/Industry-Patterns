@@ -13,7 +13,7 @@ A design or process change reaches production in a controlled way: new revisions
 
 ## Actors
 
-Engineering change coordinator ([Engineer](../../../../industry-patterns/behavior/manufacturing.md#roles)) (primary); change control board (design engineering, manufacturing engineering, quality, and for cost-relevant changes purchasing and finance); planner (for effectivity and dispositions).
+Engineering change coordinator ([Engineer](../../../../industry-patterns/manufacturing.md#roles)) (primary); change control board (design engineering, manufacturing engineering, quality, and for cost-relevant changes purchasing and finance); planner (for effectivity and dispositions).
 
 ## Trigger
 

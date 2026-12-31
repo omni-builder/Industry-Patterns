@@ -24,8 +24,8 @@ Logical attributes: Material Requirement Identifier; Order; Part or Part Revisio
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#material-requirement) | Material Requirement |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#parts-requirement-standard) | Parts Requirement (Standard) |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#manufacturing-orders) | Material Requirement |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#parts) | Parts Requirement (Standard) |
 
 ## Relationships
 

@@ -17,7 +17,7 @@ Logical attributes: Statement Identifier; Statement Type; Statement Cycle; Perio
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#statement) | Statement |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#statements-servicing-and-disputes) | Statement |
 
 ## Relationships
 

@@ -17,7 +17,7 @@ Logical attributes: Assignment Identifier; Service; Resource; Assignment Type; E
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-resource-assignment) | Service-Resource Assignment |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-and-network-inventory) | Service-Resource Assignment |
 
 ## Relationships
 

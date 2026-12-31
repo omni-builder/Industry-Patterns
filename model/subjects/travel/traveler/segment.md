@@ -19,7 +19,7 @@ Under a codeshare the marketing carrier sells the Segment under its flight numbe
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#segment) | Segment |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#itinerary-and-booking) | Segment |
 | IATA reservations practice | Flight Segment; Reservation Booking Designator (booking class); Segment Status Code |
 
 ## Relationships

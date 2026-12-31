@@ -21,7 +21,7 @@ Logical attributes: Component Identifier; Component Type; Serial or Fleet Number
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#equipment-component) | Equipment Component |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#fleet-and-configurations) | Equipment Component |
 
 ## Relationships
 

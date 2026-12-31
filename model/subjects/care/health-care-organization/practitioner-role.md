@@ -19,7 +19,7 @@ Logical attributes: Practitioner Role Identifier; Role Type; Specialty; Organiza
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#practitioner-role) | Practitioner Role |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#providers-facilities-and-services) | Practitioner Role |
 
 ## Relationships
 

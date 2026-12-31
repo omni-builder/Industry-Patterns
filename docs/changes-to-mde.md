@@ -370,7 +370,7 @@ Standard / Enterprise
   Work Order Consumption
 ```
 
-Strategy selects the amount of detail appropriate to the application.
+The application's requirements decide the amount of detail.
 
 This keeps the model simple:
 
@@ -397,7 +397,7 @@ Patterns may identify:
 - Rules;
 - Interfaces.
 
-Strategy can recognize and apply patterns without requiring Pattern to become another application modeling layer.
+An agent can recognize and apply patterns without requiring Pattern to become another application modeling layer.
 
 ## 13. Use SID and BIAN as reference models, not source models
 

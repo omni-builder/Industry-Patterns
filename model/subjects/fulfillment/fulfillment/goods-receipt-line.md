@@ -17,7 +17,7 @@ Logical attributes: Line Identifier; Purchase Order Line; Product; Quantity Arri
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#goods-receipt-line) | Goods Receipt Line |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#goods-receiving) | Goods Receipt Line |
 
 ## Relationships
 

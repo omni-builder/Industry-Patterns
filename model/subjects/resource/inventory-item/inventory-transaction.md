@@ -25,10 +25,10 @@ Logical attributes: Transaction Identifier; Transaction Type; Status; Transactio
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#inventory-transaction) | Inventory Transaction |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#material-issue) | Material Issue |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#parts-used-standard) | Parts Used (Standard) |
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#stock-movement) | Stock Movement |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#inventory-and-material-control) | Inventory Transaction |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#inventory-and-material-control) | Material Issue |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#parts) | Parts Used (Standard) |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#warehouses-and-stock) | Stock Movement |
 
 ## Relationships
 

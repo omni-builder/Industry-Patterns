@@ -13,7 +13,7 @@ Every reported problem becomes a work order on the right machine at the right si
 
 ## Actors
 
-Service coordinator ([Service Coordinator](../../../../industry-patterns/behavior/equipment-service.md#actors-and-roles)) (primary); Customer Contact (reports); service manager (approves goodwill).
+Service coordinator ([Service Coordinator](../../../../industry-patterns/equipment-service.md#roles)) (primary); Customer Contact (reports); service manager (approves goodwill).
 
 ## Trigger
 

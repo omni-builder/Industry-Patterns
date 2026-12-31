@@ -23,7 +23,7 @@ The Ticket Status is derived from its coupons: Open while any coupon is open, Us
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#ticket) | Ticket |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#ticketing-and-travel-documents) | Ticket |
 | IATA ticketing | Electronic Ticket; Conjunction Ticket; Validating Carrier; Fare Calculation |
 
 ## Relationships

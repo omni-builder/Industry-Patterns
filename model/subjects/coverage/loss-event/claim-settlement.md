@@ -21,7 +21,7 @@ A global settlement of several exposures allocates its amount to each exposure, 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#settlement) | Settlement |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#reserves-settlement-and-payment) | Settlement |
 
 ## Relationships
 

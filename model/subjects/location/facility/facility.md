@@ -21,17 +21,17 @@ Logical attributes: Facility Identifier; Facility Name; Facility Type; Facility 
 - **Warehouse** (Wholesale and Distribution): a stock-holding site of a legal entity (central warehouse, branch, in-transit location for goods between sites, rejected-goods location), whose storage locations are its [Spaces](space.md); stock is held, reserved, valued, and replenished per warehouse. Attributes: Warehouse Identifier; Warehouse Name; Warehouse Type (stock, in transit, rejected, consignment); Legal Entity; Address; Inventory Ledger Account; Status.
 - **Facility** (Health Care): A physical or virtual environment operated for care delivery by a Health Care Organization. It contains Locations and hosts Appointments, Encounters, and Service Deliveries.
 - **Manufacturing Facility** (Manufacturing): A plant, factory, workshop, laboratory, or contract-manufacturing location. Attributes: Facility Identifier; Facility Name; Facility Type; Status; Time Zone; Address; Operating Calendar.
-- **Clinic Location** (Physical Therapy): A site where the clinic treats Patients (gym, treatment rooms, aquatic pool), with its own address, place-of-service code and, for Medicare, its own enrolled practice location; the claim reports the location where the service was furnished. See [Clinic Location](../../../../industry-patterns/physical-therapy-clinic.md#clinic-location).
+- **Clinic Location** (Physical Therapy): A site where the clinic treats Patients (gym, treatment rooms, aquatic pool), with its own address, place-of-service code and, for Medicare, its own enrolled practice location; the claim reports the location where the service was furnished. See [Clinic Location](../../../../industry-patterns/physical-therapy-clinic.md#patients-providers-and-clinic).
 
 ## Source terminology
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#fulfillment-location) | Fulfillment Location |
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#facility) | Facility |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#manufacturing-facility) | Manufacturing Facility |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#clinic-location) | Clinic Location |
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#warehouse) | Warehouse |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#inventory-and-availability) | Fulfillment Location |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#providers-facilities-and-services) | Facility |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#plants-and-production-resources) | Manufacturing Facility |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#patients-providers-and-clinic) | Clinic Location |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#warehouses-and-stock) | Warehouse |
 
 ## Relationships
 

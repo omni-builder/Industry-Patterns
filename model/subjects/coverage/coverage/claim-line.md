@@ -22,8 +22,8 @@ Logical attributes: Claim Line Identifier; Line Number; Line Control Number; Ser
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#claim-line) | Claim Line |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#claim-line) | Claim Line |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#claims) | Claim Line |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#claims-and-remittance) | Claim Line |
 | X12 837 (standard) | Service Line |
 
 ## Relationships

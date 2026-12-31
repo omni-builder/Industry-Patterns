@@ -23,8 +23,8 @@ Logical attributes: Episode Identifier; Episode Type; Episode Status; Patient; C
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#episode-of-care) | Episode of Care |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#therapy-episode) | Therapy Episode |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#care-coordination) | Episode of Care |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#referral-intake-and-episode) | Therapy Episode |
 | HL7 FHIR (standard) | EpisodeOfCare |
 
 ## Relationships

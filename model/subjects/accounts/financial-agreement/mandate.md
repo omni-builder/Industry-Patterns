@@ -21,7 +21,7 @@ Logical attributes: Mandate Identifier; Mandate Type (signing authority, direct 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#mandate) | Mandate |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#agreements-and-accounts) | Mandate |
 | [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Servicing Mandate; Direct Debit Mandate |
 
 ## Relationships

@@ -19,7 +19,7 @@ The planning strategy decides which demand drives supply. Make-to-stock replenis
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#planning-parameters) | Planning Parameters |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#planning) | Planning Parameters |
 
 ## Relationships
 

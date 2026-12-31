@@ -25,8 +25,8 @@ Logical attributes: Claim Identifier; Patient Control Number; Payer Claim Contro
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#claim) | Claim |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#claim) | Claim |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#claims) | Claim |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#claims-and-remittance) | Claim |
 | X12 837P / 837I (standard) | Health Care Claim: Professional / Institutional |
 | HL7 FHIR (standard) | Claim |
 

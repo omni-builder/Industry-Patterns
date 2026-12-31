@@ -13,7 +13,7 @@ Nonconforming material never reaches a customer or the line by accident: every a
 
 ## Actors
 
-Quality engineer ([Quality Engineer](../../../../industry-patterns/behavior/manufacturing.md#roles)) (primary); inspector or operator (reports); material review board (quality and design engineering, and the customer where the contract requires); supplier quality (for purchased material).
+Quality engineer ([Quality Engineer](../../../../industry-patterns/manufacturing.md#roles)) (primary); inspector or operator (reports); material review board (quality and design engineering, and the customer where the contract requires); supplier quality (for purchased material).
 
 ## Trigger
 

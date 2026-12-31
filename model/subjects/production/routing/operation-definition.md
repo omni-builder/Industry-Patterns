@@ -17,7 +17,7 @@ Logical attributes: Operation Identifier; Routing; Sequence; Operation Code; Des
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#operation-definition) | Operation Definition |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#process-engineering) | Operation Definition |
 
 ## Relationships
 

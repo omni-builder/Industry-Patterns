@@ -19,7 +19,7 @@ Logical attributes: Product Identifier; Product Name; Product Type; Product Stat
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#financial-product) | Financial Product |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#institution-products-and-pricing) | Financial Product |
 
 ## Relationships
 

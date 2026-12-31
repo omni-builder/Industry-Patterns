@@ -23,7 +23,7 @@ Logical attributes: Patient Identifier (medical record number per organization);
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#patient) | Patient |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#patients-and-identity) | Patient |
 | HL7 FHIR (standard) | Patient |
 
 ## Relationships

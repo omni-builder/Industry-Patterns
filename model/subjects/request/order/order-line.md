@@ -26,8 +26,8 @@ Logical attributes: Order Line Identifier; Line Number; Offering; Quantity Order
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#order-line) | Order Line |
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#order-line) | Order Line |
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#sales-order-line) | Sales Order Line |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#checkout-and-orders) | Order Line |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#quotes-and-sales-orders) | Sales Order Line |
 
 ## Relationships
 

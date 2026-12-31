@@ -17,7 +17,7 @@ Logical attributes: Endorsement Identifier; Endorsement Number (sequence on the 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#endorsement) | Endorsement |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#policy-issuance-and-servicing) | Endorsement |
 
 ## Relationships
 

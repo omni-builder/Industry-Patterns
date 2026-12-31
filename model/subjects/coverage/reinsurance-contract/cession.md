@@ -17,7 +17,7 @@ Logical attributes: Cession Identifier; Cession Type; Ceded Percentage; Ceded Pr
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#cession) | Cession |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#reinsurance) | Cession |
 
 ## Relationships
 

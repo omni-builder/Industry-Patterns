@@ -17,7 +17,7 @@ Logical attributes: Package Identifier; Package Type; Weight; Dimensions; Tracki
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#package) | Package |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#fulfillment-and-delivery) | Package |
 
 ## Relationships
 

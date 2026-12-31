@@ -19,7 +19,7 @@ For an amortizing loan this is the **amortization schedule**: each installment's
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#repayment-schedule) | Repayment Schedule |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#lending) | Repayment Schedule |
 
 ## Relationships
 

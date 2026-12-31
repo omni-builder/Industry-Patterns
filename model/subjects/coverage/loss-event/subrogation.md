@@ -19,7 +19,7 @@ Logical attributes: Liable Party; Liable Party's Insurer and Claim Number; Liabi
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#subrogation) | Subrogation |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#recovery) | Subrogation |
 
 ## Relationships
 

@@ -72,4 +72,4 @@ Follows [Approve Settlement](approve-settlement.md); uses [Change Reserve](chang
 
 ## Role definitions
 
-- [Claim Adjuster, Claims Supervisor, Claimant, Service Provider](../../../../industry-patterns/behavior/insurance.md#insurance-roles)
+- [Claim Adjuster, Claims Supervisor, Claimant, Service Provider](../../../../industry-patterns/insurance.md#roles)

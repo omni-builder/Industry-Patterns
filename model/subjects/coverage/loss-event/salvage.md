@@ -19,7 +19,7 @@ Logical attributes: Insured Object; Total Loss Date; Title Received Date; Title 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#salvage) | Salvage |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#recovery) | Salvage |
 
 ## Relationships
 

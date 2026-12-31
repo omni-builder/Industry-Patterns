@@ -17,7 +17,7 @@ Logical attributes: Posting Batch Identifier; Batch Type; Batch Status; Source; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#posting-batch) | Posting Batch |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#ledger-and-accounting) | Posting Batch |
 
 ## Relationships
 

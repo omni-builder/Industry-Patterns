@@ -24,8 +24,8 @@ Logical attributes: Audit Event Identifier; Event Type; Occurred At; Actor; Acti
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#audit-event) | Audit Event |
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#disclosure) | Disclosure |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#consent-privacy-and-audit) | Audit Event |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#consent-privacy-and-audit) | Disclosure |
 
 ## Relationships
 

@@ -19,7 +19,7 @@ Logical attributes: Medication Order Identifier; Medication Code; Order Status; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#medication-order) | Medication Order |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#orders-and-care-planning) | Medication Order |
 
 ## Relationships
 

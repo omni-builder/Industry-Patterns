@@ -17,7 +17,7 @@ Logical attributes: Result Identifier; Inspection; Characteristic; Sample Unit o
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#inspection-result) | Inspection Result |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#quality-and-traceability) | Inspection Result |
 
 ## Relationships
 

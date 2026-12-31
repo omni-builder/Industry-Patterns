@@ -17,7 +17,7 @@ Logical attributes: Form Identifier; Form Number; Edition Date; Form Title; Form
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#policy-form) | Policy Form |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#products-and-rating) | Policy Form |
 
 ## Relationships
 

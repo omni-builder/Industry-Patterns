@@ -1,148 +1,44 @@
 # Industry Pattern Catalog
 
-Start from what the business does: pick its [domains](domains/README.md), and select the [business functions](business-functions/functions.md) they suggest. A domain links to its industry patterns, listed below.
-
-## Canonical model
-
-This catalog is a discovery view of the [coherent industry model](model/README.md). Select patterns here, then follow their canonical bindings to [Subjects and their entities](model/subjects/index.md). Shared definitions are reused; industry specializations preserve distinct meaning. See the [integration review](model/integration-review.md) for unresolved relationship expressions.
-
-## Cross-Industry Modeling Patterns
-
-Industry patterns may compose reusable modeling patterns that cut across domains. The governing structure is documented in [Industry Model Architecture](docs/industry-model-architecture.md), including Subject → Entity organization, Capabilities, Modules, Interfaces, ownership, and internal-versus-external realization.
-
-External standards can be studied through the [Reference Model Importer and Analyzer](docs/reference-model-importer.md), which normalizes source models such as SID and BIAN for comparison without making their source artifacts part of the MDE canonical model.
-
-Of particular importance for service-oriented applications is [Recurring Service and Constraint-Based Scheduling](modeling-patterns/service-scheduling.md): repeated or on-demand demand is matched to constrained people, teams, rooms, locations, vehicles, equipment, and other resources using configurable time, capability, location, capacity, and policy rules. See the [Modeling Pattern Catalog](modeling-patterns/catalog.md) for the full set (Case, Assignment, Approval, SLA, Work Queue, and others).
-
-## Manufacturing
-
-**Business overview:** Manufacturers define products and components, control product structures and engineering changes, plan material and work, execute production, deploy finished products, and analyze quality, cost, capacity, inventory, and usage.
-
-Concepts: Product, Part, Component, Product Specification, Bill of Materials, Engineering Change, Inventory Configuration, Manufacturing Order, Work Effort, Process Plan, Production Run, Product Deployment, Product Usage, and manufacturing analytics.
-
-Reusable patterns: Product/Part, Bill of Materials, Engineering Change, Inventory Configuration, Manufacturing Order, Work Effort/Process Plan, Production Run, Product Deployment, and Manufacturing Star Schema.
-
-See the full [Manufacturing model pattern](industry-patterns/manufacturing.md).
-
-## Telecommunications
-
-**Business overview:** Telecommunications providers design products and services over network resources, determine availability, accept and fulfill service orders, deploy connections, measure usage, manage subscriptions, and bill customers for recurring and consumption-based services.
-
-Concepts: Telecommunications Product, Telecommunications Service, Network Component, Circuit, Network Connection, Service Order, Service Availability, Service Deployment, Service Usage, Subscription, Usage Billing, Invoice, Communication Identifier, and Contact Mechanism.
-
-Reusable patterns: Product/Service, Network Component, Circuit/Connection, Service Order, Deployment/Usage, Subscription, Usage Billing, and Contact Mechanism.
-
-See the full [Telecommunications model pattern](industry-patterns/telecommunications.md).
-
-## Health Care
-
-**Business overview:** Health-care organizations register patients, coordinate providers and facilities, schedule and deliver care, record clinical evidence, manage episodes and care plans, protect sensitive information, and convert authorized services into claims and payments.
-
-Concepts: Patient, Health Care Provider, Facility, Encounter, Medical Case, Health Care Service, Service Delivery, Case Role, Health Care Claim, patient-related information, status lifecycle, and privacy/access control.
-
-Reusable patterns: Patient/Provider Role, Encounter, Case Management, Health Care Claim, Service Delivery, Facility, Status Lifecycle, and Privacy/Access Control.
-
-See the full [Health Care model pattern](industry-patterns/health-care.md).
-
-## Insurance
-
-**Business overview:** Insurers and intermediaries define products, quote and underwrite risks, issue and maintain policies and coverages, collect premium, investigate losses, evaluate claims, establish reserves, settle obligations, and pursue recoveries or reinsurance.
-
-Concepts: Insurer, Insurance Product, Policy, Coverage, Policyholder, Policy Party, Insured Party, Insured Item, Claim, Claim Party, Claim Assessment, Settlement, and Payment.
-
-The principal distinctions are product versus policy, policy versus coverage, insured subject versus policy party, and claim versus settlement/payment.
-
-See the full [Insurance model pattern](industry-patterns/insurance.md).
-
-## Financial Services
-
-**Business overview:** Financial institutions onboard and verify customers, offer governed financial products, establish agreements and accounts, authorize instructions, record transactions and balanced postings, clear and settle payments, manage lending or investments, reconcile activity, and meet risk and regulatory obligations.
-
-Concepts: Financial Institution, Customer, Account, Financial Product, Financial Agreement, Account Role, Ownership, Transaction, Deposit, Withdrawal, Payment, Financial Instrument, Account Status, and Transaction Status.
-
-Reusable patterns: Party/Customer Role, Product/Offering, Customer Due Diligence, Financial Agreement, Account/Authority, Instruction/Authorization, Transaction/Ledger Entry, Payment/Clearing/Settlement, Reconciliation, and Dispute.
-
-See the full [Financial Services model pattern](industry-patterns/financial-services.md).
-
-## Professional Services
-
-**Business overview:** Professional-services firms develop client relationships, agree engagements, staff projects with qualified professionals, plan and perform work, record time and expenses, produce deliverables, obtain approvals, and invoice and collect for services rendered.
-
-Concepts: Client, Client Contact, Client Account, Engagement (with its Statement of Work), Change Order, Rate Card and Billing Rate, Billing Milestone, Project or Matter, Project Budget, Task, Deliverable, Professional, Skill, Staffing Request, Project Assignment, Time Entry, Timesheet, Expense, Approval, Billing Event, Write-down or Write-up, Invoice, Payment, Receivable, and revenue recognized from Performance Obligations.
-
-The principal distinctions are time and materials versus fixed fee, retainer and milestone billing; soft versus hard staffing; billable value versus billed value (realization); and billings versus recognized revenue.
-
-See [Professional Services](industry-patterns/professional-services.md).
-
-## Travel
-
-**Business overview:** Travel suppliers and distributors publish transport, lodging, activity, and package offerings; assemble itineraries; reserve capacity; create bookings; collect payment; issue tickets or vouchers; fulfill travel services; and manage changes, disruption, cancellation, and refund.
-
-Concepts: Traveler, Customer and Travel Arranger, Supplier, Agency, Travel Product and Service, Schedule, Availability and Inventory Allotment, Travel Offer and Offer Item, Fare and Fare Component, Fare Rule, Ancillary Service, Itinerary, Segment, Reservation, Booking (the PNR or order, with its record locator and ticketing time limit), Traveler Assignment, Payment, Ticket, Ticket Coupon, Electronic Miscellaneous Document, Voucher, Booking Change, Cancellation, Refund, Disruption, Reaccommodation, and Traveler Compensation.
-
-See the full [Travel model pattern](industry-patterns/travel.md).
-
-## E-Commerce
-
-**Business overview:** E-commerce businesses publish products and offers through catalogs, help customers discover and select items, convert carts into orders, authorize payment, coordinate inventory and fulfillment, ship goods, manage returns and refunds, and retain customer interaction history.
-
-Concepts: Customer, Product, Product Offering, Catalog, Shopping Cart, Sales Order, Order Item, Price, Promotion, Payment, Shipment, Fulfilment, Return, Refund, and Customer Interaction.
-
-This subject reuses Party, Product, Order, Payment, Shipment, and Status Lifecycle patterns.
-
-See the full [E-Commerce model pattern](industry-patterns/e-commerce.md).
-
-## Real-World Extensions and Legacy Conversion
-
-Now a modeling pattern, [Data Migration](modeling-patterns/data-migration.md): a migration project's concepts, not a business's. Identity, ownership, and data quality are in the [Information Governance](model/subjects/information/README.md) subject.
-
-**Business overview:** Organizations modernize existing systems by mapping legacy structures and terminology to canonical concepts, preserving identifiers and lineage, resolving incomplete or denormalized data, operating transitional integrations, and migrating capabilities incrementally without losing business meaning.
-
-Concerns: mapping legacy tables to canonical concepts, preserving external identifiers, supporting organization-specific terminology, handling incomplete or denormalized data, using classifications rather than proliferating entity types, progressive migration, and lineage between legacy data and MDE knowledge.
-
-See the full [Data Migration modeling pattern](modeling-patterns/data-migration.md).
-
-## Applied Industry Extensions
-
-The following patterns extend the catalog beyond the original book-derived industry subjects.
-
-### Physical Therapy Clinic
-
-**Business overview:** Physical therapy clinics receive referrals or direct-access patients, complete intake and coverage checks, evaluate functional limitations, establish measurable plans of care, schedule and deliver treatment, prescribe home exercises, track outcomes and authorization usage, bill services, and discharge or transition patients safely.
-
-Concepts: Patient Intake, Referral, Therapy Episode, Initial Evaluation, Clinical Finding, Outcome Measure, Plan of Care, Therapy Goal, Therapy Visit, Intervention Delivery, Home Exercise Program, Progress Evaluation, Authorization, Charge, Claim, Payment, and Discharge.
-
-Reusable patterns: Patient/Provider Role, Referral and Intake, Evaluation, Plan of Care and Goal, Recurring Service, Constraint-Based Scheduling, Appointment/Visit, Intervention Delivery, Exercise Prescription, Outcome Measurement, Authorization Utilization, Billing, and Discharge.
-
-See the full [Physical Therapy Clinic model pattern](industry-patterns/physical-therapy-clinic.md).
-
-### Industrial & Commercial Crane Rental Orchestration
-
-**Business overview:** Crane-rental providers assess lift and site requirements, select equipment and configurations, quote and contract work, approve lift plans, reserve qualified fleet and personnel, coordinate permits and transport, manage setup and inspections, execute and monitor lifts, return and maintain equipment, and bill from verified utilization and service events.
-
-Concepts: Lift Request, Job Site, Load Requirement, Site Survey, Crane Asset, Crane Configuration, Capacity Evidence, Quote, Rental Agreement, Job Order, Lift Plan, Reservation, Crew Assignment, Dispatch, Transport, Setup, Inspection, Lift Activity, Equipment Usage, Maintenance, Charge Event, Invoice, and Payment.
-
-Reusable patterns: Asset/Fleet, On-Demand Service Request, Recurring Maintenance/Inspection, Constraint-Based Scheduling, Lift Demand Assessment, Equipment Selection and Configuration, Quote/Agreement, Lift Planning, Qualification and Readiness, Reservation and Dispatch, Transport, Setup and Inspection, Lift Execution, Utilization and Maintenance, and Usage-Based Billing.
-
-See the full [Industrial & Commercial Crane Rental Orchestration model pattern](industry-patterns/crane-rental-orchestration.md).
-
-### Wholesale and Distribution
-
-**Business overview:** Distributors buy goods in bulk from suppliers, hold them in warehouses, and resell them on credit to business customers: they keep trade accounts with price lists, payment terms, and credit limits, accept orders within credit, reserve and ship stock, invoice deliveries, replenish from projected availability, place and approve purchase orders, receive and inspect goods, match supplier invoices to orders and receipts, value inventory, and keep stock and ledgers in agreement.
-
-Concepts: Distributor, Customer, Trade Account, Credit Limit, Supplier, Product, Unit of Measure, Unit Conversion, Price List, Pricing Rule, Quote, Sales Order, Inventory Reservation, Fulfillment Order, Shipment, Delivery, Customer Return, Purchase Requisition, Request for Quotation, Supplier Quote, Purchase Order, Goods Receipt, Supplier Return, Warehouse, Stock Item, Stock Movement, Inventory Cost Layer, Landed Cost, Replenishment Policy, Sales Invoice, Supplier Invoice, Invoice Match, Payment Terms, Payment Instalment, Payment, Receivable, Payable, and Journal Entry.
-
-Reusable patterns: Party/Account, Credit Control, Price List and Rule, Order (selling and buying), Reservation, Fulfillment, Goods Receipt, Three-Way Match, Inventory Valuation, Replenishment, Approval by Authority, and Perpetual Inventory Accounting.
-
-See the full [Wholesale and Distribution model pattern](industry-patterns/wholesale-distribution.md).
-
-### Equipment Service and Field Service
-
-**Business overview:** Equipment service organizations register customer equipment, receive on-demand service requests and generate planned maintenance and inspections, derive the skills the work requires, schedule and assign qualified technicians, perform the work in workshops or at customer sites, record labor and outcomes, keep an auditable service history, and may also sell or lease the equipment they service.
-
-Concepts: Customer, Contact, Equipment Category, Equipment Model, Equipment, Meter Reading, Service Type, Service Request, Maintenance Requirement, Service Plan, Technician, Skill, Technician Skill (certification), Skill Requirement, Technician Availability, Service Request Assignment, Work Effort, Service Visit, Time Entry, Service Outcome, Status History, Equipment Agreement (sale, lease), Agreement Role, and Agreement Term.
-
-Reusable patterns: Party/Contact, Asset Catalog vs. Instance, On-Demand Service Request, Recurring Maintenance/Inspection, Constraint-Based Scheduling (skills and certification), Assignment, Work Effort, Time Entry, Status Lifecycle and History, and Agreement.
-
-See the full [Equipment Service and Field Service model pattern](industry-patterns/equipment-service.md).
-
+The one entry point. Find the kind of business, open its page, and take the capabilities, entities, rules and questions from that page.
+
+An industry pattern describes one kind of business the way its requirements are written: **by capability, then by entity**. Each page is self-contained; the links into the [model](model/README.md) are for attribute-level detail.
+
+## How to use it
+
+1. **Find the kind of business** in the table below and open its page. If two apply, open both.
+2. **Choose the level:** Simple for a focused application or a first version, Standard for normal operation, Enterprise only when the business asks for its scale.
+3. **Take the capabilities** the business needs at that level, named in the business's own words.
+4. **Take each capability's entities** at that level, with their lifecycles and rules. Nothing comes in because the page has it.
+5. **Ask each capability's questions.** Each has a default the work can go on with.
+6. **Check the model** against the anti-patterns, and add what *Concepts applications typically add* names if the business needs it.
+7. **Record** the pattern and level used, what was taken, and what was left out.
+
+## Kinds of business
+
+| Kind of business | The business | Capabilities |
+|---|---|---|
+| [Equipment and Field Service](industry-patterns/equipment-service.md) | Installs, maintains, repairs, and inspects equipment its customers own or use | Customers and Installed Equipment; Service Intake; Technicians and Skills; Scheduling and Dispatch; Service Execution; Coverage and Service Levels; Planned Maintenance; Parts; Billing; Equipment Sales and Lease |
+| [Crane Rental](industry-patterns/crane-rental-orchestration.md) | Rents cranes with operators and crews, and plans and performs the lifts | Customers and Job Sites; Fleet and Configurations; Quotes and Rental Agreements; Reservation, Crew, and Dispatch; Delivery, Setup, and Release; On Rent and Off Rent; Return and Maintenance; Billing and Payment; Lift Requests and Assessment; Job Planning and Compliance; Lift Execution |
+| [Professional Services](industry-patterns/professional-services.md) | Sells its people's time under client engagements | Clients and Engagements; Rates and Billing Terms; Projects and Delivery; Staffing; Time and Expense; Billing and Collection; Budget and Progress Control; Change Orders; Revenue Recognition |
+| [Wholesale and Distribution](industry-patterns/wholesale-distribution.md) | Buys stock from suppliers and sells it on credit to business customers | Trade Accounts and Credit; Products, Units, and Prices; Quotes and Sales Orders; Warehouses and Stock; Picking, Shipping, and Delivery; Customer Invoicing and Payment; Suppliers and Purchase Orders; Goods Receiving; Supplier Invoices and Payables; Replenishment; Returns; Stock Valuation and Accounting |
+| [E-Commerce](industry-patterns/e-commerce.md) | Sells online to consumers, with carts, checkout, fulfillment, and returns | Catalog and Offers; Pricing and Promotions; Customers and Shopping; Checkout and Orders; Payments; Fulfillment and Delivery; Returns and Refunds; Inventory and Availability; Chargebacks; Customer Service; Digital Goods and Subscriptions; Settlement and Seller Payouts |
+| [Manufacturing](industry-patterns/manufacturing.md) | Designs products, plans and executes production, and controls quality and cost | Product Engineering; Process Engineering; Plants and Production Resources; Manufacturing Orders; Inventory and Material Control; Production Execution; Quality and Traceability; Engineering Change; Planning; Maintenance; Costing; Field Feedback |
+| [Health Care](industry-patterns/health-care.md) | Registers patients, delivers and documents care, and bills patients and payers | Patients and Identity; Providers, Facilities, and Services; Scheduling and Access; Encounters and Clinical Documentation; Charges, Patient Billing, and Payments; Care Coordination; Orders and Care Planning; Consent, Privacy, and Audit; Coverage, Eligibility, and Authorization; Claims; Remittance, Denials, and Appeals |
+| [Physical Therapy Clinic](industry-patterns/physical-therapy-clinic.md) | An outpatient therapy clinic: plans of care, visits, and their billing | Patients, Providers and Clinic; Scheduling and Attendance; Evaluation and Outcome Measures; Plan of Care and Goals; Treatment Visits; Home Exercise Program; Progress and Discharge; Patient Billing and Payment; Referral, Intake and Episode; Coverage and Authorization; Claims and Remittance; Records and Governance |
+| [Insurance](industry-patterns/insurance.md) | Quotes and underwrites risks, issues policies, and handles claims | Customers and Parties; Products and Rating; Quoting; Policy Issuance and Servicing; Premium; Claim Intake; Reserves, Settlement and Payment; Application and Underwriting; Billing and Commission; Claim Investigation and Coverage Decisions; Recovery; Reinsurance |
+| [Financial Services](industry-patterns/financial-services.md) | A financial institution: accounts, transactions, payments, lending | Institution, Products, and Pricing; Customer Onboarding and Due Diligence; Agreements and Accounts; Instructions and Transactions; Ledger and Accounting; Fees and Interest; Payments, Clearing, and Settlement; Reconciliation; Statements, Servicing, and Disputes; Lending; Investments and Custody; Financial Crime Monitoring and Reporting |
+| [Telecommunications](industry-patterns/telecommunications.md) | Sells services over a network: orders, activation, usage, billing | Product Catalog; Customers, Accounts, and Subscriptions; Ordering; Service and Network Inventory; Numbers, SIMs, and Porting; Usage and Rating; Billing and Payments; Service Qualification; Fulfillment and Activation; Service Assurance; Collections; Partners and Settlement |
+| [Travel](industry-patterns/travel.md) | Sells and fulfills travel: offers, bookings, tickets, changes, disruption | Travelers and Customers; Services, Schedules and Availability; Shopping, Offers and Pricing; Itinerary and Booking; Payment; Ticketing and Travel Documents; Check-in and Use; Changes, Cancellations and Refunds; Disruption and Reaccommodation; Corporate Travel; Distribution and Settlement |
+
+Capabilities are listed lowest level first: Simple, then Standard, then Enterprise.
+
+## When no pattern matches
+
+- **A sector listed in [Sectors without a pattern](business-functions/sectors.md)** (construction, education, membership associations, charities, religious and community organizations, government, property management): start from the functions it suggests.
+- **Any other business:** start from the [business functions](business-functions/functions.md) to find what it does.
+- In both cases take the shared concepts from [Cross-Industry Concepts](industry-patterns/cross-industry.md).
+
+## Structures that recur in any business
+
+[Modeling patterns](modeling-patterns/catalog.md) (case, assignment, approval, service level, work queue, recurring service, constraint-based scheduling, data migration, and others) are applied to concepts the pattern already gave. Use one when the requirements show its recognition signals.

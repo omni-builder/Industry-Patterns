@@ -23,8 +23,8 @@ Logical attributes: Condition Identifier; Condition Code (with code system and v
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#condition) | Condition |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#presenting-concern) | Presenting Concern |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#encounters-and-clinical-documentation) | Condition |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#evaluation-and-outcome-measures) | Presenting Concern |
 | HL7 FHIR (standard) | Condition |
 
 ## Relationships

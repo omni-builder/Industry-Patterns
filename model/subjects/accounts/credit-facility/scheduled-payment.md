@@ -17,7 +17,7 @@ Logical attributes: Scheduled Payment Identifier; Installment Number; Due Date; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#scheduled-payment) | Scheduled Payment |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#lending) | Scheduled Payment |
 
 ## Relationships
 

@@ -19,7 +19,7 @@ Logical attributes: Service Identifier; Service Code; Service Name; Service Type
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#health-care-service) | Health Care Service |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#providers-facilities-and-services) | Health Care Service |
 
 ## Relationships
 

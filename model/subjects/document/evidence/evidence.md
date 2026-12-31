@@ -22,17 +22,17 @@ Logical attributes: Evidence Identifier; Evidence Type; Evidence Status; Source;
 - **Service Evidence** (Equipment Service): Photos, measurements, checklist answers, and the customer's signature captured on a Service Visit, each with who captured it and when; it supports billing, warranty claims to the manufacturer, and regulated inspection records.
 
 - **Evidence Item** (Insurance): A document, image, statement, report, estimate, invoice, record, or other information used in claim evaluation. Attributes: Evidence Identifier; Evidence Type; Evidence Status; Received Date; Source; Description; Integrity Hash; Confidentiality Classification.
-- **Supporting Document** (Health Care): Documentation sent to a Payer to support a claim, an authorization request or an appeal (visit notes, plan of care, outcome scores, operative report), in reply to a records request or attached to a claim by attachment control number. See [Supporting Document](../../../../industry-patterns/health-care.md#supporting-document).
+- **Supporting Document** (Health Care): Documentation sent to a Payer to support a claim, an authorization request or an appeal (visit notes, plan of care, outcome scores, operative report), in reply to a records request or attached to a claim by attachment control number. See [Supporting Document](../../../../industry-patterns/health-care.md#encounters-and-clinical-documentation).
 
 ## Source terminology
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#certificate-of-insurance) | Certificate of Insurance |
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#identity-evidence) | Identity Evidence |
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#evidence-item) | Evidence Item |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-evidence-standard) | Service Evidence (Standard) |
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#supporting-document) | Supporting Document |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#quotes-and-rental-agreements) | Certificate of Insurance |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#customer-onboarding-and-due-diligence) | Identity Evidence |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#claim-investigation-and-coverage-decisions) | Evidence Item |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-execution) | Service Evidence (Standard) |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#encounters-and-clinical-documentation) | Supporting Document |
 
 ## Relationships
 

@@ -25,8 +25,8 @@ Logical attributes: Fulfillment Identifier; Fulfillment Type; Fulfillment Status
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#fulfillment) | Fulfillment |
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#service-delivery) | Service Delivery |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#fulfillment) | Fulfillment |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#encounters-and-clinical-documentation) | Service Delivery |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#check-in-and-use) | Fulfillment |
 
 ## Relationships
 

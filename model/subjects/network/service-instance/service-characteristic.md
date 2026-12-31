@@ -17,7 +17,7 @@ Logical attributes: Characteristic Identifier; Characteristic Name; Value; Unit;
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-characteristic) | Service Characteristic |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-and-network-inventory) | Service Characteristic |
 
 ## Relationships
 

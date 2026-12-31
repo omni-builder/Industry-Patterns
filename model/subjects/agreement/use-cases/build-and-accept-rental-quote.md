@@ -73,4 +73,4 @@ Follows [Submit Lift Request](../../scheduling/use-cases/submit-lift-request.md)
 
 ## Role definitions
 
-- [Sales Representative, Lift Planner, Customer](../../../../industry-patterns/behavior/crane-rental.md#actors-and-roles)
+- [Sales Representative, Lift Planner, Customer](../../../../industry-patterns/crane-rental-orchestration.md#roles)

@@ -17,7 +17,7 @@ Logical attributes: Endpoint Identifier; Endpoint Type; Status; Resource; Locati
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#network-endpoint) | Network Endpoint |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-and-network-inventory) | Network Endpoint |
 
 ## Relationships
 

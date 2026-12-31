@@ -24,8 +24,8 @@ Logical attributes: Shipment Identifier; Shipment Number; Shipment Type; Shipmen
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#transport-movement) | Transport Movement |
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#shipment) | Shipment |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#reservation-crew-and-dispatch) | Transport Movement |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#fulfillment-and-delivery) | Shipment |
 
 ## Relationships
 

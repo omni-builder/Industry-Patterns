@@ -19,7 +19,7 @@ Rule: commercial Product, Product Offering, technical Service Specification, and
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#resource-specification) | Resource Specification |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#product-catalog) | Resource Specification |
 | TM Forum SID | ResourceSpecification |
 
 ## Relationships

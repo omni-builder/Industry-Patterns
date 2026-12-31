@@ -21,7 +21,7 @@ Logical attributes: Layer Identifier; Inventory Item; Location; Lot (where value
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#inventory-cost-layer) | Inventory Cost Layer |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#stock-valuation-and-accounting) | Inventory Cost Layer |
 
 ## Relationships
 

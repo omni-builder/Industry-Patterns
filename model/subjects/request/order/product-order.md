@@ -19,7 +19,7 @@ Logical attributes: Product Order Identifier; Order Number; Order Type; Order St
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#product-order) | Product Order |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#ordering) | Product Order |
 | TM Forum SID / Open API TMF622 | Product Order |
 
 ## Relationships

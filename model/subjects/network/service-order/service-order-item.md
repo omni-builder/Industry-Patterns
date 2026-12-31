@@ -19,7 +19,7 @@ Logical attributes: Service Order Item Identifier; Action; Status; Service Speci
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-order-item) | Service Order Item |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#fulfillment-and-activation) | Service Order Item |
 
 ## Relationships
 

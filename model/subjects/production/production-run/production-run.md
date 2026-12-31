@@ -17,7 +17,7 @@ Logical attributes: Run Identifier; Run Number; Run Type (order, batch, shift, c
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#production-run) | Production Run |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#production-execution) | Production Run |
 
 ## Relationships
 

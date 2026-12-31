@@ -25,8 +25,8 @@ Logical attributes: Visit Identifier; Episode of Care; Therapy Plan of Care vers
 
 | Source | Term |
 |---|---|
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#therapy-visit) | Therapy Visit |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#therapy-evaluation) | Therapy Evaluation |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#treatment-visits) | Therapy Visit |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#evaluation-and-outcome-measures) | Therapy Evaluation |
 
 ## Relationships
 

@@ -17,7 +17,7 @@ Logical attributes: Specification Identifier; Specification Type; Version; Statu
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#product-specification) | Product Specification |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#product-engineering) | Product Specification |
 
 ## Relationships
 

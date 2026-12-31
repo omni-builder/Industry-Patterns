@@ -19,15 +19,15 @@ Logical attributes: Billing Account Identifier; Account Number; Account Status; 
 
 - **Billing Account** (Insurance): A financial account grouping Policy charges (premium, taxes, fees), invoices, payments, credits, and balances for one or more Policies. Attributes: Billing Account Identifier; Account Number; Account Status; Billing Method; Billing Frequency; Currency; Responsible Party.
 - **Billing Account** (Telecommunications): A grouping of recurring, usage, one-time, adjustment, tax, invoice, and payment activity. Its bill cycle day sets the charging periods that proration uses; an overdue balance (excluding amounts under open billing dispute) starts the [dunning treatment](../collection-case/collection-case.md) for the account's collection class. Attributes: Billing Account Identifier; Billing Account Number; Status; Bill Cycle; Currency; Payment Terms; Responsible Party; Delivery Preference.
-- **Patient Account** (Health Care): The account that holds a guarantor's patient-responsibility balances (copayments, coinsurance, deductibles, non-covered and self-pay services), separate from what Payers owe; statements, payment plans, prepayments and collection status belong to it, and contractual (group CO) adjustments never reach it. See [Patient Account](../../../../industry-patterns/health-care.md#patient-account).
+- **Patient Account** (Health Care): The account that holds a guarantor's patient-responsibility balances (copayments, coinsurance, deductibles, non-covered and self-pay services), separate from what Payers owe; statements, payment plans, prepayments and collection status belong to it, and contractual (group CO) adjustments never reach it. See [Patient Account](../../../../industry-patterns/health-care.md#charges-patient-billing-and-payments).
 
 ## Source terminology
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#billing-account) | Billing Account |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#billing-account) | Billing Account |
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#patient-account) | Patient Account |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#billing-and-commission) | Billing Account |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#customers-accounts-and-subscriptions) | Billing Account |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#charges-patient-billing-and-payments) | Patient Account |
 
 ## Relationships
 

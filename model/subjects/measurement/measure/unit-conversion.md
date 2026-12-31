@@ -21,7 +21,7 @@ Logical attributes: Conversion Identifier; Product (blank for a general conversi
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#unit-conversion) | Unit Conversion |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#products-units-and-prices) | Unit Conversion |
 
 ## Relationships
 

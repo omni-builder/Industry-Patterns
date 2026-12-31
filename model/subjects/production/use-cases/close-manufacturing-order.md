@@ -13,7 +13,7 @@ The order's cost is final and explained: work in process is zero, the output is 
 
 ## Actors
 
-Production supervisor ([Production Supervisor](../../../../industry-patterns/behavior/manufacturing.md#roles)) (primary, completes the order); cost accountant (settles and explains variances).
+Production supervisor ([Production Supervisor](../../../../industry-patterns/manufacturing.md#roles)) (primary, completes the order); cost accountant (settles and explains variances).
 
 ## Trigger
 

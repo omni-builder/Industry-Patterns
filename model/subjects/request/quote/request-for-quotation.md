@@ -23,7 +23,7 @@ Logical attributes: RFQ Identifier; RFQ Number; RFQ Status; Issued Date; Respons
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#request-for-quotation) | Request for Quotation |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#suppliers-and-purchase-orders) | Request for Quotation |
 
 ## Relationships
 

@@ -21,7 +21,7 @@ Logical attributes: Service Request Identifier; Request Type; Service Code; Requ
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#service-request) | Service Request |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#orders-and-care-planning) | Service Request |
 | HL7 FHIR (standard) | ServiceRequest |
 
 ## Relationships

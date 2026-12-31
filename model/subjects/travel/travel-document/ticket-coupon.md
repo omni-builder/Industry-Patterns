@@ -17,7 +17,7 @@ Logical attributes: Coupon Identifier; Ticket; Coupon Number (1 to 4 within its 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#ticket-coupon) | Ticket Coupon |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#ticketing-and-travel-documents) | Ticket Coupon |
 | IATA electronic ticketing | Flight Coupon; Coupon Status (open for use, airport control, checked in, lifted or boarded, flown, exchanged, refunded, void, suspended, irregular operations) |
 
 ## Relationships

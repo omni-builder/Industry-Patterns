@@ -17,7 +17,7 @@ Logical attributes: Payoff Quote Identifier; Loan; Requested By; Quote Date; Goo
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#payoff-quote) | Payoff Quote |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#lending) | Payoff Quote |
 
 ## Relationships
 

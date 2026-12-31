@@ -21,7 +21,7 @@ Logical attributes: Order Identifier; Order Type; Order Status; Entered Time; Ac
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#order) | Order |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#investments-and-custody) | Order |
 | [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Market Order |
 
 ## Relationships

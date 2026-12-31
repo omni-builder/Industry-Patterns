@@ -23,7 +23,7 @@ Logical attributes: Configuration Identifier; Configuration Type; Status; Equipm
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#crane-configuration) | Crane Configuration |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#fleet-and-configurations) | Crane Configuration |
 
 ## Relationships
 

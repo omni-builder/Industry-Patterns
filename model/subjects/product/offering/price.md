@@ -27,11 +27,11 @@ Logical attributes: Price Identifier; Price Type (one-time, recurring, usage); A
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#price) | Price |
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#price) | Price |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#detailed-logical-model) | Billing Rate |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#product-offering-price) | Product Offering Price |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#pricing-and-promotions) | Price |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#rates-and-billing-terms) | Billing Rate |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#product-catalog) | Product Offering Price |
 | TM Forum SID | ProductOfferingPrice |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#fare-or-rate) | Fare or Rate |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#shopping-offers-and-pricing) | Fare or Rate |
 
 ## Relationships
 

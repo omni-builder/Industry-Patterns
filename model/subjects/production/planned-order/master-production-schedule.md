@@ -17,7 +17,7 @@ Logical attributes: Schedule Identifier; Part or Planning Item; Plant; Period; F
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#master-production-schedule) | Master Production Schedule |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#planning) | Master Production Schedule |
 
 ## Relationships
 

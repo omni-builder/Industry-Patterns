@@ -19,7 +19,7 @@ Logical attributes: Port Request Identifier; Direction (port-in or port-out); Po
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#port-request) | Port Request |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#numbers-sims-and-porting) | Port Request |
 
 ## Relationships
 

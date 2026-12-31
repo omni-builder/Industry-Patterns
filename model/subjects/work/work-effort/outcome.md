@@ -24,7 +24,7 @@ Logical attributes: Outcome Identifier; Outcome Type; Outcome Status; Achieved A
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#outcome) | Outcome |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-outcome-and-finding-standard) | Service Outcome and Finding (Standard) |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-execution) | Service Outcome and Finding (Standard) |
 
 ## Relationships
 

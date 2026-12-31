@@ -13,7 +13,7 @@ The customer gets a window the business can keep, and the technician who arrives
 
 ## Actors
 
-Dispatcher ([Dispatcher](../../../../industry-patterns/behavior/equipment-service.md#actors-and-roles)) (primary); Service Coordinator (agrees the window); Technician; Parts Coordinator.
+Dispatcher ([Dispatcher](../../../../industry-patterns/equipment-service.md#roles)) (primary); Service Coordinator (agrees the window); Technician; Parts Coordinator.
 
 ## Trigger
 

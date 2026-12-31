@@ -17,7 +17,7 @@ Logical attributes: Risk Item Identifier; Risk Type; Description; Location; Valu
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#risk-item) | Risk Item |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#application-and-underwriting) | Risk Item |
 
 ## Relationships
 

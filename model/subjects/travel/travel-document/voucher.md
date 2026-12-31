@@ -17,7 +17,7 @@ Logical attributes: Voucher Identifier; Voucher Number; Voucher Status; Service;
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#voucher) | Voucher |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#ticketing-and-travel-documents) | Voucher |
 
 ## Relationships
 

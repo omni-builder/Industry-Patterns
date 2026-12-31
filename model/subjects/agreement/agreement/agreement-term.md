@@ -26,8 +26,8 @@ Logical attributes: Agreement Term Identifier; Term Type; Term Value; Unit; Effe
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#agreement-term) | Agreement Term |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#agreement-term) | Agreement Term |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#billing-milestone) | Billing Milestone |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#equipment-sales-and-lease) | Agreement Term |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#rates-and-billing-terms) | Billing Milestone |
 
 ## Relationships
 

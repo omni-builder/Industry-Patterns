@@ -71,4 +71,4 @@ Precedes [Record On-Rent and Off-Rent](../../agreement/use-cases/record-on-rent-
 
 ## Role definitions
 
-- [Inspector, Technician, Crane Operator](../../../../industry-patterns/behavior/crane-rental.md#actors-and-roles)
+- [Inspector, Technician, Crane Operator](../../../../industry-patterns/crane-rental-orchestration.md#roles)

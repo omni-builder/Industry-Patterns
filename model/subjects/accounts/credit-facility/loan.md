@@ -21,7 +21,7 @@ A loan is serviced as an Account: it has balances, transactions, statements, and
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#loan) | Loan |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#lending) | Loan |
 | [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Loan; Consumer Loan; Mortgage Loan; Corporate Loan; Delinquent Account Handling; Collections |
 
 ## Relationships

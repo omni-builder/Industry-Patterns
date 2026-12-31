@@ -19,7 +19,7 @@ Businesses that value inventory at actual or average cost instead of standard st
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#standard-cost) | Standard Cost |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#costing) | Standard Cost |
 
 ## Relationships
 

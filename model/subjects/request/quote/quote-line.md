@@ -25,7 +25,7 @@ Logical attributes: Quote Line Identifier; Line Number; Line Type; Description; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#quote-line) | Quote Line |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#quotes-and-rental-agreements) | Quote Line |
 
 ## Relationships
 

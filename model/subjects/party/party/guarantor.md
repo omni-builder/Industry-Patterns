@@ -21,7 +21,7 @@ Logical attributes: Guarantor Identifier; Guaranteed Party; Responsibility Statu
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#guarantor) | Guarantor |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#charges-patient-billing-and-payments) | Guarantor |
 
 ## Relationships
 

@@ -17,7 +17,7 @@ Logical attributes: Parameter Identifier; Operation Definition; Parameter Name; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#recipe-or-process-parameter) | Recipe or Process Parameter |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#process-engineering) | Recipe or Process Parameter |
 
 ## Relationships
 

@@ -72,4 +72,4 @@ Follows [Open Claim](open-claim.md); followed by [Change Reserve](change-reserve
 
 ## Role definitions
 
-- [Claim Adjuster, Claims Supervisor](../../../../industry-patterns/behavior/insurance.md#insurance-roles)
+- [Claim Adjuster, Claims Supervisor](../../../../industry-patterns/insurance.md#roles)

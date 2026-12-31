@@ -23,7 +23,7 @@ Logical attributes: Purchase Order Identifier; Purchase Order Number; Purchase O
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#purchase-order) | Purchase Order |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#suppliers-and-purchase-orders) | Purchase Order |
 
 ## Relationships
 

@@ -19,7 +19,7 @@ The statistical coverage code follows the statistical plan the Insurer reports u
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#coverage-definition) | Coverage Definition |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#products-and-rating) | Coverage Definition |
 
 ## Relationships
 

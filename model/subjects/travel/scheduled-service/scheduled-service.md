@@ -23,7 +23,7 @@ Examples: a specific flight, train, hotel-night stay, vehicle rental period, cru
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#service-instance) | Service Instance |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#services-schedules-and-availability) | Service Instance |
 
 ## Relationships
 

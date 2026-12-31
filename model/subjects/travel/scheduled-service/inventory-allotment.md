@@ -21,7 +21,7 @@ Logical attributes: Allotment Identifier; Supplier; Holder; Service or Service I
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#inventory-allotment) | Inventory Allotment |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#services-schedules-and-availability) | Inventory Allotment |
 
 ## Relationships
 

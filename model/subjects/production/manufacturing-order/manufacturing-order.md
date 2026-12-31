@@ -21,7 +21,7 @@ Planned demand (a [Manufacturing Requirement](../../scheduling/demand/demand.md)
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#manufacturing-order) | Manufacturing Order |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#manufacturing-orders) | Manufacturing Order |
 
 ## Relationships
 

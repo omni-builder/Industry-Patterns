@@ -19,7 +19,7 @@ Logical attributes: Case Identifier; Case Type; Case Status; Priority; Opened At
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#duty-of-care-case) | Duty of Care Case |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#disruption-and-reaccommodation) | Duty of Care Case |
 
 ## Relationships
 

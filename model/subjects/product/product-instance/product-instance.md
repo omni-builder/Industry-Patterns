@@ -17,7 +17,7 @@ Logical attributes: Product Instance Identifier; Offering; Product Version; Cust
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#product-instance) | Product Instance |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#customers-accounts-and-subscriptions) | Product Instance |
 | TM Forum SID / Open API TMF637 | Product (Product Inventory) |
 
 ## Relationships

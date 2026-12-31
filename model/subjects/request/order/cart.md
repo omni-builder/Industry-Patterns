@@ -19,7 +19,7 @@ Logical attributes: Cart Identifier; Cart Status; Created At; Updated At; Curren
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#cart) | Cart |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#customers-and-shopping) | Cart |
 
 ## Relationships
 

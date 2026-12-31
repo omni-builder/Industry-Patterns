@@ -19,7 +19,7 @@ Logical attributes: Reinsurance Contract Identifier; Contract Number; Contract T
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#reinsurance-contract) | Reinsurance Contract |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#reinsurance) | Reinsurance Contract |
 
 ## Relationships
 

@@ -17,7 +17,7 @@ Logical attributes: Partner Service Identifier; Service Type; Direction (bought 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#partner-service) | Partner Service |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#partners-and-settlement) | Partner Service |
 
 ## Relationships
 

@@ -21,7 +21,7 @@ Logical attributes: Expense Identifier; Expense Date; Expense Type; Expense Amou
 
 | Source | Term |
 |---|---|
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#detailed-logical-model) | Expense |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#time-and-expense) | Expense |
 
 ## Relationships
 

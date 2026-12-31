@@ -21,7 +21,7 @@ Logical attributes: Meter Identifier; Equipment; Meter Type; Unit; Rollover Valu
 
 | Source | Term |
 |---|---|
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#equipment-meter-standard) | Equipment Meter (Standard) |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#customers-and-installed-equipment) | Equipment Meter (Standard) |
 
 ## Relationships
 

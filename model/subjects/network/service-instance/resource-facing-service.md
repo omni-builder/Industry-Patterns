@@ -19,7 +19,7 @@ Logical attributes: Service Identifier; Service Status; Specification Version; N
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#resource-facing-service) | Resource-Facing Service |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-and-network-inventory) | Resource-Facing Service |
 | TM Forum SID | ResourceFacingService |
 
 ## Relationships

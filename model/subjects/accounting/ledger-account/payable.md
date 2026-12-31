@@ -21,7 +21,7 @@ Logical attributes: Payable Identifier; Creditor (Supplier Account); Source Docu
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#payable) | Payable |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#supplier-invoices-and-payables) | Payable |
 
 ## Relationships
 

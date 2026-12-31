@@ -28,12 +28,12 @@ Logical attributes: Customer Account Identifier; Account Number; Account Status;
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#customer-account) | Customer Account |
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#customer-profile) | Customer Profile |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#detailed-logical-model) | Client Account |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#customer-account) | Customer Account |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#corporate-account) | Corporate Account |
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#trade-account) | Trade Account |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#customers-and-job-sites) | Customer Account |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#customer-onboarding-and-due-diligence) | Customer Profile |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#clients-and-engagements) | Client Account |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#customers-accounts-and-subscriptions) | Customer Account |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#corporate-travel) | Corporate Account |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#trade-accounts-and-credit) | Trade Account |
 
 ## Relationships
 

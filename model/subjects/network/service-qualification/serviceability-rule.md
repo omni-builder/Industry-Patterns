@@ -17,7 +17,7 @@ Logical attributes: Rule Identifier; Rule Type; Version; Geography; Technology; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#serviceability-rule) | Serviceability Rule |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-qualification) | Serviceability Rule |
 
 ## Relationships
 

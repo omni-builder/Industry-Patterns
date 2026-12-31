@@ -6,7 +6,7 @@ description: "The concepts every industry pattern shares, and where each is defi
 
 # Cross-Industry Concepts
 
-Applies to every [domain](../domains/README.md): the concepts all of them build on.
+Applies to every kind of business: the concepts all industry patterns build on. When no industry pattern matches, start here and from the [business functions](../business-functions/README.md).
 
 | Concept | Purpose |
 |---|---|

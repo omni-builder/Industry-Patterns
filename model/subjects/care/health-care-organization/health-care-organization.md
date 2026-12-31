@@ -25,8 +25,8 @@ Logical attributes: Organization Identifier; Organization Name; Organization Typ
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#health-care-organization) | Health Care Organization |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#physical-therapy-clinic) | Physical Therapy Clinic |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#providers-facilities-and-services) | Health Care Organization |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#patients-providers-and-clinic) | Physical Therapy Clinic |
 
 ## Relationships
 

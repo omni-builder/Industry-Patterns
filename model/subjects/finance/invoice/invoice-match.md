@@ -23,7 +23,7 @@ Logical attributes: Match Identifier; Supplier Invoice Line; Purchase Order Line
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#invoice-match) | Invoice Match |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#supplier-invoices-and-payables) | Invoice Match |
 
 ## Relationships
 

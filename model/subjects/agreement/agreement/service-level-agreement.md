@@ -21,8 +21,8 @@ Logical attributes: SLA Identifier; SLA Type; Status; Agreement; Service Scope; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-level-agreement) | Service Level Agreement |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-level-agreement-standard) | Service Level Agreement (Standard) |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-assurance) | Service Level Agreement |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#coverage-and-service-levels) | Service Level Agreement (Standard) |
 
 ## Relationships
 

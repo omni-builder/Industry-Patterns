@@ -22,18 +22,18 @@ Logical attributes: Price List Identifier; Price List Name; Version; Currency; T
 - **Pricing Plan** (Financial Services): A governed definition of rates, fees, waivers, tiers, and calculation methods. Attributes: Pricing Plan Identifier; Plan Name; Version; Currency; Status; Effective From; Effective Through; Calculation Rule Reference.
 - **Rate Plan** (Travel): A lodging or car Supplier's named set of rates with shared conditions (best available, advance purchase non-refundable, corporate negotiated, breakfast included); it decides the guarantee and cancellation policy of the bookings made on it. Attributes: Rate Plan Code; Rate Plan Name; Room or Car Types; Meal Plan; Guarantee Policy; Cancellation Policy; Effective From; Effective Through.
 - **Rate Card** (Professional Services): Bill rates by role and level, sometimes by named Professional, by currency and effective date. The firm's standard rate card is overridden by a Client's negotiated rate card, which the Engagement and the Project Assignment may override in turn; the rate that applies is fixed on each Time Entry at approval (see [Engagement](../../agreement/agreement/engagement.md) rule 2). Attributes: Rate Card Identifier; Rate Card Name; Client (for a negotiated card); Currency; Version; Effective From; Effective Through; Status; Rates (Role; Level; Professional; Rate per Hour or Day).
-- **Fee Schedule** (Health Care): The organization's standard charges by procedure code and modifier, and, per Payer contract, the allowed amounts the Payer pays, by code, modifier, place of service and effective date (Medicare publishes its physician fee schedule yearly, adjusted by locality). Claims are billed at the standard charge; the adjudication reduces them to the contracted allowed amount and the difference is a contractual adjustment. See [Fee Schedule](../../../../industry-patterns/health-care.md#fee-schedule).
+- **Fee Schedule** (Health Care): The organization's standard charges by procedure code and modifier, and, per Payer contract, the allowed amounts the Payer pays, by code, modifier, place of service and effective date (Medicare publishes its physician fee schedule yearly, adjusted by locality). Claims are billed at the standard charge; the adjudication reduces them to the contracted allowed amount and the difference is a contractual adjustment. See [Fee Schedule](../../../../industry-patterns/health-care.md#charges-patient-billing-and-payments).
 
 ## Source terminology
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#rate-plan) | Rate Plan |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#rate-card) | Rate Card |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#rate-card) | Rate Card |
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#pricing-plan) | Pricing Plan |
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#price-list) | Price List |
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#fee-schedule) | Fee Schedule |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#shopping-offers-and-pricing) | Rate Plan |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#rates-and-billing-terms) | Rate Card |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#quotes-and-rental-agreements) | Rate Card |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#institution-products-and-pricing) | Pricing Plan |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#pricing-and-promotions) | Price List |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#charges-patient-billing-and-payments) | Fee Schedule |
 
 ## Relationships
 

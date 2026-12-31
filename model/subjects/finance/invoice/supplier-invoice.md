@@ -25,7 +25,7 @@ Logical attributes: Supplier Invoice Identifier; Supplier Account; Supplier's In
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#supplier-invoice) | Supplier Invoice |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#supplier-invoices-and-payables) | Supplier Invoice |
 
 ## Relationships
 

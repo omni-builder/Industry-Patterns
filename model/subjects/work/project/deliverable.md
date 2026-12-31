@@ -21,7 +21,7 @@ Logical attributes: Deliverable Identifier; Deliverable Name; Deliverable Type; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#deliverable) | Deliverable |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#projects-and-delivery) | Deliverable |
 
 ## Relationships
 

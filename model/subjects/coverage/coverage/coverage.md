@@ -24,7 +24,7 @@ Logical attributes: Coverage Identifier; Coverage Type; Coverage Status; Coverin
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#coverage) | Coverage |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#policy-issuance-and-servicing) | Coverage |
 
 ## Relationships
 

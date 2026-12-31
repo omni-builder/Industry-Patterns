@@ -30,13 +30,13 @@ Logical attributes: Work Effort Identifier; Work Type; Work Name; Work Status; P
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#work-effort) | Work Effort |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#setup-activity) | Setup Activity |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#lift-activity) | Lift Activity |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#teardown-activity) | Teardown Activity |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#work-effort) | Work Effort |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#detailed-logical-model) | Task |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#detailed-logical-model) | Work Effort |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#provisioning-task) | Provisioning Task |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#delivery-setup-and-release) | Setup Activity |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#lift-execution) | Lift Activity |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#return-and-maintenance) | Teardown Activity |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-execution) | Work Effort |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#projects-and-delivery) | Task |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#projects-and-delivery) | Work Effort |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#fulfillment-and-activation) | Provisioning Task |
 
 ## Relationships
 

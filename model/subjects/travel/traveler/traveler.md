@@ -19,7 +19,7 @@ Logical attributes: Traveler Identifier; Traveler Type; Name; Date of Birth wher
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#traveler) | Traveler |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#travelers-and-customers) | Traveler |
 
 ## Relationships
 

@@ -17,7 +17,7 @@ Logical attributes: Routing Identifier; Part Revision or Product Version; Plant;
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#routing) | Routing |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#process-engineering) | Routing |
 
 ## Relationships
 

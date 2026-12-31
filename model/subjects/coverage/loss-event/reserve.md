@@ -24,7 +24,7 @@ Derived amounts: **Incurred = Paid to Date + Outstanding**; **Net Incurred = Inc
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#reserve) | Reserve |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#reserves-settlement-and-payment) | Reserve |
 
 ## Relationships
 

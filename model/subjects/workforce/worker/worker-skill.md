@@ -23,7 +23,7 @@ Logical attributes: Worker Skill Identifier; Worker; Skill; Proficiency Level; H
 
 | Source | Term |
 |---|---|
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#technician-skill) | Technician Skill |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#technicians-and-skills) | Technician Skill |
 
 ## Relationships
 

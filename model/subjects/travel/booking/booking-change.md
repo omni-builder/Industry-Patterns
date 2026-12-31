@@ -17,7 +17,7 @@ Logical attributes: Booking Change Identifier; Booking; Change Origin (voluntary
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#booking-change) | Booking Change |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#changes-cancellations-and-refunds) | Booking Change |
 | IATA ticketing practice | Voluntary reissue; Involuntary reissue; Revalidation |
 
 ## Relationships

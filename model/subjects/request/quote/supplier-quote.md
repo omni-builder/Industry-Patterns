@@ -25,7 +25,7 @@ Logical attributes: Supplier Quote Identifier; Supplier's Quote Number; Supplier
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#supplier-quote) | Supplier Quote |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#suppliers-and-purchase-orders) | Supplier Quote |
 
 ## Relationships
 

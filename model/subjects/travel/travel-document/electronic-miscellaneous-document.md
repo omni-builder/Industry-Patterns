@@ -21,7 +21,7 @@ Logical attributes: EMD Number; EMD Type (associated, standalone); Reason for Is
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#electronic-miscellaneous-document) | Electronic Miscellaneous Document |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#ticketing-and-travel-documents) | Electronic Miscellaneous Document |
 | IATA ticketing | EMD-A (associated); EMD-S (standalone); Reason for Issuance Code (RFIC) and Sub Code (RFISC) |
 
 ## Relationships

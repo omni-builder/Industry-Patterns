@@ -17,7 +17,7 @@ Logical attributes: Genealogy Identifier; Output Material Lot or Serialized Unit
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#product-genealogy) | Product Genealogy |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#quality-and-traceability) | Product Genealogy |
 
 ## Relationships
 

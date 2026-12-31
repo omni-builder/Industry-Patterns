@@ -73,4 +73,4 @@ Follows [Reserve Crane and Crew](../../scheduling/use-cases/reserve-crane-and-cr
 
 ## Role definitions
 
-- [Lift Planner, Engineer, Lift Director, Crane Operator](../../../../industry-patterns/behavior/crane-rental.md#actors-and-roles)
+- [Lift Planner, Engineer, Lift Director, Crane Operator](../../../../industry-patterns/crane-rental-orchestration.md#roles)

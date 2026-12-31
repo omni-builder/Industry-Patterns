@@ -1,6 +1,6 @@
 # AI Agent Instructions
 
-This repository is the MDE Industry Patterns catalog: **business functions** (what an organization does, viewed by domain), a canonical model of **common business models**, organized by subject, and the industry and modeling patterns that select from it. Read this before using or changing anything here. The [README](README.md) explains the repository; the [model README](model/README.md) explains the model.
+This repository is the MDE Industry Patterns catalog: **industry patterns**, one self-contained page per kind of business, organized by capability; modeling patterns; and a canonical model of **common business models**, organized by subject, that the patterns link to. Read this before using or changing anything here. The [README](README.md) explains the repository; the [model README](model/README.md) explains the model.
 
 There are two ways to work here. Know which one you are doing.
 
@@ -8,13 +8,13 @@ There are two ways to work here. Know which one you are doing.
 
 You are eliciting the requirements of an application, usually as an MDE agent following its industry-patterns Feature. You read here; you never write here.
 
-1. **Start from the business functions.** Pick the business's [domains](domains/README.md) (one or more), review the [business functions](business-functions/functions.md) each suggests, select those that apply and add what is missing. A selected function is something to investigate with the business, not behavior to implement.
-2. **Find the pattern.** A domain links to its industry patterns; [catalog.md](catalog.md) lists them all. Read the industry pattern (or patterns) closest to the business. A crane-rental business starts from crane rental; a field-service business from equipment service. Choose the variant the Goal needs: **Simple** for a focused application or a prototype, **Standard**, or **Enterprise**.
-3. **Take common concepts from the subjects.** The pattern links each concept it uses to its canonical page in [model/subjects/](model/subjects/index.md). Take its definition and attributes as the starting point, in the business's own words. A page's *Also known as* and *In industries* sections show how other industries name and refine it: use them to recognize the concept, not to copy every attribute.
-4. **Take only what the business needs.** Nothing comes in because the pattern has it. Include the specialization ancestors you need to understand a concept; inheritance does not mean a table per ancestor.
-5. **Add what the model does not carry.** Each pattern's *Concepts applications typically add* names what that kind of business usually needs on top (a lift plan, a home exercise program). Define these in the application's own Specs, specializing the canonical concept named.
-6. **Ask the pattern's questions.** Its modeling questions find the policy the business has not stated: ask them, with the pattern's default. Check the model against its pitfalls.
-7. **Record what you took.** In the application's Domain, under *Industry patterns*: the domains and functions selected, each pattern and variant used, what was taken, what was left out.
+1. **Find the kind of business** in [catalog.md](catalog.md) and read its pattern (or patterns). A crane-rental business starts from crane rental; a field-service business from equipment service. If none matches, the catalog says where to start.
+2. **Choose the level** the application needs: **Simple** for a focused application or a prototype, **Standard**, or **Enterprise**.
+3. **Take the capabilities** the business needs at that level, and in each its entities, lifecycles and rules, in the business's own words. Nothing comes in because the pattern has it.
+4. **Open a canonical concept only for detail.** The entity table links to its page in `model/subjects/`, for attributes and operations. Its *Also known as* and *In industries* help recognize it, not to copy every attribute. Include the specialization ancestors you need to understand it; inheritance does not mean a table per ancestor.
+5. **Add what the model does not carry.** Define entities marked *Not in the model*, and those the business needs from *Concepts applications typically add*, in the application's own Specs, specializing the concept named.
+6. **Ask each capability's questions**, with the pattern's default, and check the model against its anti-patterns.
+7. **Record what you took.** In the application's Domain, under *Industry patterns*: each pattern and level used, what was taken, what was left out.
 
 Relationships marked `review` in the model are open semantic questions: decide them for the application; do not assume them.
 
@@ -29,6 +29,7 @@ You are maintaining the model or a pattern in this repository.
 - **Organize by subject, never by industry.** A subject is an area of business knowledge with one responsibility. Industries are patterns, in `industry-patterns/`; there is no industry folder in `model/`. A subject one industry owns (Health Care, Insurance Coverage and Claims, Financial Accounts, Service Provisioning and Networks, Production, Travel) is still defined by its responsibility.
 - **One home per concept.** Every concept has exactly one page, in one subject, filed in the folder of the main entity it belongs with. The folder is a container, not a concept: it has no page and no definition. What is part of what is said by composition (a Relationships row of Kind `composition`), never by where a file sits.
 - **Business meaning only.** No architecture, implementation, UI, or technology in the model. Lifecycles are business guidance, not state machines.
+- **One level per entity.** Each entity in a pattern has one level and one row, and nothing depends on a higher level.
 
 ### Deciding where a concept goes
 
@@ -48,8 +49,8 @@ When the right subject is unclear, or a merge would change a definition other in
 - `model/subjects/<subject>/<main-entity>/`: a folder named after its main entity, holding that entity's page and the pages of the entities filed with it. It has no page of its own.
 - `model/subjects/<subject>/<main-entity>/<entity>.md`: `type: entity`, `title`; then `Subject: …`, optional `Specializes:` and `Also known as:` lines, and the sections *Definition and detail* (with `Logical attributes: …; …` and *In industries*), *Source terminology*, *Relationships*, and, where they apply, *Integrity rules*, *Operations*, *Lifecycle*.
 - Subject-owned requirements (capabilities, roles, rules, use cases, workflows) sit beside the entity folders, registered in [requirements.json](model/requirements.json).
-- An industry's roles, lifecycles, events, and rules overview: `industry-patterns/behavior/<industry>.md`.
-- Front matter `type`, `title` and `description` on every page the Workbench lists: `subject` (a subject's README), `industry-pattern`, `industry-behavior`, `modeling-pattern`, `guide`, `doc`, besides the requirement types. A new type needs its page in `workbench/types/`.
+- An industry pattern: `industry-patterns/<industry>.md`, one page by capability, laid out as [pattern-anatomy.md](pattern-anatomy.md) says. It has no second page.
+- Front matter `type`, `title` and `description` on every page the Workbench lists: `subject` (a subject's README), `industry-pattern`, `modeling-pattern`, `guide`, `doc`, besides the requirement types. A new type needs its page in `workbench/types/`.
 - The MDE Workbench's navigator, [navigation.yaml](navigation.yaml), names every subject: a new subject gets its line there. Custom views are in `workbench/views/`, declared in [workbench.json](workbench.json).
 
 ### Keeping it valid

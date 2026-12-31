@@ -29,11 +29,11 @@ Owner, operator, and the party billed for its service are separate roles: a leas
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#crane-asset) | Crane Asset |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#equipment) | Equipment |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#machine-asset) | Machine Asset |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#tool) | Tool |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#test-equipment-enterprise) | Test Equipment (Enterprise) |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#fleet-and-configurations) | Crane Asset |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#customers-and-installed-equipment) | Equipment |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#plants-and-production-resources) | Machine Asset |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#plants-and-production-resources) | Tool |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#technicians-and-skills) | Test Equipment (Enterprise) |
 
 ## Relationships
 

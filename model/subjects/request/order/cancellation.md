@@ -23,8 +23,8 @@ Logical attributes: Cancellation Identifier; Cancellation Reason; Cancellation S
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#cancellation) | Cancellation |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#cancellation) | Cancellation |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#checkout-and-orders) | Cancellation |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#changes-cancellations-and-refunds) | Cancellation |
 
 ## Relationships
 

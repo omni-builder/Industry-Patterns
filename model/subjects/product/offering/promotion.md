@@ -17,7 +17,7 @@ Logical attributes: Promotion Identifier; Promotion Name; Promotion Type (line, 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#promotion) | Promotion |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#pricing-and-promotions) | Promotion |
 
 ## Relationships
 

@@ -73,4 +73,4 @@ Follows [Release Equipment for Service](../../case/use-cases/release-equipment-f
 
 ## Role definitions
 
-- [Dispatcher, Driver, Crane Operator, Customer](../../../../industry-patterns/behavior/crane-rental.md#actors-and-roles)
+- [Dispatcher, Driver, Crane Operator, Customer](../../../../industry-patterns/crane-rental-orchestration.md#roles)

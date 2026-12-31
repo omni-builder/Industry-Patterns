@@ -24,7 +24,7 @@ Logical attributes: Price Rule Identifier; Rule Type; Version; Condition; Unit; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#rating-rule) | Rating Rule |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#usage-and-rating) | Rating Rule |
 
 ## Relationships
 

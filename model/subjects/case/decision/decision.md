@@ -26,9 +26,9 @@ Logical attributes: Decision Identifier; Decision Type; Decision Status; Decided
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#fraud-review) | Fraud Review |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#readiness-review) | Readiness Review |
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#underwriting-decision) | Underwriting Decision |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#checkout-and-orders) | Fraud Review |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#job-planning-and-compliance) | Readiness Review |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#application-and-underwriting) | Underwriting Decision |
 
 ## Relationships
 

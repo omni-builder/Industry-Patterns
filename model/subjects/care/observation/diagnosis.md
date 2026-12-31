@@ -25,8 +25,8 @@ Keep the longitudinal Condition separate from the encounter-specific Diagnosis w
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#diagnosis) | Diagnosis |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#treatment-diagnosis) | Treatment Diagnosis |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#encounters-and-clinical-documentation) | Diagnosis |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#evaluation-and-outcome-measures) | Treatment Diagnosis |
 
 ## Relationships
 

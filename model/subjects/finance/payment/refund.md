@@ -26,8 +26,8 @@ Logical attributes: Refund Identifier; Refund Reference; Refund Amount; Currency
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#refund) | Refund |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#refund) | Refund |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#returns-and-refunds) | Refund |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#changes-cancellations-and-refunds) | Refund |
 
 ## Relationships
 

@@ -17,7 +17,7 @@ Logical attributes: Return Line Identifier; Requested Quantity; Authorized Quant
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#return-line) | Return Line |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#returns-and-refunds) | Return Line |
 
 ## Relationships
 

@@ -23,7 +23,7 @@ Logical attributes: Line Identifier; Line Number; Ledger Account; Debit/Credit I
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#ledger-entry) | Ledger Entry |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#ledger-and-accounting) | Ledger Entry |
 
 ## Relationships
 

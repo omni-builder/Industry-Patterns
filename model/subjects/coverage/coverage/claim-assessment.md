@@ -22,7 +22,7 @@ Logical attributes: Assessment Identifier; Assessment Type; Assessment Status; A
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#claim-assessment) | Claim Assessment |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#claim-investigation-and-coverage-decisions) | Claim Assessment |
 
 ## Relationships
 

@@ -25,8 +25,8 @@ Logical attributes: Location Identifier; Location Type; Location Name; Geographi
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#geographic-location) | Geographic Location |
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#location) | Location |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#location) | Location |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#providers-facilities-and-services) | Location |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#services-schedules-and-availability) | Location |
 
 ## Relationships
 

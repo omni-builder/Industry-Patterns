@@ -28,12 +28,12 @@ Logical attributes: Usage Identifier; Usage Type; Used Item (Product, Service, o
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#mediation-record) | Mediation Record |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#equipment-usage-record) | Equipment Usage Record |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#meter-reading-standard) | Meter Reading (Standard) |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#machine-entry) | Machine Entry |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#product-usage) | Product Usage |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#usage-event) | Usage Event |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#usage-and-rating) | Mediation Record |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#on-rent-and-off-rent) | Equipment Usage Record |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#customers-and-installed-equipment) | Meter Reading (Standard) |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#production-execution) | Machine Entry |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#field-feedback) | Product Usage |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#usage-and-rating) | Usage Event |
 
 ## Relationships
 

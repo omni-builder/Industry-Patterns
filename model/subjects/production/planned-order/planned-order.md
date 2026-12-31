@@ -19,7 +19,7 @@ Logical attributes: Planned Order Number; Part; Plant; Procurement Type (make, b
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#planned-order) | Planned Order |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#planning) | Planned Order |
 
 ## Relationships
 

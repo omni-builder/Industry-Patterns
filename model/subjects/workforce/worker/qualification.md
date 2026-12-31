@@ -22,7 +22,7 @@ Logical attributes: Qualification Identifier; Qualification Type; Holder; Issuer
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#qualification) | Qualification |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#reservation-crew-and-dispatch) | Qualification |
 
 ## Relationships
 

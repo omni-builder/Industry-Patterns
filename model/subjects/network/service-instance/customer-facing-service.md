@@ -19,7 +19,7 @@ Logical attributes: Service Identifier; Service Number; Service Status; Specific
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#customer-facing-service) | Customer-Facing Service |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-and-network-inventory) | Customer-Facing Service |
 | TM Forum SID | CustomerFacingService |
 
 ## Relationships

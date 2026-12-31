@@ -17,7 +17,7 @@ Logical attributes: Rating Factor Identifier; Factor Name; Factor Type; Value Ty
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#rating-factor) | Rating Factor |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#products-and-rating) | Rating Factor |
 
 ## Relationships
 

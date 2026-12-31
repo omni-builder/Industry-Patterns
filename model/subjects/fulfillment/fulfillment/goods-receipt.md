@@ -25,7 +25,7 @@ Logical attributes: Goods Receipt Identifier; Receipt Number; Receipt Status; Su
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#goods-receipt) | Goods Receipt |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#goods-receiving) | Goods Receipt |
 
 ## Relationships
 

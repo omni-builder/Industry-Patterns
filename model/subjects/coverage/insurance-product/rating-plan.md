@@ -17,7 +17,7 @@ Logical attributes: Rating Plan Identifier; Plan Name; Version; Jurisdiction; St
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#rating-plan) | Rating Plan |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#products-and-rating) | Rating Plan |
 
 ## Relationships
 

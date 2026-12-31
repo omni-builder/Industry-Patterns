@@ -24,18 +24,18 @@ Logical attributes: Quote Identifier; Quote Number; Quote Status; Version; Issue
 - **Quote** (Insurance): A time-bounded proposed combination of Coverages, terms, premium, conditions, and assumptions. Attributes: Quote Identifier; Quote Number; Quote Status; Requested Date; Quoted Date; Expiration Date; Currency; Total Premium; Producer; Product Version.
 - **Telecommunications Quote** (Telecommunications): A time-bounded proposal of products, services, installation, recurring charges, usage rates, commitments, and assumptions. Attributes: Quote Identifier; Quote Number; Quote Status; Issued Date; Expiration Date; Customer; Currency; Total One-Time Charge; Estimated Recurring Charge.
 - **Travel Offer** (Travel): A time-limited, priced proposal returned to a shopping request for stated Travelers or occupancy, built by the Supplier itself (in air, an NDC offer) or assembled by a distributor; its expiry is the price guarantee, and acceptance creates the [Booking](../../travel/booking/booking.md). Lifecycle: Priced → Accepted, or Expired, Repriced, or Withdrawn. Attributes: Offer Identifier; Offer Status; Created At; Expires At; Currency; Total Price; Channel; Supplier; Travelers or Occupancy; Offer Source.
-- **Patient Responsibility Estimate** (Health Care): Before a scheduled service, the amount the Patient is expected to owe after coverage (copayment, remaining deductible, coinsurance), from the verified benefits and the contracted rate. For uninsured or self-pay Patients it is the No Surprises Act good-faith estimate, due within one business day of scheduling a service three or more business days ahead (three business days when scheduled ten or more business days ahead); a bill $400 or more above it can be disputed. See [Patient Responsibility Estimate](../../../../industry-patterns/health-care.md#patient-responsibility-estimate).
+- **Patient Responsibility Estimate** (Health Care): Before a scheduled service, the amount the Patient is expected to owe after coverage (copayment, remaining deductible, coinsurance), from the verified benefits and the contracted rate. For uninsured or self-pay Patients it is the No Surprises Act good-faith estimate, due within one business day of scheduling a service three or more business days ahead (three business days when scheduled ten or more business days ahead); a bill $400 or more above it can be disputed. See [Patient Responsibility Estimate](../../../../industry-patterns/health-care.md#coverage-eligibility-and-authorization).
 
 ## Source terminology
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#travel-offer) | Travel Offer |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#quote) | Quote |
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#quote) | Quote |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#telecommunications-quote) | Telecommunications Quote |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-quote-standard) | Service Quote (Standard) |
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#patient-responsibility-estimate) | Patient Responsibility Estimate |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#shopping-offers-and-pricing) | Travel Offer |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#quotes-and-rental-agreements) | Quote |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#quoting) | Quote |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#ordering) | Telecommunications Quote |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#billing) | Service Quote (Standard) |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#coverage-eligibility-and-authorization) | Patient Responsibility Estimate |
 
 ## Relationships
 

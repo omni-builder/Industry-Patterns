@@ -22,7 +22,7 @@ Logical attributes: Arrangement Identifier; Debtor Account; Collection Case; Arr
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#payment-arrangement) | Payment Arrangement |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#collections) | Payment Arrangement |
 
 ## Relationships
 

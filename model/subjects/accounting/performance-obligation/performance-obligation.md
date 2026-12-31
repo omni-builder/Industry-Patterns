@@ -20,7 +20,7 @@ These are the terms of the five-step revenue model of ASC 606 and IFRS 15: ident
 | Source | Term |
 |---|---|
 | ASC 606; IFRS 15 | Performance obligation |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#performance-obligation) | Performance Obligation |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#revenue-recognition) | Performance Obligation |
 
 ## Relationships
 

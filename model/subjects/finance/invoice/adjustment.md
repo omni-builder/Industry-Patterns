@@ -26,10 +26,10 @@ Logical attributes: Adjustment Identifier; Adjustment Type; Adjustment Status; D
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#order-adjustment) | Order Adjustment |
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#adjustment) | Adjustment |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#adjustment) | Adjustment |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#write-down-or-write-up) | Write-down or Write-up |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#checkout-and-orders) | Order Adjustment |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#statements-servicing-and-disputes) | Adjustment |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#billing-and-payments) | Adjustment |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#billing-and-collection) | Write-down or Write-up |
 
 ## Relationships
 

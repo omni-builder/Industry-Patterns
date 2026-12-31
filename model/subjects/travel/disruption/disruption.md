@@ -22,7 +22,7 @@ Two kinds are kept apart because they are handled differently:
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#disruption) | Disruption |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#disruption-and-reaccommodation) | Disruption |
 | Airline practice | Schedule Change; Irregular Operations (IROPS); Involuntary Denied Boarding |
 
 ## Relationships

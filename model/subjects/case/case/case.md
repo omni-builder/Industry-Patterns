@@ -27,9 +27,9 @@ Logical attributes: Case Identifier; Case Type; Case Status; Priority; Opened At
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#customer-case) | Customer Case |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#warranty-or-field-issue) | Warranty or Field Issue |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#trouble-ticket) | Trouble Ticket |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#customer-service) | Customer Case |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#field-feedback) | Warranty or Field Issue |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-assurance) | Trouble Ticket |
 
 ## Relationships
 

@@ -17,7 +17,7 @@ Logical attributes: Limit Identifier; Limit Type (overdraft, credit line, transa
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#limit) | Limit |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#agreements-and-accounts) | Limit |
 
 ## Relationships
 

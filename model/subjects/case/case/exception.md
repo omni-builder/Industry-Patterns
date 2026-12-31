@@ -23,7 +23,7 @@ Logical attributes: Exception Identifier; Exception Type; Exception Status; Dete
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#reconciliation-exception) | Reconciliation Exception |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#reconciliation) | Reconciliation Exception |
 
 ## Relationships
 

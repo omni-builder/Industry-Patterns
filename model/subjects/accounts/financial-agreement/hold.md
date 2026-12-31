@@ -19,7 +19,7 @@ Hold types: an **authorization hold** reserves a card or payment authorization's
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#hold) | Hold |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#agreements-and-accounts) | Hold |
 
 ## Relationships
 

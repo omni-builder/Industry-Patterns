@@ -26,8 +26,8 @@ Sampling rules commonly follow a published acceptance sampling standard (ISO 285
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#quality-plan) | Quality Plan |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#inspection-checklist-standard) | Inspection Checklist (Standard) |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#quality-and-traceability) | Quality Plan |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-execution) | Inspection Checklist (Standard) |
 
 ## Relationships
 

@@ -25,8 +25,8 @@ Logical attributes: Answer Identifier; Question Code; Answer Value; Answer Date;
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#application-answer) | Application Answer |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#intake-response) | Intake Response |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#application-and-underwriting) | Application Answer |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#referral-intake-and-episode) | Intake Response |
 
 ## Relationships
 

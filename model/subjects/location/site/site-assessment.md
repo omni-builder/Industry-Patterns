@@ -21,7 +21,7 @@ An assessment of conditions, access, measurements, requirements, and risks at a 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#site-survey) | Site Survey |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#lift-requests-and-assessment) | Site Survey |
 
 ## Relationships
 

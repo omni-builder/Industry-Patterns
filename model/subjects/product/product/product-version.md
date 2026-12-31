@@ -28,11 +28,11 @@ Logical attributes: Product Version Identifier; Version or Revision; Status; Eff
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#product-version) | Product Version |
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#product-version) | Product Version |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#product-version) | Product Version |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#part-revision) | Part Revision |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#product-version) | Product Version |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#institution-products-and-pricing) | Product Version |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#products-and-rating) | Product Version |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#product-engineering) | Product Version |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#product-engineering) | Part Revision |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#product-catalog) | Product Version |
 
 ## Relationships
 

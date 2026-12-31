@@ -17,7 +17,7 @@ Logical attributes: Provenance Identifier; Recorded At; Activity Type; Agent; So
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#provenance) | Provenance |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#consent-privacy-and-audit) | Provenance |
 
 ## Relationships
 

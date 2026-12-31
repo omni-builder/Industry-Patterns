@@ -17,7 +17,7 @@ Logical attributes: Trade Identifier; Trade Type; Trade Status; Trade Date; Sett
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#trade) | Trade |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#investments-and-custody) | Trade |
 | [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Market Order Execution; Trade Settlement |
 
 ## Relationships

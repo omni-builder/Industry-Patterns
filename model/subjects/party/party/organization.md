@@ -23,7 +23,7 @@ Logical attributes: Organization Name; Legal Form; Registration Number; Parent O
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#merchant) | Merchant |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#catalog-and-offers) | Merchant |
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#organization) | Organization |
 
 ## Relationships

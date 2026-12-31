@@ -26,8 +26,8 @@ Logical attributes: Disbursement Identifier; Disbursement Type; Disbursement Sta
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#payout) | Payout |
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#claim-payment) | Claim Payment |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#settlement-and-seller-payouts) | Payout |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#reserves-settlement-and-payment) | Claim Payment |
 
 ## Relationships
 

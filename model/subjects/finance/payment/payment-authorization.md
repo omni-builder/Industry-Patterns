@@ -26,8 +26,8 @@ Logical attributes: Authorization Identifier; Provider Reference; Requested Amou
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#payment-authorization) | Payment Authorization |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#payment-authorization) | Payment Authorization |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#payments) | Payment Authorization |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#payment) | Payment Authorization |
 
 ## Relationships
 

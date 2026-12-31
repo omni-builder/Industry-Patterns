@@ -21,7 +21,7 @@ The institution's **business date** is not the calendar date: it advances when e
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#business-day-calendar) | Business Day Calendar |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#institution-products-and-pricing) | Business Day Calendar |
 
 ## Relationships
 

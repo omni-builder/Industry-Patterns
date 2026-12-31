@@ -17,7 +17,7 @@ Logical attributes: Output Identifier; Manufacturing Order; Source Operation; Pa
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#production-output) | Production Output |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#production-execution) | Production Output |
 
 ## Relationships
 

@@ -35,7 +35,7 @@ The scheduler should not depend on how the Demand was created.
 | Source | Term |
 |---|---|
 | [modeling-patterns/service-scheduling.md](../../../../modeling-patterns/service-scheduling.md#demand) | Demand |
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#manufacturing-requirement) | Manufacturing Requirement |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#planning) | Manufacturing Requirement |
 
 ## Relationships
 

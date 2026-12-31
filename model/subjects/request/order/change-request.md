@@ -26,9 +26,9 @@ Logical attributes: Change Request Identifier; Change Type; Change Status; Reque
 
 | Source | Term |
 |---|---|
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#change-order) | Change Order |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#change-order) | Change Order |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#change-request) | Change Request |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#change-orders) | Change Order |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#quotes-and-rental-agreements) | Change Order |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#changes-cancellations-and-refunds) | Change Request |
 
 ## Relationships
 

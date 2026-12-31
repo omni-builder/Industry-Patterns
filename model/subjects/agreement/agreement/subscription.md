@@ -24,9 +24,9 @@ Logical attributes: Subscription Identifier; Subscription Status; Start Date; Re
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#subscription) | Subscription |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#digital-goods-and-subscriptions) | Subscription |
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#subscription) | Subscription |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#subscription) | Subscription |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#customers-accounts-and-subscriptions) | Subscription |
 
 ## Relationships
 

@@ -21,7 +21,7 @@ Logical attributes: Permit Identifier; Permit Type; Permit Number; Permit Status
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#permit) | Permit |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#job-planning-and-compliance) | Permit |
 
 ## Relationships
 

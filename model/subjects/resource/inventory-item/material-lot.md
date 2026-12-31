@@ -19,7 +19,7 @@ Reservation is not a lot status. The quantity reserved from a lot is the sum of 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#material-lot) | Material Lot |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#inventory-and-material-control) | Material Lot |
 
 ## Relationships
 

@@ -17,7 +17,7 @@ Logical attributes: Variance Identifier; Manufacturing Order; Period; Variance C
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#production-variance) | Production Variance |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#costing) | Production Variance |
 
 ## Relationships
 

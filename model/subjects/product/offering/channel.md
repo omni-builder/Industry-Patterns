@@ -21,9 +21,9 @@ Examples: website, mobile application, marketplace, call center, social storefro
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#distribution-channel) | Distribution Channel |
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#channel) | Channel |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#channel) | Channel |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#shopping-offers-and-pricing) | Distribution Channel |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#catalog-and-offers) | Channel |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#product-catalog) | Channel |
 
 ## Relationships
 

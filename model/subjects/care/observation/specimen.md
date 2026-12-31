@@ -17,7 +17,7 @@ Logical attributes: Specimen Identifier; Specimen Type; Specimen Status; Collect
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#specimen) | Specimen |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#encounters-and-clinical-documentation) | Specimen |
 
 ## Relationships
 

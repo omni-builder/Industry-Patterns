@@ -70,4 +70,4 @@ Invoked from [Open Claim](open-claim.md), [Determine Coverage](determine-coverag
 
 ## Role definitions
 
-- [Claim Adjuster, Claims Supervisor](../../../../industry-patterns/behavior/insurance.md#insurance-roles)
+- [Claim Adjuster, Claims Supervisor](../../../../industry-patterns/insurance.md#roles)

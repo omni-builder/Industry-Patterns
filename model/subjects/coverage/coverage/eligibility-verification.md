@@ -24,8 +24,8 @@ Each **Benefit** reported is one row with: Service Type (for example health bene
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#eligibility-verification) | Eligibility Verification |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#eligibility-verification) | Eligibility Verification |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#coverage-eligibility-and-authorization) | Eligibility Verification |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#coverage-and-authorization) | Eligibility Verification |
 | X12 270/271 (standard) | Eligibility, Coverage or Benefit Inquiry and Information; Eligibility or Benefit Information (EB) |
 | HL7 FHIR (standard) | CoverageEligibilityRequest; CoverageEligibilityResponse |
 

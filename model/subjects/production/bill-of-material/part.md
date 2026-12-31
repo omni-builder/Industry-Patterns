@@ -19,7 +19,7 @@ Logical attributes: Part Identifier; Part Number; Part Name; Part Type (raw mate
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#part) | Part |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#product-engineering) | Part |
 
 ## Relationships
 

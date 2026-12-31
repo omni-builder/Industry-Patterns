@@ -26,8 +26,8 @@ Logical attributes: Appeal Identifier; Appeal Level; Appellant (Provider; Patien
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#appeal) | Appeal |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#appeal) | Appeal |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#remittance-denials-and-appeals) | Appeal |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#claims-and-remittance) | Appeal |
 
 ## Relationships
 

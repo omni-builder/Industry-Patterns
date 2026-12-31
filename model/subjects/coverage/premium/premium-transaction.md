@@ -17,7 +17,7 @@ Logical attributes: Premium Transaction Identifier; Policy Transaction; Coverage
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#premium-transaction) | Premium Transaction |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#premium) | Premium Transaction |
 
 ## Relationships
 

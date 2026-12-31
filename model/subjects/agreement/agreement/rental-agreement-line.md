@@ -23,7 +23,7 @@ Logical attributes: Line Identifier; Line Number; Rental Agreement; Requested Eq
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#rental-line) | Rental Line |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#on-rent-and-off-rent) | Rental Line |
 
 ## Relationships
 

@@ -21,7 +21,7 @@ Available capacity is the calendar's working hours times the number of parallel 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#work-center) | Work Center |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#plants-and-production-resources) | Work Center |
 
 ## Relationships
 

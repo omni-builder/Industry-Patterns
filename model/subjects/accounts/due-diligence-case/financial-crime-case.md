@@ -19,7 +19,7 @@ Logical attributes: Case Identifier; Case Type (money laundering, sanctions, fra
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#financial-crime-case) | Financial Crime Case |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#financial-crime-monitoring-and-reporting) | Financial Crime Case |
 | [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Fraud Resolution; Regulatory Compliance |
 
 ## Relationships

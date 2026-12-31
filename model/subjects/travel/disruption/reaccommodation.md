@@ -17,7 +17,7 @@ Logical attributes: Reaccommodation Identifier; Disruption; Traveler; Status; Pr
 
 | Source | Term |
 |---|---|
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#reaccommodation) | Reaccommodation |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#disruption-and-reaccommodation) | Reaccommodation |
 | Airline practice | Rebooking; Reprotection |
 
 ## Relationships

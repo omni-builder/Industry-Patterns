@@ -19,7 +19,7 @@ A Service Instance is either a [Customer-Facing Service](customer-facing-service
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-instance) | Service Instance |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-and-network-inventory) | Service Instance |
 | TM Forum SID / Open API TMF638 | Service (Service Inventory) |
 
 ## Relationships

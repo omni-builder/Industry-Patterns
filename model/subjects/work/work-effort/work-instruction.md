@@ -21,7 +21,7 @@ Logical attributes: Instruction Identifier; Instruction Type; Version; Status; L
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#work-instruction) | Work Instruction |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#process-engineering) | Work Instruction |
 
 ## Relationships
 

@@ -21,7 +21,7 @@ Logical attributes: Claim Adjustment Identifier; Claim Adjudication; Claim Line 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#claim-adjustment) | Claim Adjustment |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#remittance-denials-and-appeals) | Claim Adjustment |
 | X12 835 (standard) | Claim Adjustment (CAS) with Claim Adjustment Group Code and Claim Adjustment Reason Code; Remittance Advice Remark Code |
 
 ## Relationships

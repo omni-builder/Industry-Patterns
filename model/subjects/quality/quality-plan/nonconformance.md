@@ -19,7 +19,7 @@ The Disposition is the decision on what to do with the nonconforming item (use a
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#nonconformance) | Nonconformance |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#quality-and-traceability) | Nonconformance |
 
 ## Relationships
 

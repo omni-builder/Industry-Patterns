@@ -19,7 +19,7 @@ The engineering BOM (as designed) and the manufacturing BOM (as built) are diffe
 
 | Source | Term |
 |---|---|
-| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#bill-of-material) | Bill of Material |
+| [industry-patterns/manufacturing.md](../../../../industry-patterns/manufacturing.md#product-engineering) | Bill of Material |
 
 ## Relationships
 

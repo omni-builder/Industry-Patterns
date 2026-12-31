@@ -17,7 +17,7 @@ Logical attributes: Collateral Identifier; Collateral Type; Description; Owner; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#collateral) | Collateral |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#lending) | Collateral |
 | [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Collateral Asset Administration; Collateral Allocation Management |
 
 ## Relationships

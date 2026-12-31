@@ -23,7 +23,7 @@ Logical attributes: Lift Plan Identifier; Plan Number; Version; Version Status; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#lift-plan) | Lift Plan |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#job-planning-and-compliance) | Lift Plan |
 
 ## Relationships
 

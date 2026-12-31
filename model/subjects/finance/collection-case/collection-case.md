@@ -30,7 +30,7 @@ Collectable Balance = overdue balance − amounts under an open [Dispute](../../
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#dunning-treatment) | Dunning Treatment |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#collections) | Dunning Treatment |
 
 ## Relationships
 

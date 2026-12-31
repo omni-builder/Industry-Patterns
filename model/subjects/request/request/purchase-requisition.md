@@ -25,7 +25,7 @@ Logical attributes: Requisition Identifier; Requisition Number; Requisition Type
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#purchase-requisition) | Purchase Requisition |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#replenishment) | Purchase Requisition |
 
 ## Relationships
 

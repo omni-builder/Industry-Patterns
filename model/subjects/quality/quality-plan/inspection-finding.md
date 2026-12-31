@@ -21,7 +21,7 @@ Logical attributes: Finding Identifier; Finding Type; Severity; Description; Sta
 
 | Source | Term |
 |---|---|
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#inspection-finding) | Inspection Finding |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#delivery-setup-and-release) | Inspection Finding |
 
 ## Relationships
 

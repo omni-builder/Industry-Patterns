@@ -26,8 +26,8 @@ Logical attributes: Authorization Identifier; Authorization Number; Authorizatio
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#authorization) | Authorization |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#therapy-authorization) | Therapy Authorization |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#coverage-eligibility-and-authorization) | Authorization |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#coverage-and-authorization) | Therapy Authorization |
 | X12 278 (standard) | Health Care Services Review: Request for Review and Response |
 | HL7 FHIR (standard) | Claim (use preauthorization); ClaimResponse |
 

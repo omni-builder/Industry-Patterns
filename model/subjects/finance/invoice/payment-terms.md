@@ -21,7 +21,7 @@ Logical attributes: Payment Terms Identifier; Name; Status; Base Date (invoice d
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#payment-terms) | Payment Terms |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#customer-invoicing-and-payment) | Payment Terms |
 
 ## Relationships
 

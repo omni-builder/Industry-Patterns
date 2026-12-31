@@ -17,7 +17,7 @@ Logical attributes: Care Team Identifier; Care Team Name; Care Team Status; Pati
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#care-team) | Care Team |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#care-coordination) | Care Team |
 
 ## Relationships
 

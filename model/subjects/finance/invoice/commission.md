@@ -25,9 +25,9 @@ Logical attributes: Commission Identifier; Commission Type; Basis Amount; Rate; 
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#commission) | Commission |
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#commission) | Commission |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#commission-or-markup) | Commission or Markup |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#settlement-and-seller-payouts) | Commission |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#billing-and-commission) | Commission |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#distribution-and-settlement) | Commission or Markup |
 
 ## Relationships
 

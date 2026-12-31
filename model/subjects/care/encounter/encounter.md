@@ -23,7 +23,7 @@ Specializations: [Therapy Visit](therapy-visit.md) (one physical therapy date of
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#encounter) | Encounter |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#encounters-and-clinical-documentation) | Encounter |
 | HL7 FHIR (standard) | Encounter |
 
 ## Relationships

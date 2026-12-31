@@ -23,8 +23,8 @@ Logical attributes: Activity Identifier; Activity Type; Activity Status; Service
 
 | Source | Term |
 |---|---|
-| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#planned-activity) | Planned Activity |
-| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#treatment-plan-item) | Treatment Plan Item |
+| [industry-patterns/health-care.md](../../../../industry-patterns/health-care.md#orders-and-care-planning) | Planned Activity |
+| [industry-patterns/physical-therapy-clinic.md](../../../../industry-patterns/physical-therapy-clinic.md#plan-of-care-and-goals) | Treatment Plan Item |
 
 ## Relationships
 

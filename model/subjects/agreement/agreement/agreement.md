@@ -30,12 +30,12 @@ Logical attributes: Agreement Identifier; Agreement Number; Agreement Type; Agre
 | Source | Term |
 |---|---|
 | [industry-patterns/cross-industry.md](../../../../industry-patterns/cross-industry.md#agreement) | Agreement |
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#equipment-agreement) | Equipment Agreement |
-| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#detailed-logical-model) | Service Agreement |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#customer-agreement) | Customer Agreement |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#supplier-agreement) | Supplier Agreement |
-| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#distribution-agreement) | Distribution Agreement |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#master-service-agreement) | Master Service Agreement |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#equipment-sales-and-lease) | Equipment Agreement |
+| [industry-patterns/professional-services.md](../../../../industry-patterns/professional-services.md#clients-and-engagements) | Service Agreement |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#customers-accounts-and-subscriptions) | Customer Agreement |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#distribution-and-settlement) | Supplier Agreement |
+| [industry-patterns/travel.md](../../../../industry-patterns/travel.md#distribution-and-settlement) | Distribution Agreement |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#quotes-and-rental-agreements) | Master Service Agreement |
 
 ## Relationships
 

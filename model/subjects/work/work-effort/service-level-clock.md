@@ -21,7 +21,7 @@ Logical attributes: Clock Identifier; Measured Work (work order, request, or inc
 
 | Source | Term |
 |---|---|
-| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#service-level-clock-standard) | Service Level Clock (Standard) |
+| [industry-patterns/equipment-service.md](../../../../industry-patterns/equipment-service.md#coverage-and-service-levels) | Service Level Clock (Standard) |
 
 ## Relationships
 

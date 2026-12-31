@@ -17,7 +17,7 @@ Logical attributes: Service Specification Identifier; Name; Service Type; Custom
 
 | Source | Term |
 |---|---|
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#service-specification) | Service Specification |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#product-catalog) | Service Specification |
 | TM Forum SID | ServiceSpecification (CustomerFacingServiceSpec, ResourceFacingServiceSpec) |
 
 ## Relationships

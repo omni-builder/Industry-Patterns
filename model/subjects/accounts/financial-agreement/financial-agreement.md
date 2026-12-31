@@ -21,7 +21,7 @@ A **master customer agreement** sets the terms of the whole relationship; a **pr
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#financial-agreement) | Financial Agreement |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#agreements-and-accounts) | Financial Agreement |
 | [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Customer Agreement; Sales Product Agreement |
 
 ## Relationships

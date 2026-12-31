@@ -19,7 +19,7 @@ Logical attributes: Underwriting Case Identifier; Case Type; Case Status; Opened
 
 | Source | Term |
 |---|---|
-| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#underwriting-case) | Underwriting Case |
+| [industry-patterns/insurance.md](../../../../industry-patterns/insurance.md#application-and-underwriting) | Underwriting Case |
 
 ## Relationships
 

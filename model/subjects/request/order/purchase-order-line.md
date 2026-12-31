@@ -23,7 +23,7 @@ Logical attributes: Line Identifier; Line Number; Product; Supplier Product Code
 
 | Source | Term |
 |---|---|
-| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#purchase-order-line) | Purchase Order Line |
+| [industry-patterns/wholesale-distribution.md](../../../../industry-patterns/wholesale-distribution.md#suppliers-and-purchase-orders) | Purchase Order Line |
 
 ## Relationships
 

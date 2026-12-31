@@ -27,10 +27,10 @@ Logical attributes: Dispute Identifier; Dispute Type; Dispute Status; Opened Dat
 
 | Source | Term |
 |---|---|
-| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#chargeback) | Chargeback |
-| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#billing-dispute) | Billing Dispute |
-| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#commercial-dispute) | Commercial Dispute |
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#dispute) | Dispute |
+| [industry-patterns/e-commerce.md](../../../../industry-patterns/e-commerce.md#chargebacks) | Chargeback |
+| [industry-patterns/telecommunications.md](../../../../industry-patterns/telecommunications.md#billing-and-payments) | Billing Dispute |
+| [industry-patterns/crane-rental-orchestration.md](../../../../industry-patterns/crane-rental-orchestration.md#billing-and-payment) | Commercial Dispute |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#statements-servicing-and-disputes) | Dispute |
 
 ## Relationships
 

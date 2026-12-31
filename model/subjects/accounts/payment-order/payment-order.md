@@ -21,7 +21,7 @@ The Payment Order's status tracks the payer's instruction. How the payment trave
 
 | Source | Term |
 |---|---|
-| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#payment-order) | Payment Order |
+| [industry-patterns/financial-services.md](../../../../industry-patterns/financial-services.md#payments-clearing-and-settlement) | Payment Order |
 | [BIAN 14.0.0](../../../../sources/bian-14.0.0/README.md) service domain | Payment Order Initiation; Payment Rail |
 
 ## Relationships
