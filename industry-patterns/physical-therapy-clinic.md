@@ -31,13 +31,15 @@ Appointments organize availability, but each attended treatment date becomes a T
 
 ## Levels
 
-Choose one level for the application. Each capability and entity below is marked with the level it enters at; a higher level includes the lower ones.
+Choose one level for the application. Each capability and entity below is marked with the level it enters at; a higher level includes the lower ones. A relationship, lifecycle, rule, or event that names an entity applies from the level at which that entity enters.
 
 | Level | Use for | In short |
 |---|---|---|
 | **Simple** | A single-location cash-pay clinic or prototype | Patient, Therapy Provider, appointments, evaluation, plan of care with goals, visits with the interventions delivered, home exercise program, patient invoice and payment, discharge summary. |
 | **Standard** | The default: an operational clinic | Adds the clinic and its locations, referral and intake, the therapy episode, coverage, eligibility and authorization, clinical findings and outcome measures, plan certification, visit notes, progress reports, attendance, charges, claims, remittances, denials and appeals, consent and audit. |
 | **Enterprise** | Multi-location groups, hospital departments, home health, occupational health, payer contracts, specialized programs, or integrated care networks | Adds organization networks and departments, provider credentials, resource and equipment scheduling, care teams, payer contracts and fee schedules, utilization review, data sharing and terminology mapping, and the Enterprise concepts under [Concepts applications typically add](#concepts-applications-typically-add). |
+
+In Simple, a late cancellation or no-show is only an outcome of the Appointment, and the Discharge Summary ends the Plan of Care. From Standard, each is an Attendance Event, and a Discharge ends the Therapy Episode.
 
 ## Roles
 

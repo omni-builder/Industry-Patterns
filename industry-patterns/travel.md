@@ -24,13 +24,15 @@ Ticketing turns the Booking into entitlement: one Ticket per Traveler with one c
 
 ## Levels
 
-Choose one level for the application. Each capability and entity below is marked with the level it enters at; a higher level includes the lower ones.
+Choose one level for the application. Each capability and entity below is marked with the level it enters at; a higher level includes the lower ones. A relationship, lifecycle, rule, or event that names an entity applies from the level at which that entity enters.
 
 | Level | Use for | In short |
 |---|---|---|
 | **Simple** | One supplier type or a focused booking prototype: a hotel booking engine, a single-carrier booking flow, a tour operator's departures | Traveler, Travel Service, Travel Offer and Offer Item, Itinerary and Segment, Booking and Booking Item, Traveler Assignment, Payment, Ticket, and Voucher. |
 | **Standard** | The default for operational travel applications: an online travel agency, a carrier's own servicing, a travel management company's mid-office | Adds customers, arrangers, and suppliers, distribution channels, locations, schedules, service instances and availability, fares and rates with their components and rules, traveler documents, connections, reservations, booking parties, supplier confirmations, ancillaries, coupons and EMDs, fulfillment, payment authorization, changes, cancellations, refunds, disruption, reaccommodation, and compensation. |
 | **Enterprise** | Travel marketplaces, agencies, tour operators, corporate travel, global distribution, packages, loyalty, settlement, or multi-supplier servicing | Adds travel products, supplier and distribution agreements, agencies, corporate accounts, approvals, inventory allotments, rate plans, commission or markup, supplier settlement, payment allocation, duty of care cases, and these concepts under [Concepts applications typically add](#concepts-applications-typically-add): Travel Policy, Package, Package Component, Currency Conversion, Loyalty Account, Loyalty Transaction, Interline Agreement, and Disruption Protection. |
+
+In Simple, the Supplier is named on the Travel Service, and the dates sold are on the Segment. From Standard, the Supplier is its own entity, and inventory is sold on dated Service Instances.
 
 ## Roles
 

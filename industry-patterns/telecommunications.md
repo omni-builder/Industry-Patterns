@@ -24,7 +24,7 @@ The layering follows the TM Forum Information Framework (SID): Product (what the
 
 ## Levels
 
-Choose one level for the application. Each capability and entity below is marked with the level it enters at; a higher level includes the lower ones.
+Choose one level for the application. Each capability and entity below is marked with the level it enters at; a higher level includes the lower ones. A relationship, lifecycle, rule, or event that names an entity applies from the level at which that entity enters.
 
 | Level | Use for | In short |
 |---|---|---|
@@ -33,6 +33,8 @@ Choose one level for the application. Each capability and entity below is marked
 | **Enterprise** | Multi-network, wholesale, roaming, partner, converged, or regulated operations | Adds channels and eligibility rules, field work orders, outages with service impact and performance measurement, interconnect agreements with partner services, partner usage, and settlement, and most of the concepts under [Concepts applications typically add](#concepts-applications-typically-add). |
 
 Logical and physical resources and numbering inventory are kinds of Network Resource ([Service and Network Inventory](#service-and-network-inventory)) and Communication Identifier ([Numbers, SIMs, and Porting](#numbers-sims-and-porting)). Bundles are Product Instances that contain other Product Instances. Roaming events are Partner Usage ([Partners and Settlement](#partners-and-settlement)).
+
+In Simple, a Product Offering presents its Product directly, and Usage Events are priced straight into Charges. From Standard, an offering presents a Product Version, and usage passes through Mediation Records and Rated Usage first.
 
 ## Roles
 

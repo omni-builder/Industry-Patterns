@@ -27,13 +27,15 @@ A Patient receives care from one or more Providers at a Facility or through a vi
 
 ## Levels
 
-Choose one level for the application. Each capability and entity below is marked with the level it enters at; a higher level includes the lower ones.
+Choose one level for the application. Each capability and entity below is marked with the level it enters at; a higher level includes the lower ones. A relationship, lifecycle, rule, or event that names an entity applies from the level at which that entity enters.
 
 | Level | Use for | In short |
 |---|---|---|
 | **Simple** | A focused clinic or prototype | Patients, providers, facilities, appointments, encounters with clinical notes, the health care services offered, patient statements, and payments. |
 | **Standard** | The default: operational health-care applications | Adds patient identifiers and related persons, organizations, practitioner roles, locations and schedules, referrals, episodes, cases and care teams, clinical evidence, orders and care plans, consent, disclosure and audit, coverage, eligibility and authorization, charges, claims, remittances, denials, and appeals. |
 | **Enterprise** | Integrated delivery networks, hospitals, insurers, public health, research, multi-jurisdiction operations, or longitudinal records | Adds the concepts under [Concepts applications typically add](#concepts-applications-typically-add). |
+
+In Simple, a Patient Statement bills the Patient directly for the services of their Encounters. From Standard, it is built from Charges on a Patient Account and goes to the Guarantor.
 
 ## Roles
 

@@ -68,7 +68,7 @@ One canonical list of what any organization may do. It is the fallback when no p
 
 ### Level
 
-Simple, Standard or Enterprise. Every entity in a pattern has exactly one: the lowest level at which it enters. A higher level includes the lower ones, and nothing at a lower level may depend on an entity of a higher one. The validator checks that each entity has a level.
+Simple, Standard or Enterprise. Every entity in a pattern has exactly one: the lowest level at which it enters. A higher level includes the lower ones, and a lower level works without the entities above it. The validator checks that each entity has a level.
 
 ### Entity
 

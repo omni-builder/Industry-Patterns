@@ -22,7 +22,7 @@ A Merchant publishes Offerings through one or more Catalogs and Channels. A Cust
 
 ## Levels
 
-Choose one level for the application. Each capability and entity below is marked with the level it enters at; a higher level includes the lower ones.
+Choose one level for the application. Each capability and entity below is marked with the level it enters at; a higher level includes the lower ones. A relationship, lifecycle, rule, or event that names an entity applies from the level at which that entity enters.
 
 | Level | Use for | In short |
 |---|---|---|

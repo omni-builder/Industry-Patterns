@@ -29,13 +29,15 @@ A released Manufacturing Order fixes the BOM and routing it will use, reserves m
 
 ## Levels
 
-Choose one level for the application. Each capability and entity below is marked with the level it enters at; a higher level includes the lower ones.
+Choose one level for the application. Each capability and entity below is marked with the level it enters at; a higher level includes the lower ones. A relationship, lifecycle, rule, or event that names an entity applies from the level at which that entity enters.
 
 | Level | Use for | In short |
 |---|---|---|
 | **Simple** | A small producer or production-tracking prototype | One plant, make-to-stock or make-to-order, manual issue. Products, parts, bills of material, routings, work centers, manufacturing orders, material issue, output, inspection, and stock by lot. |
 | **Standard** | The default: operational manufacturing | Adds versions and revisions, specifications, engineering change, plants, machines and tools, planning with planned orders and pegging, reservations and inventory transactions, order operations, runs and execution records, quality plans and nonconformance, genealogy and serialized units, maintenance, standard cost and variances. |
 | **Enterprise** | Multiple plants, global supply networks, regulated production, configured products, outsourced operations, or lifecycle integration | Adds the master production schedule, capacity planning, production scheduling, recipes and process measurements, corrective action, warranty and field feedback, and the concepts under [Concepts applications typically add](#concepts-applications-typically-add). |
+
+In Simple, stock changes only by Material Issue and Production Output, and an Inspection releases or rejects the stock itself. From Standard, every change is an Inventory Transaction, and rejected stock goes to a Nonconformance.
 
 ## Roles
 

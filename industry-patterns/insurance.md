@@ -26,13 +26,15 @@ A Loss Event may produce one or more Claims. Each Claim is split into Claim Expo
 
 ## Levels
 
-Choose one level for the application. Each capability and entity below is marked with the level it enters at; a higher level includes the lower ones.
+Choose one level for the application. Each capability and entity below is marked with the level it enters at; a higher level includes the lower ones. A relationship, lifecycle, rule, or event that names an entity applies from the level at which that entity enters.
 
 | Level | Use for | In short |
 |---|---|---|
 | **Simple** | A focused prototype or one line of business | Customers, products, quotes, policies with their periods, coverages and insured objects, premium, and claims with exposures, reserves and claim payments. |
 | **Standard** | The default: an operational insurance application | Adds the insurer, producer and applicant roles, applications and underwriting, policy parties, coverage terms, exclusions, policy transactions and endorsements, billing accounts and premium transactions, loss events, claim parties, assignments, assessments, evidence and notes, reserve transactions, authority limits, settlements, and recoveries. |
 | **Enterprise** | Multiple legal entities, products, jurisdictions, distribution channels, complex claims, reinsurance, or regulated financial reporting | Adds product versions, policy forms, rating plans and factors, commission, salvage, subrogation, and reinsurance. Applications at this scale usually also add concepts under [Concepts applications typically add](#concepts-applications-typically-add). |
+
+In Simple, Premium and Reserve are amounts changed directly, with the reason recorded. From Standard, they change only through Premium Transactions and Reserve Transactions.
 
 ## Roles
 

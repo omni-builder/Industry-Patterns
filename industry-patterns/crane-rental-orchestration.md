@@ -31,15 +31,17 @@ The organization reserves compatible Equipment, attachments, and transport units
 
 ## Levels
 
-Choose one level for the application. Each capability and entity below is marked with the level it enters at; a higher level includes the lower ones.
+Choose one level for the application. Each capability and entity below is marked with the level it enters at; a higher level includes the lower ones. A relationship, lifecycle, rule, or event that names an entity applies from the level at which that entity enters.
 
 | Level | Use for | In short |
 |---|---|---|
-| **Simple** | Bare rental (the customer supplies the operator) of one equipment category, or a dispatch prototype | Customer, account, and job site; crane assets; offerings and rate cards; quote, rental agreement, lines, and rates; certificate of insurance; reservation, dispatch, delivery, release for service, and return; usage, charges, invoice, and payment. |
-| **Standard** | The default: operated crane rental and project-based lifting work | Adds lift requests with load, survey, and ground assessment; equipment models, configurations, components, and capacity evidence; job orders, lift classification, lift plans, permits, and qualifications; crews, transport, setup, inspections, lift activities, observations, delays, standby, fuel, damage, maintenance, and timesheets. |
+| **Simple** | Bare rental (the customer supplies the operator) of one equipment category, or a dispatch prototype | Customer, account, and job site; crane assets; offerings and rate cards; quote, rental agreement, lines, and rates; certificate of insurance; reservation, dispatch, delivery, inspection, release for service, and return; usage, charges, invoice, and payment. |
+| **Standard** | The default: operated crane rental and project-based lifting work | Adds lift requests with load, survey, and ground assessment; equipment models, configurations, components, and capacity evidence; job orders, lift classification, lift plans, permits, and qualifications; crews, transport, setup, inspection findings, lift activities, observations, delays, standby, fuel, damage, maintenance, and timesheets. |
 | **Enterprise** | Multi-branch fleets, engineered lifts, tower-crane projects, long-duration rentals, cross-hire networks, multiple subcontractors, union labor, or regulated heavy-haul operations | Adds Master Service Agreement, Project, Rigging Plan, Fleet Transfer, and the other Enterprise concepts under [Concepts applications typically add](#concepts-applications-typically-add). |
 
 In Simple there is no Job Order: reservations, returns, and charges belong to the Rental Line. From Standard, the Job Order carries them.
+
+A crane is released for service only on an Inspection, at every level; from Standard, its Inspection Findings are recorded one by one.
 
 ## Roles
 
@@ -233,7 +235,7 @@ Business functions: Deliver Services; Inspect and Verify Results.
 | Delivery | Simple | The signed delivery ticket records arrival time and condition at the site; for bare rental it is the evidence that starts the rent. | [Delivery](../model/subjects/fulfillment/fulfillment/delivery.md) |
 | Release for Service | Simple | The recorded decision that this crane, in this configuration, may be used until a stated time; a rental line cannot go on rent and a lift cannot start without a current one. | [Release for Service](../model/subjects/case/decision/release-for-service.md) |
 | Setup Activity | Standard | Rigging up, assembly, counterweighting, and outrigger setup, with times that are charged as assembly and with the post-assembly inspection that must follow before use. | [Work Effort](../model/subjects/work/work-effort/work-effort.md) |
-| Inspection | Standard | Shift, monthly, annual, post-assembly, and return inspections each have their own cadence and inspector competence; their currency decides whether the crane can be released. | [Inspection](../model/subjects/quality/quality-plan/inspection.md) |
+| Inspection | Simple | Shift, monthly, annual, post-assembly, and return inspections each have their own cadence and inspector competence; their currency decides whether the crane can be released. | [Inspection](../model/subjects/quality/quality-plan/inspection.md) |
 | Inspection Finding | Standard | Each defect is classed as blocking or not; a blocking finding withdraws the crane's release until it is repaired and re-inspected. | [Inspection Finding](../model/subjects/quality/quality-plan/inspection-finding.md) |
 
 Relationships: a Delivery completes one Transport Movement (M:1). A Job Order has Setup Activities (1:M). A Crane Asset receives Inspections (1:M), and so does a Setup Activity (1:M). An Inspection contains Inspection Findings (1:M). A Release for Service applies to one Crane Asset and one Crane Configuration, and relies on Inspections (M:M).

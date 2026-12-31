@@ -31,7 +31,7 @@ A part with nothing to say is left out.
 ## Rules for a page
 
 - **Every entity has one level**, Simple, Standard or Enterprise, and appears in one entity table. A capability's level is the lowest among its entities.
-- **Nothing depends on a higher level.** A Simple rule cannot need a Standard entity; when a rule only applies from a higher level, it says so.
+- **Nothing depends on a higher level.** A lower level must work without the entities above it. A relationship, lifecycle, rule or event that names an entity applies from that entity's level; when that leaves the lower level without something it needs, the Levels section says what does the job there.
 - **An entity is defined once.** If the model does not carry it, its canonical column says *Not in the model* and names what it specializes; it is not repeated under *Concepts applications typically add*.
 - **Rules and lifecycles are stated, not only linked.** The link is for more detail.
 - **Links go to the canonical concept**, whose definition stays in `model/`. The page says how this business uses it.

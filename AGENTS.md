@@ -29,7 +29,7 @@ You are maintaining the model or a pattern in this repository.
 - **Organize by subject, never by industry.** A subject is an area of business knowledge with one responsibility. Industries are patterns, in `industry-patterns/`; there is no industry folder in `model/`. A subject one industry owns (Health Care, Insurance Coverage and Claims, Financial Accounts, Service Provisioning and Networks, Production, Travel) is still defined by its responsibility.
 - **One home per concept.** Every concept has exactly one page, in one subject, filed in the folder of the main entity it belongs with. The folder is a container, not a concept: it has no page and no definition. What is part of what is said by composition (a Relationships row of Kind `composition`), never by where a file sits.
 - **Business meaning only.** No architecture, implementation, UI, or technology in the model. Lifecycles are business guidance, not state machines.
-- **One level per entity.** Each entity in a pattern has one level and one row, and nothing depends on a higher level.
+- **One level per entity.** Each entity in a pattern has one level and one row, and a lower level works without the entities above it.
 
 ### Deciding where a concept goes
 
